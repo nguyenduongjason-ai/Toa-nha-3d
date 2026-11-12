@@ -1,0 +1,934 @@
+{
+ "nam": {
+  "muc": {
+   "toc": [
+    "short01",
+    "short02",
+    "short03",
+    "short04"
+   ],
+   "bo": [
+    "toigo_male_suit_tie_and_jacket",
+    "toigo_male_suit_3",
+    "male_casualsuit02",
+    "male_casualsuit03",
+    "male_casualsuit04",
+    "male_casualsuit05",
+    "male_casualsuit06"
+   ],
+   "ao": [
+    "namuhekam_male_polo_shirt",
+    "toigo_basic_tucked_t-shirt",
+    "toigo_fisherman_sweater",
+    "elvs_crude_t-shirt_male"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "cortu_cargo_pants",
+    "cortu_jeans_shorts"
+   ],
+   "giay": [
+    "shoes06",
+    "shoes01",
+    "shoes05"
+   ]
+  },
+  "an": {
+   "short01": [],
+   "short02": [],
+   "short03": [],
+   "short04": [],
+   "toigo_male_suit_tie_and_jacket": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "toigo_male_suit_3": [
+    "nguc",
+    "canh_tay",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit02": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit03": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit04": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit05": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit06": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "namuhekam_male_polo_shirt": [],
+   "toigo_basic_tucked_t-shirt": [],
+   "toigo_fisherman_sweater": [],
+   "elvs_crude_t-shirt_male": [
+    "nguc",
+    "bung"
+   ],
+   "toigo_wool_pants": [],
+   "cortu_cargo_pants": [],
+   "cortu_jeans_shorts": [
+    "hong"
+   ],
+   "shoes06": [
+    "ban_chan"
+   ],
+   "shoes01": [
+    "ban_chan"
+   ],
+   "shoes05": [
+    "ban_chan"
+   ]
+  },
+  "dong_tac": [
+   "Idle",
+   "Walk",
+   "Run",
+   "Talk",
+   "Sit",
+   "Wave",
+   "Dance"
+  ]
+ },
+ "nu": {
+  "muc": {
+   "toc": [
+    "ponytail01",
+    "bob01",
+    "bob02",
+    "long01",
+    "braid01"
+   ],
+   "bo": [
+    "toigo_female_suit",
+    "toigo_female_double-breasted_suit",
+    "toigo_shift_dress",
+    "toigo_halter_dress_knee_length",
+    "toigo_keyhole_neck_dress",
+    "female_casualsuit01",
+    "female_elegantsuit01"
+   ],
+   "ao": [
+    "toigo_basic_tucked_t-shirt",
+    "joepal_crude_t-shirt_female",
+    "toigo_fisherman_sweater"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "toigo_long_full_skirt",
+    "toigo_tiered_skirt",
+    "cortu_cargo_pants"
+   ],
+   "giay": [
+    "shoes03",
+    "shoes05",
+    "shoes01"
+   ]
+  },
+  "an": {
+   "ponytail01": [],
+   "bob01": [],
+   "bob02": [],
+   "long01": [],
+   "braid01": [],
+   "toigo_female_suit": [
+    "nguc",
+    "canh_tay",
+    "cang_tay",
+    "bung",
+    "hong"
+   ],
+   "toigo_female_double-breasted_suit": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "toigo_shift_dress": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui"
+   ],
+   "toigo_halter_dress_knee_length": [
+    "bung",
+    "hong"
+   ],
+   "toigo_keyhole_neck_dress": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui"
+   ],
+   "female_casualsuit01": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "female_elegantsuit01": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong"
+   ],
+   "toigo_basic_tucked_t-shirt": [],
+   "joepal_crude_t-shirt_female": [
+    "canh_tay",
+    "nguc",
+    "bung"
+   ],
+   "toigo_fisherman_sweater": [],
+   "toigo_wool_pants": [],
+   "toigo_long_full_skirt": [
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "toigo_tiered_skirt": [
+    "hong",
+    "dui"
+   ],
+   "cortu_cargo_pants": [],
+   "shoes03": [
+    "ban_chan"
+   ],
+   "shoes05": [
+    "ban_chan"
+   ],
+   "shoes01": [
+    "ban_chan"
+   ]
+  },
+  "dong_tac": [
+   "Idle",
+   "Walk",
+   "Run",
+   "Talk",
+   "Sit",
+   "Wave",
+   "Dance"
+  ]
+ },
+ "nam-lon-tuoi": {
+  "muc": {
+   "toc": [
+    "short01",
+    "short02",
+    "short03",
+    "short04"
+   ],
+   "bo": [
+    "toigo_male_suit_tie_and_jacket",
+    "toigo_male_suit_3",
+    "male_casualsuit02",
+    "male_casualsuit03",
+    "male_casualsuit04",
+    "male_casualsuit05",
+    "male_casualsuit06"
+   ],
+   "ao": [
+    "namuhekam_male_polo_shirt",
+    "toigo_basic_tucked_t-shirt",
+    "toigo_fisherman_sweater",
+    "elvs_crude_t-shirt_male"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "cortu_cargo_pants",
+    "cortu_jeans_shorts"
+   ],
+   "giay": [
+    "shoes06",
+    "shoes01",
+    "shoes05"
+   ]
+  },
+  "an": {
+   "short01": [],
+   "short02": [],
+   "short03": [],
+   "short04": [],
+   "toigo_male_suit_tie_and_jacket": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "toigo_male_suit_3": [
+    "nguc",
+    "canh_tay",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit02": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit03": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit04": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit05": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit06": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "namuhekam_male_polo_shirt": [],
+   "toigo_basic_tucked_t-shirt": [],
+   "toigo_fisherman_sweater": [],
+   "elvs_crude_t-shirt_male": [
+    "nguc",
+    "bung"
+   ],
+   "toigo_wool_pants": [],
+   "cortu_cargo_pants": [],
+   "cortu_jeans_shorts": [
+    "hong"
+   ],
+   "shoes06": [
+    "ban_chan"
+   ],
+   "shoes01": [
+    "ban_chan"
+   ],
+   "shoes05": [
+    "ban_chan"
+   ]
+  },
+  "dong_tac": [
+   "Idle",
+   "Walk",
+   "Run",
+   "Talk",
+   "Sit",
+   "Wave",
+   "Dance"
+  ]
+ },
+ "nu-lon-tuoi": {
+  "muc": {
+   "toc": [
+    "ponytail01",
+    "bob01",
+    "bob02",
+    "long01",
+    "braid01"
+   ],
+   "bo": [
+    "toigo_female_suit",
+    "toigo_female_double-breasted_suit",
+    "toigo_shift_dress",
+    "toigo_halter_dress_knee_length",
+    "toigo_keyhole_neck_dress",
+    "female_casualsuit01",
+    "female_elegantsuit01"
+   ],
+   "ao": [
+    "toigo_basic_tucked_t-shirt",
+    "joepal_crude_t-shirt_female",
+    "toigo_fisherman_sweater"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "toigo_long_full_skirt",
+    "toigo_tiered_skirt",
+    "cortu_cargo_pants"
+   ],
+   "giay": [
+    "shoes03",
+    "shoes05",
+    "shoes01"
+   ]
+  },
+  "an": {
+   "ponytail01": [],
+   "bob01": [],
+   "bob02": [],
+   "long01": [],
+   "braid01": [],
+   "toigo_female_suit": [
+    "nguc",
+    "canh_tay",
+    "cang_tay",
+    "bung",
+    "hong"
+   ],
+   "toigo_female_double-breasted_suit": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "toigo_shift_dress": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui"
+   ],
+   "toigo_halter_dress_knee_length": [
+    "bung",
+    "hong"
+   ],
+   "toigo_keyhole_neck_dress": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui"
+   ],
+   "female_casualsuit01": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "female_elegantsuit01": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong"
+   ],
+   "toigo_basic_tucked_t-shirt": [],
+   "joepal_crude_t-shirt_female": [
+    "canh_tay",
+    "nguc",
+    "bung"
+   ],
+   "toigo_fisherman_sweater": [],
+   "toigo_wool_pants": [],
+   "toigo_long_full_skirt": [
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "toigo_tiered_skirt": [
+    "hong",
+    "dui"
+   ],
+   "cortu_cargo_pants": [],
+   "shoes03": [
+    "ban_chan"
+   ],
+   "shoes05": [
+    "ban_chan"
+   ],
+   "shoes01": [
+    "ban_chan"
+   ]
+  },
+  "dong_tac": [
+   "Idle",
+   "Walk",
+   "Run",
+   "Talk",
+   "Sit",
+   "Wave",
+   "Dance"
+  ]
+ },
+ "thieu-nien-nam": {
+  "muc": {
+   "toc": [
+    "short01",
+    "short02",
+    "short03",
+    "short04"
+   ],
+   "bo": [
+    "male_casualsuit01",
+    "male_casualsuit02",
+    "male_casualsuit03",
+    "male_casualsuit04",
+    "male_casualsuit05",
+    "toigo_male_suit_3"
+   ],
+   "ao": [
+    "namuhekam_male_polo_shirt",
+    "toigo_basic_tucked_t-shirt",
+    "toigo_fisherman_sweater",
+    "elvs_crude_t-shirt_male"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "cortu_cargo_pants",
+    "cortu_jeans_shorts"
+   ],
+   "giay": [
+    "shoes06",
+    "shoes01",
+    "shoes05"
+   ]
+  },
+  "an": {
+   "short01": [],
+   "short02": [],
+   "short03": [],
+   "short04": [],
+   "male_casualsuit01": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit02": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit03": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit04": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit05": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "toigo_male_suit_3": [
+    "nguc",
+    "canh_tay",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "namuhekam_male_polo_shirt": [],
+   "toigo_basic_tucked_t-shirt": [],
+   "toigo_fisherman_sweater": [],
+   "elvs_crude_t-shirt_male": [
+    "nguc",
+    "bung"
+   ],
+   "toigo_wool_pants": [],
+   "cortu_cargo_pants": [],
+   "cortu_jeans_shorts": [
+    "hong"
+   ],
+   "shoes06": [
+    "ban_chan"
+   ],
+   "shoes01": [
+    "ban_chan"
+   ],
+   "shoes05": [
+    "ban_chan"
+   ]
+  },
+  "dong_tac": [
+   "Idle",
+   "Walk",
+   "Run",
+   "Talk",
+   "Sit",
+   "Wave",
+   "Dance"
+  ]
+ },
+ "thieu-nien-nu": {
+  "muc": {
+   "toc": [
+    "ponytail01",
+    "bob01",
+    "bob02",
+    "long01",
+    "braid01"
+   ],
+   "bo": [
+    "female_casualsuit01",
+    "toigo_shift_dress",
+    "toigo_halter_dress_knee_length",
+    "toigo_keyhole_neck_dress",
+    "toigo_female_suit"
+   ],
+   "ao": [
+    "toigo_basic_tucked_t-shirt",
+    "joepal_crude_t-shirt_female",
+    "toigo_fisherman_sweater"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "toigo_long_full_skirt",
+    "toigo_tiered_skirt",
+    "cortu_cargo_pants"
+   ],
+   "giay": [
+    "shoes03",
+    "shoes05",
+    "shoes01"
+   ]
+  },
+  "an": {
+   "ponytail01": [],
+   "bob01": [],
+   "bob02": [],
+   "long01": [],
+   "braid01": [],
+   "female_casualsuit01": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "toigo_shift_dress": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui"
+   ],
+   "toigo_halter_dress_knee_length": [
+    "bung",
+    "hong"
+   ],
+   "toigo_keyhole_neck_dress": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui"
+   ],
+   "toigo_female_suit": [
+    "nguc",
+    "canh_tay",
+    "cang_tay",
+    "bung",
+    "hong"
+   ],
+   "toigo_basic_tucked_t-shirt": [],
+   "joepal_crude_t-shirt_female": [
+    "canh_tay",
+    "nguc",
+    "bung"
+   ],
+   "toigo_fisherman_sweater": [],
+   "toigo_wool_pants": [],
+   "toigo_long_full_skirt": [
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "toigo_tiered_skirt": [
+    "hong",
+    "dui"
+   ],
+   "cortu_cargo_pants": [],
+   "shoes03": [
+    "ban_chan"
+   ],
+   "shoes05": [
+    "ban_chan"
+   ],
+   "shoes01": [
+    "ban_chan"
+   ]
+  },
+  "dong_tac": [
+   "Idle",
+   "Walk",
+   "Run",
+   "Talk",
+   "Sit",
+   "Wave",
+   "Dance"
+  ]
+ },
+ "be-trai": {
+  "muc": {
+   "toc": [
+    "short01",
+    "short02",
+    "short03",
+    "short04"
+   ],
+   "bo": [
+    "male_casualsuit01",
+    "male_casualsuit02",
+    "male_casualsuit03",
+    "male_casualsuit04"
+   ],
+   "ao": [
+    "namuhekam_male_polo_shirt",
+    "toigo_basic_tucked_t-shirt",
+    "toigo_fisherman_sweater",
+    "elvs_crude_t-shirt_male"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "cortu_cargo_pants",
+    "cortu_jeans_shorts"
+   ],
+   "giay": [
+    "shoes01",
+    "shoes05"
+   ]
+  },
+  "an": {
+   "short01": [],
+   "short02": [],
+   "short03": [],
+   "short04": [],
+   "male_casualsuit01": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit02": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit03": [
+    "canh_tay",
+    "nguc",
+    "cang_tay",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "male_casualsuit04": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "namuhekam_male_polo_shirt": [],
+   "toigo_basic_tucked_t-shirt": [],
+   "toigo_fisherman_sweater": [],
+   "elvs_crude_t-shirt_male": [
+    "nguc",
+    "bung"
+   ],
+   "toigo_wool_pants": [],
+   "cortu_cargo_pants": [],
+   "cortu_jeans_shorts": [
+    "hong"
+   ],
+   "shoes01": [
+    "ban_chan"
+   ],
+   "shoes05": [
+    "ban_chan"
+   ]
+  },
+  "dong_tac": [
+   "Idle",
+   "Walk",
+   "Run",
+   "Talk",
+   "Sit",
+   "Wave",
+   "Dance"
+  ]
+ },
+ "be-gai": {
+  "muc": {
+   "toc": [
+    "ponytail01",
+    "bob01",
+    "bob02",
+    "long01",
+    "braid01"
+   ],
+   "bo": [
+    "female_casualsuit01",
+    "toigo_shift_dress",
+    "toigo_halter_dress_knee_length",
+    "toigo_keyhole_neck_dress"
+   ],
+   "ao": [
+    "toigo_basic_tucked_t-shirt",
+    "joepal_crude_t-shirt_female",
+    "toigo_fisherman_sweater"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "toigo_long_full_skirt",
+    "toigo_tiered_skirt",
+    "cortu_cargo_pants"
+   ],
+   "giay": [
+    "shoes01",
+    "shoes05"
+   ]
+  },
+  "an": {
+   "ponytail01": [],
+   "bob01": [],
+   "bob02": [],
+   "long01": [],
+   "braid01": [],
+   "female_casualsuit01": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "toigo_shift_dress": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui"
+   ],
+   "toigo_halter_dress_knee_length": [
+    "bung",
+    "hong"
+   ],
+   "toigo_keyhole_neck_dress": [
+    "nguc",
+    "bung",
+    "hong",
+    "dui"
+   ],
+   "toigo_basic_tucked_t-shirt": [],
+   "joepal_crude_t-shirt_female": [
+    "canh_tay",
+    "nguc",
+    "bung"
+   ],
+   "toigo_fisherman_sweater": [],
+   "toigo_wool_pants": [],
+   "toigo_long_full_skirt": [
+    "hong",
+    "dui",
+    "cang_chan"
+   ],
+   "toigo_tiered_skirt": [
+    "hong",
+    "dui"
+   ],
+   "cortu_cargo_pants": [],
+   "shoes01": [
+    "ban_chan"
+   ],
+   "shoes05": [
+    "ban_chan"
+   ]
+  },
+  "dong_tac": [
+   "Idle",
+   "Walk",
+   "Run",
+   "Talk",
+   "Sit",
+   "Wave",
+   "Dance"
+  ]
+ }
+}

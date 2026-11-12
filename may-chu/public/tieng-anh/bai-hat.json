@@ -1,0 +1,50 @@
+{
+ "_ghi_chu": "Góc TV của Lớp tiếng Anh cho bé. Mỗi chủ đề trùng id với một bài trong bai.json (bài trong sách gắn qua trường 'hat'). Video nhúng từ YouTube (kênh chính thức Super Simple Songs, Noodle & Pals, Alphablocks), đã kiểm tra cho phép nhúng ngày 2026-11-10 bằng yt-dlp. Muốn thêm bài: lấy mã 11 ký tự sau 'watch?v=' trên YouTube.",
+ "chuDe": [
+  {"id": "chao-hoi", "ten": "Chào hỏi", "h": "👋", "bai": [
+   {"id": "tVlcKp3bWH8", "ten": "Hello!"},
+   {"id": "fN1Cyr0ZK9M", "ten": "Hello Hello! Can You Clap Your Hands?"},
+   {"id": "PraN5ZoSjiY", "ten": "Bye Bye Goodbye"},
+   {"id": "UQfvAlmr5g0", "ten": "See You Later, Alligator"}]},
+  {"id": "mau-sac", "ten": "Màu sắc", "h": "🎨", "bai": [
+   {"id": "jYAWf8Y91hA", "ten": "I See Something Blue"},
+   {"id": "zxIpA5nF_LY", "ten": "What's Your Favorite Color?"}]},
+  {"id": "con-so", "ten": "Đếm số", "h": "🔢", "bai": [
+   {"id": "Aq4UAss33qA", "ten": "Count And Move"},
+   {"id": "kz_EQSfFx0g", "ten": "Seven Steps"},
+   {"id": "TjmGTbNLj6Q", "ten": "10 Little Dinosaurs"}]},
+  {"id": "con-vat", "ten": "Con vật", "h": "🐱", "bai": [
+   {"id": "GoSq-yZcJ-4", "ten": "Walking In The Jungle"},
+   {"id": "_6HzoUcx3eo", "ten": "Old MacDonald Had A Farm"},
+   {"id": "pZw9veQ76fo", "ten": "Five Little Ducks"},
+   {"id": "zXEq-QO3xTg", "ten": "The Animals On The Farm"}]},
+  {"id": "do-an", "ten": "Đồ ăn, trái cây", "h": "🍎", "bai": [
+   {"id": "frN3nvhIHUk", "ten": "Do You Like Broccoli Ice Cream?"},
+   {"id": "r5WLXZspD1M", "ten": "Apples & Bananas"},
+   {"id": "ddDN30evKPc", "ten": "Do You Like Spaghetti Yogurt?"}]},
+  {"id": "co-the", "ten": "Cơ thể", "h": "👀", "bai": [
+   {"id": "RuqvGiZi0qg", "ten": "Head Shoulders Knees And Toes"},
+   {"id": "l4WNrvVjiTw", "ten": "If You're Happy"}]},
+  {"id": "do-choi", "ten": "Đồ chơi, xe cộ", "h": "🧸", "bai": [
+   {"id": "9UasekNr8KI", "ten": "The Wheels On The Bus"},
+   {"id": "7otAJa3jui8", "ten": "Row Row Row Your Boat"}]},
+  {"id": "gia-dinh", "ten": "Gia đình", "h": "👪", "bai": [
+   {"id": "GR2o6k8aPlI", "ten": "Baby Shark"},
+   {"id": "eBVqcTEC3zQ", "ten": "One Little Finger"}]},
+  {"id": "truong-hoc", "ten": "Ở trường", "h": "🎒", "bai": [
+   {"id": "SFE0mMWbA-Y", "ten": "Clean Up Song"},
+   {"id": "loINl3Ln6Ck", "ten": "Days Of The Week"}]},
+  {"id": "thien-nhien", "ten": "Trời và cây", "h": "☀️", "bai": [
+   {"id": "yCjJyiqpAuU", "ten": "Twinkle Twinkle Little Star"},
+   {"id": "LFrKYjrIDs8", "ten": "Rain Rain Go Away"},
+   {"id": "KBL5aXSJTlE", "ten": "How's The Weather?"}]},
+  {"id": "hanh-dong", "ten": "Con làm được", "h": "🏃", "bai": [
+   {"id": "P-uznC3AmaE", "ten": "Walking Walking"},
+   {"id": "x8b4f5fhYuw", "ten": "Can You Make A Happy Face?"}]},
+  {"id": "chu-cai", "ten": "Bảng chữ cái", "h": "🔤", "bai": [
+   {"id": "vD98OvvDNEs", "ten": "The Alphabet Song"},
+   {"id": "kDdg2M1_EuE", "ten": "The Alphabet Is So Much Fun"},
+   {"id": "AmNyA9ovXw0", "ten": "The Alphabet Chant"},
+   {"id": "xg4_gWt8N_Q", "ten": "Alphablocks: A - Z"}]}
+ ]
+}

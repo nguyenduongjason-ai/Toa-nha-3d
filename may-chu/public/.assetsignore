@@ -1,0 +1,2 @@
+# Bản nhúng base64 của mô hình nhân vật chỉ dùng khi mở trang bằng file:// lúc kiểm thử; không đưa lên web.
+tu-do/**/*.glb.js

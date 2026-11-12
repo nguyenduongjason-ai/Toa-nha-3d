@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Chợ đồ chơi của bé</title>
+<style>
+  :root{--nen:#fff6e0;--muc:#2b1d08;--vien:#e8d3a4;--cam:#ff8c42;--xanh:#4d96ff;--la:#6bcb77;--do:#ff6b6b}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--nen);color:var(--muc);font-family:"Times New Roman",Times,serif;overflow:hidden}
+  #canh{position:fixed;inset:0}
+  #canh canvas{width:100%;height:100%;display:block;touch-action:none}
+  #canh.khong3d::after{content:"🧸 Trình duyệt chưa bật được 3D: bấm các khu bên dưới để xem đồ chơi.";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;font-size:22px}
+  #tren{position:fixed;top:8px;left:8px;right:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;pointer-events:none}
+  #tren>*{pointer-events:auto}
+  .nho{font:inherit;font-size:16px;padding:7px 12px;border-radius:12px;border:1.5px solid #a87a22;background:#fff3d6;color:var(--muc);cursor:pointer;text-decoration:none;touch-action:manipulation}
+  #tieuDe{flex:1;text-align:center;font-size:22px;font-weight:bold;text-shadow:0 1px 0 #fff;pointer-events:none}
+  #khu{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;justify-content:center;padding:8px;flex-wrap:wrap;pointer-events:none}
+  #khu button{pointer-events:auto;font:inherit;font-size:18px;font-weight:bold;padding:10px 14px;border-radius:18px;border:3px solid #fff;color:#2b1d08;cursor:pointer;box-shadow:0 3px 0 rgba(0,0,0,.25);touch-action:manipulation}
+  #khu button.chon{outline:4px solid #2b1d08}
+  #goiY{position:fixed;left:50%;transform:translateX(-50%);bottom:74px;background:rgba(255,255,255,.93);border:2px solid var(--vien);border-radius:16px;padding:6px 14px;font-size:17px;max-width:92vw;text-align:center;pointer-events:none}
+  #goiY:empty{display:none}
+  .man{position:fixed;inset:0;z-index:10;background:rgba(0,0,0,.45);display:none;align-items:flex-end;justify-content:center}
+  .man.mo{display:flex}
+  .tam{width:min(760px,100%);max-height:88dvh;overflow:auto;background:var(--nen);border-radius:26px 26px 0 0;padding:14px 14px 28px;border:3px solid var(--vien);border-bottom:none}
+  .tam h2{margin:0 0 4px;font-size:26px}
+  .tam .loi{font-size:17px;margin:0 0 10px;color:#6a4f1a}
+  .dong{position:sticky;top:-14px;float:right;font:inherit;font-size:20px;border:none;background:#fff;border:2px solid var(--vien);border-radius:50%;width:42px;height:42px;cursor:pointer}
+  .the{background:#fff;border:3px solid var(--vien);border-radius:20px;padding:10px 12px;margin:10px 0;display:grid;grid-template-columns:76px 1fr auto;gap:10px;align-items:center}
+  .the .h{font-size:58px;line-height:1;text-align:center}
+  .the b{font-size:21px;display:block}
+  .the .h img{width:76px;height:76px;object-fit:cover;border-radius:14px}.the .t{font-size:15px;color:#8a6a2a}
+  .the p{margin:4px 0 0;font-size:16px;line-height:1.35}
+  .the .an{font-size:14px;color:#9a3b00;background:#fff0e0;border-radius:8px;padding:3px 8px;margin-top:5px;display:block}
+  .chip{display:inline-block;font-size:13px;background:#e9f3ff;border-radius:10px;padding:1px 8px;margin:2px 3px 0 0}
+  .tim{font:inherit;font-size:34px;background:none;border:none;cursor:pointer;touch-action:manipulation;line-height:1}
+  .tim.co{animation:nay .4s}
+  @keyframes nay{40%{transform:scale(1.5)}}
+  .nut{font:inherit;font-size:19px;font-weight:bold;padding:10px 18px;border-radius:16px;border:none;background:var(--cam);color:#fff;cursor:pointer;box-shadow:0 4px 0 #c4621f;touch-action:manipulation;margin:4px 4px 4px 0}
+  .nut.xanh{background:var(--xanh);box-shadow:0 4px 0 #2a64b8}
+  input{font:inherit;font-size:20px;padding:8px 10px;border-radius:10px;border:2px solid var(--vien);width:110px}
+  .luu-y{background:#fff8e0;border:2px dashed #d9a93a;border-radius:14px;padding:8px 12px;font-size:16px;margin:8px 0}
+  textarea{width:100%;font:inherit;font-size:16px;border:2px solid var(--vien);border-radius:12px;padding:8px;height:150px}
+  @media (max-width:520px){#goiY{bottom:auto;top:52px;font-size:15px}.the{grid-template-columns:56px 1fr auto}.the .h{font-size:42px}#tieuDe{font-size:18px;order:3;flex-basis:100%}}
+  @media (prefers-color-scheme:dark){:root{--nen:#2a2218;--muc:#fbeed5;--vien:#6b5634}.the,.dong{background:#3a2f22}.nho{background:#3a2f22;color:var(--muc)}.tam .loi{color:#e8c98a}#goiY{background:rgba(58,47,34,.95)}textarea,input{background:#3a2f22;color:var(--muc)}.luu-y{background:#3a2f22}.the .an{background:#4a3320;color:#ffcf99}}
+</style>
+</head>
+<body>
+<div id="canh"></div>
+<div id="tren">
+  <a class="nho" href="index.html">⬅ Tòa nhà</a>
+  <div id="tieuDe"></div>
+  <button class="nho" id="nutThich">❤ Con thích <span id="soThich">0</span></button>
+  <button class="nho" id="nutBoMe">👪 Bố mẹ</button>
+</div>
+<div id="goiY"></div>
+<div id="khu"></div>
+
+<div class="man" id="manGian"><div class="tam"><button class="dong" data-dong>✕</button><div id="noiGian"></div></div></div>
+<div class="man" id="manThich"><div class="tam"><button class="dong" data-dong>✕</button><h2>❤ Những món con thích</h2><p class="loi">Bấm ❤ để thích; bấm lại để bỏ thích. Nhờ bố mẹ xem danh sách nhé!</p><div id="noiThich"></div></div></div>
+<div class="man" id="manBoMe"><div class="tam"><button class="dong" data-dong>✕</button><div id="noiBoMe"></div></div></div>
+
+<script src="three.min.js"></script>
+<script src="cho-do-choi-du-lieu.js"></script>
+<script src="cho-do-choi.js"></script>
+</body>
+</html>

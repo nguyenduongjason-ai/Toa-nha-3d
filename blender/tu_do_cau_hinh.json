@@ -1,0 +1,595 @@
+{
+ "ra": "F:/TRITHUC_DUONG/toa-nha-3d/may-chu/public/tu-do",
+ "dong_tac": "F:/TRITHUC_DUONG/toa-nha-3d/tu-lieu/quaternius-goc/anim/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb",
+ "dang": [
+  {
+   "id": "nam",
+   "ten": "Nam",
+   "gt": "m",
+   "nguoi": {
+    "gioi": 1.0,
+    "tuoi": 0.5,
+    "cao": 0.4,
+    "can": 0.45,
+    "co": 0.5,
+    "da": "young_asian_male",
+    "long_may": "eyebrow001",
+    "mi": "eyelashes01",
+    "mat_3d": "high-poly",
+    "a_dong": 0.9,
+    "mat": {
+     "eyes/@-eye-height2-incr": 0.45,
+     "eyes/@-eye-scale-incr": 0.2,
+     "eyebrows/eyebrows-trans-up": 0.3,
+     "mouth/mouth-angles-up": 0.5,
+     "eyes/@-eye-bag-decr": 0.5,
+     "head/head-oval": 0.4,
+     "cheek/@-cheek-bones-incr": 0.25,
+     "chin/chin-width-decr": 0.2,
+     "nose/nose-width1-decr": 0.2,
+     "nose/nose-scale-horiz-decr": 0.15
+    },
+    "bieu_cam_nen": {
+     "cuoi": 0.25
+    },
+    "mau_da": [
+     1.0,
+     0.9,
+     0.8
+    ]
+   },
+   "toc": [
+    "short01",
+    "short02",
+    "short03",
+    "short04"
+   ],
+   "bo": [
+    "toigo_male_suit_tie_and_jacket",
+    "toigo_male_suit_3",
+    "male_casualsuit02",
+    "male_casualsuit03",
+    "male_casualsuit04",
+    "male_casualsuit05",
+    "male_casualsuit06"
+   ],
+   "ao": [
+    "namuhekam_male_polo_shirt",
+    "toigo_basic_tucked_t-shirt",
+    "toigo_fisherman_sweater",
+    "elvs_crude_t-shirt_male"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "cortu_cargo_pants",
+    "cortu_jeans_shorts"
+   ],
+   "giay": [
+    "shoes06",
+    "shoes01",
+    "shoes05"
+   ]
+  },
+  {
+   "id": "nu",
+   "ten": "Nữ",
+   "gt": "f",
+   "nguoi": {
+    "gioi": 0.0,
+    "tuoi": 0.45,
+    "cao": 0.4,
+    "can": 0.3,
+    "co": 0.45,
+    "da": "young_asian_female",
+    "long_may": "eyebrow010",
+    "mi": "eyelashes02",
+    "mat_3d": "high-poly",
+    "a_dong": 0.9,
+    "mat": {
+     "eyes/@-eye-height2-incr": 0.45,
+     "eyes/@-eye-scale-incr": 0.2,
+     "eyebrows/eyebrows-trans-up": 0.3,
+     "mouth/mouth-angles-up": 0.5,
+     "eyes/@-eye-bag-decr": 0.5,
+     "head/head-oval": 0.4,
+     "cheek/@-cheek-bones-incr": 0.25,
+     "chin/chin-width-decr": 0.2,
+     "nose/nose-width1-decr": 0.2,
+     "nose/nose-scale-horiz-decr": 0.15
+    },
+    "bieu_cam_nen": {
+     "cuoi": 0.25
+    },
+    "mau_da": [
+     1.0,
+     0.9,
+     0.8
+    ]
+   },
+   "toc": [
+    "ponytail01",
+    "bob01",
+    "bob02",
+    "long01",
+    "braid01"
+   ],
+   "bo": [
+    "toigo_female_suit",
+    "toigo_female_double-breasted_suit",
+    "toigo_shift_dress",
+    "toigo_halter_dress_knee_length",
+    "toigo_keyhole_neck_dress",
+    "female_casualsuit01",
+    "female_elegantsuit01"
+   ],
+   "ao": [
+    "toigo_basic_tucked_t-shirt",
+    "joepal_crude_t-shirt_female",
+    "toigo_fisherman_sweater"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "toigo_long_full_skirt",
+    "toigo_tiered_skirt",
+    "cortu_cargo_pants"
+   ],
+   "giay": [
+    "shoes03",
+    "shoes05",
+    "shoes01"
+   ]
+  },
+  {
+   "id": "nam-lon-tuoi",
+   "ten": "Nam lớn tuổi",
+   "gt": "m",
+   "nguoi": {
+    "gioi": 1.0,
+    "tuoi": 0.78,
+    "cao": 0.4,
+    "can": 0.5,
+    "co": 0.5,
+    "da": "middleage_asian_male",
+    "long_may": "eyebrow001",
+    "mi": "eyelashes01",
+    "mat_3d": "high-poly",
+    "a_dong": 0.9,
+    "mat": {
+     "eyes/@-eye-height2-incr": 0.45,
+     "eyes/@-eye-scale-incr": 0.2,
+     "eyebrows/eyebrows-trans-up": 0.3,
+     "mouth/mouth-angles-up": 0.5,
+     "eyes/@-eye-bag-decr": 0.5,
+     "head/head-oval": 0.4,
+     "cheek/@-cheek-bones-incr": 0.25,
+     "chin/chin-width-decr": 0.2,
+     "nose/nose-width1-decr": 0.2,
+     "nose/nose-scale-horiz-decr": 0.15
+    },
+    "bieu_cam_nen": {
+     "cuoi": 0.25
+    },
+    "mau_da": [
+     1.0,
+     0.9,
+     0.8
+    ]
+   },
+   "mau_toc": [
+    0.62,
+    0.62,
+    0.6
+   ],
+   "toc": [
+    "short01",
+    "short02",
+    "short03",
+    "short04"
+   ],
+   "bo": [
+    "toigo_male_suit_tie_and_jacket",
+    "toigo_male_suit_3",
+    "male_casualsuit02",
+    "male_casualsuit03",
+    "male_casualsuit04",
+    "male_casualsuit05",
+    "male_casualsuit06"
+   ],
+   "ao": [
+    "namuhekam_male_polo_shirt",
+    "toigo_basic_tucked_t-shirt",
+    "toigo_fisherman_sweater",
+    "elvs_crude_t-shirt_male"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "cortu_cargo_pants",
+    "cortu_jeans_shorts"
+   ],
+   "giay": [
+    "shoes06",
+    "shoes01",
+    "shoes05"
+   ]
+  },
+  {
+   "id": "nu-lon-tuoi",
+   "ten": "Nữ lớn tuổi",
+   "gt": "f",
+   "nguoi": {
+    "gioi": 0.0,
+    "tuoi": 0.75,
+    "cao": 0.4,
+    "can": 0.45,
+    "co": 0.45,
+    "da": "middleage_asian_female",
+    "long_may": "eyebrow010",
+    "mi": "eyelashes02",
+    "mat_3d": "high-poly",
+    "a_dong": 0.9,
+    "mat": {
+     "eyes/@-eye-height2-incr": 0.45,
+     "eyes/@-eye-scale-incr": 0.2,
+     "eyebrows/eyebrows-trans-up": 0.3,
+     "mouth/mouth-angles-up": 0.5,
+     "eyes/@-eye-bag-decr": 0.5,
+     "head/head-oval": 0.4,
+     "cheek/@-cheek-bones-incr": 0.25,
+     "chin/chin-width-decr": 0.2,
+     "nose/nose-width1-decr": 0.2,
+     "nose/nose-scale-horiz-decr": 0.15
+    },
+    "bieu_cam_nen": {
+     "cuoi": 0.25
+    },
+    "mau_da": [
+     1.0,
+     0.9,
+     0.8
+    ]
+   },
+   "mau_toc": [
+    0.6,
+    0.6,
+    0.58
+   ],
+   "toc": [
+    "ponytail01",
+    "bob01",
+    "bob02",
+    "long01",
+    "braid01"
+   ],
+   "bo": [
+    "toigo_female_suit",
+    "toigo_female_double-breasted_suit",
+    "toigo_shift_dress",
+    "toigo_halter_dress_knee_length",
+    "toigo_keyhole_neck_dress",
+    "female_casualsuit01",
+    "female_elegantsuit01"
+   ],
+   "ao": [
+    "toigo_basic_tucked_t-shirt",
+    "joepal_crude_t-shirt_female",
+    "toigo_fisherman_sweater"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "toigo_long_full_skirt",
+    "toigo_tiered_skirt",
+    "cortu_cargo_pants"
+   ],
+   "giay": [
+    "shoes03",
+    "shoes05",
+    "shoes01"
+   ]
+  },
+  {
+   "id": "thieu-nien-nam",
+   "ten": "Thiếu niên nam (15 tuổi)",
+   "gt": "m",
+   "nguoi": {
+    "gioi": 1.0,
+    "tuoi": 0.277,
+    "cao": 0.45,
+    "can": 0.4,
+    "co": 0.4,
+    "da": "young_asian_male",
+    "long_may": "eyebrow001",
+    "mi": "eyelashes01",
+    "mat_3d": "high-poly",
+    "a_dong": 0.9,
+    "mat": {
+     "eyes/@-eye-height2-incr": 0.45,
+     "eyes/@-eye-scale-incr": 0.2,
+     "eyebrows/eyebrows-trans-up": 0.3,
+     "mouth/mouth-angles-up": 0.5,
+     "eyes/@-eye-bag-decr": 0.5,
+     "head/head-oval": 0.4,
+     "cheek/@-cheek-bones-incr": 0.25,
+     "chin/chin-width-decr": 0.2,
+     "nose/nose-width1-decr": 0.2,
+     "nose/nose-scale-horiz-decr": 0.15
+    },
+    "bieu_cam_nen": {
+     "cuoi": 0.25
+    },
+    "mau_da": [
+     1.0,
+     0.9,
+     0.8
+    ]
+   },
+   "toc": [
+    "short01",
+    "short02",
+    "short03",
+    "short04"
+   ],
+   "bo": [
+    "male_casualsuit01",
+    "male_casualsuit02",
+    "male_casualsuit03",
+    "male_casualsuit04",
+    "male_casualsuit05",
+    "toigo_male_suit_3"
+   ],
+   "ao": [
+    "namuhekam_male_polo_shirt",
+    "toigo_basic_tucked_t-shirt",
+    "toigo_fisherman_sweater",
+    "elvs_crude_t-shirt_male"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "cortu_cargo_pants",
+    "cortu_jeans_shorts"
+   ],
+   "giay": [
+    "shoes06",
+    "shoes01",
+    "shoes05"
+   ]
+  },
+  {
+   "id": "thieu-nien-nu",
+   "ten": "Thiếu niên nữ (15 tuổi)",
+   "gt": "f",
+   "nguoi": {
+    "gioi": 0.0,
+    "tuoi": 0.277,
+    "cao": 0.45,
+    "can": 0.35,
+    "co": 0.45,
+    "da": "young_asian_female",
+    "long_may": "eyebrow010",
+    "mi": "eyelashes02",
+    "mat_3d": "high-poly",
+    "a_dong": 0.9,
+    "mat": {
+     "eyes/@-eye-height2-incr": 0.45,
+     "eyes/@-eye-scale-incr": 0.2,
+     "eyebrows/eyebrows-trans-up": 0.3,
+     "mouth/mouth-angles-up": 0.5,
+     "eyes/@-eye-bag-decr": 0.5,
+     "head/head-oval": 0.4,
+     "cheek/@-cheek-bones-incr": 0.25,
+     "chin/chin-width-decr": 0.2,
+     "nose/nose-width1-decr": 0.2,
+     "nose/nose-scale-horiz-decr": 0.15
+    },
+    "bieu_cam_nen": {
+     "cuoi": 0.25
+    },
+    "mau_da": [
+     1.0,
+     0.9,
+     0.8
+    ]
+   },
+   "toc": [
+    "ponytail01",
+    "bob01",
+    "bob02",
+    "long01",
+    "braid01"
+   ],
+   "bo": [
+    "female_casualsuit01",
+    "toigo_shift_dress",
+    "toigo_halter_dress_knee_length",
+    "toigo_keyhole_neck_dress",
+    "toigo_female_suit"
+   ],
+   "ao": [
+    "toigo_basic_tucked_t-shirt",
+    "joepal_crude_t-shirt_female",
+    "toigo_fisherman_sweater"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "toigo_long_full_skirt",
+    "toigo_tiered_skirt",
+    "cortu_cargo_pants"
+   ],
+   "giay": [
+    "shoes03",
+    "shoes05",
+    "shoes01"
+   ]
+  },
+  {
+   "id": "be-trai",
+   "ten": "Bé trai (6 tuổi)",
+   "gt": "m",
+   "be": 0.68,
+   "nguoi": {
+    "gioi": 1.0,
+    "tuoi": 0.094,
+    "cao": 0.4,
+    "can": 0.5,
+    "co": 0.5,
+    "da": "young_asian_male",
+    "long_may": "eyebrow001",
+    "mi": "eyelashes01",
+    "mat_3d": "high-poly",
+    "a_dong": 0.9,
+    "mat": {
+     "eyes/@-eye-height2-incr": 0.45,
+     "eyes/@-eye-scale-incr": 0.2,
+     "eyebrows/eyebrows-trans-up": 0.3,
+     "mouth/mouth-angles-up": 0.5,
+     "eyes/@-eye-bag-decr": 0.5,
+     "head/head-oval": 0.4,
+     "cheek/@-cheek-bones-incr": 0.25,
+     "chin/chin-width-decr": 0.2,
+     "nose/nose-width1-decr": 0.2,
+     "nose/nose-scale-horiz-decr": 0.15
+    },
+    "bieu_cam_nen": {
+     "cuoi": 0.25
+    },
+    "mau_da": [
+     1.0,
+     0.9,
+     0.8
+    ]
+   },
+   "toc": [
+    "short01",
+    "short02",
+    "short03",
+    "short04"
+   ],
+   "bo": [
+    "male_casualsuit01",
+    "male_casualsuit02",
+    "male_casualsuit03",
+    "male_casualsuit04"
+   ],
+   "ao": [
+    "namuhekam_male_polo_shirt",
+    "toigo_basic_tucked_t-shirt",
+    "toigo_fisherman_sweater",
+    "elvs_crude_t-shirt_male"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "cortu_cargo_pants",
+    "cortu_jeans_shorts"
+   ],
+   "giay": [
+    "shoes01",
+    "shoes05"
+   ]
+  },
+  {
+   "id": "be-gai",
+   "ten": "Bé gái (3 tuổi)",
+   "gt": "f",
+   "be": 0.56,
+   "nguoi": {
+    "gioi": 0.0,
+    "tuoi": 0.0375,
+    "cao": 0.4,
+    "can": 0.5,
+    "co": 0.45,
+    "da": "young_asian_female",
+    "long_may": "eyebrow010",
+    "mi": "eyelashes02",
+    "mat_3d": "high-poly",
+    "a_dong": 0.9,
+    "mat": {
+     "eyes/@-eye-height2-incr": 0.45,
+     "eyes/@-eye-scale-incr": 0.2,
+     "eyebrows/eyebrows-trans-up": 0.3,
+     "mouth/mouth-angles-up": 0.5,
+     "eyes/@-eye-bag-decr": 0.5,
+     "head/head-oval": 0.4,
+     "cheek/@-cheek-bones-incr": 0.25,
+     "chin/chin-width-decr": 0.2,
+     "nose/nose-width1-decr": 0.2,
+     "nose/nose-scale-horiz-decr": 0.15
+    },
+    "bieu_cam_nen": {
+     "cuoi": 0.25
+    },
+    "mau_da": [
+     1.0,
+     0.9,
+     0.8
+    ]
+   },
+   "toc": [
+    "ponytail01",
+    "bob01",
+    "bob02",
+    "long01",
+    "braid01"
+   ],
+   "bo": [
+    "female_casualsuit01",
+    "toigo_shift_dress",
+    "toigo_halter_dress_knee_length",
+    "toigo_keyhole_neck_dress"
+   ],
+   "ao": [
+    "toigo_basic_tucked_t-shirt",
+    "joepal_crude_t-shirt_female",
+    "toigo_fisherman_sweater"
+   ],
+   "quan": [
+    "toigo_wool_pants",
+    "toigo_long_full_skirt",
+    "toigo_tiered_skirt",
+    "cortu_cargo_pants"
+   ],
+   "giay": [
+    "shoes01",
+    "shoes05"
+   ]
+  }
+ ],
+ "ten_mon": {
+  "short01": "Tóc ngắn 1",
+  "short02": "Tóc ngắn 2",
+  "short03": "Tóc mái dài",
+  "short04": "Tóc cắt sát",
+  "bob01": "Tóc bob ngắn",
+  "bob02": "Tóc bob mái lệch",
+  "long01": "Tóc dài",
+  "ponytail01": "Tóc buộc đuôi ngựa",
+  "braid01": "Tóc tết",
+  "toigo_male_suit_tie_and_jacket": "Vest xám, cà vạt",
+  "toigo_male_suit_3": "Vest xanh đậm",
+  "male_casualsuit01": "Sơ mi xanh, quần jean",
+  "male_casualsuit02": "Áo thun xanh, quần jean",
+  "male_casualsuit03": "Sơ mi kẻ, quần jean",
+  "male_casualsuit04": "Áo thun, quần jean",
+  "male_casualsuit05": "Áo khoác kaki, quần jean",
+  "male_casualsuit06": "Áo thun trắng, quần jean",
+  "namuhekam_male_polo_shirt": "Áo polo",
+  "toigo_basic_tucked_t-shirt": "Áo thun sơ vin",
+  "toigo_fisherman_sweater": "Áo len",
+  "elvs_crude_t-shirt_male": "Áo thun trơn",
+  "joepal_crude_t-shirt_female": "Áo thun trắng",
+  "toigo_wool_pants": "Quần âu",
+  "cortu_cargo_pants": "Quần túi hộp",
+  "cortu_jeans_shorts": "Quần short jean",
+  "toigo_long_full_skirt": "Chân váy dài",
+  "toigo_tiered_skirt": "Chân váy tầng",
+  "toigo_female_suit": "Vest nữ, chân váy",
+  "toigo_female_double-breasted_suit": "Vest nữ hai hàng khuy",
+  "toigo_shift_dress": "Váy suông đen",
+  "toigo_halter_dress_knee_length": "Váy đỏ qua gối",
+  "toigo_keyhole_neck_dress": "Váy họa tiết",
+  "female_casualsuit01": "Áo thun, quần jean",
+  "female_elegantsuit01": "Áo sọc, quần short",
+  "shoes01": "Giày thể thao nâu",
+  "shoes03": "Giày da đen",
+  "shoes05": "Giày thể thao trắng",
+  "shoes06": "Giày tây"
+ }
+}

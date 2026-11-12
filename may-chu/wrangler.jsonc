@@ -1,0 +1,28 @@
+{
+  // Tòa nhà tri thức: giao diện tĩnh (public/) + phòng thời gian thực (Durable Object, mỗi phòng tối đa 50 người)
+  // + cố vấn AI (src/co-van-ai.js, cần secret ANTHROPIC_API_KEY; chưa có khóa thì cố vấn dùng bản kịch bản miễn phí).
+  // Chạy thử trên máy: npm run dev (cổng 8787).
+  "name": "toa-nha-tri-thuc",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-09-01",
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/ws", "/api/*"] },
+  "durable_objects": { "bindings": [{ "name": "PHONG", "class_name": "Phong" }, { "name": "HAN", "class_name": "HanMuc" }, { "name": "BE", "class_name": "LopTiengAnh" }, { "name": "GIOI", "class_name": "GioiHan" }] },
+  // Nối thẳng tới hệ điểm (cùng tài khoản): xem src/diem.js.
+  "services": [{ "binding": "HE_DIEM", "service": "he-diem-noi-bo" }],
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["Phong"] },
+    { "tag": "v2", "new_sqlite_classes": ["HanMuc"] },
+    { "tag": "v3", "new_sqlite_classes": ["LopTiengAnh"] },
+    { "tag": "v4", "new_sqlite_classes": ["GioiHan"] }
+  ],
+  // CHO_MO="1": người vận hành CHỦ ĐỘNG cho vào không cần mã mời (đang mở từ 2026-11-06). Muốn khóa lại: `npx wrangler secret put MA_MOI`
+  // (có MA_MOI thì cổng kiểm mã, kèm khóa 15 phút sau 10 lần sai). Thiếu cả MA_MOI lẫn CHO_MO thì máy chủ từ chối (503) thay vì mở toang.
+  // CLAUDE_MODEL: claude-haiku-5-5 (rẻ, nhanh), claude-sonnet-5-5 (cân bằng), claude-opus-5-5 (mạnh nhất, đắt hơn Haiku khoảng 40 lần).
+  // AI_MOI_NGAY: tổng số câu trả lời AI tối đa mỗi ngày (giờ Việt Nam). AI_MOI_GIO: tối đa mỗi người (mỗi địa chỉ IP) mỗi giờ.
+  "vars": { "CHO_MO": "1", "CLAUDE_MODEL": "claude-haiku-5-5", "AI_MOI_NGAY": "300", "AI_MOI_GIO": "20",
+    // Hệ điểm nội bộ (cùng tài khoản nguyenduongjason, gọi qua mạng). Cần thêm 2 bí mật: DIEM_KEY (trùng SERVICE_KEY bên hệ điểm) và PHIEN_KEY. Xem hang-muc/07-cho-xu.md.
+    // DIEM_BAI = tầng:mã bài học bên hệ điểm, ví dụ "3:1,6:2,7:3".
+    "DIEM_URL": "https://he-diem-noi-bo.euroviaalu.workers.dev", "DIEM_BAI": "3:1,6:2,7:3",
+    // Lớp tiếng Anh: vùng của dịch vụ Azure Speech (thu giọng cô gọi tên bé). Khóa đặt bằng DatKhoaGiong.bat.
+    "AZURE_SPEECH_REGION": "southeastasia" }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "toa-nha-tri-thuc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/giao-thuc.test.js test/co-van.test.js test/co-van-ai.test.js test/lark.test.js test/rieng.test.js test/diem.test.js test/lop-tieng-anh.test.js test/gioi-han.test.js test/cong.test.js test/sao-luu.test.js",
+    "dev": "wrangler dev --local",
+    "smoke": "node test/smoke.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.6.0"
+  }
+}

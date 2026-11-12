@@ -1,0 +1,2412 @@
+{
+ "_ghi_chu": "Nội dung Lớp tiếng Anh cho bé. Sửa chữ ở đây rồi chạy TaoGiongTiengAnh.bat để tạo lại giọng đọc. 'be': phần dành cho bé 3-4 tuổi (ít từ hơn). 'mau' là màu vẽ thay hình, 'so' là số lượng hình cần vẽ. Bản soạn tự do theo chủ đề lớp 1, không chép sách giáo khoa; chờ bố mẹ/giáo viên duyệt. 'sach':'gs1' là 16 bài theo sách Tiếng Anh 1 Global Success; 'am' là chữ cái/âm của bài.",
+ "tu": {
+  "hello": {
+   "en": "hello",
+   "vi": "xin chào",
+   "h": "👋"
+  },
+  "goodbye": {
+   "en": "goodbye",
+   "vi": "tạm biệt",
+   "h": "🙋"
+  },
+  "thank-you": {
+   "en": "thank you",
+   "vi": "cảm ơn",
+   "h": "🙏"
+  },
+  "yes": {
+   "en": "yes",
+   "vi": "có, vâng",
+   "h": "👍"
+  },
+  "no": {
+   "en": "no",
+   "vi": "không",
+   "h": "🙅"
+  },
+  "red": {
+   "en": "red",
+   "vi": "màu đỏ",
+   "mau": "#e53935"
+  },
+  "blue": {
+   "en": "blue",
+   "vi": "màu xanh dương",
+   "mau": "#1e6fe0"
+  },
+  "yellow": {
+   "en": "yellow",
+   "vi": "màu vàng",
+   "mau": "#fdd835"
+  },
+  "green": {
+   "en": "green",
+   "vi": "màu xanh lá",
+   "mau": "#2e9e3e"
+  },
+  "orange": {
+   "en": "orange",
+   "vi": "màu cam",
+   "mau": "#fb8c00"
+  },
+  "pink": {
+   "en": "pink",
+   "vi": "màu hồng",
+   "mau": "#f48fb1"
+  },
+  "purple": {
+   "en": "purple",
+   "vi": "màu tím",
+   "mau": "#8e44ad"
+  },
+  "brown": {
+   "en": "brown",
+   "vi": "màu nâu",
+   "mau": "#8d5524"
+  },
+  "black": {
+   "en": "black",
+   "vi": "màu đen",
+   "mau": "#222222"
+  },
+  "white": {
+   "en": "white",
+   "vi": "màu trắng",
+   "mau": "#ffffff"
+  },
+  "one": {
+   "en": "one",
+   "vi": "số một",
+   "so": 1
+  },
+  "two": {
+   "en": "two",
+   "vi": "số hai",
+   "so": 2
+  },
+  "three": {
+   "en": "three",
+   "vi": "số ba",
+   "so": 3
+  },
+  "four": {
+   "en": "four",
+   "vi": "số bốn",
+   "so": 4
+  },
+  "five": {
+   "en": "five",
+   "vi": "số năm",
+   "so": 5
+  },
+  "six": {
+   "en": "six",
+   "vi": "số sáu",
+   "so": 6
+  },
+  "seven": {
+   "en": "seven",
+   "vi": "số bảy",
+   "so": 7
+  },
+  "eight": {
+   "en": "eight",
+   "vi": "số tám",
+   "so": 8
+  },
+  "nine": {
+   "en": "nine",
+   "vi": "số chín",
+   "so": 9
+  },
+  "ten": {
+   "en": "ten",
+   "vi": "số mười",
+   "so": 10
+  },
+  "cat": {
+   "en": "cat",
+   "vi": "con mèo",
+   "h": "🐱"
+  },
+  "dog": {
+   "en": "dog",
+   "vi": "con chó",
+   "h": "🐶"
+  },
+  "fish": {
+   "en": "fish",
+   "vi": "con cá",
+   "h": "🐟"
+  },
+  "bird": {
+   "en": "bird",
+   "vi": "con chim",
+   "h": "🐦"
+  },
+  "duck": {
+   "en": "duck",
+   "vi": "con vịt",
+   "h": "🦆"
+  },
+  "cow": {
+   "en": "cow",
+   "vi": "con bò",
+   "h": "🐮"
+  },
+  "pig": {
+   "en": "pig",
+   "vi": "con heo",
+   "h": "🐷"
+  },
+  "chicken": {
+   "en": "chicken",
+   "vi": "con gà",
+   "h": "🐔"
+  },
+  "rabbit": {
+   "en": "rabbit",
+   "vi": "con thỏ",
+   "h": "🐰"
+  },
+  "elephant": {
+   "en": "elephant",
+   "vi": "con voi",
+   "h": "🐘"
+  },
+  "monkey": {
+   "en": "monkey",
+   "vi": "con khỉ",
+   "h": "🐵"
+  },
+  "tiger": {
+   "en": "tiger",
+   "vi": "con hổ",
+   "h": "🐯"
+  },
+  "lion": {
+   "en": "lion",
+   "vi": "con sư tử",
+   "h": "🦁"
+  },
+  "horse": {
+   "en": "horse",
+   "vi": "con ngựa",
+   "h": "🐴"
+  },
+  "frog": {
+   "en": "frog",
+   "vi": "con ếch",
+   "h": "🐸"
+  },
+  "bear": {
+   "en": "bear",
+   "vi": "con gấu",
+   "h": "🐻"
+  },
+  "fox": {
+   "en": "fox",
+   "vi": "con cáo",
+   "h": "🦊"
+  },
+  "zebra": {
+   "en": "zebra",
+   "vi": "con ngựa vằn",
+   "h": "🦓"
+  },
+  "apple": {
+   "en": "apple",
+   "vi": "quả táo",
+   "h": "🍎"
+  },
+  "banana": {
+   "en": "banana",
+   "vi": "quả chuối",
+   "h": "🍌"
+  },
+  "orange-fruit": {
+   "en": "orange",
+   "vi": "quả cam",
+   "h": "🍊"
+  },
+  "grapes": {
+   "en": "grapes",
+   "vi": "chùm nho",
+   "h": "🍇"
+  },
+  "watermelon": {
+   "en": "watermelon",
+   "vi": "quả dưa hấu",
+   "h": "🍉"
+  },
+  "mango": {
+   "en": "mango",
+   "vi": "quả xoài",
+   "h": "🥭"
+  },
+  "strawberry": {
+   "en": "strawberry",
+   "vi": "quả dâu tây",
+   "h": "🍓"
+  },
+  "milk": {
+   "en": "milk",
+   "vi": "sữa",
+   "h": "🥛"
+  },
+  "water": {
+   "en": "water",
+   "vi": "nước",
+   "h": "💧"
+  },
+  "juice": {
+   "en": "juice",
+   "vi": "nước ép",
+   "h": "🧃"
+  },
+  "rice": {
+   "en": "rice",
+   "vi": "cơm",
+   "h": "🍚"
+  },
+  "bread": {
+   "en": "bread",
+   "vi": "bánh mì",
+   "h": "🍞"
+  },
+  "egg": {
+   "en": "egg",
+   "vi": "quả trứng",
+   "h": "🥚"
+  },
+  "cake": {
+   "en": "cake",
+   "vi": "bánh ngọt",
+   "h": "🍰"
+  },
+  "ice-cream": {
+   "en": "ice cream",
+   "vi": "kem",
+   "h": "🍦"
+  },
+  "noodles": {
+   "en": "noodles",
+   "vi": "mì, phở",
+   "h": "🍜"
+  },
+  "eyes": {
+   "en": "eyes",
+   "vi": "đôi mắt",
+   "h": "👀"
+  },
+  "nose": {
+   "en": "nose",
+   "vi": "cái mũi",
+   "h": "👃"
+  },
+  "mouth": {
+   "en": "mouth",
+   "vi": "cái miệng",
+   "h": "👄"
+  },
+  "ears": {
+   "en": "ears",
+   "vi": "đôi tai",
+   "h": "👂"
+  },
+  "hand": {
+   "en": "hand",
+   "vi": "bàn tay",
+   "h": "✋"
+  },
+  "foot": {
+   "en": "foot",
+   "vi": "bàn chân",
+   "h": "🦶"
+  },
+  "teeth": {
+   "en": "teeth",
+   "vi": "răng",
+   "h": "🦷"
+  },
+  "arm": {
+   "en": "arm",
+   "vi": "cánh tay",
+   "h": "💪"
+  },
+  "leg": {
+   "en": "leg",
+   "vi": "cái chân",
+   "h": "🦵"
+  },
+  "ball": {
+   "en": "ball",
+   "vi": "quả bóng",
+   "h": "⚽"
+  },
+  "car": {
+   "en": "car",
+   "vi": "xe ô tô",
+   "h": "🚗"
+  },
+  "doll": {
+   "en": "doll",
+   "vi": "búp bê",
+   "h": "🪆"
+  },
+  "teddy-bear": {
+   "en": "teddy bear",
+   "vi": "gấu bông",
+   "h": "🧸"
+  },
+  "kite": {
+   "en": "kite",
+   "vi": "con diều",
+   "h": "🪁"
+  },
+  "train": {
+   "en": "train",
+   "vi": "tàu hỏa",
+   "h": "🚂"
+  },
+  "robot": {
+   "en": "robot",
+   "vi": "người máy",
+   "h": "🤖"
+  },
+  "balloon": {
+   "en": "balloon",
+   "vi": "bóng bay",
+   "h": "🎈"
+  },
+  "plane": {
+   "en": "plane",
+   "vi": "máy bay",
+   "h": "✈️"
+  },
+  "boat": {
+   "en": "boat",
+   "vi": "cái thuyền",
+   "h": "⛵"
+  },
+  "drum": {
+   "en": "drum",
+   "vi": "cái trống",
+   "h": "🥁"
+  },
+  "bike": {
+   "en": "bike",
+   "vi": "xe đạp",
+   "h": "🚲"
+  },
+  "yo-yo": {
+   "en": "yo-yo",
+   "vi": "con quay yo-yo",
+   "h": "🪀"
+  },
+  "van": {
+   "en": "van",
+   "vi": "xe tải nhỏ",
+   "h": "🚐"
+  },
+  "mother": {
+   "en": "mother",
+   "vi": "mẹ",
+   "h": "👩"
+  },
+  "father": {
+   "en": "father",
+   "vi": "bố",
+   "h": "👨"
+  },
+  "baby": {
+   "en": "baby",
+   "vi": "em bé",
+   "h": "👶"
+  },
+  "grandmother": {
+   "en": "grandmother",
+   "vi": "bà",
+   "h": "👵"
+  },
+  "grandfather": {
+   "en": "grandfather",
+   "vi": "ông",
+   "h": "👴"
+  },
+  "sister": {
+   "en": "sister",
+   "vi": "chị, em gái",
+   "h": "👧"
+  },
+  "brother": {
+   "en": "brother",
+   "vi": "anh, em trai",
+   "h": "👦"
+  },
+  "family": {
+   "en": "family",
+   "vi": "gia đình",
+   "h": "👪"
+  },
+  "book": {
+   "en": "book",
+   "vi": "quyển sách",
+   "h": "📖"
+  },
+  "pen": {
+   "en": "pen",
+   "vi": "cây bút mực",
+   "h": "🖊️"
+  },
+  "pencil": {
+   "en": "pencil",
+   "vi": "bút chì",
+   "h": "✏️"
+  },
+  "ruler": {
+   "en": "ruler",
+   "vi": "cây thước",
+   "h": "📏"
+  },
+  "bag": {
+   "en": "bag",
+   "vi": "cái cặp",
+   "h": "🎒"
+  },
+  "crayon": {
+   "en": "crayon",
+   "vi": "bút sáp màu",
+   "h": "🖍️"
+  },
+  "scissors": {
+   "en": "scissors",
+   "vi": "cái kéo",
+   "h": "✂️"
+  },
+  "chair": {
+   "en": "chair",
+   "vi": "cái ghế",
+   "h": "🪑"
+  },
+  "school": {
+   "en": "school",
+   "vi": "trường học",
+   "h": "🏫"
+  },
+  "teacher": {
+   "en": "teacher",
+   "vi": "cô giáo, thầy giáo",
+   "h": "🧑‍🏫"
+  },
+  "sun": {
+   "en": "sun",
+   "vi": "mặt trời",
+   "h": "☀️"
+  },
+  "moon": {
+   "en": "moon",
+   "vi": "mặt trăng",
+   "h": "🌙"
+  },
+  "star": {
+   "en": "star",
+   "vi": "ngôi sao",
+   "h": "⭐"
+  },
+  "rain": {
+   "en": "rain",
+   "vi": "mưa",
+   "h": "🌧️"
+  },
+  "tree": {
+   "en": "tree",
+   "vi": "cái cây",
+   "h": "🌳"
+  },
+  "flower": {
+   "en": "flower",
+   "vi": "bông hoa",
+   "h": "🌸"
+  },
+  "umbrella": {
+   "en": "umbrella",
+   "vi": "cái ô",
+   "h": "☂️"
+  },
+  "queen": {
+   "en": "queen",
+   "vi": "nữ hoàng",
+   "h": "👸"
+  },
+  "run": {
+   "en": "run",
+   "vi": "chạy",
+   "h": "🏃"
+  },
+  "jump": {
+   "en": "jump",
+   "vi": "nhảy",
+   "h": "🤸"
+  },
+  "swim": {
+   "en": "swim",
+   "vi": "bơi",
+   "h": "🏊"
+  },
+  "sing": {
+   "en": "sing",
+   "vi": "hát",
+   "h": "🎤"
+  },
+  "dance": {
+   "en": "dance",
+   "vi": "múa",
+   "h": "💃"
+  },
+  "read": {
+   "en": "read",
+   "vi": "đọc",
+   "h": "📚"
+  },
+  "draw": {
+   "en": "draw",
+   "vi": "vẽ",
+   "h": "🎨"
+  },
+  "sleep": {
+   "en": "sleep",
+   "vi": "ngủ",
+   "h": "😴"
+  },
+  "cup": {
+   "en": "cup",
+   "vi": "cái cốc",
+   "h": "☕"
+  },
+  "can": {
+   "en": "can",
+   "vi": "cái lon",
+   "h": "🥫"
+  },
+  "hat": {
+   "en": "hat",
+   "vi": "cái mũ",
+   "h": "👒"
+  },
+  "desk": {
+   "en": "desk",
+   "vi": "cái bàn học",
+   "h": "🗄️"
+  },
+  "door": {
+   "en": "door",
+   "vi": "cái cửa",
+   "h": "🚪"
+  },
+  "chips": {
+   "en": "chips",
+   "vi": "khoai tây chiên",
+   "h": "🍟"
+  },
+  "bell": {
+   "en": "bell",
+   "vi": "cái chuông",
+   "h": "🔔"
+  },
+  "garden": {
+   "en": "garden",
+   "vi": "khu vườn",
+   "h": "🏡"
+  },
+  "girl": {
+   "en": "girl",
+   "vi": "bạn gái",
+   "h": "👧"
+  },
+  "goat": {
+   "en": "goat",
+   "vi": "con dê",
+   "h": "🐐"
+  },
+  "hair": {
+   "en": "hair",
+   "vi": "tóc",
+   "h": "💇"
+  },
+  "head": {
+   "en": "head",
+   "vi": "cái đầu",
+   "h": "🙆"
+  },
+  "clock": {
+   "en": "clock",
+   "vi": "đồng hồ",
+   "h": "⏰"
+  },
+  "lock": {
+   "en": "lock",
+   "vi": "ổ khóa",
+   "h": "🔒"
+  },
+  "mop": {
+   "en": "mop",
+   "vi": "cây lau nhà",
+   "h": "🧹"
+  },
+  "pot": {
+   "en": "pot",
+   "vi": "cái nồi",
+   "h": "🍲"
+  },
+  "mouse": {
+   "en": "mouse",
+   "vi": "con chuột",
+   "h": "🐭"
+  },
+  "bus": {
+   "en": "bus",
+   "vi": "xe buýt",
+   "h": "🚌"
+  },
+  "truck": {
+   "en": "truck",
+   "vi": "xe tải",
+   "h": "🚚"
+  },
+  "boy": {
+   "en": "boy",
+   "vi": "bạn trai",
+   "h": "👦"
+  },
+  "lake": {
+   "en": "lake",
+   "vi": "cái hồ",
+   "h": "🏞️"
+  },
+  "leaf": {
+   "en": "leaf",
+   "vi": "chiếc lá",
+   "h": "🍃"
+  },
+  "lemon": {
+   "en": "lemon",
+   "vi": "quả chanh",
+   "h": "🍋"
+  },
+  "nuts": {
+   "en": "nuts",
+   "vi": "hạt",
+   "h": "🥜"
+  },
+  "turtle": {
+   "en": "turtle",
+   "vi": "con rùa",
+   "h": "🐢"
+  },
+  "face": {
+   "en": "face",
+   "vi": "khuôn mặt",
+   "h": "😀"
+  },
+  "football": {
+   "en": "football",
+   "vi": "bóng đá",
+   "h": "🥅"
+  },
+  "window": {
+   "en": "window",
+   "vi": "cửa sổ",
+   "h": "🪟"
+  },
+  "wash": {
+   "en": "wash",
+   "vi": "rửa",
+   "h": "🧼"
+  },
+  "unicorn": {
+   "en": "unicorn",
+   "vi": "kỳ lân",
+   "h": "🦄"
+  },
+  "whale": {
+   "en": "whale",
+   "vi": "cá voi",
+   "h": "🐳"
+  },
+  "butterfly": {
+   "en": "butterfly",
+   "vi": "con bướm",
+   "h": "🦋"
+  },
+  "t-rex": {
+   "en": "T. rex",
+   "vi": "khủng long bạo chúa",
+   "h": "🦖"
+  },
+  "octopus": {
+   "en": "octopus",
+   "vi": "bạch tuộc",
+   "h": "🐙"
+  },
+  "giraffe": {
+   "en": "giraffe",
+   "vi": "hươu cao cổ",
+   "h": "🦒"
+  },
+  "penguin": {
+   "en": "penguin",
+   "vi": "chim cánh cụt",
+   "h": "🐧"
+  },
+  "parrot": {
+   "en": "parrot",
+   "vi": "con vẹt",
+   "h": "🦜"
+  },
+  "ladybug": {
+   "en": "ladybug",
+   "vi": "bọ rùa",
+   "h": "🐞"
+  },
+  "rainbow": {
+   "en": "rainbow",
+   "vi": "cầu vồng",
+   "h": "🌈"
+  },
+  "rocket": {
+   "en": "rocket",
+   "vi": "tên lửa",
+   "h": "🚀"
+  },
+  "lollipop": {
+   "en": "lollipop",
+   "vi": "kẹo mút",
+   "h": "🍭"
+  },
+  "carousel": {
+   "en": "carousel",
+   "vi": "đu quay ngựa gỗ",
+   "h": "🎠"
+  },
+  "castle": {
+   "en": "castle",
+   "vi": "lâu đài",
+   "h": "🏰"
+  },
+  "sunflower": {
+   "en": "sunflower",
+   "vi": "hoa hướng dương",
+   "h": "🌻"
+  },
+  "gift": {
+   "en": "gift",
+   "vi": "món quà",
+   "h": "🎁"
+  },
+  "cupcake": {
+   "en": "cupcake",
+   "vi": "bánh cupcake",
+   "h": "🧁"
+  },
+  "dolphin": {
+   "en": "dolphin",
+   "vi": "cá heo",
+   "h": "🐬"
+  },
+  "flamingo": {
+   "en": "flamingo",
+   "vi": "chim hồng hạc",
+   "h": "🦩"
+  },
+  "bee": {
+   "en": "bee",
+   "vi": "con ong",
+   "h": "🐝"
+  },
+  "planet": {
+   "en": "planet",
+   "vi": "hành tinh",
+   "h": "🪐"
+  },
+  "snowman": {
+   "en": "snowman",
+   "vi": "người tuyết",
+   "h": "⛄"
+  },
+  "ferris-wheel": {
+   "en": "Ferris wheel",
+   "vi": "vòng đu quay",
+   "h": "🎡"
+  },
+  "dinosaur": {
+   "en": "dinosaur",
+   "vi": "khủng long",
+   "h": "🦕"
+  },
+  "hedgehog": {
+   "en": "hedgehog",
+   "vi": "con nhím",
+   "h": "🦔"
+  },
+  "circus": {
+   "en": "circus",
+   "vi": "rạp xiếc",
+   "h": "🎪"
+  },
+  "squirrel": {
+   "en": "squirrel",
+   "vi": "con sóc",
+   "h": "🐿️"
+  }
+ },
+ "bai": [
+  {
+   "id": "chao-hoi",
+   "ten": "Chào hỏi",
+   "h": "👋",
+   "tu": [
+    "hello",
+    "goodbye",
+    "thank-you",
+    "yes",
+    "no"
+   ],
+   "be": [
+    "hello",
+    "goodbye",
+    "thank-you"
+   ],
+   "cau": [
+    "c-hello",
+    "c-how",
+    "c-fine",
+    "c-name",
+    "c-my-name",
+    "c-bye"
+   ]
+  },
+  {
+   "id": "mau-sac",
+   "ten": "Màu sắc",
+   "h": "🎨",
+   "tu": [
+    "red",
+    "blue",
+    "yellow",
+    "green",
+    "orange",
+    "pink",
+    "purple",
+    "brown",
+    "black",
+    "white"
+   ],
+   "be": [
+    "red",
+    "blue",
+    "yellow",
+    "green",
+    "orange",
+    "pink"
+   ],
+   "cau": [
+    "c-col-red",
+    "c-col-blue",
+    "c-col-green",
+    "c-col-yellow"
+   ]
+  },
+  {
+   "id": "con-so",
+   "ten": "Đếm số",
+   "h": "🔢",
+   "tu": [
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "ten"
+   ],
+   "be": [
+    "one",
+    "two",
+    "three",
+    "four",
+    "five"
+   ],
+   "cau": [
+    "c-many-apples",
+    "c-many-stars",
+    "c-many-cats",
+    "c-many-balls"
+   ]
+  },
+  {
+   "id": "con-vat",
+   "ten": "Con vật",
+   "h": "🐱",
+   "tu": [
+    "cat",
+    "dog",
+    "fish",
+    "bird",
+    "duck",
+    "cow",
+    "pig",
+    "chicken",
+    "rabbit",
+    "elephant",
+    "monkey",
+    "tiger",
+    "lion",
+    "horse",
+    "frog",
+    "bear"
+   ],
+   "be": [
+    "cat",
+    "dog",
+    "fish",
+    "bird",
+    "duck",
+    "cow",
+    "pig",
+    "chicken"
+   ],
+   "cau": [
+    "c-this-cat",
+    "c-this-dog",
+    "c-this-elephant",
+    "c-this-bird"
+   ]
+  },
+  {
+   "id": "do-an",
+   "ten": "Đồ ăn, trái cây",
+   "h": "🍎",
+   "tu": [
+    "apple",
+    "banana",
+    "orange-fruit",
+    "grapes",
+    "watermelon",
+    "mango",
+    "strawberry",
+    "milk",
+    "water",
+    "rice",
+    "bread",
+    "egg",
+    "cake",
+    "ice-cream",
+    "noodles"
+   ],
+   "be": [
+    "apple",
+    "banana",
+    "orange-fruit",
+    "milk",
+    "water",
+    "cake"
+   ],
+   "cau": [
+    "c-like-bananas",
+    "c-like-milk",
+    "c-like-cake",
+    "c-like-ice-cream"
+   ]
+  },
+  {
+   "id": "co-the",
+   "ten": "Cơ thể",
+   "h": "👀",
+   "tu": [
+    "eyes",
+    "nose",
+    "mouth",
+    "ears",
+    "hand",
+    "foot",
+    "teeth",
+    "arm",
+    "leg"
+   ],
+   "be": [
+    "eyes",
+    "nose",
+    "mouth",
+    "ears",
+    "hand",
+    "foot"
+   ],
+   "cau": [
+    "c-touch-nose",
+    "c-touch-ears",
+    "c-clap",
+    "c-stamp"
+   ]
+  },
+  {
+   "id": "do-choi",
+   "ten": "Đồ chơi",
+   "h": "🧸",
+   "tu": [
+    "ball",
+    "car",
+    "doll",
+    "teddy-bear",
+    "kite",
+    "train",
+    "robot",
+    "balloon",
+    "plane",
+    "boat",
+    "drum",
+    "bike"
+   ],
+   "be": [
+    "ball",
+    "car",
+    "doll",
+    "teddy-bear",
+    "balloon",
+    "train"
+   ],
+   "cau": [
+    "c-this-ball",
+    "c-this-kite",
+    "c-this-robot",
+    "c-this-car"
+   ]
+  },
+  {
+   "id": "gia-dinh",
+   "ten": "Gia đình",
+   "h": "👪",
+   "tu": [
+    "mother",
+    "father",
+    "baby",
+    "grandmother",
+    "grandfather",
+    "sister",
+    "brother",
+    "family"
+   ],
+   "be": [
+    "mother",
+    "father",
+    "baby",
+    "grandmother",
+    "grandfather"
+   ],
+   "cau": [
+    "c-my-mother",
+    "c-my-father",
+    "c-my-sister",
+    "c-my-brother"
+   ]
+  },
+  {
+   "id": "truong-hoc",
+   "ten": "Đồ dùng học tập",
+   "h": "🎒",
+   "lop1": true,
+   "tu": [
+    "book",
+    "pen",
+    "pencil",
+    "ruler",
+    "bag",
+    "crayon",
+    "scissors",
+    "chair",
+    "school",
+    "teacher"
+   ],
+   "cau": [
+    "c-this-book",
+    "c-this-pencil",
+    "c-this-bag",
+    "c-stand-up",
+    "c-sit-down",
+    "c-open-book"
+   ]
+  },
+  {
+   "id": "thien-nhien",
+   "ten": "Trời và cây",
+   "h": "☀️",
+   "lop1": true,
+   "tu": [
+    "sun",
+    "moon",
+    "star",
+    "rain",
+    "tree",
+    "flower",
+    "umbrella"
+   ],
+   "cau": [
+    "c-sunny",
+    "c-rainy"
+   ]
+  },
+  {
+   "id": "hanh-dong",
+   "ten": "Con làm được",
+   "h": "🏃",
+   "lop1": true,
+   "tu": [
+    "run",
+    "jump",
+    "swim",
+    "sing",
+    "dance",
+    "read",
+    "draw",
+    "sleep"
+   ],
+   "cau": [
+    "c-can-run",
+    "c-can-jump",
+    "c-can-swim",
+    "c-can-sing",
+    "c-can-dance",
+    "c-can-draw"
+   ]
+  },
+  {
+   "id": "chu-cai",
+   "ten": "Bảng chữ cái",
+   "h": "🔤",
+   "lop1": true,
+   "chuCai": true
+  },
+  {
+   "id": "gs1-u1",
+   "sach": "gs1",
+   "so": 1,
+   "ten": "Unit 1: Ở sân trường",
+   "tenEn": "In the school playground",
+   "h": "⚽",
+   "am": "B",
+   "lop1": true,
+   "tu": [
+    "ball",
+    "bike",
+    "book",
+    "bag"
+   ],
+   "cau": [
+    "g1-ball",
+    "g1-bike"
+   ],
+   "hat": "do-choi"
+  },
+  {
+   "id": "gs1-u2",
+   "sach": "gs1",
+   "so": 2,
+   "ten": "Unit 2: Trong phòng ăn",
+   "tenEn": "In the dining room",
+   "h": "🍰",
+   "am": "C",
+   "lop1": true,
+   "tu": [
+    "cake",
+    "car",
+    "cat",
+    "cup"
+   ],
+   "cau": [
+    "g2-cake",
+    "g2-cat"
+   ],
+   "hat": "do-an"
+  },
+  {
+   "id": "gs1-u3",
+   "sach": "gs1",
+   "so": 3,
+   "ten": "Unit 3: Ở chợ",
+   "tenEn": "At the street market",
+   "h": "🍎",
+   "am": "A",
+   "lop1": true,
+   "tu": [
+    "apple",
+    "bag",
+    "can",
+    "hat"
+   ],
+   "cau": [
+    "g3-hat",
+    "g3-apple"
+   ],
+   "hat": "do-an"
+  },
+  {
+   "id": "gs1-u4",
+   "sach": "gs1",
+   "so": 4,
+   "ten": "Unit 4: Trong phòng ngủ",
+   "tenEn": "In the bedroom",
+   "h": "🗄️",
+   "am": "D",
+   "lop1": true,
+   "tu": [
+    "desk",
+    "dog",
+    "door",
+    "duck"
+   ],
+   "cau": [
+    "g4-dog",
+    "g4-duck"
+   ],
+   "hat": "con-vat"
+  },
+  {
+   "id": "gs1-u5",
+   "sach": "gs1",
+   "so": 5,
+   "ten": "Unit 5: Ở tiệm cá và khoai chiên",
+   "tenEn": "At the fish and chip shop",
+   "h": "🐟",
+   "am": "I",
+   "lop1": true,
+   "tu": [
+    "fish",
+    "chips",
+    "milk",
+    "chicken"
+   ],
+   "cau": [
+    "g5-fish",
+    "g5-chips"
+   ],
+   "hat": "do-an"
+  },
+  {
+   "id": "gs1-u6",
+   "sach": "gs1",
+   "so": 6,
+   "ten": "Unit 6: Trong lớp học",
+   "tenEn": "In the classroom",
+   "h": "🔔",
+   "am": "E",
+   "lop1": true,
+   "tu": [
+    "bell",
+    "pen",
+    "pencil",
+    "red"
+   ],
+   "cau": [
+    "g6-pen",
+    "g6-red"
+   ],
+   "hat": "truong-hoc"
+  },
+  {
+   "id": "gs1-u7",
+   "sach": "gs1",
+   "so": 7,
+   "ten": "Unit 7: Trong vườn",
+   "tenEn": "In the garden",
+   "h": "🏡",
+   "am": "G",
+   "lop1": true,
+   "tu": [
+    "garden",
+    "girl",
+    "goat",
+    "flower"
+   ],
+   "cau": [
+    "g7-goat",
+    "g7-girl"
+   ],
+   "hat": "con-vat"
+  },
+  {
+   "id": "gs1-u8",
+   "sach": "gs1",
+   "so": 8,
+   "ten": "Unit 8: Ở công viên",
+   "tenEn": "In the park",
+   "h": "💇",
+   "am": "H",
+   "lop1": true,
+   "tu": [
+    "hair",
+    "hand",
+    "head",
+    "horse"
+   ],
+   "cau": [
+    "g8-hair",
+    "g8-head"
+   ],
+   "hat": "co-the"
+  },
+  {
+   "id": "gs1-u9",
+   "sach": "gs1",
+   "so": 9,
+   "ten": "Unit 9: Trong cửa hàng",
+   "tenEn": "In the shop",
+   "h": "⏰",
+   "am": "O",
+   "lop1": true,
+   "tu": [
+    "clock",
+    "lock",
+    "mop",
+    "pot",
+    "one",
+    "two",
+    "three"
+   ],
+   "cau": [
+    "g9-two",
+    "g9-three"
+   ],
+   "hat": "con-so"
+  },
+  {
+   "id": "gs1-u10",
+   "sach": "gs1",
+   "so": 10,
+   "ten": "Unit 10: Ở sở thú",
+   "tenEn": "At the zoo",
+   "h": "🐵",
+   "am": "M",
+   "lop1": true,
+   "tu": [
+    "monkey",
+    "mango",
+    "mother",
+    "mouse"
+   ],
+   "cau": [
+    "g10-monkey",
+    "g10-mouse"
+   ],
+   "hat": "con-vat"
+  },
+  {
+   "id": "gs1-u11",
+   "sach": "gs1",
+   "so": 11,
+   "ten": "Unit 11: Ở trạm xe buýt",
+   "tenEn": "At the bus stop",
+   "h": "🚌",
+   "am": "U",
+   "lop1": true,
+   "tu": [
+    "bus",
+    "sun",
+    "run",
+    "truck",
+    "boy"
+   ],
+   "cau": [
+    "g11-bus",
+    "g11-run"
+   ],
+   "hat": "do-choi"
+  },
+  {
+   "id": "gs1-u12",
+   "sach": "gs1",
+   "so": 12,
+   "ten": "Unit 12: Ở bên hồ",
+   "tenEn": "At the lake",
+   "h": "🏞️",
+   "am": "L",
+   "lop1": true,
+   "tu": [
+    "lake",
+    "leaf",
+    "lemon",
+    "lion"
+   ],
+   "cau": [
+    "g12-lion",
+    "g12-leaf"
+   ],
+   "hat": "thien-nhien"
+  },
+  {
+   "id": "gs1-u13",
+   "sach": "gs1",
+   "so": 13,
+   "ten": "Unit 13: Ở căng tin",
+   "tenEn": "In the school canteen",
+   "h": "🍜",
+   "am": "N",
+   "lop1": true,
+   "tu": [
+    "noodles",
+    "nuts",
+    "nose",
+    "banana"
+   ],
+   "cau": [
+    "g13-noodles",
+    "g13-banana"
+   ],
+   "hat": "do-an"
+  },
+  {
+   "id": "gs1-u14",
+   "sach": "gs1",
+   "so": 14,
+   "ten": "Unit 14: Ở cửa hàng đồ chơi",
+   "tenEn": "In the toy shop",
+   "h": "🧸",
+   "am": "T",
+   "lop1": true,
+   "tu": [
+    "teddy-bear",
+    "tiger",
+    "turtle",
+    "train"
+   ],
+   "cau": [
+    "g14-teddy",
+    "g14-tiger"
+   ],
+   "hat": "do-choi"
+  },
+  {
+   "id": "gs1-u15",
+   "sach": "gs1",
+   "so": 15,
+   "ten": "Unit 15: Ở trận bóng đá",
+   "tenEn": "At the football match",
+   "h": "😀",
+   "am": "F",
+   "lop1": true,
+   "tu": [
+    "face",
+    "father",
+    "foot",
+    "football"
+   ],
+   "cau": [
+    "g15-face",
+    "g15-foot"
+   ],
+   "hat": "co-the"
+  },
+  {
+   "id": "gs1-u16",
+   "sach": "gs1",
+   "so": 16,
+   "ten": "Unit 16: Ở nhà",
+   "tenEn": "At home",
+   "h": "💧",
+   "am": "W",
+   "lop1": true,
+   "tu": [
+    "water",
+    "window",
+    "wash",
+    "six",
+    "seven"
+   ],
+   "cau": [
+    "g16-wash",
+    "g16-window"
+   ],
+   "hat": "con-so"
+  }
+ ],
+ "chu": [
+  [
+   "A",
+   "apple"
+  ],
+  [
+   "B",
+   "ball"
+  ],
+  [
+   "C",
+   "cat"
+  ],
+  [
+   "D",
+   "dog"
+  ],
+  [
+   "E",
+   "egg"
+  ],
+  [
+   "F",
+   "fish"
+  ],
+  [
+   "G",
+   "grapes"
+  ],
+  [
+   "H",
+   "horse"
+  ],
+  [
+   "I",
+   "ice-cream"
+  ],
+  [
+   "J",
+   "juice"
+  ],
+  [
+   "K",
+   "kite"
+  ],
+  [
+   "L",
+   "lion"
+  ],
+  [
+   "M",
+   "monkey"
+  ],
+  [
+   "N",
+   "nose"
+  ],
+  [
+   "O",
+   "orange-fruit"
+  ],
+  [
+   "P",
+   "pig"
+  ],
+  [
+   "Q",
+   "queen"
+  ],
+  [
+   "R",
+   "robot"
+  ],
+  [
+   "S",
+   "sun"
+  ],
+  [
+   "T",
+   "tiger"
+  ],
+  [
+   "U",
+   "umbrella"
+  ],
+  [
+   "V",
+   "van"
+  ],
+  [
+   "W",
+   "watermelon"
+  ],
+  [
+   "X",
+   "fox"
+  ],
+  [
+   "Y",
+   "yo-yo"
+  ],
+  [
+   "Z",
+   "zebra"
+  ]
+ ],
+ "cau": {
+  "c-hello": {
+   "en": "Hello!",
+   "vi": "Xin chào!",
+   "h": "👋"
+  },
+  "c-how": {
+   "en": "How are you?",
+   "vi": "Bạn có khỏe không?",
+   "h": "🙂"
+  },
+  "c-fine": {
+   "en": "I'm fine, thank you.",
+   "vi": "Mình khỏe, cảm ơn bạn.",
+   "h": "😊"
+  },
+  "c-name": {
+   "en": "What's your name?",
+   "vi": "Bạn tên là gì?",
+   "h": "❓"
+  },
+  "c-my-name": {
+   "en": "My name is Mai.",
+   "vi": "Mình tên là Mai.",
+   "h": "👧"
+  },
+  "c-bye": {
+   "en": "Goodbye! See you!",
+   "vi": "Tạm biệt! Hẹn gặp lại!",
+   "h": "🙋"
+  },
+  "c-col-red": {
+   "en": "What colour is it? It's red.",
+   "vi": "Nó màu gì? Nó màu đỏ.",
+   "h": "🍎"
+  },
+  "c-col-blue": {
+   "en": "What colour is it? It's blue.",
+   "vi": "Nó màu gì? Nó màu xanh dương.",
+   "h": "🚙"
+  },
+  "c-col-green": {
+   "en": "What colour is it? It's green.",
+   "vi": "Nó màu gì? Nó màu xanh lá.",
+   "h": "🐸"
+  },
+  "c-col-yellow": {
+   "en": "What colour is it? It's yellow.",
+   "vi": "Nó màu gì? Nó màu vàng.",
+   "h": "🍌"
+  },
+  "c-many-apples": {
+   "en": "How many apples? Three apples.",
+   "vi": "Có mấy quả táo? Ba quả táo.",
+   "h": "🍎🍎🍎"
+  },
+  "c-many-stars": {
+   "en": "How many stars? Five stars.",
+   "vi": "Có mấy ngôi sao? Năm ngôi sao.",
+   "h": "⭐⭐⭐⭐⭐"
+  },
+  "c-many-cats": {
+   "en": "How many cats? Two cats.",
+   "vi": "Có mấy con mèo? Hai con mèo.",
+   "h": "🐱🐱"
+  },
+  "c-many-balls": {
+   "en": "How many balls? Four balls.",
+   "vi": "Có mấy quả bóng? Bốn quả bóng.",
+   "h": "⚽⚽⚽⚽"
+  },
+  "c-this-cat": {
+   "en": "What's this? It's a cat.",
+   "vi": "Đây là gì? Đây là con mèo.",
+   "h": "🐱"
+  },
+  "c-this-dog": {
+   "en": "What's this? It's a dog.",
+   "vi": "Đây là gì? Đây là con chó.",
+   "h": "🐶"
+  },
+  "c-this-elephant": {
+   "en": "What's this? It's an elephant.",
+   "vi": "Đây là gì? Đây là con voi.",
+   "h": "🐘"
+  },
+  "c-this-bird": {
+   "en": "What's this? It's a bird.",
+   "vi": "Đây là gì? Đây là con chim.",
+   "h": "🐦"
+  },
+  "c-like-bananas": {
+   "en": "I like bananas.",
+   "vi": "Mình thích chuối.",
+   "h": "🍌"
+  },
+  "c-like-milk": {
+   "en": "I like milk.",
+   "vi": "Mình thích sữa.",
+   "h": "🥛"
+  },
+  "c-like-cake": {
+   "en": "I like cake.",
+   "vi": "Mình thích bánh ngọt.",
+   "h": "🍰"
+  },
+  "c-like-ice-cream": {
+   "en": "I like ice cream.",
+   "vi": "Mình thích kem.",
+   "h": "🍦"
+  },
+  "c-touch-nose": {
+   "en": "Touch your nose.",
+   "vi": "Chạm vào mũi của con.",
+   "h": "👃"
+  },
+  "c-touch-ears": {
+   "en": "Touch your ears.",
+   "vi": "Chạm vào tai của con.",
+   "h": "👂"
+  },
+  "c-clap": {
+   "en": "Clap your hands.",
+   "vi": "Vỗ tay nào.",
+   "h": "👏"
+  },
+  "c-stamp": {
+   "en": "Stamp your feet.",
+   "vi": "Dậm chân nào.",
+   "h": "🦶"
+  },
+  "c-this-ball": {
+   "en": "What's this? It's a ball.",
+   "vi": "Đây là gì? Đây là quả bóng.",
+   "h": "⚽"
+  },
+  "c-this-kite": {
+   "en": "What's this? It's a kite.",
+   "vi": "Đây là gì? Đây là con diều.",
+   "h": "🪁"
+  },
+  "c-this-robot": {
+   "en": "What's this? It's a robot.",
+   "vi": "Đây là gì? Đây là người máy.",
+   "h": "🤖"
+  },
+  "c-this-car": {
+   "en": "What's this? It's a car.",
+   "vi": "Đây là gì? Đây là xe ô tô.",
+   "h": "🚗"
+  },
+  "c-my-mother": {
+   "en": "This is my mother.",
+   "vi": "Đây là mẹ của mình.",
+   "h": "👩"
+  },
+  "c-my-father": {
+   "en": "This is my father.",
+   "vi": "Đây là bố của mình.",
+   "h": "👨"
+  },
+  "c-my-sister": {
+   "en": "This is my sister.",
+   "vi": "Đây là chị (em gái) của mình.",
+   "h": "👧"
+  },
+  "c-my-brother": {
+   "en": "This is my brother.",
+   "vi": "Đây là anh (em trai) của mình.",
+   "h": "👦"
+  },
+  "c-this-book": {
+   "en": "What's this? It's a book.",
+   "vi": "Đây là gì? Đây là quyển sách.",
+   "h": "📖"
+  },
+  "c-this-pencil": {
+   "en": "What's this? It's a pencil.",
+   "vi": "Đây là gì? Đây là bút chì.",
+   "h": "✏️"
+  },
+  "c-this-bag": {
+   "en": "What's this? It's a bag.",
+   "vi": "Đây là gì? Đây là cái cặp.",
+   "h": "🎒"
+  },
+  "c-stand-up": {
+   "en": "Stand up, please.",
+   "vi": "Mời con đứng lên.",
+   "h": "🧍"
+  },
+  "c-sit-down": {
+   "en": "Sit down, please.",
+   "vi": "Mời con ngồi xuống.",
+   "h": "🪑"
+  },
+  "c-open-book": {
+   "en": "Open your book.",
+   "vi": "Mở sách ra nào.",
+   "h": "📖"
+  },
+  "c-sunny": {
+   "en": "It's sunny.",
+   "vi": "Trời nắng.",
+   "h": "☀️"
+  },
+  "c-rainy": {
+   "en": "It's rainy.",
+   "vi": "Trời mưa.",
+   "h": "🌧️"
+  },
+  "c-can-run": {
+   "en": "I can run.",
+   "vi": "Mình biết chạy.",
+   "h": "🏃"
+  },
+  "c-can-jump": {
+   "en": "I can jump.",
+   "vi": "Mình biết nhảy.",
+   "h": "🤸"
+  },
+  "c-can-swim": {
+   "en": "I can swim.",
+   "vi": "Mình biết bơi.",
+   "h": "🏊"
+  },
+  "c-can-sing": {
+   "en": "I can sing.",
+   "vi": "Mình biết hát.",
+   "h": "🎤"
+  },
+  "c-can-dance": {
+   "en": "I can dance.",
+   "vi": "Mình biết múa.",
+   "h": "💃"
+  },
+  "c-can-draw": {
+   "en": "I can draw.",
+   "vi": "Mình biết vẽ.",
+   "h": "🎨"
+  },
+  "g1-ball": {
+   "en": "This is a ball.",
+   "vi": "Đây là quả bóng.",
+   "h": "⚽"
+  },
+  "g1-bike": {
+   "en": "I have a bike.",
+   "vi": "Mình có một chiếc xe đạp.",
+   "h": "🚲"
+  },
+  "g2-cake": {
+   "en": "I have a cake.",
+   "vi": "Mình có một cái bánh.",
+   "h": "🎂"
+  },
+  "g2-cat": {
+   "en": "I have a cat.",
+   "vi": "Mình có một con mèo.",
+   "h": "🐈"
+  },
+  "g3-hat": {
+   "en": "I have a hat.",
+   "vi": "Mình có một cái mũ.",
+   "h": "👒"
+  },
+  "g3-apple": {
+   "en": "I have an apple.",
+   "vi": "Mình có một quả táo.",
+   "h": "🍏"
+  },
+  "g4-dog": {
+   "en": "The dog is near the door.",
+   "vi": "Con chó ở gần cửa.",
+   "h": "🐕🚪"
+  },
+  "g4-duck": {
+   "en": "The duck is near the desk.",
+   "vi": "Con vịt ở gần bàn.",
+   "h": "🦆"
+  },
+  "g5-fish": {
+   "en": "I like fish.",
+   "vi": "Mình thích cá.",
+   "h": "🐟"
+  },
+  "g5-chips": {
+   "en": "I like chips.",
+   "vi": "Mình thích khoai tây chiên.",
+   "h": "🍟"
+  },
+  "g6-pen": {
+   "en": "This is a pen.",
+   "vi": "Đây là cây bút.",
+   "h": "🖊️"
+  },
+  "g6-red": {
+   "en": "It's red.",
+   "vi": "Nó màu đỏ.",
+   "h": "🟥"
+  },
+  "g7-goat": {
+   "en": "The goat is in the garden.",
+   "vi": "Con dê ở trong vườn.",
+   "h": "🐐🌳"
+  },
+  "g7-girl": {
+   "en": "The girl is in the garden.",
+   "vi": "Bạn gái ở trong vườn.",
+   "h": "👧🌳"
+  },
+  "g8-hair": {
+   "en": "Touch your hair.",
+   "vi": "Chạm vào tóc của con.",
+   "h": "💇"
+  },
+  "g8-head": {
+   "en": "Touch your head.",
+   "vi": "Chạm vào đầu của con.",
+   "h": "🙆"
+  },
+  "g9-two": {
+   "en": "Two clocks.",
+   "vi": "Hai cái đồng hồ.",
+   "h": "⏰⏰"
+  },
+  "g9-three": {
+   "en": "Three pots.",
+   "vi": "Ba cái nồi.",
+   "h": "🍲🍲🍲"
+  },
+  "g10-monkey": {
+   "en": "Look at the monkey.",
+   "vi": "Nhìn con khỉ kìa.",
+   "h": "🐒"
+  },
+  "g10-mouse": {
+   "en": "Look at the mouse.",
+   "vi": "Nhìn con chuột kìa.",
+   "h": "🐁"
+  },
+  "g11-bus": {
+   "en": "I see a bus.",
+   "vi": "Mình thấy một chiếc xe buýt.",
+   "h": "🚍"
+  },
+  "g11-run": {
+   "en": "The boy can run.",
+   "vi": "Bạn trai chạy được.",
+   "h": "🏃‍♂️"
+  },
+  "g12-lion": {
+   "en": "The lion is at the lake.",
+   "vi": "Con sư tử ở bên hồ.",
+   "h": "🦁🏞️"
+  },
+  "g12-leaf": {
+   "en": "A leaf is falling.",
+   "vi": "Một chiếc lá đang rơi.",
+   "h": "🍂"
+  },
+  "g13-noodles": {
+   "en": "I like noodles.",
+   "vi": "Mình thích mì.",
+   "h": "🍜"
+  },
+  "g13-banana": {
+   "en": "I like bananas.",
+   "vi": "Mình thích chuối.",
+   "h": "🍌"
+  },
+  "g14-teddy": {
+   "en": "I see a teddy bear.",
+   "vi": "Mình thấy một chú gấu bông.",
+   "h": "🧸"
+  },
+  "g14-tiger": {
+   "en": "I see a tiger.",
+   "vi": "Mình thấy một con hổ.",
+   "h": "🐅"
+  },
+  "g15-face": {
+   "en": "Point to your face.",
+   "vi": "Chỉ vào mặt của con.",
+   "h": "☺️"
+  },
+  "g15-foot": {
+   "en": "Point to your foot.",
+   "vi": "Chỉ vào bàn chân của con.",
+   "h": "🦶"
+  },
+  "g16-wash": {
+   "en": "Wash your hands.",
+   "vi": "Con rửa tay nhé.",
+   "h": "🧼🙌"
+  },
+  "g16-window": {
+   "en": "Look at the window.",
+   "vi": "Nhìn cửa sổ kìa.",
+   "h": "🪟"
+  }
+ },
+ "coTen": {
+  "_ghi_chu": "Câu có tên bé, thay cho câu 'co' cùng khóa khi tên bé có trong ten-be.txt. Câu 'en' dùng tên cô gọi (tiếng Anh), câu 'vi' dùng tên gọi ở nhà.",
+  "hello-name": {
+   "l": "en",
+   "t": "Hello, {ten}! Nice to see you!"
+  },
+  "dung-1": {
+   "l": "en",
+   "t": "Great job, {ten}!"
+  },
+  "dung-2": {
+   "l": "en",
+   "t": "Yes! Well done, {ten}!"
+  },
+  "dung-3": {
+   "l": "en",
+   "t": "Excellent, {ten}!"
+  },
+  "dung-4": {
+   "l": "en",
+   "t": "Super, {ten}! You did it!"
+  },
+  "good-try": {
+   "l": "en",
+   "t": "Good try, {ten}!"
+  },
+  "your-turn": {
+   "l": "en",
+   "t": "Your turn, {ten}!"
+  },
+  "bye": {
+   "l": "en",
+   "t": "Goodbye, {ten}! See you soon!"
+  },
+  "happy-bday": {
+   "l": "en",
+   "t": "Happy birthday, {ten}!"
+  },
+  "chon-bai": {
+   "l": "vi",
+   "t": "{ten} ơi, con chọn một bài học nhé."
+  },
+  "hoc-tu": {
+   "l": "vi",
+   "t": "{ten} ơi, mình học từ mới nhé. Con nghe cô đọc, rồi đọc theo cô."
+  },
+  "nghe-cham": {
+   "l": "vi",
+   "t": "{ten} ơi, cô nói tiếng Anh, con chạm vào đúng hình nhé."
+  },
+  "doc-chon": {
+   "l": "vi",
+   "t": "{ten} nhìn hình, rồi chọn chữ đúng nhé."
+  },
+  "noi-theo": {
+   "l": "vi",
+   "t": "Bây giờ {ten} nói theo cô. Bấm nút micro màu đỏ rồi nói thật to nhé."
+  },
+  "mau-cau": {
+   "l": "vi",
+   "t": "{ten} ơi, mình học mẫu câu. Con nghe cô nói, rồi chọn đúng hình nhé."
+  },
+  "chu-cai": {
+   "l": "vi",
+   "t": "{ten} ơi, mình học bảng chữ cái. Con chạm vào từng chữ để nghe cô đọc nhé."
+  },
+  "sai-vi": {
+   "l": "vi",
+   "t": "Gần đúng rồi {ten} ơi, con thử lại nhé."
+  },
+  "nghe-chua-ro": {
+   "l": "vi",
+   "t": "Cô chưa nghe rõ, {ten} nói lại to hơn một chút nhé."
+  },
+  "xong-3": {
+   "l": "vi",
+   "t": "{ten} giỏi quá, đúng gần hết cả bài! Cô rất tự hào về con. Cô thưởng con ba ngôi sao!"
+  },
+  "xong-2": {
+   "l": "vi",
+   "t": "{ten} làm tốt lắm! Lần sau cố thêm một chút nữa là được ba sao nhé."
+  },
+  "xong-1": {
+   "l": "vi",
+   "t": "{ten} đã rất cố gắng! Mình học lại bài này thêm lần nữa để giỏi hơn nhé."
+  },
+  "xong-bai": {
+   "l": "vi",
+   "t": "Hoan hô {ten}! Con học xong bài này rồi. Con được thêm một hình dán mới!"
+  },
+  "nghi-mat": {
+   "l": "vi",
+   "t": "Hôm nay {ten} học giỏi lắm rồi. Mình nghỉ một chút cho mắt nghỉ ngơi nhé. Hẹn gặp lại {ten}!"
+  },
+  "hoi-co": {
+   "l": "vi",
+   "t": "{ten} muốn biết tiếng Anh của từ gì? Bấm micro rồi nói tiếng Việt nhé."
+  },
+  "sn-vi": {
+   "l": "vi",
+   "t": "Hôm nay là sinh nhật {ten}! Cô chúc con luôn vui vẻ, khỏe mạnh và học thật giỏi nhé!"
+  },
+  "lan-dau": {
+   "l": "vi",
+   "t": "Chào {ten}! Đây là buổi học đầu tiên của mình. Cô rất vui được làm quen với con!"
+  },
+  "nho-con": {
+   "l": "vi",
+   "t": "Mấy hôm rồi cô không gặp {ten}, cô nhớ con lắm đó!"
+  },
+  "chuoi-ngay": {
+   "l": "vi",
+   "t": "{ten} học mấy ngày liền rồi, cô khen con chăm chỉ quá!"
+  }
+ },
+ "co": {
+  "chao": {
+   "l": "vi",
+   "t": "Chào con! Cô là cô Hoa, cô giáo tiếng Anh của con. Hôm nay mình học thật vui nhé!"
+  },
+  "hello": {
+   "l": "en",
+   "t": "Hello! Let's learn English together!"
+  },
+  "chon-bai": {
+   "l": "vi",
+   "t": "Con chọn một bài học nhé."
+  },
+  "hoc-tu": {
+   "l": "vi",
+   "t": "Mình học từ mới nhé. Con nghe cô đọc, rồi đọc theo cô."
+  },
+  "nghe-cham": {
+   "l": "vi",
+   "t": "Cô nói tiếng Anh, con chạm vào đúng hình nhé."
+  },
+  "touch": {
+   "l": "en",
+   "t": "Touch..."
+  },
+  "doc-chon": {
+   "l": "vi",
+   "t": "Con nhìn hình, rồi chọn chữ đúng nhé."
+  },
+  "noi-theo": {
+   "l": "vi",
+   "t": "Bây giờ con nói theo cô. Bấm nút micro màu đỏ rồi nói thật to nhé."
+  },
+  "your-turn": {
+   "l": "en",
+   "t": "Your turn!"
+  },
+  "nghe-chua-ro": {
+   "l": "vi",
+   "t": "Cô chưa nghe rõ. Con nói lại to hơn một chút nhé."
+  },
+  "good-try": {
+   "l": "en",
+   "t": "Good try!"
+  },
+  "mau-cau": {
+   "l": "vi",
+   "t": "Mình học mẫu câu. Con nghe cô nói, rồi chọn đúng hình nhé."
+  },
+  "chu-cai": {
+   "l": "vi",
+   "t": "Mình học bảng chữ cái. Con chạm vào từng chữ để nghe cô đọc nhé."
+  },
+  "dung-1": {
+   "l": "en",
+   "t": "Great job!"
+  },
+  "dung-2": {
+   "l": "en",
+   "t": "Yes! Well done!"
+  },
+  "dung-3": {
+   "l": "en",
+   "t": "Excellent!"
+  },
+  "dung-4": {
+   "l": "en",
+   "t": "Super! You did it!"
+  },
+  "sai-en": {
+   "l": "en",
+   "t": "Oops! Try again."
+  },
+  "sai-vi": {
+   "l": "vi",
+   "t": "Gần đúng rồi, con thử lại nhé."
+  },
+  "xong-bai": {
+   "l": "vi",
+   "t": "Hoan hô! Con học xong bài này rồi. Con được thêm một hình dán mới!"
+  },
+  "nghi-mat": {
+   "l": "vi",
+   "t": "Hôm nay con học giỏi lắm rồi. Mình nghỉ một chút cho mắt nghỉ ngơi nhé. Hẹn gặp lại con!"
+  },
+  "bye": {
+   "l": "en",
+   "t": "Goodbye! See you soon!"
+  },
+  "hoi-co": {
+   "l": "vi",
+   "t": "Con muốn biết tiếng Anh của từ gì? Bấm micro rồi nói tiếng Việt nhé."
+  },
+  "tieng-anh-la": {
+   "l": "vi",
+   "t": "Trong tiếng Anh, gọi là"
+  },
+  "chua-biet": {
+   "l": "vi",
+   "t": "Từ này cô chưa dạy. Con hỏi bố mẹ thêm nhé."
+  },
+  "hello-pre": {
+   "l": "en",
+   "t": "Hello,"
+  },
+  "nice-see": {
+   "l": "en",
+   "t": "Nice to see you!"
+  },
+  "good-morning": {
+   "l": "en",
+   "t": "Good morning!"
+  },
+  "good-afternoon": {
+   "l": "en",
+   "t": "Good afternoon!"
+  },
+  "good-evening": {
+   "l": "en",
+   "t": "Good evening!"
+  },
+  "happy-bday": {
+   "l": "en",
+   "t": "Happy birthday to you!"
+  },
+  "sn-vi": {
+   "l": "vi",
+   "t": "Hôm nay là sinh nhật con! Cô chúc con luôn vui vẻ, khỏe mạnh và học thật giỏi nhé!"
+  },
+  "sn-sap": {
+   "l": "vi",
+   "t": "Sắp tới sinh nhật con rồi đấy! Cô háo hức quá!"
+  },
+  "thich-cv": {
+   "l": "vi",
+   "t": "Cô biết con thích con vật này lắm. Tiếng Anh gọi là"
+  },
+  "thich-mau": {
+   "l": "vi",
+   "t": "Còn màu con thích nhất, tiếng Anh là"
+  },
+  "thich-mon": {
+   "l": "vi",
+   "t": "Món con thích ăn, tiếng Anh là"
+  },
+  "yummy": {
+   "l": "en",
+   "t": "Yummy!"
+  },
+  "so-pretty": {
+   "l": "en",
+   "t": "So pretty!"
+  },
+  "so-cute": {
+   "l": "en",
+   "t": "So cute!"
+  },
+  "nho-con": {
+   "l": "vi",
+   "t": "Mấy hôm rồi cô không gặp con, cô nhớ con lắm đó!"
+  },
+  "chuoi-ngay": {
+   "l": "vi",
+   "t": "Con học mấy ngày liền rồi, cô khen con chăm chỉ quá!"
+  },
+  "lan-dau": {
+   "l": "vi",
+   "t": "Đây là buổi học đầu tiên của mình. Cô rất vui được làm quen với con!"
+  },
+  "hello-name": {
+   "l": "en",
+   "t": "Hello! Nice to see you!"
+  },
+  "xong-3": {
+   "l": "vi",
+   "t": "Giỏi quá, con đúng gần hết cả bài! Cô thưởng con ba ngôi sao!"
+  },
+  "xong-2": {
+   "l": "vi",
+   "t": "Con làm tốt lắm! Lần sau cố thêm một chút nữa là được ba sao nhé."
+  },
+  "xong-1": {
+   "l": "vi",
+   "t": "Con đã rất cố gắng! Mình học lại bài này thêm lần nữa để giỏi hơn nhé."
+  },
+  "mic-khong-co": {
+   "l": "vi",
+   "t": "Máy này chưa dùng được micro. Con nói to lên, rồi bố mẹ bấm nút Con đã nói nhé."
+  },
+  "am-bai": {
+   "l": "vi",
+   "t": "Bài này mình học âm mới. Con nghe cô đọc chữ cái nhé."
+  },
+  "hoc-tiep": {
+   "l": "vi",
+   "t": "Hôm nay mình học tiếp bài mới nhé!"
+  },
+  "xem-tv": {
+   "l": "vi",
+   "t": "Mình cùng xem và hát theo nhé!"
+  },
+  "het-sach": {
+   "l": "vi",
+   "t": "Giỏi quá! Con học hết các bài trong sách rồi. Mình ôn lại bài con còn ít sao nhé."
+  },
+  "mo-qua": {
+   "l": "vi",
+   "t": "Con có một món quà! Chạm vào hộp quà để mở nhé."
+  },
+  "dan-la": {
+   "l": "en",
+   "t": "Your new sticker is..."
+  }
+ },
+ "sach": {
+  "gs1": {
+   "ten": "Sách Tiếng Anh 1 Global Success",
+   "ngan": "Tiếng Anh 1",
+   "ghi": "Soạn theo tên bài và từ vựng của sách Tiếng Anh 1 Global Success (NXB Giáo dục Việt Nam). Mẫu câu là bản soạn đơn giản dùng đúng từ của bài, chưa đối chiếu từng trang sách."
+  }
+ },
+ "dan": [
+  "unicorn",
+  "whale",
+  "butterfly",
+  "turtle",
+  "t-rex",
+  "octopus",
+  "giraffe",
+  "penguin",
+  "parrot",
+  "ladybug",
+  "rainbow",
+  "rocket",
+  "lollipop",
+  "carousel",
+  "castle",
+  "sunflower",
+  "watermelon",
+  "gift",
+  "cupcake",
+  "dolphin",
+  "flamingo",
+  "bee",
+  "planet",
+  "snowman",
+  "ferris-wheel",
+  "dinosaur",
+  "hedgehog",
+  "star",
+  "circus",
+  "squirrel"
+ ]
+}

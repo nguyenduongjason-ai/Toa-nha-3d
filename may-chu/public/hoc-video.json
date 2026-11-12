@@ -1,0 +1,15 @@
+{
+  "7": {
+    "tieu_de": "Thấu hiểu nội tâm: 7 chặng",
+    "ghi_chu": "BẢN NHÁP chờ thầy Toàn duyệt. Cách nhìn của một khoá học, không phải khoa học, không thay thế chuyên gia tâm lý.",
+    "video": [
+      { "ten": "Chặng 1: Mở đèn", "f": "video/noi-tam/chang-1.mp4" },
+      { "ten": "Chặng 2: Cội nguồn", "f": "video/noi-tam/chang-2.mp4" },
+      { "ten": "Chặng 3: Bên trong vận hành", "f": "video/noi-tam/chang-3.mp4" },
+      { "ten": "Chặng 4: Tam giác hiện thực", "f": "video/noi-tam/chang-4.mp4" },
+      { "ten": "Chặng 5: Trí tuệ tầng bậc", "f": "video/noi-tam/chang-5.mp4" },
+      { "ten": "Chặng 6: Ba tâm thái", "f": "video/noi-tam/chang-6.mp4" },
+      { "ten": "Chặng 7: Nhân cách", "f": "video/noi-tam/chang-7.mp4" }
+    ]
+  }
+}

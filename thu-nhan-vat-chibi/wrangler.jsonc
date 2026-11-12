@@ -1,0 +1,7 @@
+{
+  // Trang thử nhân vật chibi: chỉ là file tĩnh, KHÔNG liên quan tới worker toa-nha-tri-thuc.
+  // Cập nhật: chạy DuaLenWeb.bat (tự chép index.html + three.min.js vào ban-web rồi deploy).
+  "name": "thu-nhan-vat-chibi",
+  "compatibility_date": "2026-09-01",
+  "assets": { "directory": "./ban-web" }
+}

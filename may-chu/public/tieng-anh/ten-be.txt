@@ -1,0 +1,2 @@
+# Tên để cô gọi các bé (mỗi dòng một tên, viết như muốn cô đọc). Thêm tên rồi chạy TaoGiongTiengAnh.bat.
+# Tên không có ở đây thì trang dùng giọng sẵn có của máy để đọc tên.

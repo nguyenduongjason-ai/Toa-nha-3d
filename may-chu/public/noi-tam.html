@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Phòng tĩnh tâm - Nội tâm</title>
+<style>
+  :root{--nen:#fbf5e8;--muc:#2b1d08;--vang:#e8c26a;--tim:#6b4a7a;--xanh:#4d96ff;--la:#4caf6a;--do:#d9534f;--the:#ffffff;--vien:#e2d2ab}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--nen);color:var(--muc);font-family:"Times New Roman",Times,serif}
+  /* Phòng 3D bên trái (máy tính) hoặc dải phía trên (điện thoại dọc); phần còn lại là nơi học */
+  body{display:grid;grid-template-rows:clamp(210px,38vh,380px) 1fr;height:100dvh;overflow:hidden}
+  @media (min-width:700px) and (min-aspect-ratio:4/3){body{grid-template-rows:1fr;grid-template-columns:clamp(380px,56%,900px) 1fr}
+    #canh3d{border-bottom:0!important;border-right:3px solid var(--vien)}}
+  #canh3d{position:relative;overflow:hidden;background:#2a2233;border-bottom:3px solid var(--vien)}
+  #canh3d canvas{width:100%;height:100%;display:block}
+  #canh3d.khong3d::after{content:"🪔";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:110px}
+  #loiNguoi{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(255,255,255,.94);border:2px solid var(--vang);border-radius:16px;padding:8px 12px;font-size:18px;min-height:44px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+  #loiNguoi:empty{display:none}
+  #thanh{position:absolute;top:8px;left:8px;right:8px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .nho{font:inherit;font-size:15px;padding:6px 11px;border-radius:12px;border:1.5px solid #a87a22;background:#fff3d6;color:var(--muc);cursor:pointer;text-decoration:none}
+  #xem{margin-left:auto;background:rgba(255,255,255,.9);border-radius:14px;padding:4px 10px;font-size:16px;font-weight:bold}
+  main{overflow:auto;padding:clamp(14px,3vmin,32px) clamp(14px,4vmin,40px) 40px}
+  h1{font-size:28px;margin:4px 0 6px;text-align:center}
+  h2{font-size:23px;margin:6px 0 10px;text-align:center}
+  p{font-size:19px;line-height:1.5}
+  .luu-y{max-width:640px;margin:8px auto 14px;background:#fff8e8;border:2px solid var(--vang);border-radius:14px;padding:10px 14px;font-size:16px;line-height:1.45}
+  .hocTiep{font:inherit;display:flex;gap:14px;align-items:center;width:100%;max-width:620px;margin:0 auto 14px;padding:12px 18px;border:none;border-radius:22px;background:linear-gradient(135deg,var(--tim),#9a6bb0);color:#fff;text-align:left;cursor:pointer;box-shadow:0 5px 0 #46305a;touch-action:manipulation}
+  .hocTiep .h{font-size:50px;line-height:1}.hocTiep b{font-size:22px;display:block}.hocTiep small{font-size:16px;opacity:.92}
+  .hocTiep:active{transform:translateY(3px);box-shadow:none}
+  .luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;max-width:760px;margin:0 auto}
+  .o{font:inherit;display:flex;gap:10px;align-items:center;text-align:left;background:var(--the);border:3px solid var(--vien);border-radius:18px;padding:10px 14px;cursor:pointer;box-shadow:0 3px 0 var(--vien);color:var(--muc);touch-action:manipulation}
+  .o .so{font-size:30px;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#efe6cf;flex:none}
+  .o b{font-size:19px;display:block}.o small{font-size:14px;color:#8a6a2a}
+  .o.xong{border-color:var(--la);background:#eefbea}.o.xong .so{background:#c8efd2}
+  .o:disabled{opacity:.5;cursor:default}
+  .the-lon{max-width:560px;margin:0 auto;background:var(--the);border:4px solid var(--vien);border-radius:26px;padding:20px 22px;box-shadow:0 4px 0 var(--vien)}
+  .the-lon .bieu{font-size:42px;text-align:center;line-height:1.1}
+  .the-lon h3{font-size:24px;margin:8px 0 6px;text-align:center}
+  .the-lon p{font-size:20px;margin:6px 0}
+  .hang{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+  .nut{font:inherit;font-size:20px;font-weight:bold;padding:11px 22px;border-radius:18px;border:none;background:var(--tim);color:#fff;cursor:pointer;box-shadow:0 4px 0 #46305a;touch-action:manipulation}
+  .nut.xam{background:#b9a77f;box-shadow:0 4px 0 #8a7a55}
+  .nut.la{background:var(--la);box-shadow:0 4px 0 #2d7a45}
+  .nut:disabled{opacity:.4}
+  .nut:active{transform:translateY(3px);box-shadow:none}
+  .tien{height:12px;background:#eadcb8;border-radius:8px;overflow:hidden;margin:2px auto 12px;max-width:560px}
+  .tien i{display:block;height:100%;background:linear-gradient(90deg,var(--vang),var(--tim));width:0;transition:width .3s}
+  .dap{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  .dap button{font:inherit;font-size:19px;text-align:left;padding:10px 14px;border-radius:14px;border:3px solid var(--vien);background:#fff;color:var(--muc);cursor:pointer;touch-action:manipulation}
+  .dap button.dung{border-color:var(--la);background:#e9fbe9}
+  .dap button.sai{border-color:var(--do);background:#fdeceb}
+  .giai{min-height:1.4em;font-size:17px;color:#5a4a20;margin-top:8px}
+  .thang{font-size:70px;text-align:center}
+  /* hoạt động tương tác */
+  .the-lon p.hd{font-size:19px;color:#4a3a1a;text-align:center}
+  .vung{margin-top:8px}
+  .nho-lai{margin-top:12px;background:#fff8e8;border:2px solid var(--vang);border-radius:14px;padding:10px 14px;font-size:17px;line-height:1.45;animation:hien .5s}
+  @keyframes hien{from{opacity:0;transform:translateY(8px)}}
+  .song{position:relative;height:130px;border-radius:16px;overflow:hidden;background:linear-gradient(#bfe3ff,#4d96ff);border:3px solid var(--vien);transition:background .6s}
+  .song.nguoc{background:linear-gradient(#cbd5e8,#5a6f9a)}
+  .song.thuan{background:linear-gradient(#d6f5ff,#3fc0d8)}
+  .song::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.35) 0 18px,transparent 18px 36px);animation:chay 1.2s linear infinite}
+  .song.nguoc::after{animation-direction:reverse}
+  @keyframes chay{to{background-position:36px 0}}
+  .thuyen{position:absolute;bottom:34px;font-size:46px;transform:translateX(-50%);transition:left .1s linear;z-index:2}
+  .dich{position:absolute;right:8px;bottom:40px;font-size:34px;z-index:1}
+  .toi{position:relative;height:120px;border-radius:16px;background:#fff1c1;border:3px solid var(--vien);overflow:hidden;display:flex;align-items:center;justify-content:center}
+  .toi .ngon{font-size:60px;position:relative;z-index:0}
+  .toi .mau{position:absolute;inset:0;background:#1d1830;opacity:.85;transition:opacity .4s;z-index:1;pointer-events:none}
+  .chip{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;justify-content:center}
+  .chip button{font:inherit;font-size:17px;padding:8px 12px;border-radius:999px;border:2px solid var(--vien);background:#fff;color:var(--muc);cursor:pointer;touch-action:manipulation}
+  .chip button.bat{background:#ffe9a8;border-color:var(--vang);font-weight:bold}
+  .bay{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+  .den2{font:inherit;display:flex;flex-direction:column;align-items:center;width:68px;padding:8px 2px;border-radius:14px;border:2px solid var(--vien);background:#2a2233;color:#bbb;font-size:30px;cursor:pointer;filter:grayscale(1);opacity:.75;transition:.3s;touch-action:manipulation}
+  .den2 span{font-size:13px;margin-top:2px}
+  .den2.sang{filter:none;opacity:1;background:#5a3f1a;color:#ffe9a8;box-shadow:0 0 14px #ffd36b}
+  .tinh{background:#f4ecd6;border-radius:12px;padding:10px 14px;font-size:18px;line-height:1.45}
+  .vong{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+  .vong button{font:inherit;font-size:16px;font-weight:bold;min-height:78px;border-radius:50%/40%;border:3px solid var(--vien);cursor:pointer;color:#2b1d08;touch-action:manipulation}
+  .v0{background:#d7f0d0}.v1{background:#ffe9a8}.v2{background:#d3e4ff}.v3{background:#e5d6f5}
+  .vong button:active{transform:scale(.96)}
+</style>
+</head>
+<body>
+<div id="canh3d">
+  <div id="thanh"><a class="nho" href="index.html">← Tòa nhà</a><span id="xem"></span></div>
+  <div id="loiNguoi"></div>
+</div>
+<main id="man"></main>
+<script src="three.min.js"></script>
+<script src="avatar.js"></script>
+<script src="chibi-nv.js?v=20261111"></script>
+<script src="noi-tam-3d.js"></script>
+<script src="noi-tam.js"></script>
+</body>
+</html>

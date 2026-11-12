@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phòng sức khỏe - Tầng 3</title>
+<style>
+  :root{--nen:#f3f8ee;--muc:#1f2d1c;--la:#3f8f4f;--la2:#2d6e3b;--vang:#e8c26a;--the:#fff;--vien:#cfe0c6;--do:#d9534f;--xanh:#3b82c4;--phu:#5b6b55}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--nen);color:var(--muc);font-family:"Times New Roman",Times,serif}
+  body{min-height:100dvh}
+  header{background:linear-gradient(135deg,#2d6e3b,#4aa35d);color:#fff;padding:12px 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  header h1{font-size:24px;margin:0;flex:1;min-width:200px}
+  header a{color:#fff;background:rgba(255,255,255,.2);border:1.5px solid rgba(255,255,255,.6);border-radius:12px;padding:6px 12px;text-decoration:none;font-size:16px}
+  .canhbao{max-width:900px;margin:10px auto;background:#fff8e8;border:2px solid var(--vang);border-radius:14px;padding:9px 14px;font-size:16px;line-height:1.45}
+  main{max-width:900px;margin:0 auto;padding:6px 14px 60px}
+  h2{font-size:24px;margin:10px 0 4px}
+  h3{font-size:20px;margin:14px 0 6px}
+  p,li{font-size:18px;line-height:1.5}
+  .nho{font-size:15px;color:var(--phu)}
+  .luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+  .o{font:inherit;text-align:left;background:var(--the);border:3px solid var(--vien);border-radius:18px;padding:12px 14px;cursor:pointer;box-shadow:0 3px 0 var(--vien);color:var(--muc);display:flex;gap:12px;align-items:center;touch-action:manipulation}
+  .o:active{transform:translateY(2px);box-shadow:none}
+  .o .bt{font-size:36px;width:50px;text-align:center;flex:none}
+  .o b{font-size:20px;display:block}.o small{font-size:15px;color:var(--phu);display:block;line-height:1.3}
+  .o.xong{border-color:var(--la);background:#eefbea}
+  .the{background:var(--the);border:3px solid var(--vien);border-radius:20px;padding:14px 16px;margin:10px 0;box-shadow:0 3px 0 var(--vien)}
+  .hom-nay{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:8px 0 14px}
+  .hom-nay div{background:#fff;border:2px solid var(--vien);border-radius:14px;padding:8px;text-align:center;font-size:15px}
+  .hom-nay b{display:block;font-size:24px;color:var(--la2)}
+  .nut{font:inherit;font-size:18px;font-weight:bold;padding:9px 18px;border-radius:14px;border:none;background:var(--la);color:#fff;cursor:pointer;box-shadow:0 3px 0 var(--la2);touch-action:manipulation}
+  .nut.xam{background:#9aa894;box-shadow:0 3px 0 #75816f}
+  .nut.do{background:var(--do);box-shadow:0 3px 0 #a53a37}
+  .nut:active{transform:translateY(2px);box-shadow:none}
+  .nut:disabled{opacity:.45}
+  .hang{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+  .quay{margin:6px 0 10px}
+  .quay button{font:inherit;font-size:16px;background:#fff;border:2px solid var(--la);border-radius:12px;padding:5px 12px;cursor:pointer;color:var(--la2)}
+  /* đánh giá */
+  .cs{display:grid;grid-template-columns:1fr;gap:6px;margin:8px 0}
+  .cs label{display:grid;grid-template-columns:130px 1fr 28px;align-items:center;gap:8px;font-size:17px}
+  .cs small{grid-column:1/4;color:var(--phu);font-size:14px;margin-top:-4px}
+  .cs input[type=range]{width:100%;accent-color:var(--la)}
+  .nhom{font-weight:bold;color:var(--la2);margin-top:10px}
+  svg.radar{width:100%;max-width:380px;display:block;margin:0 auto}
+  /* nước */
+  .coc{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+  .coc button{font-size:30px;background:#e6f2fb;border:2px solid var(--xanh);border-radius:12px;width:54px;height:54px;cursor:pointer;padding:0;opacity:.5}
+  .coc button.day{opacity:1;background:#bfe0fa}
+  .bar{height:16px;background:#e3eddc;border-radius:10px;overflow:hidden;margin:6px 0}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,#7ec8f0,#3b82c4);width:0;transition:width .3s}
+  .moc{display:flex;gap:8px;flex-wrap:wrap}
+  .moc label{display:flex;gap:6px;align-items:center;background:#fff;border:2px solid var(--vien);border-radius:12px;padding:6px 10px;font-size:17px;cursor:pointer}
+  .moc input{width:20px;height:20px;accent-color:var(--la)}
+  /* thở */
+  .tho-vung{display:flex;flex-direction:column;align-items:center;margin:10px 0}
+  #vongTho{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,#c8f0d2,#4aa35d);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:bold;color:#12341a;transform:scale(.6);box-shadow:0 0 30px rgba(74,163,93,.5)}
+  #loiTho{font-size:22px;min-height:1.6em;margin-top:14px;font-weight:bold;color:var(--la2)}
+  /* đĩa ăn */
+  .thuc{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+  .thuc button{font:inherit;font-size:17px;border:2.5px solid var(--vien);border-radius:12px;background:#fff;padding:5px 10px;cursor:pointer;touch-action:manipulation}
+  .thuc button.chon{box-shadow:0 0 0 3px var(--la)}
+  .m-xanh{border-color:#3f9f4f!important;background:#eaf7ea!important}.m-do{border-color:#d9534f!important;background:#fdeeed!important}
+  .m-cam{border-color:#e8993a!important;background:#fff3e0!important}.m-trang{border-color:#b9b9b9!important;background:#f7f7f7!important}
+  .m-tim{border-color:#8a5aa8!important;background:#f3eaf8!important}
+  .chip{display:inline-block;border-radius:12px;padding:2px 10px;margin:2px;font-size:16px;border:2px solid var(--vien);background:#fff}
+  .chip.co{background:#d8f3dc;border-color:var(--la);font-weight:bold}
+  table{border-collapse:collapse;width:100%;font-size:16px}
+  th,td{border:1.5px solid var(--vien);padding:5px 8px;text-align:left}
+  th{background:#e6f2dc}
+  tr.hh{cursor:pointer}tr.hh.chon{background:#fff3c7}
+  svg.nguhanh{width:100%;max-width:340px;display:block;margin:0 auto}
+  svg.nguhanh g{cursor:pointer}
+  /* đố */
+  .dap{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  .dap button{font:inherit;font-size:18px;text-align:left;padding:10px 14px;border-radius:14px;border:3px solid var(--vien);background:#fff;color:var(--muc);cursor:pointer}
+  .dap button.dung{border-color:var(--la);background:#e9fbe9}.dap button.sai{border-color:var(--do);background:#fdeceb}
+  .giai{min-height:1.4em;font-size:17px;color:#46542f;margin-top:8px}
+  details{background:#fff;border:2px solid var(--vien);border-radius:14px;padding:8px 14px;margin:8px 0}
+  summary{font-size:19px;font-weight:bold;cursor:pointer}
+  .khan{background:#fdeceb;border:2px solid var(--do);border-radius:14px;padding:10px 14px;margin-top:20px}
+  .khan b{color:#a53a37}
+  .ngay{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:8px 0}
+  .ngay button{font:inherit;font-size:16px;padding:8px 0;border-radius:10px;border:2px solid var(--vien);background:#fff;cursor:pointer}
+  .ngay button.xong{background:var(--la);color:#fff;border-color:var(--la2)}
+  @media(max-width:520px){.cs label{grid-template-columns:100px 1fr 24px;font-size:16px}h2{font-size:21px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>🌿 Phòng sức khỏe · Tầng 3</h1>
+  <a href="index.html">← Về tòa nhà</a>
+</header>
+<div class="canhbao">⚠️ Đây là thông tin giáo dục từ bài giảng, <b>không thay thế bác sĩ</b>, không dùng để chẩn đoán hay thay thuốc. Nội dung là bản nháp chờ giảng viên duyệt. Bạn đang bệnh, đang mang thai hoặc dùng thuốc: hỏi bác sĩ trước khi thay đổi ăn uống, vận động hay hơi thở.</div>
+<main id="goc"></main>
+<script src="suc-khoe.js"></script>
+</body>
+</html>

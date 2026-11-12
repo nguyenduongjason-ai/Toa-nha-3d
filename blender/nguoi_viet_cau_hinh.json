@@ -1,0 +1,255 @@
+{
+ "ra": "F:/TRITHUC_DUONG/toa-nha-3d/may-chu/public/nhan-vat",
+ "dong_tac": "F:/TRITHUC_DUONG/toa-nha-3d/tu-lieu/quaternius-goc/anim/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb",
+ "anh_toi_da": 1024,
+ "nguoi": [
+  {
+   "gioi": 1.0,
+   "tuoi": 0.5,
+   "cao": 0.4,
+   "can": 0.45,
+   "co": 0.5,
+   "da": "young_asian_male",
+   "long_may": "eyebrow001",
+   "mi": "eyelashes01",
+   "mat_3d": "low-poly",
+   "ten": "vn-giang-vien",
+   "toc": "short02",
+   "do": [
+    "toigo_male_suit_tie_and_jacket",
+    "shoes06"
+   ]
+  },
+  {
+   "gioi": 0.0,
+   "tuoi": 0.45,
+   "cao": 0.4,
+   "can": 0.3,
+   "co": 0.45,
+   "da": "young_asian_female",
+   "long_may": "eyebrow010",
+   "mi": "eyelashes02",
+   "mat_3d": "low-poly",
+   "ten": "vn-co-van",
+   "toc": "bob02",
+   "do": [
+    "toigo_female_suit",
+    "shoes03"
+   ]
+  },
+  {
+   "gioi": 1.0,
+   "tuoi": 0.5,
+   "cao": 0.4,
+   "can": 0.45,
+   "co": 0.5,
+   "da": "young_asian_male",
+   "long_may": "eyebrow001",
+   "mi": "eyelashes01",
+   "mat_3d": "low-poly",
+   "ten": "vn-doanh-nhan",
+   "toc": "short04",
+   "do": [
+    "namuhekam_male_polo_shirt",
+    "toigo_wool_pants",
+    "shoes06"
+   ]
+  },
+  {
+   "gioi": 0.0,
+   "tuoi": 0.45,
+   "cao": 0.4,
+   "can": 0.3,
+   "co": 0.45,
+   "da": "young_asian_female",
+   "long_may": "eyebrow010",
+   "mi": "eyelashes02",
+   "mat_3d": "low-poly",
+   "ten": "vn-chuyen-gia",
+   "toc": "ponytail01",
+   "do": [
+    "toigo_female_double-breasted_suit",
+    "shoes03"
+   ]
+  },
+  {
+   "gioi": 0.0,
+   "tuoi": 0.45,
+   "cao": 0.4,
+   "can": 0.3,
+   "co": 0.45,
+   "da": "young_asian_female",
+   "long_may": "eyebrow010",
+   "mi": "eyelashes02",
+   "mat_3d": "low-poly",
+   "ten": "vn-thiet-ke",
+   "toc": "braid01",
+   "do": [
+    "toigo_fisherman_sweater",
+    "toigo_wool_pants",
+    "shoes03"
+   ]
+  },
+  {
+   "gioi": 1.0,
+   "tuoi": 0.5,
+   "cao": 0.4,
+   "can": 0.45,
+   "co": 0.5,
+   "da": "young_asian_male",
+   "long_may": "eyebrow001",
+   "mi": "eyelashes01",
+   "mat_3d": "low-poly",
+   "ten": "vn-hoc-vien",
+   "toc": "short03",
+   "do": [
+    "male_casualsuit02",
+    "shoes01"
+   ]
+  },
+  {
+   "gioi": 1.0,
+   "tuoi": 0.78,
+   "cao": 0.4,
+   "can": 0.5,
+   "co": 0.5,
+   "da": "middleage_asian_male",
+   "long_may": "eyebrow001",
+   "mi": "eyelashes01",
+   "mat_3d": "low-poly",
+   "ten": "vn-mentor",
+   "toc": "short01",
+   "mau_toc": [
+    0.55,
+    0.55,
+    0.55
+   ],
+   "do": [
+    "toigo_fisherman_sweater",
+    "toigo_wool_pants",
+    "shoes06"
+   ]
+  },
+  {
+   "gioi": 0.0,
+   "tuoi": 0.45,
+   "cao": 0.4,
+   "can": 0.3,
+   "co": 0.45,
+   "da": "young_asian_female",
+   "long_may": "eyebrow010",
+   "mi": "eyelashes02",
+   "mat_3d": "low-poly",
+   "ten": "vn-vay-do",
+   "toc": "long01",
+   "do": [
+    "toigo_halter_dress_knee_length",
+    "shoes03"
+   ]
+  },
+  {
+   "gioi": 0.0,
+   "tuoi": 0.45,
+   "cao": 0.4,
+   "can": 0.3,
+   "co": 0.45,
+   "da": "young_asian_female",
+   "long_may": "eyebrow010",
+   "mi": "eyelashes02",
+   "mat_3d": "low-poly",
+   "ten": "vn-ao-thun",
+   "toc": "long01",
+   "do": [
+    "toigo_basic_tucked_t-shirt",
+    "toigo_long_full_skirt",
+    "shoes05"
+   ]
+  },
+  {
+   "gioi": 0.0,
+   "tuoi": 0.45,
+   "cao": 0.4,
+   "can": 0.3,
+   "co": 0.45,
+   "da": "young_asian_female",
+   "long_may": "eyebrow010",
+   "mi": "eyelashes02",
+   "mat_3d": "low-poly",
+   "ten": "vn-vay-suong",
+   "toc": "bob01",
+   "do": [
+    "toigo_shift_dress",
+    "shoes03"
+   ]
+  },
+  {
+   "gioi": 1.0,
+   "tuoi": 0.5,
+   "cao": 0.4,
+   "can": 0.45,
+   "co": 0.5,
+   "da": "young_asian_male",
+   "long_may": "eyebrow001",
+   "mi": "eyelashes01",
+   "mat_3d": "low-poly",
+   "ten": "vn-so-mi",
+   "toc": "short03",
+   "do": [
+    "male_casualsuit03",
+    "shoes01"
+   ]
+  },
+  {
+   "gioi": 0.0,
+   "tuoi": 0.45,
+   "cao": 0.4,
+   "can": 0.3,
+   "co": 0.45,
+   "da": "young_asian_female",
+   "long_may": "eyebrow010",
+   "mi": "eyelashes02",
+   "mat_3d": "low-poly",
+   "ten": "vn-ao-trang",
+   "toc": "ponytail01",
+   "do": [
+    "joepal_crude_t-shirt_female",
+    "toigo_tiered_skirt",
+    "shoes05"
+   ]
+  },
+  {
+   "gioi": 0.0,
+   "tuoi": 0.0375,
+   "cao": 0.4,
+   "can": 0.5,
+   "co": 0.45,
+   "da": "young_asian_female",
+   "long_may": "eyebrow010",
+   "mi": "eyelashes02",
+   "mat_3d": "low-poly",
+   "ten": "vn-be-gai",
+   "toc": "bob01",
+   "do": [
+    "female_casualsuit01",
+    "shoes01"
+   ]
+  },
+  {
+   "gioi": 1.0,
+   "tuoi": 0.094,
+   "cao": 0.4,
+   "can": 0.5,
+   "co": 0.5,
+   "da": "young_asian_male",
+   "long_may": "eyebrow001",
+   "mi": "eyelashes01",
+   "mat_3d": "low-poly",
+   "ten": "vn-be-trai",
+   "toc": "short01",
+   "do": [
+    "male_casualsuit01",
+    "shoes01"
+   ]
+  }
+ ]
+}

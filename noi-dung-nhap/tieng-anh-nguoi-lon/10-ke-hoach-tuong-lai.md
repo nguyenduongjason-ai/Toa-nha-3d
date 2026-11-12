@@ -1,0 +1,39 @@
+# Bài 10: Nói về kế hoạch và mục tiêu
+- Góc: Tiếng Anh người lớn · Bài 10 (chưa gán số tầng, chờ chủ dự án chọn)
+- Giọng bài: cô giáo dạy trực tiếp người học
+- Nguồn: AI soạn từ kiến thức tiếng Anh phổ thông, KHÔNG từ wiki.
+- Trạng thái: BẢN NHÁP, chờ chủ dự án duyệt
+
+## Đoạn 1
+Kế hoạch đã định sẵn thì dùng "be going to". Đọc theo cô: "I'm going to open a new shop next year." (Năm sau tôi sẽ mở thêm cửa hàng.) "We are going to visit the factory on Friday." (Thứ Sáu chúng tôi sẽ đi thăm nhà máy.)
+
+## Đoạn 2
+Quyết định ngay lúc nói hoặc lời hứa thì dùng "will": "I'll call you back." (Tôi sẽ gọi lại.) "I'll send it tomorrow." "Don't worry, I'll help you." Phủ định là "won't", nghĩa là "will not": "It won't take long." (Sẽ không lâu đâu.)
+
+## Đoạn 3
+Lịch hẹn đã chốt giờ thì dùng "am/is/are + động từ -ing": "I'm meeting a customer at 3 p.m." Hỏi kế hoạch người khác: "What are you doing this weekend?" (Cuối tuần anh/chị làm gì?) "What are your plans for next year?"
+
+## Đoạn 4
+Nói mục tiêu: "My goal is to ..." (Mục tiêu của tôi là ...), "I want to ...", "I hope to ...". Đọc đoạn mẫu: "Next year, I'm going to grow my business. My goal is to have fifty regular customers. I will practise English every day."
+
+## Bài tập nhỏ
+Viết 3 mục tiêu của bạn cho năm tới, mỗi câu dùng một cách: "I'm going to", "I will", "My goal is to". Đọc to cả 3 câu.
+
+## Dạng dán vào BAI_HOC (public/bai-hoc.js)
+```js
+  "ta-10": {
+    tieu_de: "Bài 10: Nói về kế hoạch và mục tiêu",
+    nguon: "Cô giáo tiếng Anh của tòa nhà soạn, kiến thức tiếng Anh phổ thông.",
+    doan: [
+      "Kế hoạch đã định sẵn thì dùng \"be going to\". Đọc theo cô: \"I'm going to open a new shop next year.\" (Năm sau tôi sẽ mở thêm cửa hàng.) \"We are going to visit the factory on Friday.\" (Thứ Sáu chúng tôi sẽ đi thăm nhà máy.)",
+      "Quyết định ngay lúc nói hoặc lời hứa thì dùng \"will\": \"I'll call you back.\" (Tôi sẽ gọi lại.) \"I'll send it tomorrow.\" \"Don't worry, I'll help you.\" Phủ định là \"won't\", nghĩa là \"will not\": \"It won't take long.\" (Sẽ không lâu đâu.)",
+      "Lịch hẹn đã chốt giờ thì dùng \"am/is/are + động từ -ing\": \"I'm meeting a customer at 3 p.m.\" Hỏi kế hoạch người khác: \"What are you doing this weekend?\" (Cuối tuần anh/chị làm gì?) \"What are your plans for next year?\"",
+      "Nói mục tiêu: \"My goal is to ...\" (Mục tiêu của tôi là ...), \"I want to ...\", \"I hope to ...\". Đọc đoạn mẫu: \"Next year, I'm going to grow my business. My goal is to have fifty regular customers. I will practise English every day.\""
+    ],
+    bai_tap: "Viết 3 mục tiêu của bạn cho năm tới, mỗi câu dùng một cách: \"I'm going to\", \"I will\", \"My goal is to\". Đọc to cả 3 câu."
+  },
+```
+
+## Chỗ cần người thật kiểm
+- Người biết tiếng Anh đọc lại câu mẫu.
+- Khóa "ta-10" là tạm.

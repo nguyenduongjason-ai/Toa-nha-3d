@@ -1,0 +1,47 @@
+# Ai duyet file nao (Forgejo dung bieu thuc chinh quy). Nhom = @toa-nha-3d/<ten-nhom>.
+# Dong sau ghi de dong truoc neu cung khop.
+
+# 01 May chu phong, chat
+may-chu/src/(phong|giao-thuc)\.js$                @toa-nha-3d/hm01-may-chu-phong
+# 02 Canh 3D, noi that
+may-chu/public/(canh|sanh-dep|hau-ky)\.js$         @toa-nha-3d/hm02-canh-noi-that
+may-chu/public/(vat-lieu|mo-hinh)/.*              @toa-nha-3d/hm02-canh-noi-that
+blender/.*                                        @toa-nha-3d/hm02-canh-noi-that
+# 03 Nhan vat
+may-chu/public/(avatar|chibi-nv|nhan-vat-glb|tu-do-ui|vrm-co-van|vrm-bundle)\.js$  @toa-nha-3d/hm03-nhan-vat
+may-chu/public/(nhan-vat|tu-do|vrm)/.*            @toa-nha-3d/hm03-nhan-vat
+thu-nhan-vat-chibi/.*                             @toa-nha-3d/hm03-nhan-vat
+# 04 Giao dien
+may-chu/public/(index|xem-nguoi)\.html$           @toa-nha-3d/hm04-giao-dien
+# 05 Noi dung hoc
+may-chu/public/(bai-hoc|suc-khoe|noi-tam|noi-tam-3d)\.js$  @toa-nha-3d/hm05-noi-dung-hoc
+may-chu/public/(suc-khoe|noi-tam)\.html$          @toa-nha-3d/hm05-noi-dung-hoc
+noi-dung-nhap/.*                                  @toa-nha-3d/hm05-noi-dung-hoc
+# 08 Video buoi giang
+may-chu/public/(hoc-video|man-chieu)\..*          @toa-nha-3d/hm08-video-buoi-giang
+may-chu/public/video/.*                           @toa-nha-3d/hm08-video-buoi-giang
+may-chu/src/video\.js$                            @toa-nha-3d/hm08-video-buoi-giang
+# 09 Noi chuyen, giong noi
+may-chu/public/(co-van|giong|tuong-tac)\.js$      @toa-nha-3d/hm09-noi-chuyen-giong-noi
+may-chu/public/giong/.*                           @toa-nha-3d/hm09-noi-chuyen-giong-noi
+may-chu/src/(co-van-ai|giong-azure|turn)\.js$     @toa-nha-3d/hm09-noi-chuyen-giong-noi
+may-giong-noi/.*                                  @toa-nha-3d/hm09-noi-chuyen-giong-noi
+# 10 Giang duong, phong nho
+hang-muc/10-.*                                    @toa-nha-3d/hm10-giang-duong-phong-nho
+# 11 Khu do thi
+may-chu/public/(kdt-.*|khu-do-thi.*)              @toa-nha-3d/hm11-khu-do-thi
+may-chu/public/so-thu/.*                          @toa-nha-3d/hm11-khu-do-thi
+# 12 Lop tieng Anh cho be
+may-chu/public/tieng-anh.*                        @toa-nha-3d/hm12-lop-tieng-anh-cho-be
+may-chu/src/lop-tieng-anh\.js$                    @toa-nha-3d/hm12-lop-tieng-anh-cho-be
+# 13 Cho do choi
+may-chu/public/cho-do-choi.*                      @toa-nha-3d/hm13-cho-do-choi
+
+# === PHAN NHAY CAM: chi nhom quan tri duyet ===
+# 06 Dang nhap, bao cao + 07 Cho, xu, diem + cua vao may chu + cau hinh dua len web
+may-chu/src/(diem|cong|gioi-han|han-muc|worker|lark)\.js$  @toa-nha-3d/Owners
+may-chu/(wrangler\.jsonc|package\.json|package-lock\.json)$  @toa-nha-3d/Owners
+may-chu/.*\.bat$                                  @toa-nha-3d/Owners
+docs/(07|10)-.*                                   @toa-nha-3d/Owners
+\.forgejo/.*                                      @toa-nha-3d/Owners
+\.git(ignore|attributes)$                         @toa-nha-3d/Owners

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Nhân vật - Tòa nhà tri thức</title>
+<style>
+  :root{--panel:rgba(252,247,234,.94);--ink:#2b2418;--line:#e3d3a8;--gold:linear-gradient(135deg,#f3d27a,#c9972f)}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;overflow:hidden;background:#0f141b;font-family:"Times New Roman",Times,serif;color:var(--ink);touch-action:none}
+  #c{position:fixed;inset:0;width:100%;height:100%;display:block}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.4),inset 0 0 0 1px rgba(255,255,255,.6)}
+  #head{position:fixed;left:12px;top:12px;padding:10px 16px;border-left:5px solid #b8862b;max-width:min(560px,92vw)}
+  #head h1{margin:0;font-size:22px}#head p{margin:4px 0 0;font-size:15px}
+  #cards{position:fixed;inset:0;pointer-events:none}
+  .card{position:absolute;transform:translate(-50%,0);width:118px;padding:7px 8px;text-align:center;pointer-events:auto;cursor:pointer;transition:transform .15s}
+  .card b{display:block;font-size:16px}.card span{display:block;font-size:13px;color:#6b5a3a;line-height:1.25;margin-top:2px}
+  .card.sel{outline:3px solid #d9a441;transform:translate(-50%,0) scale(1.06)}
+  #bar{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);display:flex;gap:10px;align-items:center;padding:9px 14px;flex-wrap:wrap;justify-content:center;max-width:96vw}
+  button,a.btn{font:inherit;font-size:16px;padding:9px 14px;border-radius:10px;border:1px solid #a87a22;background:var(--gold);color:#2b1d08;cursor:pointer;min-height:42px;text-decoration:none;display:inline-block;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+  button:hover,a.btn:hover{filter:brightness(1.06)}
+  #sw{display:flex;gap:6px;align-items:center}
+  #sw i{width:28px;height:28px;border-radius:50%;border:2px solid #fff;cursor:pointer;display:inline-block;box-shadow:0 1px 3px rgba(0,0,0,.4)}
+  #sw i.sel{outline:3px solid #d9a441}
+  #msg{font-size:15px;color:#2f6a38;min-width:130px}
+  @media (max-width:700px){.card{width:104px;padding:5px}.card b{font-size:13px}.card span{display:none}}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="cards"></div>
+<div id="head" class="panel"><h1>Nhân vật của bạn</h1><p>17 mẫu người Việt (có em bé, thiếu niên, người lớn tuổi). Bấm vào một mẫu, kéo chuột để xoay, rồi bấm "Dùng nhân vật này".</p></div>
+<div id="bar" class="panel">
+  <span id="sel" style="font-size:16px;font-weight:bold"></span>
+  <div id="sw"></div>
+  <button id="walk">Đi bộ: tắt</button>
+  <button id="use">Dùng nhân vật này</button>
+  <a class="btn" href="./">Vào tòa nhà</a>
+  <span id="msg"></span>
+</div>
+<script src="three.min.js"></script>
+<script src="avatar.js"></script>
+<script src="tu-do/tu-do.js"></script>
+<script src="nhan-vat/ds.js"></script>
+<script src="nhan-vat-glb.js"></script>
+<script src="chibi-nv.js?v=20261111"></script>
+<script>
+"use strict";
+const canvas=document.getElementById("c");
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.25;
+const scene=new THREE.Scene();
+{const c=document.createElement("canvas");c.width=4;c.height=256;const g=c.getContext("2d"),gr=g.createLinearGradient(0,0,0,256);gr.addColorStop(0,"#1b2740");gr.addColorStop(0.55,"#2b3a58");gr.addColorStop(1,"#0f141b");g.fillStyle=gr;g.fillRect(0,0,4,256);
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;scene.background=t;}
+scene.add(new THREE.HemisphereLight(0xdfe9ff,0x6a5a48,0.85));
+const key=new THREE.DirectionalLight(0xfff2dc,2.4);key.position.set(-5,9,8);key.castShadow=true;key.shadow.mapSize.set(2048,2048);
+{const c=key.shadow.camera;c.left=-9;c.right=9;c.top=6;c.bottom=-6;c.near=1;c.far=30;}key.shadow.bias=-0.0004;key.shadow.normalBias=0.03;scene.add(key);
+const rim=new THREE.DirectionalLight(0x9ec4ff,1.1);rim.position.set(6,5,-7);scene.add(rim);
+const camera=new THREE.PerspectiveCamera(36,1,0.1,100);
+// sàn studio
+const floor=new THREE.Mesh(new THREE.CircleGeometry(30,64),new THREE.MeshStandardMaterial({color:0x1d2536,roughness:0.55,metalness:0.1}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+
+const Q=new URLSearchParams(location.search),FOC=Q.has("foc")?parseInt(Q.get("foc"),10):-1;
+if(Q.get("q")==="low"){renderer.shadowMap.enabled=false;key.castShadow=false;}
+if(FOC>=0)document.getElementById("cards").style.display="none";
+const AVS=[];let sel=0,walk=false,yaw=0,dragging=false,lastX=0,idle=0;
+let save={};try{save=JSON.parse(localStorage.getItem("toanha_demo")||"{}")||{};}catch(e){}
+let colorSel=(save.color|0)%MAU_AO.length;
+const colors=NHAN_VAT.map((_,i)=>i===(save.av|0)?colorSel:0);
+if(typeof save.av==="number")sel=save.av%NHAN_VAT.length;
+const cardsEl=document.getElementById("cards");
+NHAN_VAT.forEach((d,i)=>{
+  const holder=new THREE.Group();scene.add(holder);
+  const pod=new THREE.Mesh(new THREE.CylinderGeometry(0.62,0.68,0.12,40),new THREE.MeshStandardMaterial({color:0x2a3550,roughness:0.4,metalness:0.2}));pod.position.y=0.06;pod.receiveShadow=true;pod.castShadow=true;holder.add(pod);
+  const ring=new THREE.Mesh(new THREE.TorusGeometry(0.64,0.018,8,48),new THREE.MeshBasicMaterial({color:0xffd34d,toneMapped:false,transparent:true,opacity:0}));ring.rotation.x=Math.PI/2;ring.position.y=0.125;holder.add(ring);
+  const el=document.createElement("div");el.className="card panel";el.innerHTML="<b></b><span></span>";el.children[0].textContent=d.ten;el.children[1].textContent=d.vai;
+  el.onclick=()=>choose(i);cardsEl.appendChild(el);
+  const o={holder,ring,el,g:null};AVS.push(o);build(i);
+});
+function build(i){
+  const o=AVS[i];if(o.g){o.holder.remove(o.g);o.g.traverse(m=>{});}
+  const a=makeAvatar(i,colors[i]);a.position.y=0.12;o.holder.add(a);o.g=a;
+}
+function layout(){
+  const w=innerWidth,h=innerHeight,cols=w/h>1.25?9:4,rows=Math.ceil(NHAN_VAT.length/cols),gap=cols===9?1.25:1.5;
+  AVS.forEach((o,i)=>{const c=i%cols,r=Math.floor(i/cols);o.holder.position.set((c-(cols-1)/2)*gap,0,rows>1?(r-(rows-1)/2)*3.3:0);});
+  renderer.setSize(w,h,false);camera.aspect=w/h;
+  const width=(cols-1)*gap+1.5,height=rows*3.4;
+  const dist=Math.max(width/(2*Math.tan(camera.fov*Math.PI/360)*camera.aspect),height/(2*Math.tan(camera.fov*Math.PI/360)))*0.92+1;
+  camera.position.set(0,rows>1?2.9:1.5,dist+1);camera.lookAt(0,rows>1?1.6:1.0,0);
+  if(FOC>=0){const o=AVS[FOC];camera.position.set(o.holder.position.x,1.1,o.holder.position.z+5.4);camera.lookAt(o.holder.position.x,0.95,o.holder.position.z);}
+  camera.updateProjectionMatrix();
+}
+addEventListener("resize",layout);layout();
+function choose(i){sel=i;refresh();}
+function refresh(){
+  AVS.forEach((o,i)=>{o.el.classList.toggle("sel",i===sel);o.ring.material.opacity=i===sel?1:0;});
+  document.getElementById("sel").textContent=NHAN_VAT[sel].ten+" · "+NHAN_VAT[sel].vai;
+  const sw=document.getElementById("sw");sw.innerHTML="";
+  MAU_AO.forEach((c,k)=>{const d=NHAN_VAT[sel],base=d.aoM;const hexv=c||base;const s=document.createElement("i");s.style.background="#"+hexv.toString(16).padStart(6,"0");s.title=k?"Màu "+k:"Màu gốc";
+    if(k===colors[sel])s.className="sel";s.onclick=()=>{colors[sel]=k;build(sel);refresh();};sw.appendChild(s);});
+  document.getElementById("msg").textContent="";
+}
+document.getElementById("walk").onclick=function(){walk=!walk;this.textContent="Đi bộ: "+(walk?"bật":"tắt");};
+document.getElementById("use").onclick=()=>{
+  try{const s=JSON.parse(localStorage.getItem("toanha_demo")||"{}")||{};s.av=sel;s.color=colors[sel];s.bo="";localStorage.setItem("toanha_demo",JSON.stringify(s));
+    document.getElementById("msg").textContent="Đã chọn "+NHAN_VAT[sel].ten+". Bấm \"Vào tòa nhà\".";}
+  catch(e){document.getElementById("msg").textContent="Không lưu được trên trình duyệt này.";}
+};
+canvas.addEventListener("pointerdown",e=>{dragging=true;lastX=e.clientX;idle=0;});
+addEventListener("pointerup",()=>{dragging=false;});
+addEventListener("pointermove",e=>{if(dragging){yaw+=(e.clientX-lastX)*0.012;lastX=e.clientX;idle=0;}});
+function animateP(g,t,s){const u=g.userData,w=t*7+u.phase;
+  u.legL.rotation.x=Math.sin(w)*0.6*s;u.legR.rotation.x=-Math.sin(w)*0.6*s;u.armL.rotation.x=-Math.sin(w)*0.5*s;u.armR.rotation.x=Math.sin(w)*0.5*s;
+  u.body.position.y=Math.abs(Math.sin(w))*0.04*s+Math.sin(t*1.6+u.phase)*0.008*(1-s);}
+const _v=new THREE.Vector3();
+let last=performance.now();
+function frame(now){
+  const dt=Math.min(0.05,(now-last)/1000);last=now;idle+=dt;
+  if(FOC>=0)yaw=0.4;else if(!dragging&&idle>1.2)yaw=Math.sin(now/1000*0.6)*0.7;
+  AVS.forEach((o,i)=>{o.holder.rotation.y=yaw+(i%2?0.3:-0.3);animateP(o.g,now/1000,walk?1:0);
+    _v.set(o.holder.position.x,0,o.holder.position.z).project(camera);
+    const hw=innerWidth/2,hh=innerHeight/2;o.el.style.left=(_v.x*hw+hw)+"px";o.el.style.top=Math.min(innerHeight-120,(-_v.y*hh+hh)+12)+"px";});
+  renderer.render(scene,camera);requestAnimationFrame(frame);
+}
+refresh();requestAnimationFrame(frame);
+</script>
+</body>
+</html>

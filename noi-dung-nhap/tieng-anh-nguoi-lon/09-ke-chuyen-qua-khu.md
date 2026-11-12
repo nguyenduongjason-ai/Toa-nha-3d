@@ -1,0 +1,39 @@
+# Bài 9: Kể lại việc đã xảy ra
+- Góc: Tiếng Anh người lớn · Bài 9 (chưa gán số tầng, chờ chủ dự án chọn)
+- Giọng bài: cô giáo dạy trực tiếp người học
+- Nguồn: AI soạn từ kiến thức tiếng Anh phổ thông, KHÔNG từ wiki.
+- Trạng thái: BẢN NHÁP, chờ chủ dự án duyệt
+
+## Đoạn 1
+Việc đã xong trong quá khứ dùng thì quá khứ đơn. Động từ thường thêm "-ed": work thành worked, call thành called, deliver thành delivered. "Yesterday I called three customers." (Hôm qua tôi gọi ba khách hàng.) Nhớ đọc rõ âm cuối như Bài 3.
+
+## Đoạn 2
+Có những động từ không theo quy tắc, phải học thuộc. Mười từ hay dùng nhất, đọc theo cô: go thành went, have thành had, make thành made, buy thành bought, sell thành sold, meet thành met, see thành saw, get thành got, send thành sent, pay thành paid. "Last week we sold 500 notebooks."
+
+## Đoạn 3
+Phủ định và câu hỏi dùng "did": "I didn't go to work yesterday." "Did you send the invoice?" Trả lời: "Yes, I did." Cô nhắc: sau "did" và "didn't" động từ trở về nguyên mẫu. Nói "Did you send", không nói "Did you sent".
+
+## Đoạn 4
+Từ chỉ thời gian quá khứ: yesterday (hôm qua), last week (tuần trước), last month (tháng trước), two days ago (hai ngày trước). Đọc đoạn mẫu: "Last month was busy. We got a big order from a school. My team worked late, but we delivered on time. The customer was very happy."
+
+## Bài tập nhỏ
+Kể bằng 5 câu những gì bạn làm hôm qua, dùng ít nhất 3 động từ bất quy tắc trong danh sách ở Đoạn 2.
+
+## Dạng dán vào BAI_HOC (public/bai-hoc.js)
+```js
+  "ta-9": {
+    tieu_de: "Bài 9: Kể lại việc đã xảy ra",
+    nguon: "Cô giáo tiếng Anh của tòa nhà soạn, kiến thức tiếng Anh phổ thông.",
+    doan: [
+      "Việc đã xong trong quá khứ dùng thì quá khứ đơn. Động từ thường thêm \"-ed\": work thành worked, call thành called, deliver thành delivered. \"Yesterday I called three customers.\" (Hôm qua tôi gọi ba khách hàng.) Nhớ đọc rõ âm cuối như Bài 3.",
+      "Có những động từ không theo quy tắc, phải học thuộc. Mười từ hay dùng nhất, đọc theo cô: go thành went, have thành had, make thành made, buy thành bought, sell thành sold, meet thành met, see thành saw, get thành got, send thành sent, pay thành paid. \"Last week we sold 500 notebooks.\"",
+      "Phủ định và câu hỏi dùng \"did\": \"I didn't go to work yesterday.\" \"Did you send the invoice?\" Trả lời: \"Yes, I did.\" Cô nhắc: sau \"did\" và \"didn't\" động từ trở về nguyên mẫu. Nói \"Did you send\", không nói \"Did you sent\".",
+      "Từ chỉ thời gian quá khứ: yesterday (hôm qua), last week (tuần trước), last month (tháng trước), two days ago (hai ngày trước). Đọc đoạn mẫu: \"Last month was busy. We got a big order from a school. My team worked late, but we delivered on time. The customer was very happy.\""
+    ],
+    bai_tap: "Kể bằng 5 câu những gì bạn làm hôm qua, dùng ít nhất 3 động từ bất quy tắc trong danh sách ở Đoạn 2."
+  },
+```
+
+## Chỗ cần người thật kiểm
+- Người biết tiếng Anh đọc lại câu mẫu.
+- Khóa "ta-9" là tạm.
