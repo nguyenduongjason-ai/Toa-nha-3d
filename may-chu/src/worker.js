@@ -4,12 +4,21 @@ import { duongDanHopLe, kyLink } from "./video.js";
 import { taoIce } from "./turn.js";
 import { docYeuCau, hoiAI } from "./co-van-ai.js";
 import { xuLyDiem } from "./diem.js";
+import { xuLyCaPhe } from "./ca-phe.js";
 import { vaoCong } from "./cong.js";
 export { Phong } from "./phong.js";
 export { HanMuc } from "./han-muc.js";
 export { GioiHan } from "./gioi-han.js";
 export { LopTiengAnh } from "./lop-tieng-anh.js";
+export { SoGhi, DanhBa } from "./su-kien.js";
 import { xuLyBe } from "./lop-tieng-anh.js";
+import { xuLySuKien, xuLyVang } from "./su-kien.js";
+export { BangTin } from "./bang-tin.js";
+export { TaiKhoan } from "./tai-khoan.js";
+import { xuLyTaiKhoan, xuLyQuanTriTaiKhoan } from "./tai-khoan.js";
+export { CayMoi } from "./cay-moi.js";
+import { xuLyCayMoi, xuLyQuanTriCayMoi } from "./cay-moi.js";
+import { xuLyBangTin, xuLyQuanTriBangTin } from "./bang-tin.js";
 
 const TIEU_DE = { "content-type": "application/json", "cache-control": "no-store" };
 const j = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: TIEU_DE });
@@ -78,6 +87,12 @@ async function xuLyWs(request, env, url) {
 const TUYEN = {
   "/api/hoi": xuLyHoi,
   "/api/be": xuLyBe,            // lớp tiếng Anh cho bé
+  "/api/quan-tri/vang": xuLyVang, // danh sách người vắng quá N ngày, chỉ chủ hệ thống (khóa QUAN_TRI_KEY)
+  "/api/su-kien": xuLySuKien,   // sổ ghi chung: vào lớp / hoàn thành bài / thời lượng của mọi lớp
+  "/api/bang-tin": xuLyBangTin, // Phòng kết nối: cần / có / tặng / đổi / tìm người (xem công khai, đăng cần đăng nhập)
+  "/api/quan-tri/bang-tin": xuLyQuanTriBangTin, // tin bị báo cáo, chỉ chủ hệ thống (khóa QUAN_TRI_KEY)
+  "/api/quan-tri/tai-khoan": xuLyQuanTriTaiKhoan, // đặt lại mật khẩu cho người quên, chỉ chủ hệ thống (khóa QUAN_TRI_KEY)
+  "/api/quan-tri/nguoi-moi": xuLyQuanTriCayMoi, // sổ ai mời ai: xem mọi tầng, sửa, xuất — chỉ chủ hệ thống (khóa QUAN_TRI_KEY)
   "/api/turn": xuLyTurn,
   "/api/video": xuLyVideo,
   "/api/ma": xuLyMa,
@@ -90,6 +105,9 @@ export default {
     const xl = TUYEN[url.pathname];
     if (xl) return xl(request, env, url);
     if (url.pathname.startsWith("/api/diem/")) return xuLyDiem(request, env, url);
+    if (url.pathname.startsWith("/api/ca-phe/")) return xuLyCaPhe(request, env, url);   // quán cà phê: vé vào bàn gọi nhóm
+    if (url.pathname.startsWith("/api/tk/")) return xuLyTaiKhoan(request, env, url);   // tài khoản tòa nhà: đăng ký, đăng nhập, lưu tiến độ
+    if (url.pathname.startsWith("/api/cay-moi/")) return xuLyCayMoi(request, env, url); // ai mời tôi, tôi mời ai (chỉ ghi nhận)
     return env.ASSETS.fetch(request);
   },
 };

@@ -271,9 +271,12 @@
     if (mag > 0.05) {
       const step = P.spd * dt; let nx = P.x + dx / dl * step, nz = P.z + dz / dl * step;
       if (!P.in && !swim) { const q = KDN.pushOut(nx, nz, 0.3); nx = q[0]; nz = q[1]; }   // không đi xuyên qua người khác
+      if (P.in >= 101) { if (KDT.houseStep(P, nx, nz)) houseHint(); }                      // nhà phố: đi cầu thang thật, đổi tầng theo độ cao
+      else {
       let c = P.in ? KDT.amwayCollide(nx, nz, P.in, 0.45) : KDT.collide(nx, nz, 0.45); nx = c[0]; nz = c[1];
       if (!P.in && KDT.inLake(nx, nz)) { if (!KDT.inLake(nx, P.z)) nz = P.z; else if (!KDT.inLake(P.x, nz)) nx = P.x; else { nx = P.x; nz = P.z; } }
       if (P.in) { P.x = nx; P.z = nz; } else { P.x = clamp(nx, -850, 850); P.z = clamp(nz, -650, 300); }
+      }
       P.yaw += wrap(Math.atan2(dx, dz) - P.yaw) * Math.min(1, dt * 11);
     }
     P.ph += P.spd * dt * (run ? 2.9 : 4.2);                    // pha bước chân: một vòng = hai bước (sải 1,5 m đi bộ, 2,2 m chạy)
@@ -300,25 +303,27 @@
       want = tmp.set(P.x + Math.cos(look.yaw) * bx, Y + 1.62 + by + P.swimK * -0.9, P.z + Math.sin(look.yaw) * bx); aim = proj.set(P.x + fx * cp * 10, Y + 1.62 + by - sp * 10, P.z + fz * cp * 10);
     }
     else { want = tmp.set(P.x - fx * cp * P.dist, Y + headY + sp * P.dist, P.z - fz * cp * P.dist); aim = proj.set(P.x, Y + headY - 0.1, P.z); }
-    if (P.in) { const q = KDT.amwayClamp(want.x, want.z, P.in, 0.35); want.x = q[0]; want.z = q[1]; want.y = clamp(want.y, Y + 0.5, KDT.amway.fl[P.in].ceil - 0.3); }
+    if (P.in) { const hs = P.in >= 101, q = hs ? KDT.houseClamp(want.x, want.z, P.in, 0.35) : KDT.amwayClamp(want.x, want.z, P.in, 0.35); want.x = q[0]; want.z = q[1]; want.y = clamp(want.y, Y + 0.5, hs && P.stair >= 0 ? Y + 3.2 : (hs ? KDT.house : KDT.amway).fl[P.in].ceil - 0.3); }
     const k = 1 - Math.exp(-dt * (fv ? 30 : kk));
     wcam.lerp(want, k); wlook.lerp(aim, k); camera.position.copy(wcam); if (camera.position.y < 0.4) camera.position.y = 0.4; camera.lookAt(wlook);
   }
   function nearestZoneName() {
     let best = null, bd = 60 * 60; KDT.zones.forEach((z) => { if (z.id === "toan-canh" || z.id === "ban-do") return; const dx = z.target[0] - P.x, dz = z.target[2] - P.z, d = dx * dx + dz * dz; if (d < bd) { bd = d; best = z; } }); return best;
   }
-  let lastZoneId = "", bubbleGuide = null;
+  let lastZoneId = "", bubbleGuide = null, nearHouse = null, curHouse = null;
   function walkInteract() {
     // hướng dẫn viên gần nhất
     let bg = null, bd = 6.5; KDN.guides.forEach((o) => { if (!o.g.visible) return; if (o.d.floor !== undefined && o.d.floor !== (P.in || 0)) return; const d = Math.hypot(o.g.position.x - P.x, o.g.position.z - P.z); if (d < bd) { bd = d; bg = o; } });
     if (story.on) bg = null;
     const b = $("bubble"); if (bg !== bubbleGuide) { bubbleGuide = bg; if (bg && P.in && story.voice && !story.on && !story.spoken[bg.d.ten]) { story.spoken[bg.d.ten] = 1; say(bg.d.loi, null, "guide-" + bg.d.floor); } if (bg) { b.innerHTML = "<b>" + bg.d.ten + ":</b> " + bg.d.loi; b.style.display = "block"; } else b.style.display = "none"; }
-    if (P.in) { $("enter").style.display = "none"; $("enterA").style.display = "none"; $("shopbtn").style.display = "none"; if (P.in === 1) stNear(); learnNear(); return; }
+    if (P.in) { $("enter").style.display = "none"; $("enterA").style.display = "none"; $("enterH").style.display = "none"; $("shopbtn").style.display = "none"; if (P.in === 1) stNear(); learnNear(); return; }
     // gian hàng có chủ ở gần
     let sn = null, sd = 7; if (khu.pub) for (const st of KDT.stalls) { const d = Math.hypot(st.x - P.x, st.z - P.z); if (d < sd && khu.pub.stalls.some((p) => p.slot === st.slot)) { sd = d; sn = st; } }
     shopNear = sn; const sb = $("shopbtn"); if (sn) { const p = khu.pub.stalls.find((q) => q.slot === sn.slot); sb.textContent = "Mua hàng · " + p.shop; sb.style.display = "inline-flex"; } else sb.style.display = "none";
     // cửa tháp
     const td = KDT.tower.door, near = Math.hypot(td[0] - P.x, td[1] - P.z) < 10; $("enter").style.display = near ? "inline-flex" : "none";
+    nearHouse = null; if (KDT.house && KDT.addr) { let hd = 5.5; for (const a of KDT.addr) { const dx = a.x - P.x, dz = a.z - P.z; if (Math.abs(dx) > hd || Math.abs(dz) > hd) continue; const d = Math.hypot(dx, dz); if (d < hd) { hd = d; nearHouse = a; } } }
+    const eh = $("enterH"); if (nearHouse && $("enter").style.display === "none") { eh.textContent = "Vào nhà số " + nearHouse.no + " · " + nearHouse.st; eh.style.display = "inline-flex"; } else eh.style.display = "none";
     if (KDT.amway) { const ad = KDT.amway.door, nA = Math.hypot(ad[0] - P.x, ad[1] - P.z) < 12; $("enterA").style.display = nA ? "inline-flex" : "none"; }
     // tên khu đang đứng
     const z = nearestZoneName(), id = z ? z.id : ""; if (id !== lastZoneId) { lastZoneId = id; if (z) toast(z.ten); }
@@ -464,7 +469,11 @@
   // ---------- vòng lặp ----------
   let last = performance.now(), clock = 0, slow = 0, fastCnt = 0, fcount = 0, fsum = 0;
   const fpsEl = $("fps");
+  // Lớp học nhúng (lop-nhung.js) đang phủ kín màn hình: ngủ hẳn, không vẽ, không đặt vòng lặp mới. Đóng lớp thì đánh thức.
+  let nguLop = false;
+  window.addEventListener("lop-dong", () => { if (nguLop) { nguLop = false; last = performance.now(); requestAnimationFrame(frame); } });
   function frame(now) {
+    if (window.LopNhung && LopNhung.dangMo()) { nguLop = true; return; }
     requestAnimationFrame(frame);
     const dt = Math.min(0.1, Math.max(0.001, (now - last) / 1000)); last = now; clock += dt;
     stepTime(Math.min(1, dt * 2.5));
@@ -472,6 +481,7 @@
     else { stepPlayer(dt, clock); placeWalk(dt); if (lastNear !== 0.2) { camera.near = 0.2; lastNear = 0.2; camera.updateProjectionMatrix(); } walkInteract(); }
     if (KDN.player) { KDN.player.on = mode === "walk" && !P.in; KDN.player.x = P.x; KDN.player.z = P.z; }
     KDT.update(clock); KDN.update(clock, dt, camera.position); KDT.sky.position.copy(camera.position);
+    if (KDT.cayLod) KDT.cayLod.update(camera.position, renderer);   // cây 3 cấp xa-gần (kdt-cay.js)
     fovStep(dt); sndUpdate(dt, clock); mmUpdate(dt); updateSun(); updateLabels(); navUpdate(clock); addrUpdate(); stallTagsUpdate();
     if (window.HauKy && HauKy.on) HauKy.render(); else renderer.render(scene, camera); APP.frames++;
     // tự giảm chất lượng khi máy chậm
@@ -584,10 +594,20 @@
     const ks = (KDT.amwayKiosks && KDT.amwayKiosks[P.in]) || [], b = $("learnBtn"); let d = 99; ks.forEach((k) => { d = Math.min(d, Math.hypot(k[0] - P.x, k[1] - P.z)); });
     const on = d < 4.2 && !story.on && !(KDT.amwayLearn && KDT.amwayLearn.isOpen()); b.style.display = on ? "inline-flex" : "none";
     if (on) { const i = KDT.amwayLearnInfo(P.in); b.textContent = "📚 Học tại màn hình · " + i.done + "/" + i.mods + (i.passed ? " ✓" : ""); }
+    // tầng 3 (lớp học): nút vào lớp, mở các lớp học nhúng của tòa nhà (lop-nhung.js)
+    const lb = $("lopBtn"); if (lb) lb.style.display = (P.in === 3 && window.LopNhung && !LopNhung.dangMo() && !story.on && !(KDT.amwayLearn && KDT.amwayLearn.isOpen())) ? "inline-flex" : "none";
+  }
+  function openClass() {
+    if (story.on) stStop(); stopSpeech(); const L = LopNhung.LOP;
+    LopNhung.chonLop("Lớp học tầng 3 · chọn lớp", [
+      { icon: "📚", ten: "Khóa tầng 3: Nâng tầm nhận thức", mo_ta: "Bài học tại màn hình của tầng này, có kiểm tra 3 câu.", chay: () => KDT.amwayLearn.open(3) },
+      L.tiengAnh, L.tiengNga, L.phatAm, L.noiTam, L.hocSucKhoe, L.sucKhoe, L.tongHopSucKhoe, L.dongY, L.dinhDuongGoc, L.phongHop
+    ].filter(Boolean));   // bỏ mục nào chưa có trong lop-nhung.js để bảng chọn không bị lỗi
   }
   KDT.amwayLearnGoFloor = (n) => { if (P.in !== n) enterFloor(n, false); };
   // ---------- vào bên trong Tòa nhà Amway ----------
   function enterFloor(n, keepStory) {
+    if (n >= 101) return enterHouse(null, n);
     const A = KDT.amway; if (!A || !A.fl[n]) return; closeFloors(); closeLift(); if (!keepStory && story.on) stStop(); $("btnStory").style.display = n === 1 ? "" : "none"; $("storyBtn").style.display = "none";
     if (mode === "orbit") startWalk({ spawn: [A.door[0], A.door[1], 0] });
     KDT.amwayShow(n); const s = KDT.amwaySpawn(n); P.in = n; P.y = s.y; const p = KDT.amwayCollide(s.x, s.z, n, 0.5);
@@ -601,12 +621,42 @@
       say(g.loi, () => { if (!bubbleGuide && P.in === n) b.style.display = "none"; }, "guide-" + n); }
   }
   function exitBuilding() {
+    if (P.in >= 101) return exitHouse();
     if (!P.in) return; stStop(); $("btnStory").style.display = "none"; $("storyBtn").style.display = "none"; P.in = 0; P.y = 0; KDT.amwayShow(0); const s = KDT.amwayExit();
     teleport(s.x, s.z); P.yaw = Math.atan2(s.dx, s.dz); look.yaw = Math.atan2(s.dx, -s.dz); look.pitch = 0.2; P.spd = 0; wcam.set(P.x, 3, P.z); wEntry = 0; bubbleGuide = null; $("bubble").style.display = "none";
-    $("btnLearn").style.display = "none"; $("learnBtn").style.display = "none"; $("btnLift").style.display = "none"; $("btnOut").style.display = "none"; $("navhud").style.display = ""; closeLift();
+    $("btnLearn").style.display = "none"; $("learnBtn").style.display = "none"; if ($("lopBtn")) $("lopBtn").style.display = "none"; $("btnLift").style.display = "none"; $("btnOut").style.display = "none"; $("navhud").style.display = ""; closeLift();
     $("hint").textContent = TOUCH ? "Cần tròn để đi · kéo để nhìn quanh" : "WASD đi · kéo chuột nhìn · Shift chạy · V góc nhìn"; toast("Ra ngoài sân Tòa nhà Amway");
   }
+  // ---------- vào bên trong nhà phố (căn mẫu 3 tầng dùng chung) ----------
+  function enterHouse(a, n) {
+    if (!KDT.house) return; if (a) { curHouse = a; KDT.houseSet(houseCfg(a)); } if (!curHouse) return; closeFloors(); closeLift(); if (story.on) stStop();
+    const fromDoor = !!a; n = n || 101; $("btnStory").style.display = "none"; $("storyBtn").style.display = "none";
+    if (mode === "orbit") startWalk({ spawn: [curHouse.x, curHouse.z, 0] });
+    KDT.houseShow(n); const s = KDT.houseSpawn(n, fromDoor); P.stair = -1; P.in = n; P.y = s.y; const p = KDT.houseCollide(s.x, s.z, n, 0.5);
+    P.x = p[0]; P.z = p[1]; P.yaw = Math.atan2(s.dx, s.dz); look.yaw = Math.atan2(s.dx, -s.dz); look.pitch = 0.1; P.spd = 0; P.swimK = 0; wcam.set(P.x, P.y + 2.2, P.z); wlook.set(P.x, P.y + 1.4, P.z); wEntry = 0;
+    $("btnLearn").style.display = "none"; $("learnBtn").style.display = "none"; if ($("lopBtn")) $("lopBtn").style.display = "none"; $("btnLift").textContent = "Cầu thang"; $("btnLift").style.display = ""; $("btnOut").style.display = ""; $("navhud").style.display = "none"; $("enterA").style.display = "none"; $("enterH").style.display = "none"; $("bubble").style.display = "none"; bubbleGuide = null;
+    houseHint(true);
+  }
+  function houseCfg(a) {
+    const i = KDT.addr.indexOf(a), key = a.st + "|" + a.no, known = !!(khu.st && khu.st.taken), n = known ? (khu.st.taken[key] || 0) : 2, mine = !!(khu.st && khu.st.unit === key), my = mine && khu.st.stall ? khu.st.stall : null;
+    return { i: i, kind: my ? "tap" : KDT.houseKind(i), known: known, n: n, pal: ((i % 3) + 3) % 3, mine: mine, name: mine && khu.me ? khu.me.name : null, shop: my ? my.shop : null, no: a.no, st: a.st };
+  }
+  function houseHint(first) {
+    const fd = KDT.HOUSE_FLOORS[P.in - 101], c = KDT.houseCfg(); if (!fd) return;
+    const t = "Số " + curHouse.no + " · " + curHouse.st + " · Tầng " + (P.in - 100) + ": " + fd.ten; $("hint").textContent = t; toast(first && c ? t + " · " + KDT.HOUSE_KIND_NAME[c.kind] : t);
+  }
+  function exitHouse() {
+    const a = curHouse; P.in = 0; P.y = 0; P.stair = -1; KDT.houseShow(0); if (a) teleport(a.x, a.z);
+    if (a) { P.yaw = Math.atan2(a.fx, a.fz); look.yaw = Math.atan2(a.fx, -a.fz); } look.pitch = 0.2; P.spd = 0; wcam.set(P.x, 3, P.z); wEntry = 0; bubbleGuide = null; $("bubble").style.display = "none";
+    $("btnLearn").style.display = "none"; $("learnBtn").style.display = "none"; if ($("lopBtn")) $("lopBtn").style.display = "none"; $("btnLift").style.display = "none"; $("btnLift").textContent = "Thang máy"; $("btnOut").style.display = "none"; $("navhud").style.display = ""; closeLift();
+    $("hint").textContent = TOUCH ? "Cần tròn để đi · kéo để nhìn quanh" : "WASD đi · kéo chuột nhìn · Shift chạy · V góc nhìn"; toast("Ra ngoài đường");
+  }
   function openLift() {
+    if (P.in >= 101) {
+      let h = ""; KDT.HOUSE_FLOORS.slice().reverse().forEach((f) => { h += '<button class="btn lf' + (P.in === f.n ? " here" : "") + '" style="--c:' + f.mau + '" data-fl="' + f.n + '"><b>T' + (f.n - 100) + "</b> " + f.ten + "</button>"; });
+      $("liftList").innerHTML = h; document.querySelector("#lift .dh b").textContent = "Cầu thang · chọn tầng"; $("lift").style.display = "flex"; return;
+    }
+    document.querySelector("#lift .dh b").textContent = "Thang máy · chọn tầng";
     let h = ""; KDT.AMWAY_FLOORS.slice().reverse().forEach((f) => { h += '<button class="btn lf' + (P.in === f.n ? " here" : "") + '" style="--c:' + f.mau + '" data-fl="' + f.n + '"><b>T' + f.n + "</b> " + f.ten + "</button>"; });
     $("liftList").innerHTML = h; $("lift").style.display = "flex";
   }
@@ -705,7 +755,7 @@
     if (tab !== "t1") khuRefresh();
   }
   function focusStall(s) {
-    const yawDeg = -s.yaw / DEG; zoneById.stall = { id: "stall", ten: "Gian " + s.slot, gan: "Gian hàng chợ", mota: "Gian hàng " + s.slot + " ở chợ mái vòm.", target: [s.x, 2, s.z], dist: 26, yaw: yawDeg, pitch: 22, spawn: [s.x + Math.sin(s.yaw) * 5, s.z + Math.cos(s.yaw) * 5, Math.atan2(-Math.sin(s.yaw), -Math.cos(s.yaw))] };
+    const yawDeg = -s.yaw / DEG; zoneById.stall = { id: "stall", ten: "Gian " + s.slot, gan: "Gian hàng chợ", mota: "Gian hàng " + s.slot + " ở chợ.", target: [s.x, 2, s.z], dist: 26, yaw: yawDeg, pitch: 22, spawn: [s.x + Math.sin(s.yaw) * 5, s.z + Math.cos(s.yaw) * 5, Math.atan2(-Math.sin(s.yaw), -Math.cos(s.yaw))] };
     closeDir(); selectZone("stall");
   }
   function stallRows(pub, mine) {
@@ -794,15 +844,16 @@
     $("shopbtn").addEventListener("click", () => { if (shopNear) { openDir("t2"); khu.detail = shopNear.slot; renderKhu(); } });
     $("mkcancel").addEventListener("click", () => { $("mkform").style.display = "none"; });
     $("mkgo").addEventListener("click", async () => { try { const r = await api("/api/m/khu/stall", { slot: $("mkform").dataset.slot, shop: $("mkshop").value, products: $("mkprod").value }); $("mkform").style.display = "none"; toast("Đã đăng ký gian " + r.slot); await khuRefresh(); } catch (e) { $("mkfee").textContent = e.message; $("mkfee").className = "err"; } });
+    khuRefresh();                                                         // nạp số cư dân từng căn (để nội thất nhà khớp người ở)
     $("btnClaim").addEventListener("click", async () => { const a = khu.curAddr; if (!a) return; try { await api("/api/m/khu/claim", { unit: a.st + "|" + a.no }); toast("Đã nhận địa chỉ: Số " + a.no + " · " + a.st); await khuRefresh(); } catch (e) { toast(e.message); } });
     $("btnStalls").addEventListener("click", () => openDir("t2"));
-    $("btnFloors").addEventListener("click", openFloors); $("enterA").addEventListener("click", () => enterFloor(1)); $("btnInside").addEventListener("click", () => enterFloor(1)); $("floorsClose").addEventListener("click", closeFloors);
+    $("btnFloors").addEventListener("click", openFloors); $("enterA").addEventListener("click", () => enterFloor(1)); $("enterH").addEventListener("click", () => enterHouse(nearHouse, 101)); $("btnInside").addEventListener("click", () => enterFloor(1)); $("floorsClose").addEventListener("click", closeFloors);
     $("floorsList").addEventListener("click", (e) => { const b = e.target.closest("button[data-fl]"); if (b) enterFloor(parseInt(b.dataset.fl, 10)); });
     $("btnStory").addEventListener("click", () => stStart(0)); $("btnStoryCard").addEventListener("click", () => stStart(0));
     $("storyBtn").addEventListener("click", () => { if (story.nearI >= 0) stListen(story.nearI); });
     $("stClose").addEventListener("click", stStop); $("stPause").addEventListener("click", stPause); $("stNext").addEventListener("click", () => { story.on = true; story.auto = true; stGo(story.i + 1); }); $("stPrev").addEventListener("click", () => { story.on = true; story.auto = true; stGo(story.i - 1); });
     $("stVoice").addEventListener("click", () => { story.voice = !story.voice; if (!story.voice) { stopSpeech(); if (story.talking) stTalk(); } $("stVoice").textContent = story.voice ? "🔊" : "🔈"; });
-    const openLearn = () => { if (story.on) stStop(); stopSpeech(); KDT.amwayLearn.open(P.in || 1); }; $("btnLearn").addEventListener("click", openLearn); $("learnBtn").addEventListener("click", openLearn); $("btnLift").addEventListener("click", openLift); $("btnOut").addEventListener("click", exitBuilding); $("liftClose").addEventListener("click", closeLift);
+    const openLearn = () => { if (story.on) stStop(); stopSpeech(); KDT.amwayLearn.open(P.in || 1); }; $("btnLearn").addEventListener("click", openLearn); if ($("lopBtn")) $("lopBtn").addEventListener("click", openClass); $("learnBtn").addEventListener("click", openLearn); $("btnLift").addEventListener("click", openLift); $("btnOut").addEventListener("click", exitBuilding); $("liftClose").addEventListener("click", closeLift);
     $("lift").addEventListener("pointerdown", (e) => { if (e.target === $("lift")) closeLift(); });
     $("liftList").addEventListener("click", (e) => { const b = e.target.closest("button[data-fl]"); if (b) enterFloor(parseInt(b.dataset.fl, 10)); });
     $("floors").addEventListener("pointerdown", (e) => { if (e.target === $("floors")) closeFloors(); });
@@ -827,7 +878,7 @@
       setTimeout(() => { $("loading").classList.add("done"); APP.ready = true; if (!store.get("kdt_seen") && Q.get("nohelp") !== "1") $("help").style.display = "flex"; }, 350);
     } catch (e) { console.error(e); fail("Có lỗi khi dựng cảnh: " + (e && e.message ? e.message : e)); }
   }
-  APP.info = () => ({ calls: renderer.info.render.calls, tris: renderer.info.render.triangles, geos: renderer.info.memory.geometries, tex: renderer.info.memory.textures, houses: KDT.houseCount, trees: KDT.treeCount, people: KDN.count, cars: KDN.cars.length });
-  APP.scene = scene; APP.fov = () => camera.fov; APP.enter = enterFloor; APP.exit = exitBuilding; APP.select = selectZone; APP.walk = startWalk; APP.orbit = toOrbit; APP.time = setTime; APP.state = () => ({ inside: P.in, py: P.y, mode: mode, cam: cam, P: P, look: look, trees: KDT.treeCount, people: KDN.count });
+  APP.info = () => ({ calls: renderer.info.render.calls, tris: renderer.info.render.triangles, geos: renderer.info.memory.geometries, tex: renderer.info.memory.textures, houses: KDT.houseCount, trees: KDT.treeCount, cay: KDT.cayLod ? KDT.cayLod.dem : null, people: KDN.count, cars: KDN.cars.length });
+  APP.scene = scene; APP.fov = () => camera.fov; APP.enter = enterFloor; APP.enterHouse = (i, n) => enterHouse(KDT.addr[i], n); APP.exit = exitBuilding; APP.select = selectZone; APP.walk = startWalk; APP.orbit = toOrbit; APP.time = setTime; APP.state = () => ({ inside: P.in, py: P.y, mode: mode, cam: cam, P: P, look: look, trees: KDT.treeCount, people: KDN.count });
   setTimeout(init, 40);
 })();

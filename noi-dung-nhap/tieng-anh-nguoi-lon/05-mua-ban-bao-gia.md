@@ -19,6 +19,20 @@ Cả lớp đọc đoạn hội thoại này theo cặp. Khách: "Hi, how much i
 ## Bài tập nhỏ
 Chọn 3 món hàng bạn bán hoặc hay mua. Với mỗi món, viết một câu hỏi giá và một câu trả lời giá bằng tiếng Anh theo mẫu ở Đoạn 2. Đọc to cả 6 câu.
 
+## Từ vựng cốt lõi
+- buy | mua | I want to buy ten boxes.
+- sell | bán | We sell office supplies.
+- order | đơn hàng, đặt hàng | I'd like to place an order.
+- customer | khách hàng | Our customers are very happy.
+- product | sản phẩm | This product is very popular.
+- quality | chất lượng | The quality is very good.
+- discount | giảm giá | Can you give me a discount?
+- deliver | giao hàng | We deliver in two days.
+- offer | đề nghị, chào giá | This is our best offer.
+- total | tổng cộng | The total is two million dong.
+- cheap | rẻ | This one is cheap.
+- expensive | đắt | That is too expensive.
+
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js
   "ta-5": {

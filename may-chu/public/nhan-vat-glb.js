@@ -155,7 +155,11 @@
 
   // mỗi khung hình: chọn động tác theo tốc độ di chuyển thật của nhân vật, cập nhật xương
   const p0 = new THREE.Vector3();
+  // Lớp học nhúng (lop-nhung.js) đang phủ kín màn hình: cảnh ngủ, vòng lặp này cũng ngủ; đóng lớp thì dậy.
+  let nguTick = false;
+  window.addEventListener("lop-dong", () => { if (nguTick) { nguTick = false; requestAnimationFrame(tick); } });
   function tick() {
+    if (window.LopNhung && LopNhung.dangMo()) { nguTick = true; return; }
     requestAnimationFrame(tick);
     const now = performance.now() / 1000;
     song.forEach(g => {
@@ -172,7 +176,7 @@
       // các trang cũ làm nhân vật bước tại chỗ bằng cách đung đưa chân khối (đã giấu): đọc độ đung đưa đó làm tín hiệu "đang đi"
       const lx = u.legL ? Math.abs(u.legL.rotation.x) : 0;
       nv.dd = Math.max(lx, (nv.dd || 0) * 0.95);
-      const ten = vt > 3.2 ? "Run" : (vt > 0.35 || nv.dd > 0.2) ? "Walk" : noi ? "Talk" : (nv.ep || "Idle");
+      const ten = u.ngoi ? "Sit" : vt > 3.2 ? "Run" : (vt > 0.35 || nv.dd > 0.2) ? "Walk" : noi ? "Talk" : (nv.ep || "Idle");
       choi(nv, ten, 0.25);
       if (nv.cur && (nv.cur === nv.act.Walk || nv.cur === nv.act.Run)) nv.cur.timeScale = vt > 0.35 ? Math.max(0.6, Math.min(1.6, vt / (ten === "Run" ? 4.5 : 1.4))) : 1;
       else if (nv.cur) nv.cur.timeScale = 1;

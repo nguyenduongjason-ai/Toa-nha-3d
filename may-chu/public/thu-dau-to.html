@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thử nhân vật đầu to (chuyển động)</title>
+<style>html,body{margin:0;height:100%;background:#1b2436;font-family:"Times New Roman",serif;color:#f3eee2}
+canvas{display:block;width:100%;height:100%}#t{position:fixed;left:12px;top:10px;font-size:16px;text-shadow:0 1px 3px #000}</style></head>
+<body><canvas id="c"></canvas>
+<div id="t">Trang công cụ: ?modes=walk,sit,laugh,worried,speaking,think,idle &vai=0,1,2,… &cam=than|mat|sau|goc &anh=giay (đợi bao lâu trước khi báo xong)</div>
+<script src="three.min.js"></script>
+<script src="avatar.js"></script>
+<script src="nhan-vat/ds.js"></script>
+<script src="chibi-nv.js"></script>
+<script>
+"use strict";
+// Trang công cụ để chụp ảnh nhân vật ĐANG CỬ ĐỘNG (đi, ngồi, cười giơ tay, lo lắng...). Không dùng trong tòa nhà.
+// Chibi đọc tín hiệu từ nhân vật khối ẩn: legL.rotation.x (đang đi), userData.ngoi (ngồi), userData.emo (biểu cảm).
+const Q = new URLSearchParams(location.search);
+const MODES = (Q.get("modes") || "idle,walk,sit,laugh,worried,speaking").split(",");
+const VAI = (Q.get("vai") || "").split(",").filter(x => x !== "").map(Number);
+const CAM = Q.get("cam") || "than";
+const r = new THREE.WebGLRenderer({ canvas: document.getElementById("c"), antialias: true, preserveDrawingBuffer: true });
+r.setPixelRatio(1);
+const sc = new THREE.Scene(); sc.background = new THREE.Color(0xbfe6ff);
+sc.add(new THREE.HemisphereLight(0xffffff, 0x8a8a98, 1.1));
+const san = new THREE.Mesh(new THREE.CircleGeometry(20, 48), new THREE.MeshBasicMaterial({ color: 0xd8cfc0 }));
+san.rotation.x = -Math.PI / 2; sc.add(san);
+const cam = new THREE.PerspectiveCamera(CAM === "mat" ? 20 : 30, 1, 0.05, 100);
+const gap = CAM === "mat" ? 0.75 : 1.0;
+const NG = MODES.map((m, i) => {
+  const av = VAI.length ? VAI[i % VAI.length] : i;
+  const g = makeAvatar(av, 0, 1, ""); g.position.x = (i - (MODES.length - 1) / 2) * gap;
+  if (CAM === "sau") g.rotation.y = Math.PI;
+  g.userData.modeTest = m; sc.add(g); return g;
+});
+function size() {
+  r.setSize(innerWidth, innerHeight, false); cam.aspect = innerWidth / innerHeight;
+  const w = (MODES.length - 1) * gap + 1.0, tf = Math.tan(cam.fov * Math.PI / 360);
+  const d = Math.max(w / (2 * tf * cam.aspect), 1.6 / (2 * tf));
+  if (CAM === "mat") { cam.position.set(0, 1.5, d); cam.lookAt(0, 1.5, 0); }          // cận đầu và vai
+  else if (CAM === "goc") { cam.position.set(d * 0.55, 1.4, d * 0.9); cam.lookAt(0, 0.8, 0); }   // chếch 3/4
+  else { cam.position.set(0, 1.0, d * 1.1); cam.lookAt(0, 0.7, 0); }
+  cam.updateProjectionMatrix();
+}
+addEventListener("resize", size); size();
+const t00 = performance.now();
+(function loop() {
+  requestAnimationFrame(loop);
+  const t = (performance.now() - t00) / 1000;
+  NG.forEach(g => {
+    const u = g.userData, m = u.modeTest;
+    if (!u.legL) return;
+    u.ngoi = m === "sit" ? 1 : 0;
+    if (m === "walk") { const w = t * 10; u.legL.rotation.x = Math.sin(w) * 0.75; u.legR.rotation.x = -Math.sin(w) * 0.75; u.armL.rotation.x = -Math.sin(w) * 0.6; u.armR.rotation.x = Math.sin(w) * 0.6; }
+    else if (m === "sit") { u.legL.rotation.x = u.legR.rotation.x = -1.45; u.armL.rotation.x = u.armR.rotation.x = -0.5; }
+    else { u.legL.rotation.x = u.legR.rotation.x = u.armL.rotation.x = u.armR.rotation.x = 0; }
+    const bc = { laugh: "laugh", worried: "worried", speaking: "speaking", think: "thinking" }[m];
+    if (bc && typeof setBieuCam === "function") setBieuCam(g, bc);
+    if (typeof animFace === "function" && u.face) animFace(g);
+  });
+  r.render(sc, cam);
+})();
+setTimeout(() => { window.XONG = true; document.title += " [xong]"; }, (parseFloat(Q.get("anh")) || 2) * 1000);
+</script></body></html>

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lớp ngoại ngữ</title>
+<!-- KHUÔN CHUNG cho lớp ngoại ngữ người lớn (tiếng Đức, tiếng Nga…), sao từ trang Tiếng Anh người lớn.
+     Mở: ngoai-ngu.html?lop=<mã>. Nội dung: ngoai-ngu/<mã>/bai.json (cùng cấu trúc tieng-anh-nguoi-lon/bai.json, thêm các khóa trong "khoa":
+     "lang" (mã giọng đọc, ví dụ "de-DE", "ru-RU"), "ngon_ngu" (ví dụ "tiếng Đức"), "vi_du_viet" (gợi ý trong ô viết)).
+     Mp3 bài nghe để cạnh bai.json. Trang thuần HTML, KHÔNG three.js: nhẹ máy. Câu ngoại ngữ đặt trong dấu nháy kép "..." thì thành nút nghe.
+     Lưu ý: nhận biết câu tiếng Việt bằng dấu tiếng Việt, nên chưa hợp với tiếng Pháp/Tây Ban Nha/Bồ Đào Nha/Ý (có é, à, ù…). -->
+<style>
+:root{--nen:#f6f1e7;--giay:#fffdf8;--chu:#2a2118;--nhat:#6d5f4f;--vien:#e2d6c0;--chinh:#1f5f9e;--chinh2:#dceaff;--vang:#fff3cf;--xanh:#2f7a43;--do:#9b2d22}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--nen);color:var(--chu);font-family:"Times New Roman",Times,serif;font-size:19px;line-height:1.55}
+button,textarea{font:inherit}
+#thanh{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:8px;padding:8px 14px;background:#2a3f5c;color:#fff}
+#thanh b{flex:1;font-size:18px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#thanh a,#thanh button{color:#fff;background:rgba(255,255,255,.14);border:0;border-radius:18px;padding:6px 12px;font-size:15px;text-decoration:none;cursor:pointer;min-height:36px}
+main{max-width:860px;margin:0 auto;padding:14px 16px 60px}
+.nhap{background:#fde8e8;color:var(--do);border-radius:8px;padding:8px 12px;font-size:15px;margin:0 0 12px}
+.co{display:flex;gap:12px;align-items:flex-start;background:var(--giay);border:1px solid var(--vien);border-radius:12px;padding:12px 14px;margin:0 0 14px}
+.co .mat{flex:0 0 52px;height:52px;border-radius:50%;background:#f3d9c4;display:flex;align-items:center;justify-content:center;font-size:30px}
+.co p{margin:0}
+h1{font-size:26px;margin:4px 0 6px}h2{font-size:21px;margin:18px 0 8px}
+.ttin{font-size:16px;color:var(--nhat);margin:2px 0}
+.ds{display:grid;gap:8px}
+.the{display:flex;align-items:center;gap:10px;text-align:left;width:100%;background:var(--giay);border:1px solid var(--vien);border-radius:10px;padding:10px 12px;cursor:pointer;min-height:52px;color:inherit}
+.the:hover{border-color:var(--chinh)}
+.the .so{flex:0 0 34px;height:34px;border-radius:50%;background:var(--chinh2);color:var(--chinh);font-weight:bold;display:flex;align-items:center;justify-content:center}
+.the.xong .so{background:#dcf3df;color:var(--xanh)}
+.the span{flex:1}
+.nut{border:1px solid var(--vien);background:var(--giay);color:var(--chu);border-radius:22px;padding:8px 16px;min-height:44px;cursor:pointer}
+.nut.chinh{background:var(--chinh);border-color:var(--chinh);color:#fff;font-weight:bold}
+.nut:disabled{opacity:.45;cursor:default}
+.hang{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.tien{height:8px;background:#e8dfcf;border-radius:4px;overflow:hidden;flex:1;min-width:120px}.tien i{display:block;height:100%;background:var(--xanh)}
+.doan{background:var(--giay);border:1px solid var(--vien);border-radius:12px;padding:14px 16px;font-size:20px}
+.en{display:inline;border:0;background:var(--chinh2);color:#123a66;border-radius:6px;padding:1px 6px;margin:1px 0;cursor:pointer;font-style:italic;line-height:1.7;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.en::before{content:"🔊 ";font-style:normal;font-size:.8em}
+.en.dang{background:#ffd98a}
+.bt{background:var(--vang);border-radius:12px;padding:12px 14px}
+textarea{width:100%;min-height:130px;border:1px solid var(--vien);border-radius:8px;padding:8px;font-size:18px;background:#fff}
+.nho{font-size:15px;color:var(--nhat)}
+.chon{display:inline-flex;gap:4px;align-items:center;font-size:15px}
+.chon button{min-height:34px;padding:2px 10px;border-radius:16px;border:1px solid var(--vien);background:var(--giay);cursor:pointer}
+.chon button.cur{background:var(--chinh);color:#fff;border-color:var(--chinh)}
+.tv{display:grid;gap:8px}
+.tvd{background:var(--giay);border:1px solid var(--vien);border-radius:10px;padding:8px 12px}
+.tvd .ng{font-size:17px}.tvd .vd{margin-top:2px}
+.hg{font-size:13px;color:var(--nhat);margin-left:6px}
+.nghe audio{width:100%;margin:8px 0}
+.loi{background:var(--giay);border:1px solid var(--vien);border-radius:10px;padding:8px 12px;font-size:17px}
+.loi p{margin:4px 0}
+.nguon{font-size:14px;color:var(--nhat);margin-top:24px}
+.nguon a{color:var(--chinh)}
+@media (max-width:520px){html,body{font-size:18px}.doan{font-size:19px}}
+</style></head>
+<body>
+<div id="thanh"><a id="ve" href="index.html">← Tòa nhà</a><b id="tde">Lớp ngoại ngữ</b><span class="chon"><button id="tdCham" class="cur">Chậm</button><button id="tdThuong">Thường</button></span></div>
+<main id="m"><p class="nho">Đang mở lớp…</p></main>
+<script src="quay-ve.js"></script>
+<script>
+"use strict";
+(function () {
+  const LOP = (new URLSearchParams(location.search).get("lop") || "").replace(/[^a-z0-9-]/gi, "");
+  const GOC = "ngoai-ngu/" + LOP + "/";
+  const KEY = "nn_tien_do_" + LOP;
+  const $ = (id) => document.getElementById(id);
+  const m = $("m");
+  let D = null, td = { xong: {}, viet: {}, gan: 0 }, toc = 0.8;
+  try { td = Object.assign(td, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) { /* không lưu được: vẫn học */ }
+  const luu = () => { try { localStorage.setItem(KEY, JSON.stringify(td)); } catch (e) { /* bỏ qua */ } };
+  if (/[?&]nhung=1/.test(location.search)) { $("ve").style.display = "none"; $("tde").style.visibility = "hidden"; }   // đang mở bên trong tòa nhà: khung ngoài đã có tên lớp + nút Đóng   // đang mở bên trong tòa nhà
+
+  // ---------- giọng đọc tiếng Anh (giọng có sẵn của máy) ----------
+  const tts = window.speechSynthesis;
+  let giong = null;
+  const maLang = () => ((D && D.khoa && D.khoa.lang) || "en-US").replace("_", "-");
+  const tenNN = () => (D && D.khoa && D.khoa.ngon_ngu) || "ngoại ngữ";
+  function chonGiong() {
+    if (!tts) return;
+    const L = maLang().toLowerCase(), goc = L.slice(0, 2);
+    const vs = tts.getVoices().filter((v) => v.lang.toLowerCase().replace("_", "-").slice(0, 2) === goc);
+    const tot = (v) => /natural|neural|online|google|premium|enhanced/i.test(v.name);
+    giong = vs.find((v) => v.lang.toLowerCase().replace("_", "-") === L && tot(v)) || vs.find((v) => v.lang.toLowerCase().replace("_", "-") === L) || vs.find(tot) || vs[0] || null;
+  }
+  if (tts) { chonGiong(); tts.onvoiceschanged = chonGiong; }
+  function noi(cau, nut) {
+    return new Promise((xong) => {
+      if (!tts) { xong(); return; }
+      const u = new SpeechSynthesisUtterance(cau);
+      u.lang = maLang(); if (giong) u.voice = giong; u.rate = toc;
+      if (nut) nut.classList.add("dang");
+      u.onend = u.onerror = () => { if (nut) nut.classList.remove("dang"); xong(); };
+      tts.speak(u);
+    });
+  }
+  let luot = 0;
+  function dung() { luot++; if (tts) tts.cancel(); document.querySelectorAll("audio").forEach((a) => a.pause()); document.querySelectorAll(".en.dang").forEach((x) => x.classList.remove("dang")); }
+  $("tdCham").onclick = () => { toc = 0.8; $("tdCham").className = "cur"; $("tdThuong").className = ""; tocAm(); };
+  $("tdThuong").onclick = () => { toc = 1; $("tdThuong").className = "cur"; $("tdCham").className = ""; tocAm(); };
+  function tocAm() { document.querySelectorAll("audio").forEach((a) => { a.playbackRate = toc < 1 ? 0.85 : 1; }); }
+
+  // ---------- biến câu "…" tiếng Anh thành nút bấm nghe ----------
+  const VIET = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  function veDoan(t) {
+    let h = "", i = 0;
+    t.replace(/"([^"]+)"/g, (all, q, at) => {
+      h += esc(t.slice(i, at));
+      h += VIET.test(q) ? "“" + esc(q) + "”" : '<button class="en" data-c="' + esc(q) + '">' + esc(q) + "</button>";
+      i = at + all.length; return all;
+    });
+    return h + esc(t.slice(i));
+  }
+  function gan(goc) {
+    goc.querySelectorAll(".en").forEach((b) => { b.onclick = () => { dung(); noi(b.dataset.c, b); }; });
+  }
+
+  // ---------- trang chính: danh sách bài ----------
+  function trangChinh() {
+    dung();
+    const k = D.khoa, soXong = D.bai.filter((b) => td.xong[b.so]).length;
+    const tiep = D.bai.find((b) => !td.xong[b.so]) || D.bai[0];
+    let h = (/nháp/i.test(k["Trạng thái"] || "") ? '<p class="nhap">BẢN NHÁP: câu mẫu do AI soạn, cần người giỏi ' + esc(tenNN()) + " đọc lại trước khi dạy chính thức.</p>" : "") +
+      '<div class="co"><div class="mat">👩‍🏫</div><div><p><b>Cô chào cả lớp!</b> Mỗi bài cô dạy 4 đoạn ngắn, các bạn bấm vào câu ' + esc(tenNN()) + ' màu xanh để nghe rồi đọc to theo cô. Cuối bài có một bài tập nhỏ dưới 10 phút.</p></div></div>' +
+      "<h1>" + esc(k.tieu_de) + "</h1>" +
+      '<p class="ttin">Dành cho: ' + esc(k["Dành cho"] || "") + "</p>" +
+      '<p class="ttin">Mục tiêu: ' + esc(k["Mục tiêu"] || "") + "</p>" +
+      '<div class="hang"><button class="nut chinh" id="hocTiep">' + (soXong ? "▶ Học tiếp: Bài " + tiep.so : "▶ Bắt đầu Bài 1") + '</button><div class="tien"><i style="width:' + Math.round(soXong / D.bai.length * 100) + '%"></i></div><span class="nho">' + soXong + "/" + D.bai.length + " bài</span></div>";
+    k.phan.forEach((p) => {
+      h += "<h2>" + esc(p.ten) + '</h2><div class="ds">';
+      p.bai.forEach((so) => {
+        const b = D.bai.find((x) => x.so === so); if (!b) return;
+        h += '<button class="the' + (td.xong[so] ? " xong" : "") + '" data-so="' + so + '"><span class="so">' + (td.xong[so] ? "✓" : so) + "</span><span>" + esc(b.ten.replace(/^Bài \d+:\s*/, "")) + "</span></button>";
+      });
+      h += "</div>";
+    });
+    if (D.nguon_mo) h += '<p class="nguon">Tài liệu mở dùng trong khoá:<br>' + D.nguon_mo.map(esc).join("<br>") + "</p>";
+    m.innerHTML = h;
+    $("hocTiep").onclick = () => moBai(tiep.so, 0);
+    m.querySelectorAll(".the").forEach((b) => { b.onclick = () => moBai(+b.dataset.so, 0); });
+    window.scrollTo(0, 0);
+  }
+
+  // ---------- một bài: 4 đoạn rồi bài tập ----------
+  function moBai(so, buoc) {
+    dung();
+    const b = D.bai.find((x) => x.so === so); if (!b) return trangChinh();
+    td.gan = so; luu();
+    // các bước: 4 đoạn -> từ vựng -> nghe VOA -> bài tập
+    const BUOC = b.doan.map(() => "doan");
+    if (b.tu_vung && b.tu_vung.length) BUOC.push("tu");
+    if (b.nghe) BUOC.push("nghe");
+    BUOC.push("bt");
+    const N = BUOC.length - 1, loai = BUOC[buoc] || "bt";
+    const NHAN = { doan: "Đoạn " + (buoc + 1) + "/" + b.doan.length, tu: "Từ vựng", nghe: "Bài nghe", bt: "Bài tập" };
+    let h = '<div class="hang"><button class="nut" id="veDs">☰ Danh sách bài</button><div class="tien"><i style="width:' + Math.round(buoc / N * 100) + '%"></i></div><span class="nho">' + NHAN[loai] + "</span></div>" +
+      "<h1>" + esc(b.ten) + "</h1>";
+    if (loai === "doan") {
+      h += '<div class="doan" id="dd">' + veDoan(b.doan[buoc]) + "</div>" +
+        '<div class="hang"><button class="nut" id="nghe">🔊 Cô đọc các câu mẫu</button></div>';
+    } else if (loai === "tu") {
+      h += '<div class="co"><div class="mat">👩‍🏫</div><div><p><b>12 từ cốt lõi của bài.</b> Bấm từ để nghe, đọc to câu ví dụ. Số "hạng" là độ phổ biến của từ trong đời sống hằng ngày (hạng càng nhỏ càng hay gặp).</p></div></div><div class="tv" id="dd">';
+      b.tu_vung.forEach((w) => {
+        h += '<div class="tvd"><button class="en" data-c="' + esc(w.tu) + '">' + esc(w.tu) + '</button> <span class="ng">: ' + esc(w.nghia) + "</span>" +
+          '<span class="hg">' + (w.hang ? "hạng " + w.hang : "từ thêm") + "</span>" +
+          '<div class="vd"><button class="en" data-c="' + esc(w.vd) + '">' + esc(w.vd) + "</button></div></div>";
+      });
+      h += '</div><div class="hang"><button class="nut" id="nghe">🔊 Cô đọc hết từ và câu</button></div>';
+    } else if (loai === "nghe") {
+      const v = b.nghe;
+      h += '<div class="co"><div class="mat">🎧</div><div><p><b>Nghe người bản xứ nói.</b> ' + esc(v.goi_y) + " Nghe lần 1 không nhìn chữ, lần 2 mở lời thoại ra đọc theo.</p></div></div>" +
+        '<div class="nghe"><audio controls preload="none" src="' + esc(GOC + v.mp3) + '"></audio></div>' +
+        '<details class="loi"><summary>Xem lời thoại</summary>' + v.loi.map((c) => {
+          const i = c.indexOf(": ");
+          return i > 0 && i < 40 ? "<p><b>" + esc(c.slice(0, i)) + ":</b> " + esc(c.slice(i + 2)) + "</p>" : "<p>" + esc(c) + "</p>";
+        }).join("") + "</details>" +
+        (v.nguon ? '<p class="nho">Bài nghe: ' + esc(v.nguon) + (v.url ? ' <a href="' + esc(v.url) + '" target="_blank" rel="noopener">Xem bản gốc ↗</a>' : "") + "</p>" : "");
+    } else {
+      h += '<div class="bt"><p><b>Bài tập nhỏ.</b> ' + veDoan(b.bai_tap) + "</p>" +
+        '<p class="nho">Viết bài của bạn vào ô dưới (chỉ lưu trên máy này), rồi đọc to 3 lần.</p>' +
+        '<textarea id="viet" placeholder="' + esc(D.khoa.vi_du_viet || '…') + '"></textarea>' +
+        '<div class="hang"><button class="nut" id="ngheViet">🔊 Nghe bài mình viết</button></div></div>';
+    }
+    h += '<div class="hang"><button class="nut" id="truoc"' + (buoc === 0 ? " disabled" : "") + ">‹ Trước</button>" +
+      (buoc < N ? '<button class="nut chinh" id="sau">' + (buoc === N - 1 ? "Làm bài tập ›" : BUOC[buoc + 1] === "tu" ? "Học từ vựng ›" : BUOC[buoc + 1] === "nghe" ? "Bài nghe ›" : "Đoạn tiếp ›") + "</button>"
+        : '<button class="nut chinh" id="xongBai">✓ Xong bài ' + so + "</button>") + "</div>";
+    m.innerHTML = h;
+    gan(m);
+    $("veDs").onclick = trangChinh;
+    $("truoc").onclick = () => moBai(so, buoc - 1);
+    if (buoc < N) {
+      $("sau").onclick = () => moBai(so, buoc + 1);
+      if ($("nghe")) $("nghe").onclick = async () => { dung(); const toi = luot; for (const n of m.querySelectorAll("#dd .en")) { if (toi !== luot) break; await noi(n.dataset.c, n); } };
+      tocAm();
+    } else {
+      const ta = $("viet"); ta.value = td.viet[so] || "";
+      ta.oninput = () => { td.viet[so] = ta.value.slice(0, 4000); luu(); };
+      $("ngheViet").onclick = () => { dung(); if (ta.value.trim()) noi(ta.value.trim()); };
+      $("xongBai").onclick = () => {
+        td.xong[so] = 1; luu();
+        const ke = D.bai.find((x) => x.so > so && !td.xong[x.so]);
+        m.innerHTML = '<div class="co"><div class="mat">🌟</div><div><p><b>Giỏi lắm!</b> Bạn đã xong ' + esc(b.ten) + ". Mỗi ngày đọc to lại câu mẫu một lần, ' + esc(tenNN()) + ' sẽ quen miệng dần.</p></div></div>" +
+          '<div class="hang">' + (ke ? '<button class="nut chinh" id="ke">Sang Bài ' + ke.so + " ›</button>" : "") + '<button class="nut" id="veDs2">☰ Danh sách bài</button></div>';
+        if (ke) $("ke").onclick = () => moBai(ke.so, 0);
+        $("veDs2").onclick = trangChinh;
+      };
+    }
+    window.scrollTo(0, 0);
+  }
+
+  window.TANL = { moBai: moBai, trangChinh: trangChinh, tienDo: () => td };
+  if (!LOP) { m.innerHTML = '<p class="nhap">Chưa chọn lớp. <a href="hoc.html">Về danh sách lớp</a>.</p>'; return; }
+  fetch(GOC + "bai.json").then((r) => r.json()).then((j) => {
+    D = j; $("tde").textContent = j.khoa.tieu_de; document.title = j.khoa.tieu_de; chonGiong();
+    const q = new URLSearchParams(location.search).get("bai");
+    if (q && D.bai.some((b) => b.so === +q)) moBai(+q, 0); else trangChinh();
+  }).catch(() => { m.innerHTML = '<p class="nhap">Không tải được bài học. Kiểm tra mạng rồi tải lại trang.</p>'; });
+})();
+</script>
+</body></html>

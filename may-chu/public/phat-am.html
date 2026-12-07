@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lớp phát âm tiếng Anh</title>
+<!-- 2 lớp: Phát âm cơ bản + IPA giọng Mỹ. Dữ liệu: phat-am/du-lieu.json (dựng bằng tools/xay-phat-am.py).
+     Âm thanh ưu tiên giọng người thật (Wiktionary/Lingua Libre trên Wikimedia Commons); thiếu mới để máy đọc và ghi rõ. -->
+<style>
+:root{--nen:#f6f1e7;--giay:#fffdf8;--chu:#2a2118;--nhat:#6d5f4f;--vien:#e2d6c0;--chinh:#1f5f9e;--chinh2:#dceaff;--vang:#fff3cf;--xanh:#2f7a43;--do:#9b2d22;--tim:#5b3f9a}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--nen);color:var(--chu);font-family:"Times New Roman",Times,serif;font-size:19px;line-height:1.55}
+button{font:inherit;color:inherit}
+#thanh{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:8px;padding:8px 14px;background:#3b2f5c;color:#fff}
+#thanh b{flex:1;font-size:18px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#thanh a{color:#fff;background:rgba(255,255,255,.14);border-radius:18px;padding:6px 12px;font-size:15px;text-decoration:none}
+main{max-width:880px;margin:0 auto;padding:14px 16px 60px}
+.nhap{background:#fde8e8;color:var(--do);border-radius:8px;padding:8px 12px;font-size:15px;margin:0 0 12px}
+.tab{display:flex;gap:8px;margin:0 0 14px}
+.tab button{flex:1;padding:10px;border:2px solid var(--vien);border-radius:12px;background:var(--giay);cursor:pointer;font-weight:bold;min-height:48px}
+.tab button.cur{border-color:var(--tim);background:#ece6fb;color:#2b2050}
+.co{display:flex;gap:12px;align-items:flex-start;background:var(--giay);border:1px solid var(--vien);border-radius:12px;padding:12px 14px;margin:0 0 14px}
+.co .mat{flex:0 0 52px;height:52px;border-radius:50%;background:#f3d9c4;display:flex;align-items:center;justify-content:center;font-size:30px}
+.co p{margin:0 0 6px}.co p:last-child{margin:0}
+h1{font-size:25px;margin:4px 0 8px}h2{font-size:21px;margin:18px 0 8px}
+.ds{display:grid;gap:8px}
+.the{display:flex;align-items:center;gap:10px;text-align:left;width:100%;background:var(--giay);border:1px solid var(--vien);border-radius:10px;padding:10px 12px;cursor:pointer;min-height:52px}
+.the .so{flex:0 0 34px;height:34px;border-radius:50%;background:#ece6fb;color:var(--tim);font-weight:bold;display:flex;align-items:center;justify-content:center}
+.the.xong .so{background:#dcf3df;color:var(--xanh)}
+.the span{flex:1}
+.nut{border:1px solid var(--vien);background:var(--giay);border-radius:22px;padding:8px 16px;min-height:44px;cursor:pointer}
+.nut.chinh{background:var(--tim);border-color:var(--tim);color:#fff;font-weight:bold}
+.hang{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.tien{height:8px;background:#e8dfcf;border-radius:4px;overflow:hidden;flex:1;min-width:120px}.tien i{display:block;height:100%;background:var(--xanh)}
+.am{background:var(--giay);border:1px solid var(--vien);border-radius:14px;padding:12px 14px;margin:0 0 14px}
+.am .dau{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ky{font-size:44px;font-weight:bold;color:var(--tim);font-family:"Times New Roman","Charis SIL","Doulos SIL","Segoe UI",serif;min-width:90px}
+.am p{margin:6px 0;font-size:18px}.am p b{color:var(--nhat);font-weight:normal}
+.tu{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.w{display:inline-flex;flex-direction:column;align-items:flex-start;border:1px solid #cfc2ea;background:#f7f3ff;border-radius:10px;padding:6px 12px;cursor:pointer;min-height:44px;text-align:left}
+.w .e{font-size:20px;font-weight:bold}.w .i{font-size:16px;color:var(--tim)}.w .n{font-size:14px;color:var(--nhat)}
+.w.dang,.nghe.dang{background:#ffd98a}
+.may{font-size:12px;color:var(--do)}
+.nghe{border:0;background:var(--chinh2);color:#123a66;border-radius:18px;padding:6px 14px;cursor:pointer;min-height:40px}
+.luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.chu{border:1px solid var(--vien);background:var(--giay);border-radius:12px;padding:8px;cursor:pointer;text-align:center}
+.chu .l{font-size:40px;font-weight:bold;line-height:1.1}.chu .s{color:var(--tim);font-size:17px}.chu .x{font-size:16px}
+.cap{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;margin:0 0 8px}
+.cap .vs{color:var(--nhat);font-size:15px}
+.bt{background:var(--vang);border-radius:12px;padding:12px 14px;margin-top:16px}
+.dap{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin-top:8px}
+.dap button{padding:10px;border:2px solid var(--vien);border-radius:12px;background:#fff;cursor:pointer;min-height:52px;font-size:20px}
+.dap button.dung{border-color:var(--xanh);background:#dcf3df}.dap button.sai{border-color:var(--do);background:#fde8e8}
+.nho{font-size:15px;color:var(--nhat)}
+.nguon{font-size:14px;color:var(--nhat);margin-top:24px}
+.nguon details{margin-top:6px}.nguon li{margin:2px 0;word-break:break-word}
+@media (max-width:520px){html,body{font-size:18px}.ky{font-size:38px}}
+</style></head>
+<body>
+<div id="thanh"><a id="ve" href="index.html">← Tòa nhà</a><b>Lớp phát âm tiếng Anh (giọng Mỹ)</b></div>
+<main id="m"><p class="nho">Đang mở lớp…</p></main>
+<script src="so-ghi.js" data-lop="phat-am"></script>
+<script>
+"use strict";
+(function () {
+  const KEY = "phatam_tien_do";
+  const $ = (id) => document.getElementById(id);
+  const m = $("m");
+  let D = null, khoa = "co_ban", td = { co_ban: {}, ipa: {} };
+  try { td = Object.assign(td, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) { /* vẫn học được */ }
+  const luu = () => { try { localStorage.setItem(KEY, JSON.stringify(td)); } catch (e) { /* bỏ qua */ } };
+  if (/[?&]nhung=1/.test(location.search)) $("ve").style.display = "none";
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const tron = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+  // ---------- âm thanh: giọng thật trước, thiếu thì máy đọc ----------
+  const au = new Audio();
+  let luot = 0;
+  function dung() { luot++; try { au.pause(); } catch (e) { /* bỏ qua */ } if (window.speechSynthesis) speechSynthesis.cancel(); document.querySelectorAll(".dang").forEach((x) => x.classList.remove("dang")); }
+  function phatTep(src) {
+    return new Promise((ok) => { au.src = "phat-am/" + src; au.onended = au.onerror = () => ok(); au.play().catch(() => ok()); });
+  }
+  function mayDoc(chu) {
+    return new Promise((ok) => {
+      if (!window.speechSynthesis) return ok();
+      const u = new SpeechSynthesisUtterance(chu); u.lang = "en-US"; u.rate = 0.85;
+      const v = speechSynthesis.getVoices().find((x) => /en[-_]US/i.test(x.lang)); if (v) u.voice = v;
+      u.onend = u.onerror = () => ok(); speechSynthesis.speak(u); setTimeout(ok, 5000);
+    });
+  }
+  async function nghe(ds, nut) {     // ds: [{mp3} | {chu}]
+    dung(); const toi = luot; if (nut) nut.classList.add("dang");
+    for (const x of ds) { if (toi !== luot) break; if (x.mp3) await phatTep(x.mp3); else if (x.chu) await mayDoc(x.chu); await new Promise((r) => setTimeout(r, 250)); }
+    if (nut && toi === luot) nut.classList.remove("dang");
+  }
+  const amTu = (w) => { const t = D.tu[w]; return t && t.mp3 ? { mp3: t.mp3 } : { chu: w }; };
+  function nutTu(w) {
+    const t = D.tu[w] || {};
+    return '<button class="w" data-w="' + esc(w) + '"><span class="e">🔊 ' + esc(w) + '</span><span class="i">/' + esc(t.ipa || "") + "/</span><span class=\"n\">" + esc(t.nghia || "") + "</span>" + (t.mp3 ? "" : '<span class="may">máy đọc</span>') + "</button>";
+  }
+  function ganNut(goc) {
+    goc.querySelectorAll(".w").forEach((b) => (b.onclick = () => nghe([amTu(b.dataset.w)], b)));
+    goc.querySelectorAll("[data-mau]").forEach((b) => (b.onclick = () => { const a = D.am[b.dataset.mau]; nghe(a.mau_mp3 ? [{ mp3: a.mau_mp3 }] : [amTu(a.tu[0])], b); }));
+  }
+
+  // ---------- trang chính ----------
+  const dsBai = () => (khoa === "ipa" ? D.ipa_bai : D.co_ban_bai);
+  function trangChinh() {
+    dung();
+    const ds = dsBai(), xong = td[khoa], soXong = ds.filter((b, i) => xong[i]).length;
+    const tiep = ds.findIndex((b, i) => !xong[i]);
+    const soThat = Object.values(D.tu).filter((t) => t.mp3).length, soTu = Object.keys(D.tu).length;
+    let h = '<p class="nhap">BẢN NHÁP: lời giảng do AI soạn, cần người giỏi phát âm duyệt trước khi dạy chính thức.</p>' +
+      '<div class="tab"><button id="tCB" class="' + (khoa === "co_ban" ? "cur" : "") + '">🗣 Phát âm cơ bản</button><button id="tIPA" class="' + (khoa === "ipa" ? "cur" : "") + '">🔤 IPA giọng Mỹ</button></div>' +
+      '<div class="co"><div class="mat">👩‍🏫</div><div>' + (khoa === "ipa"
+        ? "<p><b>Lớp IPA giọng Mỹ:</b> 46 âm, mỗi âm có âm mẫu, cách đặt môi lưỡi, lỗi người Việt hay mắc và từ ví dụ do người thật đọc.</p>"
+        : "<p><b>Lớp phát âm cơ bản:</b> âm của chữ cái, âm cuối, cặp từ dễ lẫn, trọng âm. Dành cho bé từ 5 tuổi và người lớn mới học.</p>") +
+      "<p class=\"nho\">" + soThat + "/" + soTu + " từ có giọng người thật đọc; còn lại máy đọc (có ghi chú).</p></div></div>" +
+      '<div class="hang"><button class="nut chinh" id="hocTiep">▶ ' + (soXong ? "Học tiếp: " : "Bắt đầu: ") + esc(ds[tiep < 0 ? 0 : tiep].ten) + '</button><div class="tien"><i style="width:' + Math.round(soXong / ds.length * 100) + '%"></i></div><span class="nho">' + soXong + "/" + ds.length + "</span></div><div class=\"ds\">";
+    ds.forEach((b, i) => { h += '<button class="the' + (xong[i] ? " xong" : "") + '" data-i="' + i + '"><span class="so">' + (xong[i] ? "✓" : i + 1) + "</span><span>" + esc(b.ten.replace(/^Bài \d+:\s*/, "")) + "</span></button>"; });
+    h += "</div>" + ghiCong();
+    m.innerHTML = h;
+    $("tCB").onclick = () => { khoa = "co_ban"; trangChinh(); };
+    $("tIPA").onclick = () => { khoa = "ipa"; trangChinh(); };
+    $("hocTiep").onclick = () => moBai(tiep < 0 ? 0 : tiep);
+    m.querySelectorAll(".the").forEach((b) => (b.onclick = () => moBai(+b.dataset.i)));
+    window.scrollTo(0, 0);
+  }
+  function ghiCong() {
+    return '<div class="nguon">Nguồn:<br>' + D.nguon.map(esc).join("<br>") +
+      "<details><summary>Ghi công từng tệp âm thanh (" + D.ghi_cong.length + " tệp)</summary><ul>" +
+      D.ghi_cong.map((g) => '<li><a href="' + esc(g.url) + '" target="_blank" rel="noopener">' + esc(g.tep) + "</a>: " + esc(g.tac_gia) + ", " + esc(g.giay_phep) + "</li>").join("") + "</ul></details></div>";
+  }
+
+  // ---------- một bài ----------
+  function theAm(k) {
+    const a = D.am[k];
+    return '<div class="am"><div class="dau"><span class="ky">/' + esc(k) + '/</span><span><b>' + esc(a.ten) + '</b></span>' +
+      '<button class="nghe" data-mau="' + esc(k) + '">🔊 ' + (a.mau_mp3 ? "Âm mẫu" : "Nghe qua từ") + "</button></div>" +
+      "<p><b>Đặt miệng:</b> " + esc(a.khau) + "</p><p><b>So với tiếng Việt:</b> " + esc(a.viet) + "</p><p><b>Lỗi hay gặp:</b> " + esc(a.loi) + "</p>" +
+      '<div class="tu">' + a.tu.map(nutTu).join("") + "</div></div>";
+  }
+  // câu hỏi: {nghe: tên từ, hoi, dap: [nhãn], dung: nhãn}
+  function cauHoi(b) {
+    const q = [];
+    if (khoa === "ipa") {
+      if (b.am && b.am.length > 1) b.am.forEach((k) => D.am[k].tu.forEach((w) => q.push({ nghe: w, hoi: "Từ vừa nghe có âm nào?", dap: b.am.map((x) => "/" + x + "/"), dung: "/" + k + "/" })));
+      if (b.on_tap) { const ws = Object.keys(D.tu).filter((w) => D.tu[w].ipa); tron(ws).slice(0, 10).forEach((w) => q.push({ nghe: w, hoi: "Chọn đúng phiên âm của từ vừa nghe", dap: tron([w, ...tron(ws.filter((x) => x !== w)).slice(0, 3)]).map((x) => "/" + D.tu[x].ipa + "/"), dung: "/" + D.tu[w].ipa + "/" })); }
+    } else {
+      (b.cap || []).forEach(([x, y]) => [x, y].forEach((w) => q.push({ nghe: w, hoi: "Bạn nghe thấy từ nào?", dap: [x, y], dung: w })));
+      (b.nhom || []).forEach(([nh, ws]) => ws.forEach((w) => q.push({ nghe: w, hoi: "Từ vừa nghe thuộc nhóm nào?", dap: b.nhom.map((n) => n[0]), dung: nh })));
+      (b.nhan || []).forEach(([w, n]) => q.push({ nghe: w, hoi: "Vần nào được nhấn?", dap: tron([n, ...tron(b.nhan.filter((x) => x[1] !== n && x[1].split("-").length === n.split("-").length).map((x) => x[1])).slice(0, 2), daoNhan(n)]).filter((v, i, a) => v && a.indexOf(v) === i), dung: n }));
+      (b.chu || []).forEach(([l, , w]) => q.push({ nghe: w, hoi: "Từ vừa nghe bắt đầu bằng chữ nào?", dap: tron([l, ...tron(b.chu.filter((c) => c[0] !== l).map((c) => c[0])).slice(0, 3)]), dung: l }));
+    }
+    return tron(q).slice(0, 8);
+  }
+  function daoNhan(n) {   // "ho-TEL" -> "HO-tel": cùng từ, nhấn chỗ khác (để làm phương án sai)
+    const p = n.split("-"); if (p.length < 2) return null;
+    const i = p.findIndex((x) => x === x.toUpperCase()), j = (i + 1) % p.length;
+    return p.map((x, k) => (k === j ? x.toUpperCase() : x.toLowerCase())).join("-");
+  }
+  function moBai(i) {
+    dung();
+    const b = dsBai()[i]; if (!b) return trangChinh();
+    let h = '<div class="hang"><button class="nut" id="veDs">☰ Danh sách bài</button><span class="nho">' + (khoa === "ipa" ? "IPA giọng Mỹ" : "Phát âm cơ bản") + " · Bài " + (i + 1) + "/" + dsBai().length + "</span></div><h1>" + esc(b.ten) + "</h1>" +
+      '<div class="co"><div class="mat">👩‍🏫</div><div>' + b.gioi_thieu.map((p) => "<p>" + esc(p) + "</p>").join("") + "</div></div>";
+    if (khoa === "ipa") {
+      if (b.am && b.am.length) h += b.am.map(theAm).join("");
+      else if (!b.on_tap) h += '<h2>Cùng chữ "o", ba cách đọc</h2><div class="tu">' + ["go", "hot", "love"].filter((w) => D.tu[w]).map(nutTu).join("") + "</div>";
+      if (b.on_tap) { const ws = tron(Object.keys(D.tu).filter((w) => D.tu[w].ipa)).slice(0, 12); h += "<h2>Đọc thử phiên âm (bấm để nghe đáp án)</h2><div class=\"tu\">" + ws.map(nutTu).join("") + "</div>"; }
+    } else {
+      if (b.chu) h += '<div class="luoi">' + b.chu.map(([l, s, w]) => '<button class="chu" data-l="' + esc(l) + '" data-s="' + esc(s) + '" data-w="' + esc(w) + '"><div class="l">' + l.toUpperCase() + l + '</div><div class="s">/' + esc(s) + '/</div><div class="x">' + esc(w) + "</div></button>").join("") + "</div>";
+      if (b.cap) h += "<h2>Nghe từng cặp</h2>" + b.cap.map(([x, y]) => '<div class="cap">' + nutTu(x) + '<span class="vs">hay</span>' + nutTu(y) + "</div>").join("");
+      if (b.nhom) h += b.nhom.map(([n, ws]) => "<h2>" + esc(n) + '</h2><div class="tu">' + ws.map(nutTu).join("") + "</div>").join("");
+      if (b.nhan) h += '<h2>Nghe và chú ý vần mạnh</h2><div class="tu">' + b.nhan.map(([w, n]) => nutTu(w).replace('<span class="n">', '<span class="i"><b>' + esc(n) + '</b></span><span class="n">')).join("") + "</div>";
+    }
+    const qs = cauHoi(b);
+    if (qs.length) h += '<div class="bt" id="bt"></div>';
+    h += '<div class="hang"><button class="nut" id="truoc"' + (i === 0 ? " disabled" : "") + '>‹ Bài trước</button><button class="nut chinh" id="xong">✓ Xong bài, sang bài sau ›</button></div>';
+    m.innerHTML = h;
+    ganNut(m);
+    m.querySelectorAll(".chu").forEach((c) => (c.onclick = () => { const a = D.am[c.dataset.s]; nghe([...(a && a.mau_mp3 ? [{ mp3: a.mau_mp3 }] : []), amTu(c.dataset.w)], c); }));
+    $("veDs").onclick = trangChinh;
+    $("truoc").onclick = () => moBai(i - 1);
+    $("xong").onclick = () => { td[khoa][i] = 1; luu(); if (window.SoGhi) SoGhi.xong(khoa + "-" + (i + 1)); if (i + 1 < dsBai().length) moBai(i + 1); else trangChinh(); };
+    if (qs.length) lamBai(qs, 0, 0);
+    window.scrollTo(0, 0);
+  }
+  function lamBai(qs, k, diem) {
+    const bt = $("bt"); if (!bt) return;
+    if (k >= qs.length) { bt.innerHTML = "<p><b>Bài nghe xong: đúng " + diem + "/" + qs.length + ".</b> " + (diem >= qs.length * 0.75 ? "Tai bạn nghe tốt lắm!" : "Nghe lại các thẻ ở trên rồi làm lại nhé.") + '</p><button class="nut" id="lai">↻ Làm lại</button>'; $("lai").onclick = () => lamBai(tron(qs), 0, 0); return; }
+    const q = qs[k];
+    bt.innerHTML = "<p><b>Bài nghe " + (k + 1) + "/" + qs.length + ":</b> " + esc(q.hoi) + '</p><button class="nghe" id="ngheQ">🔊 Nghe</button><div class="dap">' + q.dap.map((d) => "<button>" + esc(d) + "</button>").join("") + "</div>";
+    const play = () => nghe([amTu(q.nghe)], $("ngheQ"));
+    $("ngheQ").onclick = play; play();
+    bt.querySelectorAll(".dap button").forEach((b) => (b.onclick = () => {
+      const dung_ = b.textContent === q.dung;
+      bt.querySelectorAll(".dap button").forEach((x) => { x.disabled = true; if (x.textContent === q.dung) x.classList.add("dung"); });
+      if (!dung_) b.classList.add("sai");
+      setTimeout(() => lamBai(qs, k + 1, diem + (dung_ ? 1 : 0)), dung_ ? 700 : 1600);
+    }));
+  }
+
+  window.PHATAM = { moBai: (k, i) => { khoa = k; moBai(i); }, trangChinh, tienDo: () => td };
+  fetch("phat-am/du-lieu.json").then((r) => r.json()).then((j) => {
+    D = j;
+    const q = new URLSearchParams(location.search);
+    if (q.get("lop") === "ipa") khoa = "ipa";
+    trangChinh();
+  }).catch(() => { m.innerHTML = '<p class="nhap">Không tải được lớp học. Kiểm tra mạng rồi tải lại trang.</p>'; });
+})();
+</script>
+<script src="quay-ve.js"></script>
+</body></html>

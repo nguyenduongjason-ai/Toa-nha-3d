@@ -31,6 +31,8 @@
     if (loai === "abc") { const c = D.chu.find((x) => x[0] === id); return [c && `${id}. ${id} is for ${D.tu[c[1]].en}.`, "en-US"]; }
     if (loai === "co") return [D.co[id] && D.co[id].t, D.co[id] && D.co[id].l === "en" ? "en-US" : "vi-VN"];
     if (loai === "ten") return [boDau(id) + "!", "en-US"];
+    if (loai === "txen") return [id, "en-US"];      // chữ bất kỳ (Góc truyện): máy tự đọc
+    if (loai === "txvi") return [id, "vi-VN"];
     if (loai === "may") { const c = D.coTen[id]; return [c && c.t.replace(/\{ten\}/g, c.l === "en" ? tenEn() : tenNha()), c && c.l === "en" ? "en-US" : "vi-VN"]; }
     if (loai === "rieng") { if (id === "ten") return [tenEn() + "!", "en-US"]; const c = D.coTen[id]; return [c && c.t.replace(/\{ten\}/g, c.l === "en" ? tenEn() : tenNha()), "en-US"]; }
     if (loai === "coten") { const c = D.coTen[id.split(":")[0]]; return [c && c.t.replace(/\{ten\}/g, c.l === "en" ? tenEn() : tenNha()), c && c.l === "en" ? "en-US" : "vi-VN"]; }
@@ -419,10 +421,11 @@
         <small>${cuoi ? "Lần trước con học: " + esc(cuoi.sach ? "Unit " + cuoi.so : cuoi.ten) + " " + "★".repeat(sao[cuoi.id] || 0) : "Bài đầu tiên của con!"}</small></span></button>` : ""}
       ${sach.length ? `<h2 class="nhom">📘 ${esc(ttSach ? ttSach.ten : "Sách")}</h2><div class="luoi">${sach.map(o).join("")}</div><h2 class="nhom">🎈 Chủ đề vui</h2>` : `<h1>Hôm nay con học gì?</h1>`}
       <div class="luoi">${vui.map(o).join("")}</div>
-      <div class="hang" style="margin-top:18px"><button class="nut xanh" id="hoiCo">🙋 Hỏi cô giáo</button><button class="nut" id="soDan">📒 Hình dán (${dan.length})</button><button class="nut la" id="gocTv">📺 Góc TV</button></div>`;
+      <div class="hang" style="margin-top:18px"><button class="nut xanh" id="hoiCo">🙋 Hỏi cô giáo</button><button class="nut" id="soDan">📒 Hình dán (${dan.length})</button><button class="nut la" id="gocTv">📺 Góc TV</button><button class="nut xanh" id="gocTruyen">📚 Góc truyện</button></div>`;
     man.querySelectorAll(".o").forEach((o) => (o.onclick = () => chayBai(D.bai.find((b) => b.id === o.dataset.id))));
     const ht = $("#hocTiep"); if (ht) ht.onclick = () => chayBai(tiep);
     $("#hoiCo").onclick = manHoiCo; $("#soDan").onclick = manDan; $("#gocTv").onclick = () => manTV();
+    $("#gocTruyen").onclick = () => manTruyen();
   }
 
   // ---------------- chạy một bài ----------------
@@ -729,6 +732,53 @@
     const phim = (e) => { if (e.key === "Escape") dong(); };
     const dong = () => { k.remove(); document.removeEventListener("keydown", phim); };
     k.querySelector("#dongTv").onclick = dong; document.addEventListener("keydown", phim);
+  }
+
+  // ---------------- Góc truyện: truyện tranh song ngữ Anh-Việt (tieng-anh/truyen/truyen.json) ----------------
+  // Truyện mở từ Global Digital Library (CC BY / CC BY-SA), tải bằng tools/tai-truyen-gdl.py. Máy của bé tự đọc chữ.
+  let TR = null;
+  async function napTruyen() { if (!TR) { try { TR = await (await fetch("tieng-anh/truyen/truyen.json")).json(); } catch { TR = { truyen: [] }; } } return TR; }
+  const TEN_CAP = { 1: "Cấp 1: rất ít chữ", 2: "Cấp 2: câu ngắn" };
+  async function manTruyen() {
+    const l = moiMan(); S.dangHoc = true; nutTren(true);
+    await napTruyen(); if (l !== S.luot) return;
+    L3.bang("📚", "Story time!", null);
+    const daDoc = ls.get("truyen_da_doc") || {};
+    const the = (x) => `<button class="o truyen" data-id="${esc(x.id)}"><img src="tieng-anh/truyen/${esc(x.trang[0].anh || "")}" alt="" loading="lazy"><span class="t">${esc(x.en)}</span><span class="s">${esc(x.vi)}${daDoc[x.id] ? " ✓" : ""}</span></button>`;
+    let h = "<h1>📚 Góc truyện</h1>";
+    if (!TR.truyen.length) h += "<p style=\"text-align:center\">Chưa có truyện. Bố mẹ chạy tools/tai-truyen-gdl.py để tải truyện.</p>";
+    for (const c of [1, 2]) {
+      const ds = TR.truyen.filter((x) => x.cap === c);
+      if (ds.length) h += `<h2 class="nhom">${TEN_CAP[c]}</h2><div class="luoi" style="grid-template-columns:repeat(auto-fill,minmax(170px,1fr))">${ds.map(the).join("")}</div>`;
+    }
+    h += `<div class="hang"><button class="nut la" id="ve">⬅ Quay lại</button></div><p style="text-align:center;font-size:14px;color:#8a6a2a">Truyện mở từ Global Digital Library, giữ tên tác giả, người vẽ, người dịch.</p>`;
+    man.innerHTML = h;
+    man.querySelectorAll(".truyen").forEach((o) => (o.onclick = () => docTruyen(TR.truyen.find((x) => x.id === o.dataset.id), 0)));
+    $("#ve").onclick = () => manChonBai();
+  }
+  function docTruyen(x, i) {
+    moiMan(); S.dangHoc = true;
+    if (!x) return manTruyen();
+    const N = x.trang.length, tr = x.trang[i], cuoi = i === N - 1, hienVi = ls.get("truyen_hien_vi") !== false;
+    L3.bang("📖", x.en, null);
+    man.innerHTML = `<div class="sach-truyen">
+        ${tr.anh ? `<img class="anh-truyen" src="tieng-anh/truyen/${esc(tr.anh)}" alt="">` : ""}
+        <div class="chu-truyen"><p class="en-truyen">${esc(tr.en)}</p>${hienVi && tr.vi ? `<p class="vi-truyen">${esc(tr.vi)}</p>` : ""}</div>
+        ${i === 0 || cuoi ? `<p class="cong-truyen">${esc(x.tac_gia.en)}${x.tac_gia.vi ? "<br>" + esc(x.tac_gia.vi) : ""}<br>Giấy phép ${esc(x.giay_phep.en)} · <a href="${esc(x.nguon.en)}" target="_blank" rel="noopener">bản gốc</a> · <a href="${esc(x.nguon.vi)}" target="_blank" rel="noopener">bản tiếng Việt</a></p>` : ""}
+        ${cuoi && x.ghi_cong && x.ghi_cong.length ? `<details class="cong-truyen" style="text-align:left"><summary>Ghi công đầy đủ (cho bố mẹ)</summary>${x.ghi_cong.map((c) => "<p>" + esc(c) + "</p>").join("")}</details>` : ""}
+      </div>
+      <div class="hang"><button class="nut xam" id="truoc" ${i === 0 ? "disabled" : ""}>◀</button><button class="nut xanh" id="doc">🔊 Cô đọc</button>
+        ${cuoi ? `<button class="nut" id="xong">🌟 Đọc xong!</button>` : `<button class="nut" id="sau">▶</button>`}</div>
+      <div class="hang"><span style="font-size:16px">Trang ${i + 1}/${N}</span><button class="nut la" id="ve" style="font-size:18px;padding:8px 16px">⬅ Các truyện</button>
+        <button class="nut xam" id="vi" style="font-size:18px;padding:8px 16px">${hienVi ? "Ẩn" : "Hiện"} tiếng Việt</button></div>`;
+    const doc = () => phat("txen:" + tr.en, ...(hienVi && tr.vi ? ["-", "txvi:" + tr.vi] : []));
+    $("#doc").onclick = doc;
+    if (i > 0) $("#truoc").onclick = () => docTruyen(x, i - 1);
+    if (!cuoi) $("#sau").onclick = () => docTruyen(x, i + 1);
+    else $("#xong").onclick = () => { const d = ls.get("truyen_da_doc") || {}; d[x.id] = 1; ls.set("truyen_da_doc", d); L3.vui(); phat("co:dung-1"); setTimeout(() => manTruyen(), 1800); };
+    $("#ve").onclick = () => manTruyen();
+    $("#vi").onclick = () => { ls.set("truyen_hien_vi", !hienVi); docTruyen(x, i); };
+    doc();
   }
 
   // ---------------- Hỏi cô giáo (trợ lý từ điển nhỏ) ----------------

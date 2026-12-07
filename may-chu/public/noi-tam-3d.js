@@ -102,9 +102,12 @@ window.NoiTam3D = (function () {
   const clock = new THREE.Clock();
   let chay = true;
   document.addEventListener("visibilitychange", () => { chay = !document.hidden; if (chay) { clock.getDelta(); loop(); } });
-  function loop() {
+  let tr = 0;   // giới hạn ~30 khung/giây: người học chỉ cần cô/người dẫn cử động nhẹ, không cần 60
+  function loop(now) {
     if (!chay) return;
     requestAnimationFrame(loop);
+    if (now - tr < 30) return;
+    tr = now || 0;
     const dt = Math.min(0.1, clock.getDelta()), t = clock.elapsedTime;
     den.forEach((d, i) => {
       d.bat += (d.dich - d.bat) * Math.min(1, dt * 3);                       // sáng dần cho mượt

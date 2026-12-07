@@ -111,7 +111,9 @@
     cam.up.set(0, 0, -1); cam.position.set(B.cx, 400, B.cz); cam.lookAt(B.cx, 0, B.cz); cam.updateMatrixWorld();
     const st = { rt: renderer.getRenderTarget(), cc: renderer.getClearColor(new T.Color()), ca: renderer.getClearAlpha(), au: renderer.shadowMap.autoUpdate, ov: scene.overrideMaterial, bg: scene.background, fog: scene.fog };
     renderer.shadowMap.autoUpdate = false; scene.overrideMaterial = hMat; scene.background = null; scene.fog = null;
+    if (K.cayLod) K.cayLod.forBake(true);   // cây phải là khối thật khi chụp từ trên xuống (kdt-cay.js)
     renderer.setRenderTarget(hRT); renderer.setClearColor(0x000000, 1); renderer.clear(); renderer.render(scene, cam);
+    if (K.cayLod) K.cayLod.forBake(false);
     scene.overrideMaterial = st.ov; scene.background = st.bg; scene.fog = st.fog;
     hide.forEach((o) => (o.visible = true));
     // tính che khuất theo đường chân trời (horizon AO) từ bản đồ độ cao

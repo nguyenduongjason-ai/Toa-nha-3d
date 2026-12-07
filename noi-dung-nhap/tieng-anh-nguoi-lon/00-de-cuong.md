@@ -1,6 +1,6 @@
 # Khoá: Tiếng Anh giao tiếp cho người đi làm
-- Dành cho: người lớn mới bắt đầu hoặc học lâu đã quên (trình độ A1 lên A2)
-- Mục tiêu: sau 12 bài, tự giới thiệu, mua bán, gọi điện, viết email ngắn, tiếp khách và giới thiệu doanh nghiệp trong 1 phút
+- Dành cho: người lớn mới bắt đầu hoặc học lâu đã quên (trình độ A1 lên A2, rồi B1 ở bài 13-24)
+- Mục tiêu: sau 12 bài đầu, tự giới thiệu, mua bán, gọi điện, viết email ngắn, tiếp khách và giới thiệu doanh nghiệp trong 1 phút
 - Cách học: mỗi bài 15-20 phút: đọc 4 đoạn cùng cô, đọc to câu mẫu, làm bài tập nhỏ dưới 10 phút. Mỗi tuần 2-3 bài, khoảng 1 tháng xong khoá.
 - Trạng thái: BẢN NHÁP, chờ chủ dự án duyệt
 
@@ -21,3 +21,21 @@
 - Bài 10: Nói về kế hoạch và mục tiêu (going to, will)
 - Bài 11: Xin lỗi và xử lý khi khách phàn nàn
 - Bài 12: Giới thiệu doanh nghiệp trong 1 phút và ôn tập
+
+## Phần 4: Họp, đàm phán, thuyết trình (B1)
+- Bài 13: Họp và phát biểu ý kiến
+- Bài 14: Đàm phán và thương lượng
+- Bài 15: Thuyết trình ngắn
+- Bài 16: Đi sân bay, khách sạn, du lịch
+
+## Phần 5: Đời sống và công việc (B1)
+- Bài 17: Sức khỏe và đi khám bệnh
+- Bài 18: Mạng xã hội và công nghệ
+- Bài 19: Xin việc và phỏng vấn
+- Bài 20: Trò chuyện xã giao và thời tiết
+
+## Phần 6: Nói như người bản xứ hơn (B1)
+- Bài 21: Tiền bạc, ngân hàng, thanh toán
+- Bài 22: Nhà hàng, món ăn Việt, khẩu vị
+- Bài 23: Góp ý, phản hồi và nhờ giúp đỡ
+- Bài 24: Ôn tập và tự giới thiệu 3 phút

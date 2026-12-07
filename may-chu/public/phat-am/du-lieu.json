@@ -1,0 +1,4238 @@
+{
+ "giong": "Anh–Mỹ (General American)",
+ "am": {
+  "i": {
+   "ten": "i dài",
+   "tu": [
+    "see",
+    "eat",
+    "green",
+    "key"
+   ],
+   "khau": "Miệng hơi cười, kéo dẹt sang hai bên; lưỡi nâng cao ở phía trước; kéo dài âm.",
+   "viet": "Gần như chữ \"i\" tiếng Việt nhưng dài hơn và căng hơn.",
+   "loi": "Đọc ngắn quá nên \"sheep\" (con cừu) nghe thành \"ship\" (con tàu).",
+   "mau_mp3": "am/am-close-front-unrounded-vowel.mp3"
+  },
+  "ɪ": {
+   "ten": "i ngắn",
+   "tu": [
+    "sit",
+    "big",
+    "fish",
+    "milk"
+   ],
+   "khau": "Môi thả lỏng, miệng mở hơn âm /i/ một chút, lưỡi thấp hơn; đọc thật ngắn.",
+   "viet": "Nằm giữa \"i\" và \"ê\" tiếng Việt, rất ngắn.",
+   "loi": "Kéo dài thành /i/: \"sit\" nghe như \"seat\".",
+   "mau_mp3": "am/am-near-close-near-front-unrounded-vowel.mp3"
+  },
+  "ɛ": {
+   "ten": "e",
+   "tu": [
+    "bed",
+    "red",
+    "ten",
+    "egg"
+   ],
+   "khau": "Miệng mở vừa, môi không tròn, lưỡi ở giữa phía trước.",
+   "viet": "Gần chữ \"e\" tiếng Việt (như trong \"xe\"), đọc ngắn.",
+   "loi": "Đọc thành \"ê\": \"bed\" nghe như \"bết\".",
+   "mau_mp3": "am/am-open-mid-front-unrounded-vowel.mp3"
+  },
+  "æ": {
+   "ten": "a bẹt",
+   "tu": [
+    "cat",
+    "bag",
+    "apple",
+    "hand"
+   ],
+   "khau": "Hạ hàm thật thấp, kéo miệng sang hai bên như hơi cười; lưỡi thấp phía trước.",
+   "viet": "Tiếng Việt không có. Nằm giữa \"e\" và \"a\": nói \"e\" rồi há miệng to dần.",
+   "loi": "Đọc thành \"e\" hoặc \"a\": \"bad\" (tệ) nghe như \"bed\" (giường).",
+   "mau_mp3": "am/am-near-open-front-unrounded-vowel.mp3"
+  },
+  "ɑ": {
+   "ten": "a dài",
+   "tu": [
+    "hot",
+    "father",
+    "stop",
+    "box"
+   ],
+   "khau": "Há miệng to, lưỡi thấp và lùi về sau, môi không tròn.",
+   "viet": "Gần chữ \"a\" tiếng Việt, kéo dài hơn. Giọng Mỹ đọc \"hot\" là /hɑt/ chứ không phải \"hót\".",
+   "loi": "Đọc \"hot\", \"stop\" bằng âm \"o\" như giọng Anh hoặc như tiếng Việt.",
+   "mau_mp3": "am/am-open-back-unrounded-vowel.mp3"
+  },
+  "ɔ": {
+   "ten": "o",
+   "tu": [
+    "law",
+    "saw",
+    "call",
+    "talk"
+   ],
+   "khau": "Môi tròn vừa phải, miệng mở khá rộng, lưỡi lùi sau.",
+   "viet": "Gần chữ \"o\" tiếng Việt (như \"to\"). Nhiều người Mỹ đọc âm này gần giống /ɑ/.",
+   "loi": "Thêm \"l\" rõ thành \"tôn\" khi đọc \"talk\": chữ l trong \"talk\" là chữ câm.",
+   "mau_mp3": "am/am-open-mid-back-rounded-vowel.mp3"
+  },
+  "ʊ": {
+   "ten": "u ngắn",
+   "tu": [
+    "book",
+    "good",
+    "foot",
+    "put"
+   ],
+   "khau": "Môi tròn nhẹ, thả lỏng, lưỡi cao phía sau; đọc ngắn.",
+   "viet": "Gần \"u\" tiếng Việt nhưng ngắn và lỏng hơn, hơi ngả về \"ư\".",
+   "loi": "Kéo dài thành /u/: \"full\" (no) nghe như \"fool\" (kẻ ngốc).",
+   "mau_mp3": "am/am-near-close-near-back-rounded-vowel.mp3"
+  },
+  "u": {
+   "ten": "u dài",
+   "tu": [
+    "food",
+    "blue",
+    "school",
+    "two"
+   ],
+   "khau": "Chu môi tròn ra trước, lưỡi cao phía sau, kéo dài.",
+   "viet": "Gần chữ \"u\" tiếng Việt, kéo dài và chu môi nhiều hơn.",
+   "loi": "Đọc ngắn và không chu môi.",
+   "mau_mp3": "am/am-close-back-rounded-vowel.mp3"
+  },
+  "ʌ": {
+   "ten": "ă / â",
+   "tu": [
+    "cup",
+    "bus",
+    "sun",
+    "love"
+   ],
+   "khau": "Miệng mở vừa, thả lỏng, môi không tròn; đọc ngắn, dứt khoát.",
+   "viet": "Gần \"ă\" hoặc \"â\" tiếng Việt (như \"ăn\", \"cân\").",
+   "loi": "Đọc thành \"a\" dài: \"cut\" (cắt) nghe như \"cat\" (con mèo).",
+   "mau_mp3": "am/am-open-mid-back-unrounded-vowel.mp3"
+  },
+  "ə": {
+   "ten": "ơ nhẹ (schwa)",
+   "tu": [
+    "about",
+    "banana",
+    "sofa",
+    "today"
+   ],
+   "khau": "Mọi thứ thả lỏng hoàn toàn, miệng hé, đọc rất nhẹ và rất ngắn.",
+   "viet": "Như chữ \"ơ\" đọc lướt, không nhấn. Đây là âm hay gặp nhất trong tiếng Anh: chỉ nằm ở vần KHÔNG nhấn.",
+   "loi": "Đọc rõ từng chữ: \"banana\" thành \"ba-na-na\", đúng ra là /bəˈnænə/.",
+   "mau_mp3": "am/am-mid-central-vowel.mp3"
+  },
+  "ɝ": {
+   "ten": "ơ có r (nhấn)",
+   "tu": [
+    "bird",
+    "her",
+    "work",
+    "nurse"
+   ],
+   "khau": "Đọc \"ơ\" trong khi cong đầu lưỡi lên (không chạm vòm miệng), môi hơi tròn.",
+   "viet": "Như \"ơ\" + cong lưỡi. Đây là âm đặc trưng của giọng Mỹ.",
+   "loi": "Bỏ mất \"r\": \"work\" nghe như \"wok\".",
+   "mau_mp3": null
+  },
+  "ɚ": {
+   "ten": "ơ có r (nhẹ)",
+   "tu": [
+    "teacher",
+    "water",
+    "doctor",
+    "mother"
+   ],
+   "khau": "Giống /ɝ/ nhưng ngắn và nhẹ, nằm ở vần không nhấn, thường ở cuối từ (-er, -or).",
+   "viet": "Như \"ơ\" lướt + cong lưỡi.",
+   "loi": "Đọc \"teacher\" thành \"ti-chơ\" mà không cong lưỡi.",
+   "mau_mp3": null
+  },
+  "eɪ": {
+   "ten": "ây",
+   "tu": [
+    "day",
+    "name",
+    "rain",
+    "eight"
+   ],
+   "khau": "Bắt đầu ở /e/ rồi trượt nhẹ lên /ɪ/.",
+   "viet": "Gần \"ây\" tiếng Việt (như \"đây\").",
+   "loi": "Đọc thành \"ê\" đơn, mất phần trượt: \"name\" thành \"nêm\".",
+   "mau_mp3": null
+  },
+  "aɪ": {
+   "ten": "ai",
+   "tu": [
+    "my",
+    "five",
+    "time",
+    "buy"
+   ],
+   "khau": "Bắt đầu há miệng như /a/ rồi trượt lên /ɪ/.",
+   "viet": "Như \"ai\" tiếng Việt.",
+   "loi": "Quên âm cuối của từ: \"five\" thành \"phai\", \"time\" thành \"tai\".",
+   "mau_mp3": null
+  },
+  "ɔɪ": {
+   "ten": "oi",
+   "tu": [
+    "boy",
+    "toy",
+    "coin",
+    "noise"
+   ],
+   "khau": "Bắt đầu tròn môi /ɔ/ rồi trượt lên /ɪ/.",
+   "viet": "Như \"oi\" tiếng Việt.",
+   "loi": "Thường đọc đúng; nhớ giữ âm cuối /n/, /z/ trong \"coin\", \"noise\".",
+   "mau_mp3": null
+  },
+  "aʊ": {
+   "ten": "ao",
+   "tu": [
+    "now",
+    "house",
+    "out",
+    "down"
+   ],
+   "khau": "Bắt đầu há miệng /a/ rồi chu môi trượt về /ʊ/.",
+   "viet": "Như \"ao\" tiếng Việt.",
+   "loi": "Bỏ âm cuối: \"house\" thành \"hao\", \"out\" thành \"ao\".",
+   "mau_mp3": null
+  },
+  "oʊ": {
+   "ten": "âu / ôu",
+   "tu": [
+    "go",
+    "home",
+    "phone",
+    "slow"
+   ],
+   "khau": "Bắt đầu ở \"ô\" rồi chu môi tròn hơn, trượt về /ʊ/.",
+   "viet": "Như \"ô\" kết thúc bằng \"u\" nhẹ: \"gô-u\".",
+   "loi": "Đọc thành \"ô\" đơn: \"go\" thành \"gô\", \"phone\" thành \"phôn\".",
+   "mau_mp3": null
+  },
+  "ɪr": {
+   "ten": "ia + r",
+   "tu": [
+    "near",
+    "ear",
+    "here",
+    "beer"
+   ],
+   "khau": "Đọc /ɪ/ rồi cong lưỡi lên thành /r/.",
+   "viet": "Gần \"ia\" + cong lưỡi.",
+   "loi": "Đọc thành \"nia\", \"hia\" mà không có r.",
+   "mau_mp3": null
+  },
+  "ɛr": {
+   "ten": "e + r",
+   "tu": [
+    "hair",
+    "chair",
+    "care",
+    "where"
+   ],
+   "khau": "Đọc /ɛ/ rồi cong lưỡi lên.",
+   "viet": "Gần \"e\" + cong lưỡi (\"he-r\").",
+   "loi": "Đọc thành \"he\", \"che\" bỏ r.",
+   "mau_mp3": null
+  },
+  "ɑr": {
+   "ten": "a + r",
+   "tu": [
+    "car",
+    "star",
+    "park",
+    "heart"
+   ],
+   "khau": "Há miệng /ɑ/ rồi cong lưỡi lên.",
+   "viet": "Gần \"a\" + cong lưỡi.",
+   "loi": "Đọc \"car\" thành \"ca\" như giọng Anh; giọng Mỹ phải có r.",
+   "mau_mp3": null
+  },
+  "ɔr": {
+   "ten": "o + r",
+   "tu": [
+    "more",
+    "door",
+    "four",
+    "horse"
+   ],
+   "khau": "Tròn môi /ɔ/ rồi cong lưỡi lên.",
+   "viet": "Gần \"o\" + cong lưỡi.",
+   "loi": "Đọc \"four\" thành \"pho\".",
+   "mau_mp3": null
+  },
+  "ʊr": {
+   "ten": "u + r",
+   "tu": [
+    "tour",
+    "sure",
+    "poor"
+   ],
+   "khau": "Môi tròn /ʊ/ rồi cong lưỡi lên.",
+   "viet": "Gần \"ua\" + cong lưỡi.",
+   "loi": "Đọc \"sure\" thành \"sua\".",
+   "mau_mp3": null
+  },
+  "p": {
+   "ten": "p",
+   "tu": [
+    "pen",
+    "cup",
+    "happy"
+   ],
+   "khau": "Mím hai môi, giữ hơi rồi bật ra mạnh. Đầu từ có luồng hơi (để tờ giấy trước miệng sẽ thấy rung).",
+   "viet": "Tiếng Việt chỉ có \"p\" ở cuối (\"đẹp\"); tiếng Anh có ở đầu từ và phải bật hơi.",
+   "loi": "Đọc \"pen\" thành \"ben\" hoặc \"phen\"; nuốt \"p\" cuối trong \"cup\".",
+   "mau_mp3": "am/am-voiceless-bilabial-plosive.mp3"
+  },
+  "b": {
+   "ten": "b",
+   "tu": [
+    "bag",
+    "job",
+    "baby"
+   ],
+   "khau": "Mím môi rồi bật ra, cổ họng rung.",
+   "viet": "Gần \"b\" tiếng Việt.",
+   "loi": "Cuối từ không khép môi: \"job\" thành \"jo\".",
+   "mau_mp3": "am/am-voiced-bilabial-plosive.mp3"
+  },
+  "t": {
+   "ten": "t",
+   "tu": [
+    "ten",
+    "cat",
+    "time"
+   ],
+   "khau": "Đầu lưỡi chạm lợi ngay sau răng trên rồi bật ra có hơi.",
+   "viet": "Gần \"th\" tiếng Việt khi ở đầu từ (vì có hơi). Giọng Mỹ: \"t\" giữa hai nguyên âm đọc nhanh gần \"đ\" (water ≈ \"wa-đơ\").",
+   "loi": "Nuốt \"t\" cuối: \"cat\" thành \"ca\".",
+   "mau_mp3": "am/am-voiceless-alveolar-plosive.mp3"
+  },
+  "d": {
+   "ten": "d",
+   "tu": [
+    "dog",
+    "bed",
+    "red"
+   ],
+   "khau": "Đầu lưỡi chạm lợi sau răng trên, cổ họng rung, bật nhẹ.",
+   "viet": "Gần \"đ\" tiếng Việt (KHÔNG phải \"d\" tiếng Việt, vì \"d\" Việt đọc như /z/).",
+   "loi": "Bỏ \"d\" cuối: \"bed\" thành \"be\".",
+   "mau_mp3": "am/am-voiced-alveolar-plosive.mp3"
+  },
+  "k": {
+   "ten": "k",
+   "tu": [
+    "key",
+    "book",
+    "cake"
+   ],
+   "khau": "Cuống lưỡi chạm vòm mềm phía sau rồi bật ra có hơi.",
+   "viet": "Đầu từ gần \"kh\" nhẹ (có hơi); cuối từ như \"c\" trong \"các\" nhưng phải bật nhẹ.",
+   "loi": "Nuốt \"k\" cuối: \"book\" thành \"bu\".",
+   "mau_mp3": "am/am-voiceless-velar-plosive.mp3"
+  },
+  "g": {
+   "ten": "g",
+   "tu": [
+    "go",
+    "big",
+    "egg"
+   ],
+   "khau": "Cuống lưỡi chạm vòm mềm, cổ họng rung.",
+   "viet": "Gần \"g\" tiếng Việt.",
+   "loi": "Bỏ \"g\" cuối hoặc đọc thành \"c\".",
+   "mau_mp3": "am/am-voiced-velar-plosive.mp3"
+  },
+  "f": {
+   "ten": "f",
+   "tu": [
+    "fish",
+    "five",
+    "coffee"
+   ],
+   "khau": "Răng trên chạm nhẹ môi dưới, thổi hơi, cổ họng không rung.",
+   "viet": "Như \"ph\" tiếng Việt.",
+   "loi": "Quên âm \"f\" cuối (\"leaf\" thành \"li\").",
+   "mau_mp3": "am/am-voiceless-labiodental-fricative.mp3"
+  },
+  "v": {
+   "ten": "v",
+   "tu": [
+    "very",
+    "five",
+    "love"
+   ],
+   "khau": "Như /f/ nhưng cổ họng rung.",
+   "viet": "Như \"v\" tiếng Việt.",
+   "loi": "Bỏ \"v\" cuối: \"five\" thành \"phai\", \"love\" thành \"lơ\".",
+   "mau_mp3": "am/am-voiced-labiodental-fricative.mp3"
+  },
+  "θ": {
+   "ten": "th không rung",
+   "tu": [
+    "think",
+    "three",
+    "mouth"
+   ],
+   "khau": "Thè đầu lưỡi giữa hai hàm răng, thổi hơi qua, cổ họng không rung.",
+   "viet": "Tiếng Việt KHÔNG có. Không phải \"th\" tiếng Việt.",
+   "loi": "Đọc thành \"s\" hoặc \"th\" Việt: \"think\" nghe như \"sink\".",
+   "mau_mp3": "am/am-voiceless-dental-fricative.mp3"
+  },
+  "ð": {
+   "ten": "th rung",
+   "tu": [
+    "this",
+    "mother",
+    "they"
+   ],
+   "khau": "Như /θ/ (lưỡi giữa hai răng) nhưng cổ họng rung.",
+   "viet": "Tiếng Việt không có. Gần \"đ\" nhưng lưỡi đặt giữa răng và kéo dài được.",
+   "loi": "Đọc thành \"d/đ\": \"they\" nghe như \"day\".",
+   "mau_mp3": "am/am-voiced-dental-fricative.mp3"
+  },
+  "s": {
+   "ten": "s",
+   "tu": [
+    "sun",
+    "bus",
+    "city"
+   ],
+   "khau": "Đầu lưỡi gần lợi trên, thổi hơi qua khe hẹp, không rung.",
+   "viet": "Như \"x\" tiếng Việt.",
+   "loi": "Bỏ \"s\" cuối: \"bus\" thành \"bớt\".",
+   "mau_mp3": "am/am-voiceless-alveolar-sibilant.mp3"
+  },
+  "z": {
+   "ten": "z",
+   "tu": [
+    "zoo",
+    "zero",
+    "nose"
+   ],
+   "khau": "Như /s/ nhưng cổ họng rung, nghe như tiếng ong \"zzz\".",
+   "viet": "Như \"d\" tiếng Việt giọng Bắc.",
+   "loi": "Đọc thành /s/ hoặc bỏ hẳn: \"nose\" thành \"nâu\".",
+   "mau_mp3": "am/am-voiced-alveolar-sibilant.mp3"
+  },
+  "ʃ": {
+   "ten": "sh",
+   "tu": [
+    "she",
+    "shoe",
+    "fish"
+   ],
+   "khau": "Chu môi tròn ra, lưỡi lùi sau một chút so với /s/, thổi hơi mạnh.",
+   "viet": "Gần \"s\" uốn lưỡi (như người miền Trung đọc \"sông\") nhưng chu môi.",
+   "loi": "Đọc thành \"x\": \"she\" nghe như \"see\".",
+   "mau_mp3": "am/am-voiceless-palato-alveolar-sibilant.mp3"
+  },
+  "ʒ": {
+   "ten": "zh",
+   "tu": [
+    "usually",
+    "measure",
+    "vision"
+   ],
+   "khau": "Như /ʃ/ nhưng cổ họng rung.",
+   "viet": "Gần \"r\" giọng Nam đọc mềm, hoặc \"gi\" kéo dài, chu môi.",
+   "loi": "Đọc thành \"z\" hoặc \"s\".",
+   "mau_mp3": "am/am-voiced-palato-alveolar-sibilant.mp3"
+  },
+  "h": {
+   "ten": "h",
+   "tu": [
+    "hat",
+    "hello",
+    "who"
+   ],
+   "khau": "Thở hơi nhẹ ra từ cổ họng, miệng để sẵn ở nguyên âm sau.",
+   "viet": "Như \"h\" tiếng Việt.",
+   "loi": "Thường đọc đúng; chữ \"h\" trong \"hour\", \"honest\" thì câm.",
+   "mau_mp3": "am/am-voiceless-glottal-fricative.mp3"
+  },
+  "tʃ": {
+   "ten": "ch",
+   "tu": [
+    "cheese",
+    "watch",
+    "child"
+   ],
+   "khau": "Chu môi, lưỡi chạm lợi rồi bật ra thành /ʃ/: t + sh.",
+   "viet": "Gần \"ch\" tiếng Việt nhưng chu môi và có hơi mạnh hơn.",
+   "loi": "Bỏ âm cuối: \"watch\" thành \"wot\".",
+   "mau_mp3": "am/am-voiceless-palato-alveolar-affricate.mp3"
+  },
+  "dʒ": {
+   "ten": "j",
+   "tu": [
+    "juice",
+    "orange",
+    "jump"
+   ],
+   "khau": "Như /tʃ/ nhưng cổ họng rung: d + zh.",
+   "viet": "Gần \"gi\" tiếng Việt đọc mạnh, chu môi.",
+   "loi": "Đọc thành \"d\" hoặc \"z\"; bỏ âm cuối của \"orange\".",
+   "mau_mp3": "am/am-voiced-palato-alveolar-affricate.mp3"
+  },
+  "m": {
+   "ten": "m",
+   "tu": [
+    "man",
+    "swim",
+    "summer"
+   ],
+   "khau": "Mím môi, hơi đi qua mũi.",
+   "viet": "Như \"m\" tiếng Việt.",
+   "loi": "Thường đọc đúng.",
+   "mau_mp3": "am/am-bilabial-nasal.mp3"
+  },
+  "n": {
+   "ten": "n",
+   "tu": [
+    "no",
+    "nine",
+    "dinner"
+   ],
+   "khau": "Đầu lưỡi chạm lợi trên, hơi đi qua mũi.",
+   "viet": "Như \"n\" tiếng Việt.",
+   "loi": "Lẫn \"n\" với \"l\" (\"night\" và \"light\"), hay gặp ở một số vùng.",
+   "mau_mp3": "am/am-alveolar-nasal.mp3"
+  },
+  "ŋ": {
+   "ten": "ng",
+   "tu": [
+    "sing",
+    "ring",
+    "long"
+   ],
+   "khau": "Cuống lưỡi chạm vòm mềm, hơi đi qua mũi; không bật thêm \"g\".",
+   "viet": "Như \"ng\" cuối tiếng Việt (\"sang\").",
+   "loi": "Thêm \"g\" bật ra: \"sing\" thành \"sing-g\".",
+   "mau_mp3": "am/am-velar-nasal.mp3"
+  },
+  "l": {
+   "ten": "l",
+   "tu": [
+    "leg",
+    "look",
+    "ball"
+   ],
+   "khau": "Đầu lưỡi chạm lợi trên, hơi đi hai bên lưỡi. Ở cuối từ vẫn phải chạm lưỡi.",
+   "viet": "Đầu từ như \"l\" tiếng Việt. Tiếng Việt không có \"l\" cuối từ.",
+   "loi": "Bỏ \"l\" cuối hoặc đọc thành \"u\": \"ball\" thành \"bo\".",
+   "mau_mp3": "am/am-alveolar-lateral-approximant.mp3"
+  },
+  "r": {
+   "ten": "r",
+   "tu": [
+    "run",
+    "rice",
+    "right"
+   ],
+   "khau": "Cong đầu lưỡi lên, KHÔNG chạm vòm miệng, môi hơi tròn. Không rung lưỡi.",
+   "viet": "Khác \"r\" tiếng Việt. Gần \"r\" giọng Nam đọc mềm, không rung.",
+   "loi": "Đọc thành \"z\" hoặc \"l\": \"right\" nghe như \"light\".",
+   "mau_mp3": "am/am-postalveolar-approximant.mp3"
+  },
+  "w": {
+   "ten": "w",
+   "tu": [
+    "we",
+    "window",
+    "sweet"
+   ],
+   "khau": "Chu môi tròn như /u/ rồi mở nhanh ra nguyên âm sau.",
+   "viet": "Gần \"qu/oa\" tiếng Việt (\"we\" ≈ \"uy\").",
+   "loi": "Đọc thành \"v\": \"wine\" nghe như \"vine\".",
+   "mau_mp3": "am/am-voiced-labio-velar-approximant.mp3"
+  },
+  "j": {
+   "ten": "y",
+   "tu": [
+    "yes",
+    "you",
+    "yellow"
+   ],
+   "khau": "Lưỡi nâng cao như /i/ rồi lướt nhanh sang nguyên âm sau.",
+   "viet": "Như \"d\" giọng Nam hoặc \"y\" trong \"yêu\".",
+   "loi": "Thường đọc đúng.",
+   "mau_mp3": "am/am-palatal-approximant.mp3"
+  }
+ },
+ "tu": {
+  "see": {
+   "ipa": "si",
+   "nghia": "nhìn thấy",
+   "mp3": "am/tu-see.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "eat": {
+   "ipa": "it",
+   "nghia": "ăn",
+   "mp3": "am/tu-eat.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "green": {
+   "ipa": "grin",
+   "nghia": "màu xanh lá",
+   "mp3": "am/tu-green.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "key": {
+   "ipa": "ki",
+   "nghia": "chìa khóa",
+   "mp3": "am/tu-key.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "sit": {
+   "ipa": "sɪt",
+   "nghia": "ngồi",
+   "mp3": "am/tu-sit.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "big": {
+   "ipa": "bɪg",
+   "nghia": "to",
+   "mp3": "am/tu-big.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "fish": {
+   "ipa": "fɪʃ",
+   "nghia": "con cá",
+   "mp3": "am/tu-fish.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "milk": {
+   "ipa": "mɪlk",
+   "nghia": "sữa",
+   "mp3": "am/tu-milk.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "bed": {
+   "ipa": "bɛd",
+   "nghia": "cái giường",
+   "mp3": "am/tu-bed.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "red": {
+   "ipa": "rɛd",
+   "nghia": "màu đỏ",
+   "mp3": "am/tu-red.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "ten": {
+   "ipa": "tɛn",
+   "nghia": "số mười",
+   "mp3": "am/tu-ten.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "egg": {
+   "ipa": "ɛg",
+   "nghia": "quả trứng",
+   "mp3": "am/tu-egg.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "cat": {
+   "ipa": "kæt",
+   "nghia": "con mèo",
+   "mp3": "am/tu-cat.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "bag": {
+   "ipa": "bæg",
+   "nghia": "cái túi",
+   "mp3": "am/tu-bag.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "apple": {
+   "ipa": "ˈæpəl",
+   "nghia": "quả táo",
+   "mp3": "am/tu-apple.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "hand": {
+   "ipa": "hænd",
+   "nghia": "bàn tay",
+   "mp3": "am/tu-hand.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "hot": {
+   "ipa": "hɑt",
+   "nghia": "nóng",
+   "mp3": "am/tu-hot.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "father": {
+   "ipa": "ˈfɑðɚ",
+   "nghia": "bố",
+   "mp3": "am/tu-father.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "stop": {
+   "ipa": "stɑp",
+   "nghia": "dừng lại",
+   "mp3": "am/tu-stop.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "box": {
+   "ipa": "bɑks",
+   "nghia": "cái hộp",
+   "mp3": "am/tu-box.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "law": {
+   "ipa": "lɔ",
+   "nghia": "luật",
+   "mp3": "am/tu-law.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "saw": {
+   "ipa": "sɔ",
+   "nghia": "đã nhìn thấy",
+   "mp3": "am/tu-saw.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "call": {
+   "ipa": "kɔl",
+   "nghia": "gọi",
+   "mp3": "am/tu-call.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "talk": {
+   "ipa": "tɔk",
+   "nghia": "nói chuyện",
+   "mp3": "am/tu-talk.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "book": {
+   "ipa": "bʊk",
+   "nghia": "quyển sách",
+   "mp3": "am/tu-book.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "good": {
+   "ipa": "gʊd",
+   "nghia": "tốt",
+   "mp3": "am/tu-good.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "foot": {
+   "ipa": "fʊt",
+   "nghia": "bàn chân",
+   "mp3": "am/tu-foot.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "put": {
+   "ipa": "pʊt",
+   "nghia": "đặt, để",
+   "mp3": "am/tu-put.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "food": {
+   "ipa": "fud",
+   "nghia": "đồ ăn",
+   "mp3": "am/tu-food.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "blue": {
+   "ipa": "blu",
+   "nghia": "màu xanh dương",
+   "mp3": "am/tu-blue.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "school": {
+   "ipa": "skul",
+   "nghia": "trường học",
+   "mp3": "am/tu-school.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "two": {
+   "ipa": "tu",
+   "nghia": "số hai",
+   "mp3": "am/tu-two.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "cup": {
+   "ipa": "kʌp",
+   "nghia": "cái cốc",
+   "mp3": "am/tu-cup.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "bus": {
+   "ipa": "bʌs",
+   "nghia": "xe buýt",
+   "mp3": "am/tu-bus.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "sun": {
+   "ipa": "sʌn",
+   "nghia": "mặt trời",
+   "mp3": "am/tu-sun.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "love": {
+   "ipa": "lʌv",
+   "nghia": "yêu",
+   "mp3": "am/tu-love.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "about": {
+   "ipa": "əˈbaʊt",
+   "nghia": "về, khoảng",
+   "mp3": "am/tu-about.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "banana": {
+   "ipa": "bəˈnænə",
+   "nghia": "quả chuối",
+   "mp3": "am/tu-banana.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "sofa": {
+   "ipa": "ˈsoʊfə",
+   "nghia": "ghế sô-pha",
+   "mp3": "am/tu-sofa.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "today": {
+   "ipa": "təˈdeɪ",
+   "nghia": "hôm nay",
+   "mp3": "am/tu-today.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "bird": {
+   "ipa": "bɝd",
+   "nghia": "con chim",
+   "mp3": "am/tu-bird.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "her": {
+   "ipa": "hɝ",
+   "nghia": "cô ấy",
+   "mp3": "am/tu-her.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "work": {
+   "ipa": "wɝk",
+   "nghia": "làm việc",
+   "mp3": "am/tu-work.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "nurse": {
+   "ipa": "nɝs",
+   "nghia": "y tá",
+   "mp3": "am/tu-nurse.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "teacher": {
+   "ipa": "ˈtitʃɚ",
+   "nghia": "giáo viên",
+   "mp3": "am/tu-teacher.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "water": {
+   "ipa": "ˈwɔtɚ",
+   "nghia": "nước",
+   "mp3": "am/tu-water.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "doctor": {
+   "ipa": "ˈdɑktɚ",
+   "nghia": "bác sĩ",
+   "mp3": "am/tu-doctor.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "mother": {
+   "ipa": "ˈmʌðɚ",
+   "nghia": "mẹ",
+   "mp3": "am/tu-mother.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "day": {
+   "ipa": "deɪ",
+   "nghia": "ngày",
+   "mp3": "am/tu-day.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "name": {
+   "ipa": "neɪm",
+   "nghia": "tên",
+   "mp3": "am/tu-name.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "rain": {
+   "ipa": "reɪn",
+   "nghia": "mưa",
+   "mp3": "am/tu-rain.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "eight": {
+   "ipa": "eɪt",
+   "nghia": "số tám",
+   "mp3": "am/tu-eight.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "my": {
+   "ipa": "maɪ",
+   "nghia": "của tôi",
+   "mp3": "am/tu-my.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "five": {
+   "ipa": "faɪv",
+   "nghia": "số năm",
+   "mp3": "am/tu-five.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "time": {
+   "ipa": "taɪm",
+   "nghia": "thời gian",
+   "mp3": "am/tu-time.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "buy": {
+   "ipa": "baɪ",
+   "nghia": "mua",
+   "mp3": "am/tu-buy.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "boy": {
+   "ipa": "bɔɪ",
+   "nghia": "cậu bé",
+   "mp3": "am/tu-boy.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "toy": {
+   "ipa": "tɔɪ",
+   "nghia": "đồ chơi",
+   "mp3": "am/tu-toy.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "coin": {
+   "ipa": "kɔɪn",
+   "nghia": "đồng xu",
+   "mp3": "am/tu-coin.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "noise": {
+   "ipa": "nɔɪz",
+   "nghia": "tiếng ồn",
+   "mp3": "am/tu-noise.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "now": {
+   "ipa": "naʊ",
+   "nghia": "bây giờ",
+   "mp3": "am/tu-now.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "house": {
+   "ipa": "haʊs",
+   "nghia": "ngôi nhà",
+   "mp3": "am/tu-house.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "out": {
+   "ipa": "aʊt",
+   "nghia": "ra ngoài",
+   "mp3": "am/tu-out.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "down": {
+   "ipa": "daʊn",
+   "nghia": "xuống",
+   "mp3": "am/tu-down.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "go": {
+   "ipa": "goʊ",
+   "nghia": "đi",
+   "mp3": "am/tu-go.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "home": {
+   "ipa": "hoʊm",
+   "nghia": "nhà",
+   "mp3": "am/tu-home.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "phone": {
+   "ipa": "foʊn",
+   "nghia": "điện thoại",
+   "mp3": "am/tu-phone.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "slow": {
+   "ipa": "sloʊ",
+   "nghia": "chậm",
+   "mp3": "am/tu-slow.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "near": {
+   "ipa": "nɪr",
+   "nghia": "gần",
+   "mp3": "am/tu-near.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "ear": {
+   "ipa": "ir",
+   "nghia": "cái tai",
+   "mp3": "am/tu-ear.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "here": {
+   "ipa": "hir",
+   "nghia": "ở đây",
+   "mp3": "am/tu-here.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "beer": {
+   "ipa": "bɪr",
+   "nghia": "bia",
+   "mp3": "am/tu-beer.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "hair": {
+   "ipa": "hɛr",
+   "nghia": "tóc",
+   "mp3": "am/tu-hair.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "chair": {
+   "ipa": "tʃɛr",
+   "nghia": "cái ghế",
+   "mp3": "am/tu-chair.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "care": {
+   "ipa": "kɛr",
+   "nghia": "chăm sóc",
+   "mp3": "am/tu-care.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "where": {
+   "ipa": "wɛr",
+   "nghia": "ở đâu",
+   "mp3": "am/tu-where.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "car": {
+   "ipa": "kɑr",
+   "nghia": "ô tô",
+   "mp3": "am/tu-car.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "star": {
+   "ipa": "stɑr",
+   "nghia": "ngôi sao",
+   "mp3": "am/tu-star.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "park": {
+   "ipa": "pɑrk",
+   "nghia": "công viên",
+   "mp3": "am/tu-park.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "heart": {
+   "ipa": "hɑrt",
+   "nghia": "trái tim",
+   "mp3": "am/tu-heart.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "more": {
+   "ipa": "mɔr",
+   "nghia": "nhiều hơn",
+   "mp3": "am/tu-more.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "door": {
+   "ipa": "dɔr",
+   "nghia": "cửa",
+   "mp3": "am/tu-door.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "four": {
+   "ipa": "fɔr",
+   "nghia": "số bốn",
+   "mp3": "am/tu-four.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "horse": {
+   "ipa": "hɔrs",
+   "nghia": "con ngựa",
+   "mp3": "am/tu-horse.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "tour": {
+   "ipa": "tʊr",
+   "nghia": "chuyến tham quan",
+   "mp3": "am/tu-tour.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "sure": {
+   "ipa": "ʃʊr",
+   "nghia": "chắc chắn",
+   "mp3": "am/tu-sure.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "poor": {
+   "ipa": "pur",
+   "nghia": "nghèo",
+   "mp3": "am/tu-poor.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "pen": {
+   "ipa": "pɛn",
+   "nghia": "cái bút",
+   "mp3": "am/tu-pen.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "happy": {
+   "ipa": "ˈhæpi",
+   "nghia": "vui",
+   "mp3": "am/tu-happy.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "job": {
+   "ipa": "dʒɑb",
+   "nghia": "công việc",
+   "mp3": "am/tu-job.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "baby": {
+   "ipa": "ˈbeɪbi",
+   "nghia": "em bé",
+   "mp3": "am/tu-baby.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "dog": {
+   "ipa": "dɔg",
+   "nghia": "con chó",
+   "mp3": "am/tu-dog.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "cake": {
+   "ipa": "keɪk",
+   "nghia": "bánh ngọt",
+   "mp3": "am/tu-cake.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "coffee": {
+   "ipa": "ˈkɑfi",
+   "nghia": "cà phê",
+   "mp3": "am/tu-coffee.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "very": {
+   "ipa": "ˈvɛri",
+   "nghia": "rất",
+   "mp3": "am/tu-very.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "think": {
+   "ipa": "θɪŋk",
+   "nghia": "nghĩ",
+   "mp3": "am/tu-think.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "three": {
+   "ipa": "θri",
+   "nghia": "số ba",
+   "mp3": "am/tu-three.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "mouth": {
+   "ipa": "maʊθ",
+   "nghia": "cái miệng",
+   "mp3": "am/tu-mouth.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "this": {
+   "ipa": "ðɪs",
+   "nghia": "cái này",
+   "mp3": "am/tu-this.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "they": {
+   "ipa": "ðeɪ",
+   "nghia": "họ",
+   "mp3": "am/tu-they.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "city": {
+   "ipa": "ˈsɪti",
+   "nghia": "thành phố",
+   "mp3": "am/tu-city.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "zoo": {
+   "ipa": "zu",
+   "nghia": "sở thú",
+   "mp3": "am/tu-zoo.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "zero": {
+   "ipa": "ˈzɪroʊ",
+   "nghia": "số không",
+   "mp3": "am/tu-zero.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "nose": {
+   "ipa": "noʊz",
+   "nghia": "cái mũi",
+   "mp3": "am/tu-nose.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "she": {
+   "ipa": "ʃi",
+   "nghia": "cô ấy",
+   "mp3": "am/tu-she.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "shoe": {
+   "ipa": "ʃu",
+   "nghia": "chiếc giày",
+   "mp3": "am/tu-shoe.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "usually": {
+   "ipa": "ˈjuʒuəli",
+   "nghia": "thường thường",
+   "mp3": "am/tu-usually.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "measure": {
+   "ipa": "ˈmɛʒɚ",
+   "nghia": "đo",
+   "mp3": "am/tu-measure.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "vision": {
+   "ipa": "ˈvɪʒən",
+   "nghia": "tầm nhìn",
+   "mp3": "am/tu-vision.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "hat": {
+   "ipa": "hæt",
+   "nghia": "cái mũ",
+   "mp3": "am/tu-hat.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "hello": {
+   "ipa": "həˈloʊ",
+   "nghia": "xin chào",
+   "mp3": "am/tu-hello.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "who": {
+   "ipa": "hu",
+   "nghia": "ai",
+   "mp3": "am/tu-who.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "cheese": {
+   "ipa": "tʃiz",
+   "nghia": "phô mai",
+   "mp3": "am/tu-cheese.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "watch": {
+   "ipa": "wɑtʃ",
+   "nghia": "đồng hồ, xem",
+   "mp3": "am/tu-watch.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "child": {
+   "ipa": "tʃaɪld",
+   "nghia": "đứa trẻ",
+   "mp3": "am/tu-child.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "juice": {
+   "ipa": "dʒus",
+   "nghia": "nước ép",
+   "mp3": "am/tu-juice.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "orange": {
+   "ipa": "ˈɔrəndʒ",
+   "nghia": "quả cam",
+   "mp3": "am/tu-orange.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "jump": {
+   "ipa": "dʒʌmp",
+   "nghia": "nhảy",
+   "mp3": "am/tu-jump.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "man": {
+   "ipa": "mæn",
+   "nghia": "người đàn ông",
+   "mp3": "am/tu-man.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "swim": {
+   "ipa": "swɪm",
+   "nghia": "bơi",
+   "mp3": "am/tu-swim.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "summer": {
+   "ipa": "ˈsʌmɚ",
+   "nghia": "mùa hè",
+   "mp3": "am/tu-summer.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "no": {
+   "ipa": "noʊ",
+   "nghia": "không",
+   "mp3": "am/tu-no.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "nine": {
+   "ipa": "naɪn",
+   "nghia": "số chín",
+   "mp3": "am/tu-nine.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "dinner": {
+   "ipa": "ˈdɪnɚ",
+   "nghia": "bữa tối",
+   "mp3": "am/tu-dinner.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "sing": {
+   "ipa": "sɪŋ",
+   "nghia": "hát",
+   "mp3": "am/tu-sing.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "ring": {
+   "ipa": "rɪŋ",
+   "nghia": "chiếc nhẫn",
+   "mp3": "am/tu-ring.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "long": {
+   "ipa": "lɔŋ",
+   "nghia": "dài",
+   "mp3": "am/tu-long.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "leg": {
+   "ipa": "lɛg",
+   "nghia": "cái chân",
+   "mp3": "am/tu-leg.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "look": {
+   "ipa": "lʊk",
+   "nghia": "nhìn",
+   "mp3": "am/tu-look.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "ball": {
+   "ipa": "bɔl",
+   "nghia": "quả bóng",
+   "mp3": "am/tu-ball.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "run": {
+   "ipa": "rʌn",
+   "nghia": "chạy",
+   "mp3": "am/tu-run.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "rice": {
+   "ipa": "raɪs",
+   "nghia": "gạo, cơm",
+   "mp3": "am/tu-rice.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "right": {
+   "ipa": "raɪt",
+   "nghia": "đúng, bên phải",
+   "mp3": "am/tu-right.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "we": {
+   "ipa": "wi",
+   "nghia": "chúng tôi",
+   "mp3": "am/tu-we.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "window": {
+   "ipa": "ˈwɪndoʊ",
+   "nghia": "cửa sổ",
+   "mp3": "am/tu-window.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "sweet": {
+   "ipa": "swit",
+   "nghia": "ngọt",
+   "mp3": "am/tu-sweet.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "yes": {
+   "ipa": "jɛs",
+   "nghia": "vâng, có",
+   "mp3": "am/tu-yes.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "you": {
+   "ipa": "ju",
+   "nghia": "bạn",
+   "mp3": "am/tu-you.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "yellow": {
+   "ipa": "ˈjɛloʊ",
+   "nghia": "màu vàng",
+   "mp3": "am/tu-yellow.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "goat": {
+   "ipa": "goʊt",
+   "nghia": "con dê",
+   "mp3": "am/tu-goat.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "it": {
+   "ipa": "ɪt",
+   "nghia": "nó",
+   "mp3": "am/tu-it.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "kite": {
+   "ipa": "kaɪt",
+   "nghia": "con diều",
+   "mp3": "am/tu-kite.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "lion": {
+   "ipa": "ˈlaɪən",
+   "nghia": "sư tử",
+   "mp3": "am/tu-lion.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "moon": {
+   "ipa": "mun",
+   "nghia": "mặt trăng",
+   "mp3": "am/tu-moon.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "nest": {
+   "ipa": "nɛst",
+   "nghia": "cái tổ",
+   "mp3": "am/tu-nest.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "octopus": {
+   "ipa": "ˈɑktəpʊs",
+   "nghia": "bạch tuộc",
+   "mp3": "am/tu-octopus.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "pig": {
+   "ipa": "pɪg",
+   "nghia": "con lợn",
+   "mp3": "am/tu-pig.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "queen": {
+   "ipa": "kwin",
+   "nghia": "nữ hoàng",
+   "mp3": "am/tu-queen.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "top": {
+   "ipa": "tɑp",
+   "nghia": "đỉnh",
+   "mp3": "am/tu-top.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "umbrella": {
+   "ipa": "əmˈbrɛlə",
+   "nghia": "cái ô",
+   "mp3": "am/tu-umbrella.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "van": {
+   "ipa": "væn",
+   "nghia": "xe tải nhỏ",
+   "mp3": "am/tu-van.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "web": {
+   "ipa": "wɛb",
+   "nghia": "mạng nhện",
+   "mp3": "am/tu-web.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "fox": {
+   "ipa": "fɑks",
+   "nghia": "con cáo",
+   "mp3": "am/tu-fox.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "cap": {
+   "ipa": "kæp",
+   "nghia": "mũ lưỡi trai",
+   "mp3": "am/tu-cap.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "pick": {
+   "ipa": "pɪk",
+   "nghia": "nhặt, chọn",
+   "mp3": "am/tu-pick.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "pit": {
+   "ipa": "pɪt",
+   "nghia": "cái hố",
+   "mp3": "am/tu-pit.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "back": {
+   "ipa": "bæk",
+   "nghia": "phía sau",
+   "mp3": "am/tu-back.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "bat": {
+   "ipa": "bæt",
+   "nghia": "con dơi",
+   "mp3": "am/tu-bat.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "cut": {
+   "ipa": "kʌt",
+   "nghia": "cắt",
+   "mp3": "am/tu-cut.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "cats": {
+   "ipa": "kæts",
+   "nghia": "những con mèo",
+   "mp3": "am/tu-cats.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "books": {
+   "ipa": "bʊks",
+   "nghia": "những quyển sách",
+   "mp3": "am/tu-books.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "dogs": {
+   "ipa": "dɑgz",
+   "nghia": "những con chó",
+   "mp3": "am/tu-dogs.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "bags": {
+   "ipa": "bægz",
+   "nghia": "những cái túi",
+   "mp3": "am/tu-bags.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "buses": {
+   "ipa": "ˈbʌsɪz",
+   "nghia": "những xe buýt",
+   "mp3": "am/tu-buses.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "watches": {
+   "ipa": "ˈwɑtʃəz",
+   "nghia": "những chiếc đồng hồ",
+   "mp3": null,
+   "nguon": "máy đọc"
+  },
+  "worked": {
+   "ipa": "wɝkt",
+   "nghia": "đã làm việc",
+   "mp3": "am/tu-worked.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "washed": {
+   "ipa": "wɑʃt",
+   "nghia": "đã rửa",
+   "mp3": "am/tu-washed.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "played": {
+   "ipa": "pleɪd",
+   "nghia": "đã chơi",
+   "mp3": "am/tu-played.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "called": {
+   "ipa": "kɔld",
+   "nghia": "đã gọi",
+   "mp3": "am/tu-called.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "wanted": {
+   "ipa": "ˈwɔntɪd",
+   "nghia": "đã muốn",
+   "mp3": "am/tu-wanted.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "needed": {
+   "ipa": "ˈnidəd",
+   "nghia": "đã cần",
+   "mp3": "am/tu-needed.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "sheep": {
+   "ipa": "ʃip",
+   "nghia": "con cừu",
+   "mp3": "am/tu-sheep.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "ship": {
+   "ipa": "ʃɪp",
+   "nghia": "con tàu",
+   "mp3": "am/tu-ship.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "seat": {
+   "ipa": "sit",
+   "nghia": "chỗ ngồi",
+   "mp3": "am/tu-seat.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "leave": {
+   "ipa": "liv",
+   "nghia": "rời đi",
+   "mp3": "am/tu-leave.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "live": {
+   "ipa": "laɪv",
+   "nghia": "sống",
+   "mp3": "am/tu-live.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "fool": {
+   "ipa": "ful",
+   "nghia": "kẻ ngốc",
+   "mp3": "am/tu-fool.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "full": {
+   "ipa": "fʊl",
+   "nghia": "no, đầy",
+   "mp3": "am/tu-full.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "pool": {
+   "ipa": "pul",
+   "nghia": "bể bơi",
+   "mp3": "am/tu-pool.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "pull": {
+   "ipa": "pʊl",
+   "nghia": "kéo",
+   "mp3": "am/tu-pull.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "bad": {
+   "ipa": "bæd",
+   "nghia": "tệ",
+   "mp3": "am/tu-bad.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "men": {
+   "ipa": "mɛn",
+   "nghia": "những người đàn ông",
+   "mp3": "am/tu-men.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "bug": {
+   "ipa": "bʌg",
+   "nghia": "con bọ",
+   "mp3": "am/tu-bug.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "sink": {
+   "ipa": "sɪŋk",
+   "nghia": "bồn rửa",
+   "mp3": "am/tu-sink.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "tree": {
+   "ipa": "tri",
+   "nghia": "cái cây",
+   "mp3": "am/tu-tree.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "thank": {
+   "ipa": "θæŋk",
+   "nghia": "cảm ơn",
+   "mp3": "am/tu-thank.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "tank": {
+   "ipa": "tæŋk",
+   "nghia": "bể chứa",
+   "mp3": "am/tu-tank.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "then": {
+   "ipa": "ðɛn",
+   "nghia": "sau đó",
+   "mp3": "am/tu-then.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "den": {
+   "ipa": "dɛn",
+   "nghia": "hang thú",
+   "mp3": "am/tu-den.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "mouse": {
+   "ipa": "maʊs",
+   "nghia": "con chuột",
+   "mp3": "am/tu-mouse.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "light": {
+   "ipa": "laɪt",
+   "nghia": "ánh sáng",
+   "mp3": "am/tu-light.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "wrong": {
+   "ipa": "rɔŋ",
+   "nghia": "sai",
+   "mp3": "am/tu-wrong.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "fly": {
+   "ipa": "flaɪ",
+   "nghia": "bay",
+   "mp3": "am/tu-fly.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "fry": {
+   "ipa": "fraɪ",
+   "nghia": "chiên, rán",
+   "mp3": "am/tu-fry.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "night": {
+   "ipa": "naɪt",
+   "nghia": "ban đêm",
+   "mp3": "am/tu-night.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "low": {
+   "ipa": "loʊ",
+   "nghia": "thấp",
+   "mp3": "am/tu-low.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "sip": {
+   "ipa": "sɪp",
+   "nghia": "nhấp một ngụm",
+   "mp3": "am/tu-sip.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "share": {
+   "ipa": "ʃɛr",
+   "nghia": "chia sẻ",
+   "mp3": "am/tu-share.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "wash": {
+   "ipa": "wɑʃ",
+   "nghia": "rửa",
+   "mp3": "am/tu-wash.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "cheap": {
+   "ipa": "tʃip",
+   "nghia": "rẻ",
+   "mp3": "am/tu-cheap.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "berry": {
+   "ipa": "ˈbɛri",
+   "nghia": "quả mọng",
+   "mp3": "am/tu-berry.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "vest": {
+   "ipa": "vɛst",
+   "nghia": "áo gi-lê",
+   "mp3": "am/tu-vest.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "best": {
+   "ipa": "bɛst",
+   "nghia": "tốt nhất",
+   "mp3": "am/tu-best.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "vine": {
+   "ipa": "vaɪn",
+   "nghia": "cây nho",
+   "mp3": "am/tu-vine.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "wine": {
+   "ipa": "waɪn",
+   "nghia": "rượu vang",
+   "mp3": "am/tu-wine.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "street": {
+   "ipa": "strit",
+   "nghia": "con phố",
+   "mp3": "am/tu-street.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "spring": {
+   "ipa": "sprɪŋ",
+   "nghia": "mùa xuân",
+   "mp3": "am/tu-spring.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "glass": {
+   "ipa": "glæs",
+   "nghia": "cái cốc thủy tinh",
+   "mp3": "am/tu-glass.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "desk": {
+   "ipa": "dɛsk",
+   "nghia": "cái bàn",
+   "mp3": "am/tu-desk.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "texts": {
+   "ipa": "tɛksts",
+   "nghia": "những tin nhắn",
+   "mp3": "am/tu-texts.mp3",
+   "nguon": "Lingua Libre"
+  },
+  "asked": {
+   "ipa": "æskt",
+   "nghia": "đã hỏi",
+   "mp3": "am/tu-asked.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "table": {
+   "ipa": "ˈteɪbəl",
+   "nghia": "cái bàn",
+   "mp3": "am/tu-table.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "hotel": {
+   "ipa": "hoʊˈtɛl",
+   "nghia": "khách sạn",
+   "mp3": "am/tu-hotel.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "begin": {
+   "ipa": "bɪˈgɪn",
+   "nghia": "bắt đầu",
+   "mp3": "am/tu-begin.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "computer": {
+   "ipa": "kəmˈpjutɚ",
+   "nghia": "máy tính",
+   "mp3": "am/tu-computer.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "photograph": {
+   "ipa": "ˈfoʊtəgræf",
+   "nghia": "bức ảnh",
+   "mp3": "am/tu-photograph.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  },
+  "photography": {
+   "ipa": "fəˈtɑgrəfi",
+   "nghia": "nhiếp ảnh",
+   "mp3": "am/tu-photography.mp3",
+   "nguon": "Wiktionary (giọng Mỹ)"
+  }
+ },
+ "ipa_bai": [
+  {
+   "ten": "Bài 1: IPA là gì và cách học",
+   "am": [],
+   "gioi_thieu": [
+    "IPA là bảng ký hiệu quốc tế ghi lại âm thanh. Tiếng Anh viết một đằng đọc một nẻo (chữ \"o\" trong \"go\", \"hot\", \"love\" đọc ba kiểu khác nhau), nên nhìn phiên âm IPA mới biết đọc đúng.",
+    "Phiên âm nằm giữa hai dấu gạch chéo, ví dụ \"cat\" /kæt/. Dấu ˈ đứng trước vần được NHẤN mạnh: \"hotel\" /hoʊˈtɛl/ nhấn vần sau.",
+    "Lớp này theo giọng Anh–Mỹ. Một số sách (giọng Anh) viết /iː/, /uː/, /əʊ/; giọng Mỹ ở đây viết /i/, /u/, /oʊ/. Hai cách ghi chỉ khác ký hiệu, âm gần giống nhau.",
+    "Cách học mỗi âm: (1) nghe âm mẫu, (2) đọc cách đặt môi và lưỡi, (3) nghe người thật đọc từ ví dụ rồi đọc to theo 3 lần, (4) làm bài nghe chọn đúng âm. Mỗi ngày 1 bài là vừa."
+   ]
+  },
+  {
+   "ten": "Bài 2: Nguyên âm phía trước /i/ /ɪ/ /ɛ/ /æ/",
+   "am": [
+    "i",
+    "ɪ",
+    "ɛ",
+    "æ"
+   ],
+   "gioi_thieu": [
+    "Bốn âm này đi từ miệng hẹp (/i/) tới miệng mở to (/æ/), lưỡi đều ở phía trước. Người Việt hay lẫn /i/–/ɪ/ và /ɛ/–/æ/."
+   ]
+  },
+  {
+   "ten": "Bài 3: Nguyên âm /ɑ/ /ɔ/ /ʌ/ /ə/",
+   "am": [
+    "ɑ",
+    "ɔ",
+    "ʌ",
+    "ə"
+   ],
+   "gioi_thieu": [
+    "Nhóm âm \"a – o – ă – ơ\". Âm /ə/ (schwa) là âm quan trọng nhất: vần không nhấn trong tiếng Anh gần như luôn đọc nhẹ thành /ə/."
+   ]
+  },
+  {
+   "ten": "Bài 4: Nguyên âm /ʊ/ /u/ và âm có r /ɝ/ /ɚ/",
+   "am": [
+    "ʊ",
+    "u",
+    "ɝ",
+    "ɚ"
+   ],
+   "gioi_thieu": [
+    "Cặp /ʊ/–/u/ khác nhau ở độ dài và độ chu môi. /ɝ/ và /ɚ/ là \"ơ\" có cong lưỡi, nét đặc trưng của giọng Mỹ."
+   ]
+  },
+  {
+   "ten": "Bài 5: Nguyên âm đôi /eɪ/ /aɪ/ /ɔɪ/ /aʊ/ /oʊ/",
+   "am": [
+    "eɪ",
+    "aɪ",
+    "ɔɪ",
+    "aʊ",
+    "oʊ"
+   ],
+   "gioi_thieu": [
+    "Nguyên âm đôi là âm TRƯỢT từ vị trí này sang vị trí khác. Người Việt hay đọc thành âm đơn (\"name\" thành \"nêm\", \"go\" thành \"gô\"): nhớ trượt hết đường."
+   ]
+  },
+  {
+   "ten": "Bài 6: Nguyên âm có r /ɪr/ /ɛr/ /ɑr/ /ɔr/ /ʊr/",
+   "am": [
+    "ɪr",
+    "ɛr",
+    "ɑr",
+    "ɔr",
+    "ʊr"
+   ],
+   "gioi_thieu": [
+    "Giọng Mỹ đọc rõ chữ \"r\" sau nguyên âm (car, more), còn giọng Anh thường bỏ. Bí quyết: đọc nguyên âm rồi cong đầu lưỡi lên, không chạm vòm miệng."
+   ]
+  },
+  {
+   "ten": "Bài 7: Phụ âm bật /p/ /b/ /t/ /d/ /k/ /g/",
+   "am": [
+    "p",
+    "b",
+    "t",
+    "d",
+    "k",
+    "g"
+   ],
+   "gioi_thieu": [
+    "Ba cặp: không rung /p t k/ và rung /b d g/. Lỗi lớn nhất của người Việt là NUỐT âm cuối: \"cat\", \"book\", \"cup\" phải nghe rõ âm cuối."
+   ]
+  },
+  {
+   "ten": "Bài 8: Phụ âm /f/ /v/ /θ/ /ð/",
+   "am": [
+    "f",
+    "v",
+    "θ",
+    "ð"
+   ],
+   "gioi_thieu": [
+    "/f/–/v/: răng trên chạm môi dưới. /θ/–/ð/: đầu lưỡi giữa hai hàm răng. Tiếng Việt không có /θ/ /ð/ nên cần soi gương khi tập."
+   ]
+  },
+  {
+   "ten": "Bài 9: Phụ âm /s/ /z/ /ʃ/ /ʒ/ /h/",
+   "am": [
+    "s",
+    "z",
+    "ʃ",
+    "ʒ",
+    "h"
+   ],
+   "gioi_thieu": [
+    "Nhóm âm \"xì\". /s/ /z/ miệng dẹt, /ʃ/ /ʒ/ chu môi. Âm /z/ cuối từ (dogs, nose) người Việt hay bỏ."
+   ]
+  },
+  {
+   "ten": "Bài 10: Phụ âm /tʃ/ /dʒ/ /m/ /n/ /ŋ/",
+   "am": [
+    "tʃ",
+    "dʒ",
+    "m",
+    "n",
+    "ŋ"
+   ],
+   "gioi_thieu": [
+    "/tʃ/ /dʒ/ là âm ghép (t + sh, d + zh). Ba âm mũi /m n ŋ/ gần giống tiếng Việt, chỉ cần không thêm âm thừa."
+   ]
+  },
+  {
+   "ten": "Bài 11: Âm lướt /l/ /r/ /w/ /j/",
+   "am": [
+    "l",
+    "r",
+    "w",
+    "j"
+   ],
+   "gioi_thieu": [
+    "Bốn âm \"lướt\". Hai lỗi hay gặp: bỏ /l/ cuối (ball) và đọc /r/ Mỹ thành \"z\" hoặc \"l\"."
+   ]
+  },
+  {
+   "ten": "Bài 12: Ôn tập: đọc phiên âm",
+   "am": [],
+   "on_tap": true,
+   "gioi_thieu": [
+    "Nhìn phiên âm IPA, đoán từ, rồi bấm nghe người thật đọc để kiểm tra. Làm bài nghe: nghe từ rồi chọn đúng phiên âm."
+   ]
+  }
+ ],
+ "co_ban_bai": [
+  {
+   "ten": "Bài 1: Âm của 26 chữ cái (phonics)",
+   "gioi_thieu": [
+    "Mỗi chữ cái có TÊN (A đọc là \"ây\") và có ÂM (A trong \"apple\" đọc là /æ/). Khi đọc từ, ta dùng ÂM chứ không dùng tên.",
+    "Bấm chữ cái để nghe âm mẫu, rồi nghe từ ví dụ. Đọc to: \"a, a, apple\"."
+   ],
+   "chu": [
+    [
+     "a",
+     "æ",
+     "apple"
+    ],
+    [
+     "b",
+     "b",
+     "ball"
+    ],
+    [
+     "c",
+     "k",
+     "cat"
+    ],
+    [
+     "d",
+     "d",
+     "dog"
+    ],
+    [
+     "e",
+     "ɛ",
+     "egg"
+    ],
+    [
+     "f",
+     "f",
+     "fish"
+    ],
+    [
+     "g",
+     "g",
+     "goat"
+    ],
+    [
+     "h",
+     "h",
+     "hat"
+    ],
+    [
+     "i",
+     "ɪ",
+     "it"
+    ],
+    [
+     "j",
+     "dʒ",
+     "jump"
+    ],
+    [
+     "k",
+     "k",
+     "kite"
+    ],
+    [
+     "l",
+     "l",
+     "lion"
+    ],
+    [
+     "m",
+     "m",
+     "moon"
+    ],
+    [
+     "n",
+     "n",
+     "nest"
+    ],
+    [
+     "o",
+     "ɑ",
+     "octopus"
+    ],
+    [
+     "p",
+     "p",
+     "pig"
+    ],
+    [
+     "q",
+     "k",
+     "queen"
+    ],
+    [
+     "r",
+     "r",
+     "red"
+    ],
+    [
+     "s",
+     "s",
+     "sun"
+    ],
+    [
+     "t",
+     "t",
+     "top"
+    ],
+    [
+     "u",
+     "ʌ",
+     "umbrella"
+    ],
+    [
+     "v",
+     "v",
+     "van"
+    ],
+    [
+     "w",
+     "w",
+     "web"
+    ],
+    [
+     "x",
+     "ks",
+     "fox"
+    ],
+    [
+     "y",
+     "j",
+     "yes"
+    ],
+    [
+     "z",
+     "z",
+     "zoo"
+    ]
+   ]
+  },
+  {
+   "ten": "Bài 2: Đừng nuốt âm cuối /p/ /t/ /k/",
+   "gioi_thieu": [
+    "Tiếng Việt có \"p, t, c\" cuối nhưng ta ngậm lại không bật. Tiếng Anh cần nghe RÕ âm cuối, vì đổi âm cuối là đổi nghĩa: \"cap\" (mũ), \"cat\" (mèo).",
+    "Mẹo: đọc từ hơi chậm, cuối từ bật nhẹ một hơi."
+   ],
+   "cap": [
+    [
+     "cap",
+     "cat"
+    ],
+    [
+     "pick",
+     "pit"
+    ],
+    [
+     "back",
+     "bat"
+    ],
+    [
+     "cup",
+     "cut"
+    ]
+   ]
+  },
+  {
+   "ten": "Bài 3: Âm cuối -s: /s/ /z/ /ɪz/",
+   "gioi_thieu": [
+    "Chữ \"s\" ở cuối từ số nhiều đọc 3 kiểu: /s/ sau âm không rung (cats, books); /z/ sau âm rung (dogs, bags); /ɪz/ sau âm xì (buses, watches).",
+    "Người Việt hay bỏ hẳn âm này. Hãy nghe kỹ đuôi từ."
+   ],
+   "nhom": [
+    [
+     "/s/",
+     [
+      "cats",
+      "books"
+     ]
+    ],
+    [
+     "/z/",
+     [
+      "dogs",
+      "bags"
+     ]
+    ],
+    [
+     "/ɪz/",
+     [
+      "buses",
+      "watches"
+     ]
+    ]
+   ]
+  },
+  {
+   "ten": "Bài 4: Đuôi -ed: /t/ /d/ /ɪd/",
+   "gioi_thieu": [
+    "Đuôi \"-ed\" của động từ quá khứ: /t/ sau âm không rung (worked, washed); /d/ sau âm rung (played, called); /ɪd/ sau t hoặc d (wanted, needed).",
+    "Chỉ khi đứng sau t, d thì \"-ed\" mới thành thêm một vần."
+   ],
+   "nhom": [
+    [
+     "/t/",
+     [
+      "worked",
+      "washed"
+     ]
+    ],
+    [
+     "/d/",
+     [
+      "played",
+      "called"
+     ]
+    ],
+    [
+     "/ɪd/",
+     [
+      "wanted",
+      "needed"
+     ]
+    ]
+   ]
+  },
+  {
+   "ten": "Bài 5: Nguyên âm dài và ngắn",
+   "gioi_thieu": [
+    "/i/ dài và căng (sheep), /ɪ/ ngắn và lỏng (ship). /u/ dài chu môi (pool), /ʊ/ ngắn (pull). Đọc sai là đổi nghĩa."
+   ],
+   "cap": [
+    [
+     "sheep",
+     "ship"
+    ],
+    [
+     "seat",
+     "sit"
+    ],
+    [
+     "leave",
+     "live"
+    ],
+    [
+     "fool",
+     "full"
+    ],
+    [
+     "pool",
+     "pull"
+    ]
+   ]
+  },
+  {
+   "ten": "Bài 6: /æ/ /ɛ/ /ʌ/",
+   "gioi_thieu": [
+    "/æ/ há miệng to và bẹt (bad), /ɛ/ mở vừa (bed), /ʌ/ ngắn như \"ă\" (cut). Ba âm này rất hay bị lẫn."
+   ],
+   "cap": [
+    [
+     "bad",
+     "bed"
+    ],
+    [
+     "man",
+     "men"
+    ],
+    [
+     "cat",
+     "cut"
+    ],
+    [
+     "bag",
+     "bug"
+    ]
+   ]
+  },
+  {
+   "ten": "Bài 7: Âm TH /θ/ /ð/",
+   "gioi_thieu": [
+    "Đặt đầu lưỡi giữa hai hàm răng rồi thổi hơi. \"think\" khác \"sink\", \"three\" khác \"tree\", \"they\" khác \"day\"."
+   ],
+   "cap": [
+    [
+     "think",
+     "sink"
+    ],
+    [
+     "three",
+     "tree"
+    ],
+    [
+     "thank",
+     "tank"
+    ],
+    [
+     "they",
+     "day"
+    ],
+    [
+     "then",
+     "den"
+    ],
+    [
+     "mouth",
+     "mouse"
+    ]
+   ]
+  },
+  {
+   "ten": "Bài 8: /l/ /r/ /n/",
+   "gioi_thieu": [
+    "/l/ chạm đầu lưỡi, /r/ cong lưỡi không chạm, /n/ chạm lưỡi và hơi đi qua mũi."
+   ],
+   "cap": [
+    [
+     "light",
+     "right"
+    ],
+    [
+     "long",
+     "wrong"
+    ],
+    [
+     "fly",
+     "fry"
+    ],
+    [
+     "night",
+     "light"
+    ],
+    [
+     "no",
+     "low"
+    ]
+   ]
+  },
+  {
+   "ten": "Bài 9: /s/ /ʃ/ /tʃ/",
+   "gioi_thieu": [
+    "/s/ miệng dẹt (see), /ʃ/ chu môi (she), /tʃ/ chu môi và bật (cheap)."
+   ],
+   "cap": [
+    [
+     "see",
+     "she"
+    ],
+    [
+     "sip",
+     "ship"
+    ],
+    [
+     "chair",
+     "share"
+    ],
+    [
+     "watch",
+     "wash"
+    ],
+    [
+     "cheap",
+     "sheep"
+    ]
+   ]
+  },
+  {
+   "ten": "Bài 10: /v/ /b/ /w/",
+   "gioi_thieu": [
+    "/v/ răng chạm môi dưới, /b/ mím hai môi, /w/ chu môi tròn rồi mở ra."
+   ],
+   "cap": [
+    [
+     "very",
+     "berry"
+    ],
+    [
+     "vest",
+     "best"
+    ],
+    [
+     "vine",
+     "wine"
+    ]
+   ]
+  },
+  {
+   "ten": "Bài 11: Cụm phụ âm",
+   "gioi_thieu": [
+    "Tiếng Anh có nhiều phụ âm đứng liền nhau: \"street\" có 3 phụ âm /str/ ở đầu. Đừng chèn thêm \"ơ\" (\"sơ-tri\").",
+    "Cuối từ cũng vậy: \"desk\" /dɛsk/, \"texts\" /tɛksts/, \"asked\" /æskt/. Đọc chậm từng âm rồi nhanh dần."
+   ],
+   "nhom": [
+    [
+     "Cụm đầu từ",
+     [
+      "street",
+      "spring",
+      "glass"
+     ]
+    ],
+    [
+     "Cụm cuối từ",
+     [
+      "desk",
+      "texts",
+      "asked"
+     ]
+    ]
+   ]
+  },
+  {
+   "ten": "Bài 12: Trọng âm của từ",
+   "gioi_thieu": [
+    "Từ có 2 vần trở lên thì có 1 vần đọc MẠNH, cao và dài hơn. Nhấn sai làm người nghe khó hiểu dù từng âm đều đúng.",
+    "Nghe và chú ý vần mạnh: TA-ble, HAP-py, ho-TEL, be-GIN, com-PU-ter, ba-NA-na, PHO-to-graph, pho-TOG-ra-phy."
+   ],
+   "nhan": [
+    [
+     "table",
+     "TA-ble"
+    ],
+    [
+     "happy",
+     "HAP-py"
+    ],
+    [
+     "hotel",
+     "ho-TEL"
+    ],
+    [
+     "begin",
+     "be-GIN"
+    ],
+    [
+     "computer",
+     "com-PU-ter"
+    ],
+    [
+     "banana",
+     "ba-NA-na"
+    ],
+    [
+     "photograph",
+     "PHO-to-graph"
+    ],
+    [
+     "photography",
+     "pho-TOG-ra-phy"
+    ]
+   ]
+  }
+ ],
+ "nguon": [
+  "Giọng đọc từ: Wiktionary / Lingua Libre trên Wikimedia Commons (CC BY-SA, ghi công từng tệp bên dưới)",
+  "Âm mẫu IPA: Wikimedia Commons (CC BY-SA 3.0)",
+  "Phiên âm: CMU Pronouncing Dictionary (Carnegie Mellon University, giấy phép mở kiểu BSD)",
+  "Lời giảng tiếng Việt: cô giáo của tòa nhà soạn (bản nháp)"
+ ],
+ "ghi_cong": [
+  {
+   "tep": "Alveolar lateral approximant.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alveolar_lateral_approximant.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Alveolar nasal.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alveolar_nasal.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Bilabial nasal.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Bilabial_nasal.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Close back rounded vowel.ogg",
+   "tac_gia": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Close_back_rounded_vowel.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Close front unrounded vowel.ogg",
+   "tac_gia": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Close_front_unrounded_vowel.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "En-us-about.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-about.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-apple.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-apple.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-asked.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-asked.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-baby.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-baby.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-back.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-back.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-bad.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-bad.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-bag.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-bag.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-bags.ogg",
+   "tac_gia": "Neskaya",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-bags.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-ball.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-ball.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-banana.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-banana.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-bat.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-bat.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-bed.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-bed.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-beer.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-beer.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-begin.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-begin.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-berry.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-berry.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-best.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-best.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-big.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-big.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-bird.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-bird.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-blue.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-blue.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-book.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-book.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-books.ogg",
+   "tac_gia": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-books.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-box.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-box.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-boy.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-boy.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-bug.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-bug.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-bus.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-bus.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-buses.oga",
+   "tac_gia": "Paul2520",
+   "giay_phep": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-buses.oga",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-buy.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-buy.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-cake.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-cake.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-call.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-call.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-called.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-called.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-cap.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-cap.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-car.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-car.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-care.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-care.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-cat.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-cat.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-chair.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-chair.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-cheese.ogg",
+   "tac_gia": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-cheese.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-child.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-child.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-city.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-city.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-coffee.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-coffee.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-coin.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-coin.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-computer.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-computer.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-cup.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-cup.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-cut.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-cut.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-day.ogg",
+   "tac_gia": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-day.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-den.ogg",
+   "tac_gia": "Neskaya",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-den.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-desk.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-desk.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-dinner.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-dinner.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-doctor.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-doctor.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-dog.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-dog.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-dogs.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-dogs.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-door.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-door.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-down.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-down.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-ear.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-ear.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-eat.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-eat.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-egg.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-egg.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-eight.ogg",
+   "tac_gia": "recorded by TheDaveRoss",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-eight.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-father.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-father.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-fish.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-fish.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-five.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-five.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-fly.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-fly.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-foot.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-foot.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-four.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-four.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-fox.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-fox.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-fry.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-fry.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-full.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-full.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-glass.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-glass.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-go.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-go.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-goat.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-goat.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-good.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-good.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-green.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-green.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-hair.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-hair.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-hand.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-hand.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-happy.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-happy.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-hat.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-hat.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-heart.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-heart.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-hello.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-hello.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-her.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-her.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-here.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-here.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-home.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-home.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-horse.ogg",
+   "tac_gia": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-horse.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-hot.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-hot.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-hotel.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-hotel.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-it.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-it.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-job.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-job.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-juice.ogg",
+   "tac_gia": "No machine-readable author provided. Dominic assumed (based on copyright claims).",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-juice.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-jump.ogg",
+   "tac_gia": "TreeMama",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-jump.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-key.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-key.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-kite.ogg",
+   "tac_gia": "Mx. Granger",
+   "giay_phep": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-kite.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-law.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-law.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-leave.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-leave.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-leg.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-leg.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-light.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-light.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-lion.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-lion.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-long.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-long.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-love.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-love.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-low.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-low.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-man.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-man.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-measure.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-measure.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-men.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-men.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-milk.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-milk.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-moon.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-moon.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-more.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-more.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-mother.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-mother.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-mouse.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-mouse.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-mouth.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-mouth.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-my.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-my.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-name.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-name.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-near.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-near.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-needed.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-needed.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-nest.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-nest.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-night.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-night.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-nine.ogg",
+   "tac_gia": "No machine-readable author provided. TheDaveRoss assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-nine.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-no.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-no.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-noise.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-noise.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-nose.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-nose.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-now.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-now.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-nurse.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-nurse.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-octopus.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-octopus.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-out.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-out.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-park.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-park.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-pen.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-pen.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-phone.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-phone.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-photograph.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-photograph.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-photography.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-photography.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-pick.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-pick.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-pig.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-pig.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-pit.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-pit.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-played.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-played.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-poor.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-poor.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-pull.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-pull.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-put.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-put.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-queen.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-queen.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-rain.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-rain.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-red.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-red.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-rice.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-rice.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-right.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-right.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-ring.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-ring.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-run.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-run.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-saw.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-saw.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-seat.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-seat.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-see.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-see.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-share.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-share.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-she.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-she.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-sheep.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-sheep.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-ship.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-ship.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-shoe.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-shoe.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-sing.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-sing.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-sink.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-sink.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-sit.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-sit.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-slow.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-slow.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-sofa.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-sofa.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-spring.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-spring.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-star.ogg",
+   "tac_gia": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-star.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-stop.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-stop.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-street.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-street.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-summer.ogg",
+   "tac_gia": "No machine-readable author provided. Dvortygirl assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-summer.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-sun.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-Sun.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-sure.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-sure.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-sweet.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-sweet.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-swim.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-swim.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-table.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-table.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-talk.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-talk.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-teacher.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-teacher.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-ten.ogg",
+   "tac_gia": "No machine-readable author provided. TheDaveRoss assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-ten.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-thank.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-thank.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-then.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-then.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-they.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-they.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-think.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-think.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-this.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-this.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-three.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-three.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-time.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-time.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-today.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-today.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-top.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-top.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-tour.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-tour.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-toy.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-toy.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-tree.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-tree.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-two.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-two.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-umbrella.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-umbrella.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-usually.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-usually.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-van.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-van.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-very.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-very.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-vest.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-vest.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-vine.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-vine.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-vision.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-vision.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-wanted.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-wanted.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-wash.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-wash.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-washed.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-washed.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-watch.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-watch.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-water.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-water.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-we.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-we.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-web.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-web.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-where.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-where.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-who.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-who.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-window.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-window.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-wine.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-wine.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-work.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-work.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-worked.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-worked.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-wrong.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-wrong.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-yellow.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-yellow.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-yes.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-yes.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-you.ogg",
+   "tac_gia": "Dvortygirl",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-you.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-zero.ogg",
+   "tac_gia": "No machine-readable author provided. TheDaveRoss assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-zero.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "En-us-zoo.ogg",
+   "tac_gia": "No machine-readable author provided. Neoglitch assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:En-us-zoo.ogg",
+   "loai": "Wiktionary (giọng Mỹ)"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Back ache-Food.wav",
+   "tac_gia": "Speaker: Back ache\nRecorder: Back ache",
+   "giay_phep": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Back_ache-Food.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Grendelkhan-cats.wav",
+   "tac_gia": "Speaker: Grendelkhan\nRecorder: Grendelkhan",
+   "giay_phep": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Grendelkhan-cats.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Grendelkhan-cheap.wav",
+   "tac_gia": "Speaker: Grendelkhan\nRecorder: Grendelkhan",
+   "giay_phep": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Grendelkhan-cheap.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Grendelkhan-orange.wav",
+   "tac_gia": "Speaker: Grendelkhan\nRecorder: Grendelkhan",
+   "giay_phep": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Grendelkhan-orange.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Grendelkhan-pool.wav",
+   "tac_gia": "Speaker: Grendelkhan\nRecorder: Grendelkhan",
+   "giay_phep": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Grendelkhan-pool.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Grendelkhan-school.wav",
+   "tac_gia": "Speaker: Grendelkhan\nRecorder: Grendelkhan",
+   "giay_phep": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Grendelkhan-school.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Robust Footman-look.wav",
+   "tac_gia": "Speaker: Robust Footman\nRecorder: Robust Footman",
+   "giay_phep": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Robust_Footman-look.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Vealhurl-fool.wav",
+   "tac_gia": "Speaker: Vealhurl\nRecorder: Vealhurl",
+   "giay_phep": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-fool.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Vealhurl-sip.wav",
+   "tac_gia": "Speaker: Vealhurl\nRecorder: Vealhurl",
+   "giay_phep": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-sip.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Wodencafe-live.wav",
+   "tac_gia": "Speaker: Wodencafe\nRecorder: Wodencafe",
+   "giay_phep": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-live.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Wodencafe-tank.wav",
+   "tac_gia": "Speaker: Wodencafe\nRecorder: Wodencafe",
+   "giay_phep": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-tank.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Wodencafe-texts.wav",
+   "tac_gia": "Speaker: Wodencafe\nRecorder: Wodencafe",
+   "giay_phep": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-texts.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "LL-Q1860 (eng)-Yangolin-bawdy-house.wav",
+   "tac_gia": "Speaker: Yangolin\nRecorder: Yangolin",
+   "giay_phep": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Yangolin-bawdy-house.wav",
+   "loai": "Lingua Libre"
+  },
+  {
+   "tep": "Mid-central vowel.ogg",
+   "tac_gia": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Mid-central_vowel.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Near-close near-back rounded vowel.ogg",
+   "tac_gia": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Near-close_near-back_rounded_vowel.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Near-close near-front unrounded vowel.ogg",
+   "tac_gia": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Near-close_near-front_unrounded_vowel.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Near-open front unrounded vowel.ogg",
+   "tac_gia": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Near-open_front_unrounded_vowel.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Open back unrounded vowel.ogg",
+   "tac_gia": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Open_back_unrounded_vowel.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Open-mid back rounded vowel.ogg",
+   "tac_gia": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Open-mid_back_rounded_vowel.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Open-mid back unrounded vowel.ogg",
+   "tac_gia": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Open-mid_back_unrounded_vowel.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Open-mid front unrounded vowel.ogg",
+   "tac_gia": "No machine-readable author provided. Denelson83 assumed (based on copyright claims).",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Open-mid_front_unrounded_vowel.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Palatal approximant.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Palatal_approximant.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Postalveolar approximant.ogg",
+   "tac_gia": "Erutuon",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Postalveolar_approximant.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Velar nasal.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Velar_nasal.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiced alveolar plosive.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiced_alveolar_plosive.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiced alveolar sibilant.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiced_alveolar_sibilant.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiced bilabial plosive.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiced_bilabial_plosive.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiced dental fricative.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiced_dental_fricative.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiced labio-velar approximant.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiced_labio-velar_approximant.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiced labiodental fricative.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiced_labiodental_fricative.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiced palato-alveolar affricate.ogg",
+   "tac_gia": "The original uploader was Octane at English Wikipedia.",
+   "giay_phep": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiced_palato-alveolar_affricate.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiced palato-alveolar sibilant.ogg",
+   "tac_gia": "Peter Isotalo",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiced_palato-alveolar_sibilant.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiced velar plosive.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiced_velar_plosive.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiceless alveolar plosive.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_plosive.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiceless alveolar sibilant.ogg",
+   "tac_gia": "Peter Isotalo",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_sibilant.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiceless bilabial plosive.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiceless_bilabial_plosive.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiceless dental fricative.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiceless_dental_fricative.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiceless glottal fricative.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiceless_glottal_fricative.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiceless labiodental fricative.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiceless_labiodental_fricative.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiceless palato-alveolar affricate.ogg",
+   "tac_gia": "Peter Isotalo",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiceless_palato-alveolar_affricate.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiceless palato-alveolar sibilant.ogg",
+   "tac_gia": "Peter Isotalo",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiceless_palato-alveolar_sibilant.ogg",
+   "loai": "Âm mẫu IPA"
+  },
+  {
+   "tep": "Voiceless velar plosive.ogg",
+   "tac_gia": "không ghi",
+   "giay_phep": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Voiceless_velar_plosive.ogg",
+   "loai": "Âm mẫu IPA"
+  }
+ ]
+}

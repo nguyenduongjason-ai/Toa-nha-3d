@@ -1,6 +1,14 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { lamSachTen, lamSachMau, lamSachNv, lamSachTuoi, lamSachBo, laMaGiaoVien, lamSachChat, kep, gocQuay, docPhong, NUA_CANH } from "../src/giao-thuc.js";
+import { lamSachCid, lamSachTen, lamSachMau, lamSachNv, lamSachTuoi, lamSachBo, laMaGiaoVien, lamSachChat, kep, gocQuay, docPhong, NUA_CANH } from "../src/giao-thuc.js";
+
+test("mã trình duyệt: chỉ chữ/số/_/-, 8-40 ký tự, sai thì rỗng", () => {
+  assert.equal(lamSachCid("a1b2c3d4e5f6"), "a1b2c3d4e5f6");
+  assert.equal(lamSachCid("ngan"), "");
+  assert.equal(lamSachCid("x".repeat(41)), "");
+  assert.equal(lamSachCid("co khoang trang!"), "");
+  assert.equal(lamSachCid(null), "");
+});
 
 test("tên: bỏ ký tự điều khiển và <>, cắt 24 ký tự, mặc định Khách", () => {
   assert.equal(lamSachTen("  An <b>  Nhiên "), "An b Nhiên");

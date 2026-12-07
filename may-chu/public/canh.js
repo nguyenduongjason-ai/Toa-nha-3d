@@ -3,18 +3,19 @@
 // Dùng các biến chung của trang: player, colliders (khai báo ở đây), FLOORS (khai báo ở index.html, chỉ dùng khi hàm được gọi).
 
 const canvas=document.getElementById("c");
-const renderer=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:"high-performance"});
-renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+const _cl=window.CL?CL.p():{muc:"dep",pr:2,khuu:true,bong:true,bongCo:2048};   // mức chất lượng: xem chat-luong.js
+const renderer=new THREE.WebGLRenderer({canvas,antialias:_cl.khuu,powerPreference:_cl.muc==="nhe"?"default":"high-performance"});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,_cl.pr));
 renderer.shadowMap.enabled=true;
-renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.shadowMap.type=_cl.muc==="dep"?THREE.PCFSoftShadowMap:THREE.PCFShadowMap;
 renderer.toneMapping=THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure=1.3;
 const scene=new THREE.Scene();
 const camera=new THREE.PerspectiveCamera(48,1,0.1,300);
 const hemi=new THREE.HemisphereLight(0xdfe9ff,0x8a7358,0.9);scene.add(hemi);
 const sun=new THREE.DirectionalLight(0xfff1d6,2.3);
-sun.position.set(-9,22,10);sun.castShadow=true;
-sun.shadow.mapSize.set(2048,2048);
+sun.position.set(-9,22,10);sun.castShadow=_cl.bong;
+sun.shadow.mapSize.set(_cl.bongCo,_cl.bongCo);
 {const c=sun.shadow.camera;c.left=-19;c.right=19;c.top=19;c.bottom=-19;c.near=1;c.far=60;}
 sun.shadow.bias=-0.0004;sun.shadow.normalBias=0.04;
 scene.add(sun);scene.add(sun.target);
@@ -25,6 +26,7 @@ const ROOM=12;           // nửa cạnh phòng
 const WALL_H=4.2;
 let world=new THREE.Group();scene.add(world);
 let colliders=[];        // {x,z,hw,hd}
+let seats=[];            // chỗ ngồi được: {x,z,ry (hướng nhìn khi ngồi, như rotation.y của người), y (mặt ghế), r (tầm với)}
 let npcPos=null,padPos=null;
 let anim=[];             // các hàm động theo thời gian: f(t)
 
@@ -103,7 +105,9 @@ function sofa(x,z,ry,c,vl){const g=grp(x,z,ry),o=(a)=>Object.assign({p:g,r:.85},
   box(0.3,0.7,1.05,shade(c,0.85),-1.1,0.7,0,false,o());box(0.3,0.7,1.05,shade(c,0.85),1.1,0.7,0,false,o());
   box(0.95,0.18,0.85,shade(c,1.12),-0.45,0.73,0.05,false,o());box(0.95,0.18,0.85,shade(c,1.12),0.45,0.73,0.05,false,o());
   [[-1.1,-0.4],[1.1,-0.4],[-1.1,0.4],[1.1,0.4]].forEach(a=>box(0.1,0.15,0.1,0x3a2a1a,a[0],0.07,a[1],false,o({ns:true})));
-  const sw=Math.abs(Math.sin(ry||0))>0.7;colliders.push({x,z,hw:(sw?1.05:2.5)/2+0.35,hd:(sw?2.5:1.05)/2+0.35});}
+  const sw=Math.abs(Math.sin(ry||0))>0.7;colliders.push({x,z,hw:(sw?1.05:2.5)/2+0.35,hd:(sw?2.5:1.05)/2+0.35});
+  // 2 chỗ ngồi (hai đệm ngồi), quay mặt theo hướng ghế
+  const cs=Math.cos(ry||0),sn=Math.sin(ry||0);[-0.45,0.45].forEach(lx=>seats.push({x:x+lx*cs+0.05*sn,z:z-lx*sn+0.05*cs,ry:ry||0,y:0.82,r:1.7}));}
 function table(x,z,w,d,c,h){h=h||0.8;box(w,0.1,d,c,x,h,z,true,{r:.55});[[-1,-1],[1,-1],[-1,1],[1,1]].forEach(a=>box(0.1,h,0.1,shade(c,0.7),x+a[0]*(w/2-0.15),h/2,z+a[1]*(d/2-0.15),false,{ns:true}));}
 function shelf(x,z,ry,w,rows){w=w||2.6;rows=rows||4;const g=grp(x,z,ry),o=(a)=>Object.assign({p:g,r:.8},a||{});
   box(w,rows*0.55+0.1,0.5,0x7a5230,0,(rows*0.55+0.1)/2,0,false,o());
@@ -111,7 +115,7 @@ function shelf(x,z,ry,w,rows){w=w||2.6;rows=rows||4;const g=grp(x,z,ry),o=(a)=>O
   for(let r=0;r<rows;r++){let px=-w/2+0.12;while(px<w/2-0.18){const bw=0.07+R()*0.09,bh=0.3+R()*0.18;box(bw,bh,0.32,cols[Math.floor(R()*cols.length)],px+bw/2,0.12+r*0.55+bh/2+0.02,0.1,false,o({ns:true}));px+=bw+0.012;}
     box(w-0.1,0.04,0.46,0x5e3d22,0,0.1+r*0.55,0.02,false,o({ns:true}));}
   const sw=Math.abs(Math.sin(ry||0))>0.7;colliders.push({x,z,hw:(sw?0.5:w)/2+0.35,hd:(sw?w:0.5)/2+0.35});}
-function cushion(x,z,c,r){sph(r||0.5,c,x,(r||0.5)*0.35,z,{sy:0.45,r:.9});}
+function cushion(x,z,c,r,ry){sph(r||0.5,c,x,(r||0.5)*0.35,z,{sy:0.45,r:.9});seats.push({x,z,ry:ry||0,y:0.8*(r||0.5),r:0.9});}
 function rug(x,z,w,d,c,round){const m=round?cyl(w/2,w/2,0.03,c,x,0.02,z,false,{r:1,ns:true,seg:40}):box(w,0.03,d,c,x,0.02,z,false,{r:1,ns:true});m.castShadow=false;
   if(round){cyl(w/2-0.45,w/2-0.45,0.035,shade(c,1.25),x,0.025,z,false,{r:1,ns:true,seg:40});}
   else box(w-0.7,0.035,d-0.7,shade(c,1.25),x,0.025,z,false,{r:1,ns:true});}
@@ -122,6 +126,8 @@ function flower(x,z,c){cyl(0.12,0.1,0.35,0xe8e0cc,x,0.18,z,false,{r:.3});for(let
 function awning(x,z,w,col1,col2){const m=box(w,0.1,2.5,0xffffff,x,2.55,z,false,{map:mkTex(texStripe(col1,col2),1,1),r:.85});m.rotation.x=-0.22;
   [[-1,-1],[1,-1]].forEach(a=>cyl(0.06,0.06,2.5,0x5a4326,x+a[0]*(w/2-0.1),1.25,z-0.9,false,{r:.8}));}
 function animatePerson(g,t,speed){const u=g.userData;if(!u||!u.legL)return;
+  if(u.ngoi){u.legL.rotation.x=u.legR.rotation.x=-1.45;u.armL.rotation.x=u.armR.rotation.x=-0.5;u.body.position.y=0;   // ngồi: đùi ngang, tay đặt hơi trước
+    if(u.face&&typeof animFace==="function")animFace(g);return;}
   const s=Math.min(1,speed),w=t*10+u.phase;
   u.legL.rotation.x=Math.sin(w)*0.75*s;u.legR.rotation.x=-Math.sin(w)*0.75*s;
   u.armL.rotation.x=-Math.sin(w)*0.6*s;u.armR.rotation.x=Math.sin(w)*0.6*s;
@@ -152,7 +158,7 @@ function disposeWorld(){
 
 function buildFloor(i){
   disposeWorld();
-  window.manChieu=null;world=new THREE.Group();scene.add(world);colliders=[];anim=[];
+  window.manChieu=null;world=new THREE.Group();scene.add(world);colliders=[];seats=[];anim=[];
   if(window.SanhDep)SanhDep.datLai();   // sanh-dep.js: đưa ánh sáng về mặc định
   const F=FLOORS[i],S=STYLE[F.type],T=F.type,garden=T==="garden",H=garden?1.5:WALL_H;
   // trời và sương mù
@@ -275,7 +281,8 @@ function furnish(T,S,F){
     spots.forEach((s,k)=>{const base=s[2]===0?0xc9a24a:(s[2]%2?0x7a5ab8:0x9674d4);col.setHex(base);
       d.position.set(s[0],0.5,s[1]);d.updateMatrix();seat.setMatrixAt(k,d.matrix);seat.setColorAt(k,col);
       d.position.set(s[0],0.82,s[1]+0.28);d.updateMatrix();back.setMatrixAt(k,d.matrix);back.setColorAt(k,col);
-      d.position.set(s[0],0.2,s[1]);d.updateMatrix();leg.setMatrixAt(k,d.matrix);leg.setColorAt(k,new THREE.Color(0x2a2030));});
+      d.position.set(s[0],0.2,s[1]);d.updateMatrix();leg.setMatrixAt(k,d.matrix);leg.setColorAt(k,new THREE.Color(0x2a2030));
+      seats.push({x:s[0],z:s[1],ry:Math.PI,y:0.56,r:0.7});});   // ngồi quay mặt về sân khấu (phía -z)
     // lối đi sáng
     box(1.6,0.02,12.5,0xe0b44a,0,0.02,0.4,false,{r:.9,ns:true,e:0x6a4a10,ei:0.6});
   }else if(T==="market"){
@@ -344,7 +351,7 @@ function furnish(T,S,F){
       plant(-10.4,10,1.2,true);plant(10.4,-10,1.2,true);lamp(10.5,5,0xcfe8ff);
     }else if(T==="inner"){
       rug(-2,2,10,10,0x5a4a8a,true);
-      for(let k=0;k<8;k++){const a=k/8*6.283;cushion(-2+Math.cos(a)*3.1,2+Math.sin(a)*3.1,[0x9a7ad8,0xd8a0c8,0x7ab0d8,0xe0b86a][k%4],0.55);}
+      for(let k=0;k<8;k++){const a=k/8*6.283;cushion(-2+Math.cos(a)*3.1,2+Math.sin(a)*3.1,[0x9a7ad8,0xd8a0c8,0x7ab0d8,0xe0b86a][k%4],0.55,Math.atan2(-Math.cos(a),-Math.sin(a)));}
       cyl(0.4,0.4,0.3,0x6a5a9a,-2,0.15,2,true,{r:.6});
       [[-2.4,1.6],[-1.6,2.5],[-2.3,2.5]].forEach((p,k)=>{cyl(0.07,0.07,0.28,0xf4ecd6,p[0],0.44,p[1],false,{r:.7,ns:true});const fl=sph(0.07,0xffd58a,p[0],0.64,p[1],{e:0xffb347,ei:3,sy:1.6,ns:true});anim.push(t=>{fl.scale.y=1.5+Math.sin(t*9+k*2)*0.25;});});
       const cl=glight(0xffb86a,14,10,-2,1.2,2);anim.push(t=>{cl.intensity=14+Math.sin(t*7)*2.5;});

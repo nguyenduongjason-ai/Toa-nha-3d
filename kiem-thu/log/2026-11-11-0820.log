@@ -1,0 +1,164 @@
+
+
+===== Test đơn vị (npm test) (npm test) → ĐẠT =====
+
+> test
+> node --test test/giao-thuc.test.js test/co-van.test.js test/co-van-ai.test.js test/lark.test.js test/rieng.test.js test/diem.test.js test/lop-tieng-anh.test.js test/gioi-han.test.js test/cong.test.js test/sao-luu.test.js
+
+hoiAI 0 Error
+hoiAI 0 Error
+hoiAI 0 Error
+hoiAI 0 Error
+hoiAI 0 Error
+hoiAI undefined Error
+✔ bảng tầng của máy chủ khớp FLOORS trong index.html (không để lệch tên) (1.3733ms)
+✔ lời nhắc hệ thống: có luật an toàn, chủ đề tầng, và bài học đúng tầng (0.3473ms)
+✔ docYeuCau: kiểm tra dữ liệu từ trình duyệt (0.294ms)
+✔ taoTinNhan: bắt đầu bằng người dùng, kết thúc bằng câu hiện tại (0.5735ms)
+✔ lamSachTraLoi: bỏ markdown, gộp dòng, không quá dài (0.2834ms)
+✔ hoiAI: gọi đúng tham số và trả câu trả lời sạch (0.2866ms)
+✔ hoiAI: đổi mô hình bằng biến CLAUDE_MODEL (0.1194ms)
+✔ hoiAI: từ chối, rỗng, và các loại lỗi đều trả ok:false (trình duyệt sẽ dùng kịch bản) (0.9082ms)
+✔ hạn mức: mỗi IP mỗi giờ và tổng mỗi ngày (19.0694ms)
+✔ hạn mức: hết ngày thì dừng tất cả, sang ngày mới (giờ Việt Nam) thì đếm lại (1.1727ms)
+✔ hạn mức: đặt bằng 0 thì tắt hẳn AI (0.3386ms)
+✔ dữ liệu nạp đúng: 10 tầng, 3 bài học (1.3544ms)
+✔ chuẩn hóa: bỏ dấu, đ thành d (0.2487ms)
+✔ lên tầng bằng số, chữ, tên (2.63ms)
+✔ tầng không có hoặc đang đứng ở đó (1.5198ms)
+✔ hỏi về tầng khác thì mô tả và mời, không tự đi (0.7169ms)
+✔ chủ đề của tầng khác thì gợi ý tầng đó (0.7937ms)
+✔ thang máy (0.3291ms)
+✔ bài học: mở, bài tập, đọc, tóm tắt (0.5864ms)
+✔ tra bài học: câu hỏi tự nhiên lấy đúng đoạn (0.774ms)
+✔ câu trả lời riêng của tầng chưa có bài (0.7249ms)
+✔ cảnh báo y tế và tài chính ở mọi tầng (0.6567ms)
+✔ an toàn: nói về tự hại thì chỉ hướng tới giúp đỡ, mọi tầng (0.5482ms)
+✔ chào, giới thiệu, cảm ơn, tạm biệt, dừng (0.532ms)
+✔ không hiểu thì nói thẳng và gợi ý (0.2314ms)
+✔ gợi ý mỗi tầng: tầng không có bài thì không mời mở bài (0.1567ms)
+✔ mọi câu gợi ý đều được hiểu (không rơi vào 'không hiểu') (1.3263ms)
+✔ mọi câu trả lời có chữ và không dài quá để đọc to (3.3205ms)
+✔ thiếu cả MA_MOI lẫn CHO_MO thì từ chối 503 (không mở toang) (27.4083ms)
+✔ CHO_MO=1 không có mã: cho vào; Origin lạ vẫn bị chặn (0.916ms)
+✔ có MA_MOI: sai mã 401, đúng mã qua; 10 lần sai thì khóa kể cả khi sau đó gõ đúng (8.7338ms)
+✔ có MA_MOI nhưng không hỏi được bộ đếm: từ chối (an toàn) (0.2562ms)
+✔ giới hạn mở kết nối phòng theo IP; không biết IP thì bỏ qua (7.5481ms)
+✔ soMa và nguonHopLe (0.2385ms)
+✔ chỉ bật khi đủ cấu hình (0.6573ms)
+✔ bảng bài bỏ dòng sai (0.8825ms)
+✔ cookie có vé: đọc lại đúng vé; sửa vé hoặc bỏ vé thì hỏng; cookie cũ không vé vẫn dùng được (13.0157ms)
+✔ phiên ký: đúng thì đọc được, sửa mã/hạn/chữ ký hoặc quá hạn thì không (1.86ms)
+✔ tên: bỏ ký tự điều khiển và <>, cắt 24 ký tự, mặc định Khách (0.7466ms)
+✔ màu: chỉ nhận 0-4 (0.1472ms)
+✔ chat: cắt 160 ký tự, bỏ <> (0.2158ms)
+✔ vị trí: kẹp trong phòng, NaN về 0 (0.1245ms)
+✔ đường dẫn phòng (0.9413ms)
+✔ bộ đồ tự chọn: chỉ giữ ký tự an toàn (0.3133ms)
+✔ nhân vật: chỉ nhận 0-16 (0.1959ms)
+✔ tuổi: số nguyên 1-120, ngoài ra là 0 (0.1577ms)
+✔ sai đủ SAI_TOI_DA lần trong cửa sổ thì bị khóa, hết KHOA_MS thì mở (0.7248ms)
+✔ lần sai cách nhau quá cửa sổ thì không cộng dồn (0.136ms)
+✔ đếm kết nối: tới WS_TOI_DA còn ok, vượt thì không, sang cửa sổ mới thì đếm lại (0.1729ms)
+✔ lớp GioiHan: sai nhiều lần thì khóa, thao tác ws cũng bị từ chối khi đang khóa; alarm dọn sạch (27.7566ms)
+✔ không có webhook thì không gọi gì (0.6297ms)
+✔ gửi đúng định dạng và ký khi có secret (8.9898ms)
+✔ Lark lỗi hoặc mạng đứt thì trả false, không ném lỗi (0.3819ms)
+✔ tên đăng nhập gia đình (1.5196ms)
+✔ làm sạch hồ sơ bé: bỏ ký tự lạ, tuổi ngoài khoảng bị loại, phút mặc định theo tuổi (4.3299ms)
+✔ gộp tiến độ lấy số lớn hơn, bỏ khóa lạ, giới hạn giá trị (0.5902ms)
+✔ nhớ lần học gần nhất của từng bài (để mở bài tiếp theo), lấy lần mới hơn (0.2188ms)
+✔ tạo gia đình, đăng nhập, lưu tiến độ của từng bé, sai mật khẩu bị khóa tạm (157.876ms)
+✔ giọng có tên bé: chưa có khóa thì 501; có khóa thì thu một lần, lần sau lấy lại; tên lấy từ hồ sơ bé (16.6186ms)
+✔ id phải là 8 ký tự hex (0.6788ms)
+✔ sig: chỉ nhận loại biết trước, bỏ trường lạ (1.1461ms)
+✔ tin riêng: cắt 160 ký tự, bỏ <> (0.3909ms)
+✔ ICE: có STUN; chỉ có TURN khi đã đặt khóa; tài khoản hết hạn sau 1 giờ (7.1516ms)
+✔ đường dẫn video: chỉ chữ/số/gạch, đuôi biết trước, không .. (0.3481ms)
+✔ sig: giữ cờ nói một chiều chỉ khi là offer (0.1079ms)
+✔ không có binding SAO_LUU: không đặt alarm, không lỗi (36.2805ms)
+✔ có SAO_LUU: thay đổi đặt alarm 10 phút; alarm ghi hồ sơ + bé, không ghi phiên (15.5983ms)
+✔ ghi R2 lỗi thì ngoại lệ nổi lên (để Cloudflare chạy lại alarm) (14.1844ms)
+ℹ tests 68
+ℹ suites 0
+ℹ pass 68
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 302.6607
+
+
+===== Máy chủ chạy thử → ĐẠT =====
+
+ ⛅️ wrangler 4.158.0
+────────────────────
+
+Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
+Your Worker has access to the following bindings:
+Binding                                                                   Resource                  Mode
+env.PHONG (Phong)                                                         Durable Object            local
+env.HAN (HanMuc)                                                          Durable Object            local
+env.BE (LopTiengAnh)                                                      Durable Object            local
+env.GIOI (GioiHan)                                                        Durable Object            local
+env.HE_DIEM (he-diem-noi-bo)                                              Worker                    local [not connected]
+env.ASSETS                                                                Assets                    local
+env.CHO_MO ("1")                                                          Environment Variable      local
+env.CLAUDE_MODEL ("claude-haiku-5-5")                                     Environment Variable      local
+env.AI_MOI_NGAY ("300")                                                   Environment Variable      local
+env.AI_MOI_GIO ("20")                                                     Environment Variable      local
+env.DIEM_URL ("https://he-diem-noi-bo.euroviaalu.wor...")                 Environment Variable      local
+env.DIEM_BAI ("3:1,6:2,7:3")                                              Environment Variable      local
+env.AZURE_SPEECH_REGION ("southeastasia")                                 Environment Variable      local
+
+
+Service bindings, Durable Object bindings, and Tail consumers connect to other Wrangler or Vite dev processes running locally, with their connection status indicated by [connected] or [not connected]. For more details, refer to https://developers.cloudflare.com/workers/runtime-apis/bindings/service-bindings/#local-development
+
+Wrangler detected this dev session is running in an AI agent.
+The Local Explorer API is available at http://127.0.0.1:59546/cdn-cgi/local/explorer/api
+Useful routes:
+  GET http://127.0.0.1:59546/cdn-cgi/local/explorer/api/local/workers - local Workers and bindings
+  POST http://127.0.0.1:59546/cdn-cgi/local/explorer/api/local/scheduled?worker=<name> - invoke a Worker's scheduled handler; cron is required (see the OpenAPI schema for the full request)
+  GET http://127.0.0.1:59546/cdn-cgi/local/explorer/api/storage/kv/namespaces - KV namespaces
+  GET http://127.0.0.1:59546/cdn-cgi/local/explorer/api/d1/database - D1 databases
+  GET http://127.0.0.1:59546/cdn-cgi/local/explorer/api/r2/buckets - R2 buckets
+  GET http://127.0.0.1:59546/cdn-cgi/local/explorer/api/workers/durable_objects/namespaces - Durable Object namespaces
+  GET http://127.0.0.1:59546/cdn-cgi/local/explorer/api/workflows - Workflows
+  POST http://127.0.0.1:59546/cdn-cgi/local/explorer/api/local/observability/query - run a read-only SQL query (SELECT/WITH only) over captured request traces and console logs. Tables: spans, logs (read attributes via json(attributes)). Example:
+    curl -X POST http://127.0.0.1:59546/cdn-cgi/local/explorer/api/local/observability/query -H 'Content-Type: application/json' -d '{"sql":"SELECT service, name, outcome, duration_ms FROM spans WHERE parent_id IS NULL LIMIT 20"}'
+  POST http://127.0.0.1:59546/cdn-cgi/local/explorer/api/local/observability/clear - clear all captured traces and logs
+If the routes above don't cover what you need, fetch the full OpenAPI schema (large - use only as a last resort):
+  GET http://127.0.0.1:59546/cdn-cgi/local/explorer/api - OpenAPI schema
+⎔ Starting local server...
+[wrangler:info] Ready on http://127.0.0.1:59546
+
+
+===== Kết nối, chat, phòng 50 người (smoke) (node test/smoke.mjs 59546) → ĐẠT =====
+OK   An vào phòng trống
+OK   Bình thấy An, tên đã làm sạch
+OK   An nhận thông báo Bình vào, kèm mẫu nhân vật
+OK   Mẫu nhân vật sai (99) bị đưa về 0
+OK   An nhận vị trí của Bình (gom theo nhịp)
+OK   Vị trí bậy bị kẹp vào trong phòng
+OK   Chat đến nơi, đã làm sạch, tin thứ hai trong 1 giây bị chặn
+OK   Phòng khác tách biệt
+OK   An nhận thông báo Bình rời
+OK   Tin rác bị bỏ qua, kết nối còn sống
+OK   Tầng không hợp lệ trả 400 (nhận 400)
+OK   Nguồn lạ bị chặn 403 (nhận 403)
+OK   50 người đầu vào được phòng
+OK   Người thứ 51 nhận thông báo phòng đầy
+
+Tất cả đều đạt
+
+
+===== Nhắn riêng giữa 2 người (node test/rieng-e2e.mjs 59546) → ĐẠT =====
+OK   Bình nhận được lời mời gọi dài ~2KB
+OK   tin ghi đúng người gọi (do máy chủ gắn, không tin máy khách)
+OK   An nhận được trả lời
+OK   Bình nhận tin riêng đã làm sạch
+OK   Cường không thấy tin riêng hay tin gọi của người khác
+OK   gọi người không còn trong phòng thì báo vắng
+OK   tin loại lạ / quá dài bị bỏ
+OK   /api/turn trả máy chủ STUN
+TẤT CẢ ĐẠT

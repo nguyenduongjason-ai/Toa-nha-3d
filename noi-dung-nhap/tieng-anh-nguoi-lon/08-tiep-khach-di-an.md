@@ -19,6 +19,20 @@ Thanh toán: "Can we have the bill, please?" "It's my treat." (Để tôi mời.
 ## Bài tập nhỏ
 Đóng vai tiếp một khách nước ngoài: viết 6 câu từ lúc mời đi ăn đến lúc thanh toán, rồi đọc to như đang ngồi ở bàn ăn.
 
+## Từ vựng cốt lõi
+- invite | mời | I'd like to invite you to dinner.
+- restaurant | nhà hàng | This restaurant is very famous.
+- food | đồ ăn | Vietnamese food is very good.
+- dish | món ăn | Try this dish, it's pho.
+- drink | đồ uống, uống | What would you like to drink?
+- menu | thực đơn | Here is the menu.
+- hungry | đói | Are you hungry?
+- delicious | ngon | This is delicious!
+- enjoy | thưởng thức | Enjoy your meal!
+- share | chia sẻ, ăn chung | Let's share these dishes.
+- bill | hóa đơn | Can we have the bill, please?
+- favourite | yêu thích nhất | What is your favourite food?
+
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js
   "ta-8": {

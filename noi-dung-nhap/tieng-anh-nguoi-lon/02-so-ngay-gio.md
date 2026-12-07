@@ -19,6 +19,20 @@ Ngày tháng: January, February, March, April, May, June, July, August, Septembe
 ## Bài tập nhỏ
 Đọc to bằng tiếng Anh: số điện thoại của bạn (từng số một), ngày sinh của bạn, giờ bạn bắt đầu làm việc, và giá của 3 món đồ trong nhà.
 
+## Từ vựng cốt lõi
+- price | giá | What is the price?
+- cost | có giá, tốn | It costs fifty thousand dong.
+- pay | trả tiền | Can I pay by card?
+- money | tiền | I don't have much money.
+- hour | giờ đồng hồ | The meeting is one hour.
+- minute | phút | Wait a minute, please.
+- week | tuần | I work five days a week.
+- month | tháng | My birthday is next month.
+- date | ngày tháng | What is the date today?
+- half | một nửa, rưỡi | It's half past seven.
+- today | hôm nay | Today is Monday.
+- tomorrow | ngày mai | See you tomorrow.
+
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js
   "ta-2": {

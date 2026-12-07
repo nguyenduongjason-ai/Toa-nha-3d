@@ -1,0 +1,13 @@
+{
+ "ghi_chu": "Danh sách lớp cho trang hoc.html (Vào học nhanh, không 3D). Thêm lớp mới = thêm một dòng ở đây. Đừng dùng dấu nháy kép trong chữ.",
+ "lop": [
+  { "id": "tieng-anh-nguoi-lon", "nhom": "Ngoại ngữ", "icon": "🗣", "ten": "Tiếng Anh giao tiếp cho người đi làm", "mo_ta": "12 bài, cô giáo dạy trực tiếp, bấm câu để nghe.", "url": "tieng-anh-nguoi-lon.html", "nhap": true },
+  { "id": "tieng-nga", "nhom": "Ngoại ngữ", "icon": "🇷🇺", "ten": "Tiếng Nga cho người mới bắt đầu", "mo_ta": "Bảng chữ cái bấm nghe + 12 bài A1, cô giáo dạy trực tiếp.", "url": "tieng-nga.html", "nhap": true },
+  { "id": "tieng-trung", "nhom": "Ngoại ngữ", "icon": "🇨🇳", "ten": "Tiếng Trung qua truyện", "mo_ta": "29 truyện ngắn, người Trung đọc thật, chữ Hán kèm nghĩa tiếng Anh.", "url": "tieng-trung.html", "nhap": true },
+  { "id": "phat-am", "nhom": "Ngoại ngữ", "icon": "🔤", "ten": "Lớp phát âm: cơ bản + IPA giọng Mỹ", "mo_ta": "24 bài, từ ví dụ do người thật đọc, có bài nghe chọn đúng.", "url": "phat-am.html", "nhap": true },
+  { "id": "tieng-anh-be", "nhom": "Ngoại ngữ", "icon": "🧒", "ten": "Tiếng Anh cho bé", "mo_ta": "Học từ, nghe và chạm, nói theo. Cần bố mẹ đăng nhập để lưu bài.", "url": "tieng-anh.html" },
+  { "id": "noi-tam", "nhom": "Phát triển bản thân", "icon": "🕯", "ten": "Thấu hiểu nội tâm · 7 chặng", "mo_ta": "Phòng tĩnh tâm: làm trước, hiểu sau.", "url": "noi-tam.html", "nhap": true },
+  { "id": "suc-khoe", "nhom": "Sức khỏe", "icon": "🌿", "ten": "Phòng sức khỏe", "mo_ta": "Giáo trình sức khỏe tích hợp. Không thay thế bác sĩ.", "url": "suc-khoe.html", "nhap": true },
+  { "id": "hoc-ai", "nhom": "Công việc và AI", "icon": "🤖", "ten": "AI cho người đi làm và chủ doanh nghiệp", "mo_ta": "8 bài: làm việc với AI, viết câu lệnh, project, skill, nối thư an toàn, tự động hóa, thí điểm.", "url": "hoc-ai.html", "nhap": true }
+ ]
+}

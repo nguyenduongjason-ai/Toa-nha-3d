@@ -1,0 +1,2677 @@
+{
+ "nguon": "Global Storybooks (globalstorybooks.net), từ African Storybook. Giữ nguyên tên người viết, vẽ, dịch, đọc và giấy phép CC của từng truyện.",
+ "truyen": [
+  {
+   "id": "0001",
+   "zh": "一个很高的人",
+   "en": "A very tall man",
+   "cong": {
+    "viet": "Cornelius Gulere",
+    "ve": "Catherine Groenewald",
+    "dich": "dohliam",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=918",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0001",
+   "trang": [
+    {
+     "hinh": "0001/01.webp",
+     "am": "0001/01.mp3",
+     "zh": "一个很高的人",
+     "en": "A very tall man"
+    },
+    {
+     "hinh": "0001/02.webp",
+     "am": "0001/02.mp3",
+     "zh": "他的锄头太短了。",
+     "en": "His hoe was too short."
+    },
+    {
+     "hinh": "0001/03.webp",
+     "am": "0001/03.mp3",
+     "zh": "他的门口太低了。",
+     "en": "His doorway was too low."
+    },
+    {
+     "hinh": "0001/04.webp",
+     "am": "0001/04.mp3",
+     "zh": "他的床太短了。",
+     "en": "His bed was too short."
+    },
+    {
+     "hinh": "0001/05.webp",
+     "am": "0001/05.mp3",
+     "zh": "他的自行车太短了。",
+     "en": "His bicycle was too short."
+    },
+    {
+     "hinh": "0001/06.webp",
+     "am": "0001/06.mp3",
+     "zh": "这个人太高了！",
+     "en": "This man was too tall!"
+    },
+    {
+     "hinh": "0001/07.webp",
+     "am": "0001/07.mp3",
+     "zh": "他做了一个很长的锄柄。",
+     "en": "He made a very long hoe handle."
+    },
+    {
+     "hinh": "0001/08.webp",
+     "am": "0001/08.mp3",
+     "zh": "他做了一个很高的门框。",
+     "en": "He made very high door frames."
+    },
+    {
+     "hinh": "0001/09.webp",
+     "am": "0001/09.mp3",
+     "zh": "他做了一张很长的床。",
+     "en": "He made a very long bed."
+    },
+    {
+     "hinh": "0001/10.webp",
+     "am": "0001/10.mp3",
+     "zh": "他买了一辆很高的自行车。",
+     "en": "He bought a very high bicycle."
+    },
+    {
+     "hinh": "0001/11.webp",
+     "am": "0001/11.mp3",
+     "zh": "他坐在一把很高的椅子上。他用一把很长的叉子吃饭。",
+     "en": "He sat on a very high chair. He ate with a very long fork."
+    },
+    {
+     "hinh": "0001/12.webp",
+     "am": "0001/12.mp3",
+     "zh": "他离开他的房子住进一个很大的森林里。他在那里住了很多年。",
+     "en": "He left his house and lived in a big forest. He lived for many years."
+    }
+   ]
+  },
+  {
+   "id": "0004",
+   "zh": "山羊、野狗、和水牛",
+   "en": "Goat, Dog, and Cow",
+   "cong": {
+    "viet": "Fabian Wakholi",
+    "ve": "Marleen Visser, Ingrid Schechter",
+    "dich": "dohliam",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=6380",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0004",
+   "trang": [
+    {
+     "hinh": "0004/01.webp",
+     "am": "0004/01.mp3",
+     "zh": "山羊、野狗、和水牛",
+     "en": "Goat, Dog, and Cow"
+    },
+    {
+     "hinh": "0004/02.webp",
+     "am": "0004/02.mp3",
+     "zh": "山羊、野狗、和水牛是很要好的朋友。有一天，他们一起坐出租车。",
+     "en": "Goat, Dog, and Cow were great friends. One day they went on a journey in a taxi."
+    },
+    {
+     "hinh": "0004/03.webp",
+     "am": "0004/03.mp3",
+     "zh": "当他们到了目的地的时候，司机叫他们交车费。水牛把她自己的那份交了。",
+     "en": "When they reached the end of their journey, the driver asked them to pay their fares. Cow paid her fare."
+    },
+    {
+     "hinh": "0004/04.webp",
+     "am": "0004/04.mp3",
+     "zh": "野狗没有带零钱，所以他就多给了一点儿。",
+     "en": "Dog paid a bit extra, because he did not have the correct money."
+    },
+    {
+     "hinh": "0004/05.webp",
+     "am": "0004/05.mp3",
+     "zh": "司机正要找钱给野狗，没想到山羊没有给钱就跑掉了。",
+     "en": "The driver was about to give Dog his change when Goat ran away without paying anything."
+    },
+    {
+     "hinh": "0004/06.webp",
+     "am": "0004/06.mp3",
+     "zh": "司机很生气，结果他没有给野狗找钱就开走了。",
+     "en": "The driver was very annoyed. He drove away without giving Dog his change."
+    },
+    {
+     "hinh": "0004/07.webp",
+     "am": "0004/07.mp3",
+     "zh": "所以，现在你可以看到野狗看到车子就拼命追上去，因为他想叫司机给他找钱。",
+     "en": "That is why, even today, Dog runs towards a car to peep inside and find the driver who owes him his change."
+    },
+    {
+     "hinh": "0004/08.webp",
+     "am": "0004/08.mp3",
+     "zh": "山羊呢，一听到有车来就吓得赶快逃走，因为她怕没交车费被人抓起来。",
+     "en": "Goat runs away from the sound of a car. She is afraid she will be arrested for not paying her fare."
+    },
+    {
+     "hinh": "0004/09.webp",
+     "am": "0004/09.mp3",
+     "zh": "可是水牛听到车来一点儿都不急。她不慌不忙地过马路，因为她知道她已经把她自己那份交了。",
+     "en": "And Cow is not bothered when a car is coming. Cow takes her time crossing the road because she knows she paid her fare in full."
+    }
+   ]
+  },
+  {
+   "id": "0006",
+   "zh": "阿南西和智慧",
+   "en": "Anansi and Wisdom",
+   "cong": {
+    "viet": "Ghanaian folktale",
+    "ve": "Wiehan de Jager",
+    "dich": "dohliam",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=1938",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0006",
+   "trang": [
+    {
+     "hinh": "0006/01.webp",
+     "am": "0006/01.mp3",
+     "zh": "阿南西和智慧",
+     "en": "Anansi and Wisdom"
+    },
+    {
+     "hinh": "0006/02.webp",
+     "am": "0006/02.mp3",
+     "zh": "很久很久以前，人们什么都不知道。 他们不知道怎么耕田织布，也不知道怎么制造铁器。 天上的尼亚美神把世界所有的智慧都藏在一个砂锅里面。",
+     "en": "Long long ago people didn’t know anything. They didn’t know how to plant crops, or how to weave cloth, or how to make iron tools. The god Nyame up in the sky had all the wisdom of the world. He kept it safe in a clay pot."
+    },
+    {
+     "hinh": "0006/03.webp",
+     "am": "0006/03.mp3",
+     "zh": "有一天，尼亚美决定把藏有智慧的砂锅交给蜘蛛神阿南西。 每当阿南西揭开砂锅往里看，他就会学到新的东西。他感到很兴奋！",
+     "en": "One day, Nyame decided that he would give the pot of wisdom to Anansi. Every time Anansi looked in the clay pot, he learned something new. It was so exciting!"
+    },
+    {
+     "hinh": "0006/04.webp",
+     "am": "0006/04.mp3",
+     "zh": "贪心的阿南西跟自己说， “我把砂锅安放在树顶上，那样所有的智慧就都只属于我了！” 所以，他织出了一条长长的丝线，把砂锅牢牢地拴住，然后把丝线的另一端系在自己的肚子上。 他开始往那棵树上爬， 可是砂锅总是撞到他的腿，爬起来很辛苦。",
+     "en": "Greedy Anansi thought, “I’ll keep the pot safe at the top of a tall tree. Then I can have it all to myself!” He spun a long thread, wound it round the clay pot, and tied it to his stomach. He began to climb the tree. But it was hard climbing the tree with the pot bumping him in the knees all the time."
+    },
+    {
+     "hinh": "0006/05.webp",
+     "am": "0006/05.mp3",
+     "zh": "阿南西的儿子在树底下看到了一切。 他跟阿南西说，“把砂锅扛在背上不就容易了吗？” 于是阿南西就试着把砂锅扛在背上，果然容易很多。",
+     "en": "All the time Anansi’s young son had been standing at the bottom of the tree watching. He said, “Wouldn’t it be easier to climb if you tied the pot to your back instead?” Anansi tried tying the clay pot full of wisdom to his back, and it really was a lot easier."
+    },
+    {
+     "hinh": "0006/06.webp",
+     "am": "0006/06.mp3",
+     "zh": "阿南西很快就爬到树顶上。 可是他突然想到一个问题： “拥有所有智慧的人应该是我，可是刚才我儿子居然比我还聪明！” 阿南西气得差点跳起来了，一气之下竟把砂锅扔到树下。",
+     "en": "In no time he reached the top of the tree. But then he stopped and thought, “I’m supposed to be the one with all the wisdom, and here my son was cleverer than me!” Anansi was so angry about this that he threw the clay pot down out of the tree."
+    },
+    {
+     "hinh": "0006/07.webp",
+     "am": "0006/07.mp3",
+     "zh": "砂锅一落地就碎成小片。 砂锅碎了，所有的智慧也跑了出来，大家可以自由分享了。 就是这样，世上的人们才学会如何耕田、如何织布，如何打铁做铁器，还有所有现在人会做的一切。",
+     "en": "It smashed into pieces on the ground. The wisdom was free for everyone to share. And that is how people learned to farm, to weave cloth, to make iron tools, and all the other things that people know how to do."
+    }
+   ]
+  },
+  {
+   "id": "0008",
+   "zh": "你在做什么？",
+   "en": "What are you doing?",
+   "cong": {
+    "viet": "Nina Orange",
+    "ve": "Wiehan de Jager",
+    "dich": "dohliam",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=7292",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0008",
+   "trang": [
+    {
+     "hinh": "0008/01.webp",
+     "am": "0008/01.mp3",
+     "zh": "你在做什么？",
+     "en": "What are you doing?"
+    },
+    {
+     "hinh": "0008/02.webp",
+     "am": "0008/02.mp3",
+     "zh": "我在唱歌。",
+     "en": "I am singing."
+    },
+    {
+     "hinh": "0008/03.webp",
+     "am": "0008/03.mp3",
+     "zh": "她在挥手。",
+     "en": "She is waving."
+    },
+    {
+     "hinh": "0008/04.webp",
+     "am": "0008/04.mp3",
+     "zh": "我在拍手。",
+     "en": "I am clapping."
+    },
+    {
+     "hinh": "0008/05.webp",
+     "am": "0008/05.mp3",
+     "zh": "她在伸手。",
+     "en": "She is stretching."
+    },
+    {
+     "hinh": "0008/06.webp",
+     "am": "0008/06.mp3",
+     "zh": "他在叫喊。",
+     "en": "He is calling."
+    },
+    {
+     "hinh": "0008/07.webp",
+     "am": "0008/07.mp3",
+     "zh": "我在回答。",
+     "en": "I am answering."
+    },
+    {
+     "hinh": "0008/08.webp",
+     "am": "0008/08.mp3",
+     "zh": "她在聆听。",
+     "en": "She is listening."
+    },
+    {
+     "hinh": "0008/09.webp",
+     "am": "0008/09.mp3",
+     "zh": "你在做什么？",
+     "en": "What are you doing?"
+    }
+   ]
+  },
+  {
+   "id": "0027",
+   "zh": "决定",
+   "en": "Decision",
+   "cong": {
+    "viet": "Ursula Nafula",
+    "ve": "Vusi Malindi",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 4.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=13304",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0027",
+   "trang": [
+    {
+     "hinh": "0027/01.webp",
+     "am": "0027/01.mp3",
+     "zh": "决定",
+     "en": "Decision"
+    },
+    {
+     "hinh": "0027/02.webp",
+     "am": "0027/02.mp3",
+     "zh": "我的村庄面临很多问题。村里只有一个水龙头，我们每天都要排很长的队伍去接水。",
+     "en": "My village had many problems. We made a long line to fetch water from one tap."
+    },
+    {
+     "hinh": "0027/03.webp",
+     "am": "0027/03.mp3",
+     "zh": "我们等着别人接济食物给我们吃。",
+     "en": "We waited for food donated by others."
+    },
+    {
+     "hinh": "0027/04.webp",
+     "am": "0027/04.mp3",
+     "zh": "每天晚上，我们因为害怕有小偷，所以都早早地锁上了门。",
+     "en": "We locked our houses early because of thieves."
+    },
+    {
+     "hinh": "0027/05.webp",
+     "am": "0027/05.mp3",
+     "zh": "中途辍学的孩子也不少。",
+     "en": "Many children dropped out of school."
+    },
+    {
+     "hinh": "0027/06.webp",
+     "am": "0027/06.mp3",
+     "zh": "年轻的女孩被迫到别的村庄去做女佣。",
+     "en": "Young girls worked as maids in other villages."
+    },
+    {
+     "hinh": "0027/07.webp",
+     "am": "0027/07.mp3",
+     "zh": "年轻的男孩不是成天在村子里游荡，就是到别人的农场里打工。",
+     "en": "Young boys roamed around the village while others worked on people’s farms."
+    },
+    {
+     "hinh": "0027/08.webp",
+     "am": "0027/08.mp3",
+     "zh": "起风的时候，废纸到处乱飞，挂在树梢和篱笆上。",
+     "en": "When the wind blew, waste paper hung on trees and fences."
+    },
+    {
+     "hinh": "0027/09.webp",
+     "am": "0027/09.mp3",
+     "zh": "碎玻璃扔得到处都是，很多人都被碎玻璃划伤了。",
+     "en": "People were cut by broken glass that was thrown carelessly."
+    },
+    {
+     "hinh": "0027/10.webp",
+     "am": "0027/10.mp3",
+     "zh": "终于有一天，水龙头干涸了，人们接不到水了。",
+     "en": "Then one day, the tap dried up and our containers were empty."
+    },
+    {
+     "hinh": "0027/11.webp",
+     "am": "0027/11.mp3",
+     "zh": "我的爸爸一家一家地劝说，召集村里的居民们开会。",
+     "en": "My father walked from house to house asking people to attend a village meeting."
+    },
+    {
+     "hinh": "0027/12.webp",
+     "am": "0027/12.mp3",
+     "zh": "人们聚到一棵大树下，准备开会。",
+     "en": "People gathered under a big tree and listened."
+    },
+    {
+     "hinh": "0027/13.webp",
+     "am": "0027/13.mp3",
+     "zh": "我爸爸站起来，说：“我们必须团结起来，一起解决我们的问题。”",
+     "en": "My father stood up and said, “We need to work together to solve our problems.”"
+    },
+    {
+     "hinh": "0027/14.webp",
+     "am": "0027/14.mp3",
+     "zh": "八岁的珠玛坐在树干上，大声说：“我可以帮忙清理村庄。”",
+     "en": "Eight-year-old Juma, sitting on a tree trunk shouted, “I can help with cleaning up.”"
+    },
+    {
+     "hinh": "0027/15.webp",
+     "am": "0027/15.mp3",
+     "zh": "一个女人站起来说：“我可以找一些妇女，一起种庄稼。”",
+     "en": "One woman said, “The women can join me to grow food.”"
+    },
+    {
+     "hinh": "0027/16.webp",
+     "am": "0027/16.mp3",
+     "zh": "又有一个男人站起来说：“男人们可以帮着打井。”",
+     "en": "Another man stood up and said, “The men will dig a well.”"
+    },
+    {
+     "hinh": "0027/17.webp",
+     "am": "0027/17.mp3",
+     "zh": "我们异口同声地说：“我们必须改变我们的生活。”从那天开始，大伙儿都齐心协力，解决问题。",
+     "en": "We all shouted with one voice, “We must change our lives.” From that day we worked together to solve our problems."
+    }
+   ]
+  },
+  {
+   "id": "0052",
+   "zh": "辛波薇亚",
+   "en": "Simbegwire",
+   "cong": {
+    "viet": "Rukia Nantale",
+    "ve": "Benjamin Mitchley",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=7068",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0052",
+   "trang": [
+    {
+     "hinh": "0052/01.webp",
+     "am": "0052/01.mp3",
+     "zh": "辛波薇亚",
+     "en": "Simbegwire"
+    },
+    {
+     "hinh": "0052/02.webp",
+     "am": "0052/02.mp3",
+     "zh": "辛波薇亚的妈妈过世的时候，她非常伤心。辛波薇亚的爸爸尽全力照顾孩子。时间久了，他们渐渐开心起来，习惯了没有辛波薇亚妈妈的生活。每天早上，他们坐在一起，谈论着即将到来的一天。每天晚上，他们一起做饭，然后一起洗碗，辛波薇亚的爸爸还帮助她做功课。",
+     "en": "When Simbegwire’s mother died, she was very sad. Simbegwire’s father did his best to take care of his daughter. Slowly, they learned to feel happy again, without Simbegwire’s mother. Every morning they sat and talked about the day ahead. Every evening they made dinner together. After they washed the dishes, Simbegwire’s father helped her with homework."
+    },
+    {
+     "hinh": "0052/03.webp",
+     "am": "0052/03.mp3",
+     "zh": "有一天，辛波薇亚的爸爸回家晚了。他一进门就喊道：“亲爱的孩子，你在哪里？”辛波薇亚跑出来迎接爸爸。但她突然停住了，因为她看到爸爸牵着另外一个女人的手。爸爸笑着说：“我的孩子，来，我向你介绍一个很特别的人，她叫阿妮塔。”",
+     "en": "One day, Simbegwire’s father came home later than usual. “Where are you my child?” he called. Simbegwire ran to her father. She stopped still when she saw that he was holding a woman’s hand. “I want you to meet someone special, my child. This is Anita,” he said smiling."
+    },
+    {
+     "hinh": "0052/04.webp",
+     "am": "0052/04.mp3",
+     "zh": "阿妮塔跟辛波薇亚打招呼：“你好，辛波薇亚！你的爸爸跟我说了很多关于你的事。”她没有朝辛波薇亚微笑，也没有牵她的手。辛波薇亚的爸爸很高兴，他兴奋地说着，如果他们三个人住在一起，一定会很幸福的。爸爸朝辛波薇亚说：“我的孩子，我希望你能接受阿妮塔成为你的母亲。”",
+     "en": "“Hello Simbegwire, your father told me a lot about you,” said Anita. But she did not smile or take the girl’s hand. Simbegwire’s father was happy and excited. He talked about the three of them living together, and how good their life would be. “My child, I hope you will accept Anita as your mother,” he said."
+    },
+    {
+     "hinh": "0052/05.webp",
+     "am": "0052/05.mp3",
+     "zh": "辛波薇亚的生活变了。她每天早上没有时间和爸爸坐在一起聊天。阿妮塔让辛波薇亚做很多家务，辛波薇亚每天晚上都累极了，根本没有时间做功课。她一吃完晚饭就睡觉了。她唯一的安慰就是妈妈留给她的彩色毯子。辛波薇亚的爸爸似乎没有意识到女儿一点儿也不开心。",
+     "en": "Simbegwire’s life changed. She no longer had time to sit with her father in the mornings. Anita gave her so many household chores that she was too tired to do her school work in the evenings. She went straight to bed after dinner. Her only comfort was the colourful blanket her mother gave her. Simbegwire’s father did not seem to notice that his daughter was unhappy."
+    },
+    {
+     "hinh": "0052/06.webp",
+     "am": "0052/06.mp3",
+     "zh": "过了几个月，辛波薇亚的爸爸告诉她们，他要离家一段时间。他说：“我得出差，我相信你们会互相照顾对方的。”辛波薇亚低下头，但她的爸爸没有注意。阿妮塔什么也没说，她也不太高兴。",
+     "en": "After a few months, Simbegwire’s father told them that he would be away from home for a while. “I have to travel for my job,” he said. “But I know you will look after each other.” Simbegwire’s face fell, but her father did not notice. Anita did not say anything. She was not happy either."
+    },
+    {
+     "hinh": "0052/07.webp",
+     "am": "0052/07.mp3",
+     "zh": "辛波薇亚的生活变得更糟糕了。如果辛波薇亚没有做完家务，或者她稍微有点抱怨的话，阿妮塔就会打她。晚上，阿妮塔把大多数食物都吃了，只留给辛波薇亚一点剩饭剩菜。每天晚上，辛波薇亚都流着泪入睡，她只能紧紧地抱着妈妈留下的毯子。",
+     "en": "Things got worse for Simbegwire. If she didn’t finish her chores, or she complained, Anita hit her. And at dinner, the woman ate most of the food, leaving Simbegwire with only a few scraps. Each night Simbegwire cried herself to sleep, hugging her mother’s blanket."
+    },
+    {
+     "hinh": "0052/08.webp",
+     "am": "0052/08.mp3",
+     "zh": "一天早上，辛波薇亚起床晚了。阿妮塔气极了：“你这个懒虫！”她把辛波薇亚从床上拉起来。毯子勾到一颗钉子，撕成了两半。",
+     "en": "One morning, Simbegwire was late getting out of bed. “You lazy girl!” Anita shouted. She pulled Simbegwire out of bed. The precious blanket caught on a nail, and tore in two."
+    },
+    {
+     "hinh": "0052/09.webp",
+     "am": "0052/09.mp3",
+     "zh": "辛波薇亚伤心透了，她决定离家出走。她带着毯子的碎片，包了一些食物，沿着爸爸出差的路离开了家里。",
+     "en": "Simbegwire was very upset. She decided to run away from home. She took the pieces of her mother’s blanket, packed some food, and left the house. She followed the road her father had taken."
+    },
+    {
+     "hinh": "0052/10.webp",
+     "am": "0052/10.mp3",
+     "zh": "天黑了，辛波薇亚找到一棵长在小溪旁边的树。她爬上了树，在树枝上搭了一张小床。她唱着歌，渐渐睡着了：“妈妈，妈妈，妈妈，你离开了我，离开了我再也不回来了。爸爸再也不爱我了。妈妈，你什么时候回来，你离开了我……”",
+     "en": "When it came to evening, she climbed a tall tree near a stream and made a bed for herself in the branches. As she went to sleep, she sang: “Maama, maama, maama, you left me. You left me and never came back. Father doesn’t love me anymore. Mother, when are you coming back? You left me.”"
+    },
+    {
+     "hinh": "0052/11.webp",
+     "am": "0052/11.mp3",
+     "zh": "第二天早上，辛波薇亚又唱起了这首歌。附近的女人到溪水边来洗衣服，她们听到了树上传来的歌声。她们以为这是风穿过树叶的声音，于是就没有在意，继续洗衣服。但其中有个女人仔细地听着这首歌。",
+     "en": "The next morning, Simbegwire sang the song again. When the women came to wash their clothes at the stream, they heard the sad song coming from the tall tree. They thought it was only the wind rustling the leaves, and carried on with their work. But one of the women listened very carefully to the song."
+    },
+    {
+     "hinh": "0052/12.webp",
+     "am": "0052/12.mp3",
+     "zh": "女人抬起头来看着那棵树。当她看到辛波薇亚和那条彩色的毯子时，她吓了一跳：“辛波薇亚，我哥哥的孩子！”其他的女人也停下了手里的活儿，帮助辛波薇亚从树上爬了下来。她的姑姑紧紧地抱着她，尽量安慰她。",
+     "en": "This woman looked up into the tree. When she saw the girl and the pieces of colourful blanket, she cried, “Simbegwire, my brother’s child!” The other women stopped washing and helped Simbegwire to climb down from the tree. Her aunt hugged the little girl and tried to comfort her."
+    },
+    {
+     "hinh": "0052/13.webp",
+     "am": "0052/13.mp3",
+     "zh": "辛波薇亚的姑姑带着她去了自己家。她给辛波薇亚煮了美味的食物，又给她铺了床，让她盖着妈妈的毯子睡觉。那天晚上，辛波薇亚又哭着睡着了。不过这次是欣慰的泪水。她知道她的姑姑会照顾她。",
+     "en": "Simbegwire’s aunt took the child to her own house. She gave Simbegwire warm food, and tucked her in bed with her mother’s blanket. That night, Simbegwire cried as she went to sleep. But they were tears of relief. She knew her aunt would look after her."
+    },
+    {
+     "hinh": "0052/14.webp",
+     "am": "0052/14.mp3",
+     "zh": "辛波薇亚的爸爸回到家里，发现辛波薇亚的房间里空荡荡的。他疲倦极了，问阿妮塔发生了什么事。阿妮塔说辛波薇亚离家出走了。她解释道：“我只是想让她尊敬我，但是我可能太严格了。”辛波薇亚的爸爸跑出家门，沿着小溪去找辛波薇亚。他走到了妹妹的村庄，想问问她有没有见过辛波薇亚。",
+     "en": "When Simbegwire’s father returned home, he found her room empty. “What happened, Anita?” he asked with a heavy heart. The woman explained that Simbegwire had run away. “I wanted her to respect me,” she said. “But perhaps I was too strict.” Simbegwire’s father left the house and went in the direction of the stream. He continued to his sister’s village to find out if she had seen Simbegwire."
+    },
+    {
+     "hinh": "0052/15.webp",
+     "am": "0052/15.mp3",
+     "zh": "辛波薇亚正在和她的表兄弟姐妹玩耍，但她突然看到了远处的爸爸。她害怕爸爸会生气，于是就跑到房子里躲了起来。但是爸爸找到她，对她说：“辛波薇亚，你自己找到了一个完美的妈妈，她爱你，理解你。我为你感到骄傲，我爱你。”他们商量后决定辛波薇亚可以和姑姑住在一起，想呆多久就可以呆多久。",
+     "en": "Simbegwire was playing with her cousins when she saw her father from far away. She was scared he might be angry, so she ran inside the house to hide. But her father went to her and said, “Simbegwire, you have found a perfect mother for yourself. One who loves you and understands you. I am proud of you and I love you.” They agreed that Simbegwire would stay with her aunt as long as she wanted to."
+    },
+    {
+     "hinh": "0052/16.webp",
+     "am": "0052/16.mp3",
+     "zh": "辛波薇亚的爸爸每天都来看她。有一天，他和阿妮塔一起来了。阿妮塔朝辛波薇亚伸出手，她哭了：“我太抱歉了，小家伙，对不起，我错了，你可以再给我一次机会吗？”辛波薇亚看了看爸爸，看到他忧虑的脸庞。她朝前走了一步，抱住了阿妮塔。",
+     "en": "Her father visited her every day. Eventually, he came with Anita. She reached out for Simbegwire’s hand. “I’m so sorry little one, I was wrong,” she cried. “Will you let me try again?” Simbegwire looked at her father and his worried face. Then she stepped forward slowly and put her arms around Anita."
+    },
+    {
+     "hinh": "0052/17.webp",
+     "am": "0052/17.mp3",
+     "zh": "过了几天，阿妮塔邀请辛波薇亚，姑姑和姑姑的孩子们一起到家里吃饭。好丰盛啊！而且那都是辛波薇亚喜欢吃的东西，每个人都吃得津津有味。吃完饭，大人们在家里聊天，孩子们在外面玩耍。辛波薇亚觉得很开心，自己变得更加勇敢了。她决定不久以后就要回到家里，和自己的爸爸，继母住在一起。",
+     "en": "The next week, Anita invited Simbegwire, with her cousins and aunt, to the house for a meal. What a feast! Anita prepared all of Simbegwire’s favourite foods, and everyone ate until they were full. Then the children played while the adults talked. Simbegwire felt happy and brave. She decided that soon, very soon, she would return home to live with her father and her stepmother."
+    }
+   ]
+  },
+  {
+   "id": "0066",
+   "zh": "诺孜贝儿和三根头发",
+   "en": "Nozibele and the three hairs",
+   "cong": {
+    "viet": "Tessa Welch",
+    "ve": "Wiehan de Jager",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=1880",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0066",
+   "trang": [
+    {
+     "hinh": "0066/01.webp",
+     "am": "0066/01.mp3",
+     "zh": "诺孜贝儿和三根头发",
+     "en": "Nozibele and the three hairs"
+    },
+    {
+     "hinh": "0066/02.webp",
+     "am": "0066/02.mp3",
+     "zh": "很久很久以前，有三个女孩，她们一起外出找柴火。",
+     "en": "A long time ago, three girls went out to collect wood."
+    },
+    {
+     "hinh": "0066/03.webp",
+     "am": "0066/03.mp3",
+     "zh": "天很热，她们跳下河游了个泳。她们一边游泳，一边嬉戏，溅出很多水花。",
+     "en": "It was a hot day so they went down to the river to swim. They played and splashed and swam in the water."
+    },
+    {
+     "hinh": "0066/04.webp",
+     "am": "0066/04.mp3",
+     "zh": "突然，她们意识到天已经很晚了，匆匆忙忙赶回村子。",
+     "en": "Suddenly, they realised that it was late. They hurried back to the village."
+    },
+    {
+     "hinh": "0066/05.webp",
+     "am": "0066/05.mp3",
+     "zh": "当她们快到家的时候，诺孜贝儿摸了摸她的脖子：她把项链落在了外面。于是她请求她的朋友们：“和我一起回去找找吧！”但她的朋友们都说太晚了。",
+     "en": "When they were nearly home, Nozibele put her hand to her neck. She had forgotten her necklace! “Please come back with me!” she begged her friends. But her friends said it was too late."
+    },
+    {
+     "hinh": "0066/06.webp",
+     "am": "0066/06.mp3",
+     "zh": "诺孜贝儿一个人回到河边，一找到了项链，就赶忙回家，但天太黑了，她迷路了。",
+     "en": "So Nozibele went back to the river alone. She found her necklace and hurried home. But she got lost in the dark."
+    },
+    {
+     "hinh": "0066/07.webp",
+     "am": "0066/07.mp3",
+     "zh": "她远远地看见有个小木屋，木屋里有一丝光亮。她跑到木屋门口，敲了敲门。",
+     "en": "In the distance she saw light coming from a hut. She hurried towards it and knocked at the door."
+    },
+    {
+     "hinh": "0066/08.webp",
+     "am": "0066/08.mp3",
+     "zh": "诺孜贝儿吃了一惊，开门的是一只会说话的狗：“你来干嘛？”诺孜贝儿说：“我迷路了，我要找个地方睡觉。”狗回答说：“进来吧，不然我就咬你！”然后诺孜贝儿就进了屋。",
+     "en": "To her surprise, a dog opened the door and said, “What do you want?” “I’m lost and I need a place to sleep,” said Nozibele. “Come in, or I’ll bite you!” said the dog. So Nozibele went in."
+    },
+    {
+     "hinh": "0066/09.webp",
+     "am": "0066/09.mp3",
+     "zh": "狗说：“给我做饭！”诺孜贝儿回答说：“但我从来没有给狗做过饭。”狗说：“快做饭，不然我就咬你。”诺孜贝儿没办法，只能给狗做了一些吃的。",
+     "en": "Then the dog said, “Cook for me!” “But I’ve never cooked for a dog before,” she answered. “Cook, or I’ll bite you!” said the dog. So Nozibele cooked some food for the dog."
+    },
+    {
+     "hinh": "0066/10.webp",
+     "am": "0066/10.mp3",
+     "zh": "狗说：“给我铺床！”诺孜贝儿回答说：“但我从来没有给狗铺过床。”狗说：“快铺床，不然我就咬你。”诺孜贝儿没办法，只能给狗铺了床。",
+     "en": "Then the dog said, “Make the bed for me!” Nozibele answered, “I’ve never made a bed for a dog.” “Make the bed, or I’ll bite you!” the dog said. So Nozibele made the bed."
+    },
+    {
+     "hinh": "0066/11.webp",
+     "am": "0066/11.mp3",
+     "zh": "诺孜贝儿每天都要给狗做饭，打扫屋子，洗衣服。有一天，狗说：“诺孜贝儿，我今天要出门见朋友。在我回来之前，你要打扫好屋子，做好饭，洗好衣服。”",
+     "en": "Every day she had to cook and sweep and wash for the dog. Then one day the dog said, “Nozibele, today I have to visit some friends. Sweep the house, cook the food and wash my things before I come back.”"
+    },
+    {
+     "hinh": "0066/12.webp",
+     "am": "0066/12.mp3",
+     "zh": "狗一走，诺孜贝儿就从头上拔了三根头发下来。她把一根头发放在床下，一根放在门背后，还有一根放在篱笆上。然后诺孜贝儿用尽全力跑回了家。",
+     "en": "As soon as the dog had gone, Nozibele took three hairs from her head. She put one hair under the bed, one behind the door, and one in the kraal. Then she ran home as fast as she could."
+    },
+    {
+     "hinh": "0066/13.webp",
+     "am": "0066/13.mp3",
+     "zh": "当狗回到家的时候，它开始找诺孜贝儿：“诺孜贝儿，你在哪里？”第一根头发说：“我在这儿，在床底下。”第二根头发说：“我在这儿，在门背后。”第三根头发说：“我在这儿，在篱笆上。”",
+     "en": "When the dog came back, he looked for Nozibele. “Nozibele, where are you?” he shouted. “I’m here, under the bed,” said the first hair. “I’m here, behind the door,” said the second hair. “I’m here, in the kraal,” said the third hair."
+    },
+    {
+     "hinh": "0066/14.webp",
+     "am": "0066/14.mp3",
+     "zh": "狗明白了诺孜贝儿耍的花招。它一路跑到诺孜贝儿的村庄，但是诺孜贝儿的兄弟们正拿着棍子等着它呢！狗见状不妙，赶紧跑开了，从此再也没人见过它。",
+     "en": "Then the dog knew that Nozibele had tricked him. So he ran and ran all the way to the village. But Nozibele’s brothers were waiting there with big sticks. The dog turned and ran away and has never been seen since."
+    }
+   ]
+  },
+  {
+   "id": "0072",
+   "zh": "指蜜鸟的复仇",
+   "en": "The Honeyguide's revenge",
+   "cong": {
+    "viet": "Zulu folktale",
+    "ve": "Wiehan de Jager",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=2099",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0072",
+   "trang": [
+    {
+     "hinh": "0072/01.webp",
+     "am": "0072/01.mp3",
+     "zh": "指蜜鸟的复仇",
+     "en": "The Honeyguide's revenge"
+    },
+    {
+     "hinh": "0072/02.webp",
+     "am": "0072/02.mp3",
+     "zh": "这是一个关于指蜜鸟奈吉和贪婪的年轻人青其儿的故事。有一天，青其儿外出打猎，忽然，他听到了奈吉的叫声。青其儿一想到跟着指蜜鸟就能找到美味的蜂蜜，口水就忍不住流了出来。他停下来，仔细地听着，四处找寻，直到他在头上的树枝里看到了指蜜鸟。小鸟啾啾啾地叫着，从一根树枝飞到另一个树枝。指蜜鸟一边飞一边叫，让青其儿能跟上它。",
+     "en": "This is the story of Ngede, the Honeyguide, and a greedy young man named Gingile. One day while Gingile was out hunting he heard the call of Ngede. Gingile’s mouth began to water at the thought of honey. He stopped and listened carefully, searching until he saw the bird in the branches above his head. “Chitik-chitik-chitik,” the little bird rattled, as he flew to the next tree, and the next. “Chitik, chitik, chitik,” he called, stopping from time to time to be sure that Gingile followed."
+    },
+    {
+     "hinh": "0072/03.webp",
+     "am": "0072/03.mp3",
+     "zh": "过了大概半个小时，他们到了一棵巨大的野无花果树下。奈吉在树枝间跳来跳去，然后在其中一根树枝上停了下来，它朝青其儿伸出脑袋，好像在说：“就是这儿！快来！别磨磨蹭蹭的。”青其儿站在树下，看不到一只蜜蜂，但是他相信奈吉不会骗他。",
+     "en": "After half an hour, they reached a huge wild fig tree. Ngede hopped about madly among the branches. He then settled on one branch and cocked his head at Gingile as if to say, “Here it is! Come now! What is taking you so long?” Gingile couldn’t see any bees from under the tree, but he trusted Ngede."
+    },
+    {
+     "hinh": "0072/04.webp",
+     "am": "0072/04.mp3",
+     "zh": "青其儿把他打猎的矛搁在树下，搜集了一些干枯的小树枝，点了一堆火。当火慢慢旺起来的时候，他拿了一根又长又干的树枝，伸向火堆中心。这种木头烧起来的时候，会释放出很多烟。青其儿一手拿着树枝的另一头，另一只手抓着树干，开始爬树。",
+     "en": "So Gingile put down his hunting spear under the tree, gathered some dry twigs and made a small fire. When the fire was burning well, he put a long dry stick into the heart of the fire. This wood was especially known to make lots of smoke while it burned. He began climbing, holding the cool end of the smoking stick in his teeth."
+    },
+    {
+     "hinh": "0072/05.webp",
+     "am": "0072/05.mp3",
+     "zh": "不久青其儿就听到了蜜蜂飞来飞去的嗡嗡声。它们在树干里筑了一个巢，正忙着飞进去飞出来。当青其儿爬到蜂巢附近的时候，他把树枝燃烧的一端猛地戳到蜂巢里。蜜蜂们害怕灰烟，它们都吓坏了，赶紧全都飞出来，但它们没忘记给青其儿脸上、身上狠狠地叮上几口。",
+     "en": "Soon he could hear the loud buzzing of the busy bees. They were coming in and out of a hollow in the tree trunk – their hive. When Gingile reached the hive he pushed the smoking end of the stick into the hollow. The bees came rushing out, angry and mean. They flew away because they didn’t like the smoke – but not before they had given Gingile some painful stings!"
+    },
+    {
+     "hinh": "0072/06.webp",
+     "am": "0072/06.mp3",
+     "zh": "蜜蜂全都飞出来了，青其儿把手伸进蜂巢里，他挖到了好多蜜块，又甜又香的蜂蜜从蜜块上滴下来，看起来美味极了。他小心翼翼地把蜂蜜块放进肩膀上的袋子里，慢慢地从树上爬下来。",
+     "en": "When the bees were out, Gingile pushed his hands into the nest. He took out handfuls of the heavy comb, dripping with rich honey and full of fat, white grubs. He put the comb carefully in the pouch he carried on his shoulder, and started to climb down the tree."
+    },
+    {
+     "hinh": "0072/07.webp",
+     "am": "0072/07.mp3",
+     "zh": "奈吉迫不及待地看着青其儿做这些事情，它等着青其儿能送它一小块蜂蜜，作为给他引路的谢礼。青其儿在树枝间轻快地跳来跳去，离地面越来越近。终于青其儿稳稳地落地，奈吉落在他附近的一块石头上，等着青其儿给他的礼物。",
+     "en": "Ngede eagerly watched everything that Gingile was doing. He was waiting for him to leave a fat piece of honeycomb as a thank-you offering to the Honeyguide. Ngede flittered from branch to branch, closer and closer to the ground. Finally Gingile reached the bottom of the tree. Ngede perched on a rock near the boy and waited for his reward."
+    },
+    {
+     "hinh": "0072/08.webp",
+     "am": "0072/08.mp3",
+     "zh": "但是青其儿把火灭了，拎起他的矛，开始向家里走去，装作看不见奈吉的样子。奈吉生气地叫着：“给我蜂蜜！给我蜂蜜！”青其儿停下来，盯着小鸟，大笑说：“我的朋友，你也想要蜂蜜，是吗？哈哈，我做了这么多事，被叮了那么多包！我为什么要跟你分享这蜂蜜？”说完，青其儿就走远了。奈吉气极了，他可从来没有被这样对待过！等着吧，它会报仇的。",
+     "en": "But, Gingile put out the fire, picked up his spear and started walking home, ignoring the bird. Ngede called out angrily, “VIC-torr! VIC-torrr!” Gingile stopped, stared at the little bird and laughed aloud. “You want some honey, do you, my friend? Ha! But I did all the work, and got all the stings. Why should I share any of this lovely honey with you?” Then he walked off. Ngede was furious! This was no way to treat him! But he would get his revenge."
+    },
+    {
+     "hinh": "0072/09.webp",
+     "am": "0072/09.mp3",
+     "zh": "过了几个星期，青其儿又听到了奈吉的叫声。他想起来美味的蜂蜜，迫不及待地跟着指蜜鸟走了。奈吉领着青其儿走到森林边上，在一棵大树冠上停了下来。青其儿心想：“哈哈，树上肯定有蜂巢。”他迅速地生了一小堆火，拿着燃烧的树枝开始爬树。奈吉停在那儿看着这一切。",
+     "en": "One day several weeks later Gingile again heard the honey call of Ngede. He remembered the delicious honey, and eagerly followed the bird once again. After leading Gingile along the edge of the forest, Ngede stopped to rest in a great umbrella thorn. “Ahh,” thought Gingile. “The hive must be in this tree.” He quickly made his small fire and began to climb, the smoking branch in his teeth. Ngede sat and watched."
+    },
+    {
+     "hinh": "0072/10.webp",
+     "am": "0072/10.mp3",
+     "zh": "青其儿爬着爬着，心里觉得奇怪，怎么他没有听到嗡嗡声呢？他想，蜂巢一定在树冠很深的地方。他拉着树枝，跳上树：没有蜂巢，他看到了一只豹子！豹子非常生气，因为青其儿打扰了它的美梦。豹子眯着眼睛，张开血盆大口，露出了又白又尖的牙齿。",
+     "en": "Gingile climbed, wondering why he didn’t hear the usual buzzing. “Perhaps the hive is deep in the tree,” he thought to himself. He pulled himself up another branch. But instead of the hive, he was staring into the face of a leopard! Leopard was very angry at having her sleep so rudely interrupted. She narrowed her eyes, opened her mouth to reveal her very large and very sharp teeth."
+    },
+    {
+     "hinh": "0072/11.webp",
+     "am": "0072/11.mp3",
+     "zh": "青其儿没等到豹子扑向他，就飞快地爬下树。可他爬得太匆忙了，一脚没踩稳，重重地摔在地上，扭到了脚踝。他一瘸一拐地跑走了。幸好豹子还没睡醒，没有追青其儿。指蜜鸟奈吉报了仇，青其儿也学到了教训。",
+     "en": "Before Leopard could take a swipe at Gingile, he rushed down the tree. In his hurry he missed a branch, and landed with a heavy thud on the ground twisting his ankle. He hobbled off as fast as he could. Luckily for him, Leopard was still too sleepy to chase him. Ngede, the Honeyguide, had his revenge. And Gingile learned his lesson."
+    },
+    {
+     "hinh": "0072/12.webp",
+     "am": "0072/12.mp3",
+     "zh": "从此以后，青其儿的孩子们都听说了奈吉的故事，都非常尊重这只小鸟。他们每次收获蜂蜜的时候，都会把最大的一块留给指蜜鸟。",
+     "en": "And so, when the children of Gingile hear the story of Ngede they have respect for the little bird. Whenever they harvest honey, they make sure to leave the biggest part of the comb for Honeyguide!"
+    }
+   ]
+  },
+  {
+   "id": "0087",
+   "zh": "我喜欢看书",
+   "en": "I like to read!",
+   "cong": {
+    "viet": "Letta Machoga",
+    "ve": "Wiehan de Jager",
+    "dich": "dohliam",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=10547",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0087",
+   "trang": [
+    {
+     "hinh": "0087/01.webp",
+     "am": "0087/01.mp3",
+     "zh": "我喜欢看书",
+     "en": "I like to read!"
+    },
+    {
+     "hinh": "0087/02.webp",
+     "am": "0087/02.mp3",
+     "zh": "我喜欢看书。",
+     "en": "I like to read."
+    },
+    {
+     "hinh": "0087/03.webp",
+     "am": "0087/03.mp3",
+     "zh": "我可以念给谁听呢？",
+     "en": "Who can I read to?"
+    },
+    {
+     "hinh": "0087/04.webp",
+     "am": "0087/04.mp3",
+     "zh": "小妹妹正在熟睡。",
+     "en": "My sister is asleep."
+    },
+    {
+     "hinh": "0087/05.webp",
+     "am": "0087/05.mp3",
+     "zh": "我可以念给谁听呢？",
+     "en": "Who can I read to?"
+    },
+    {
+     "hinh": "0087/06.webp",
+     "am": "0087/06.mp3",
+     "zh": "妈妈和奶奶正在忙。",
+     "en": "My mother and grandmother are busy."
+    },
+    {
+     "hinh": "0087/07.webp",
+     "am": "0087/07.mp3",
+     "zh": "我可以念给谁听呢？",
+     "en": "Who can I read to?"
+    },
+    {
+     "hinh": "0087/08.webp",
+     "am": "0087/08.mp3",
+     "zh": "爸爸和爷爷正在忙。",
+     "en": "My father and grandfather are busy."
+    },
+    {
+     "hinh": "0087/09.webp",
+     "am": "0087/09.mp3",
+     "zh": "我可以念给谁听呢？我可以念给自己听！",
+     "en": "Who can I read to? I can read to myself!"
+    }
+   ]
+  },
+  {
+   "id": "0089",
+   "zh": "和植物聊天的卡莱",
+   "en": "Khalai talks to plants",
+   "cong": {
+    "viet": "Ursula Nafula",
+    "ve": "Jesse Pietersen",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 4.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=13545",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0089",
+   "trang": [
+    {
+     "hinh": "0089/01.webp",
+     "am": "0089/01.mp3",
+     "zh": "和植物聊天的卡莱",
+     "en": "Khalai talks to plants"
+    },
+    {
+     "hinh": "0089/02.webp",
+     "am": "0089/02.mp3",
+     "zh": "这是卡莱。她今年七岁。在肯尼亚当地方言里，这个名字是“美好事物”的意思。",
+     "en": "This is Khalai. She is seven years old. Her name means ‘the good one’ in her language, Lubukusu."
+    },
+    {
+     "hinh": "0089/03.webp",
+     "am": "0089/03.mp3",
+     "zh": "卡莱早上醒来，跟橙子树说：“橙子树啊橙子树，快点长大吧，给我们结好多又大又甜的橙子！”",
+     "en": "Khalai wakes up and talks to the orange tree. “Please orange tree, grow big and give us lots of ripe oranges.”"
+    },
+    {
+     "hinh": "0089/04.webp",
+     "am": "0089/04.mp3",
+     "zh": "在卡莱走路去上学的路上，她对草地说：“草地啊草地，你一定要长得绿油油的，别干枯了。”",
+     "en": "Khalai walks to school. On the way she talks to the grass. “Please grass, grow greener and don’t dry up.”"
+    },
+    {
+     "hinh": "0089/05.webp",
+     "am": "0089/05.mp3",
+     "zh": "卡莱路过了野花，她对野花说：“野花啊野花，你们尽情地开放吧，这样我可以把你们夹在我的头发里。”",
+     "en": "Khalai passes wild flowers. “Please flowers, keep blooming so I can put you in my hair.”"
+    },
+    {
+     "hinh": "0089/06.webp",
+     "am": "0089/06.mp3",
+     "zh": "在学校，卡莱对操场中间的树说：“小树啊小树，快点长出枝叶吧，这样我们就可以在树荫里读书了。”",
+     "en": "At school, Khalai talks to the tree in the middle of the compound. “Please tree, put out big branches so we can read under your shade.”"
+    },
+    {
+     "hinh": "0089/07.webp",
+     "am": "0089/07.mp3",
+     "zh": "卡莱还对学校附近的灌木丛说：“灌木啊灌木，你们一定要长得壮壮的，这样坏人就进不了学校了。”",
+     "en": "Khalai talks to the hedge around her school. “Please grow strong and stop bad people from coming in.”"
+    },
+    {
+     "hinh": "0089/08.webp",
+     "am": "0089/08.mp3",
+     "zh": "当卡莱从学校回到家里，她又去看了看橙子树，问它：“你结橙子了吗？”",
+     "en": "When Khalai returns home from school, she visits the orange tree. “Are your oranges ripe yet?” asks Khalai."
+    },
+    {
+     "hinh": "0089/09.webp",
+     "am": "0089/09.mp3",
+     "zh": "卡莱叹了一口气：“橙子还是绿色的，我明天再来看看你吧！或许到了明天你就会给我一只又大又甜的橙子了。”",
+     "en": "“The oranges are still green,” sighs Khalai. “I will see you tomorrow orange tree,” says Khalai. “Perhaps then you will have a ripe orange for me!”"
+    }
+   ]
+  },
+  {
+   "id": "0095",
+   "zh": "赞玛很棒！",
+   "en": "Zama is great!",
+   "cong": {
+    "viet": "Michael Oguttu",
+    "ve": "Vusi Malindi",
+    "dich": "dohliam",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=9984",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0095",
+   "trang": [
+    {
+     "hinh": "0095/01.webp",
+     "am": "0095/01.mp3",
+     "zh": "赞玛很棒！",
+     "en": "Zama is great!"
+    },
+    {
+     "hinh": "0095/02.webp",
+     "am": "0095/02.mp3",
+     "zh": "我弟弟睡过头了。我很早起床，因为我很棒！",
+     "en": "My little brother sleeps very late. I wake early, because I am great!"
+    },
+    {
+     "hinh": "0095/03.webp",
+     "am": "0095/03.mp3",
+     "zh": "是我让阳光透进来。",
+     "en": "I am the one who lets in the sun."
+    },
+    {
+     "hinh": "0095/04.webp",
+     "am": "0095/04.mp3",
+     "zh": "妈妈说：“你是我的晨星”。",
+     "en": "“You’re my morning star,” says Ma."
+    },
+    {
+     "hinh": "0095/05.webp",
+     "am": "0095/05.mp3",
+     "zh": "我自己洗澡。我不需要帮忙。",
+     "en": "I wash myself, I don’t need any help."
+    },
+    {
+     "hinh": "0095/06.webp",
+     "am": "0095/06.mp3",
+     "zh": "冷冷的水和臭臭的蓝色肥皂对我来说不算大事。",
+     "en": "I can cope with cold water and blue smelly soap."
+    },
+    {
+     "hinh": "0095/07.webp",
+     "am": "0095/07.mp3",
+     "zh": "妈妈提醒我：“别忘了刷牙。”我回答：“怎么可能，我不会忘记的！”",
+     "en": "Ma reminds, “Don’t forget teeth.” I reply, “Never, not me!”"
+    },
+    {
+     "hinh": "0095/08.webp",
+     "am": "0095/08.mp3",
+     "zh": "洗好了以后，我跟爷爷和姑妈打个招呼，向他们问好。",
+     "en": "After washing, I greet Grandpa and Auntie, and wish them a good day."
+    },
+    {
+     "hinh": "0095/09.webp",
+     "am": "0095/09.mp3",
+     "zh": "然后我自己穿好衣服。“妈，我已经长大了！”",
+     "en": "Then I dress myself, “I’m big now Ma,” I say."
+    },
+    {
+     "hinh": "0095/10.webp",
+     "am": "0095/10.mp3",
+     "zh": "我会自己扣好衣扣和鞋子。",
+     "en": "I can close my buttons and buckle my shoes."
+    },
+    {
+     "hinh": "0095/11.webp",
+     "am": "0095/11.mp3",
+     "zh": "在上学的路上我跟弟弟说学校的所有消息。",
+     "en": "And I make sure little brother knows all the school news."
+    },
+    {
+     "hinh": "0095/12.webp",
+     "am": "0095/12.mp3",
+     "zh": "上课的时候我认真学习。",
+     "en": "In class I do my best in every way."
+    },
+    {
+     "hinh": "0095/13.webp",
+     "am": "0095/13.mp3",
+     "zh": "我每天做这几件好事。可是我最喜欢做的是玩玩玩！",
+     "en": "I do all these good things every day. But the thing I like most, is to play and play!"
+    }
+   ]
+  },
+  {
+   "id": "0110",
+   "zh": "一粒小种子：旺加里·马塔伊的故事",
+   "en": "A Tiny Seed: The Story of Wangari Maathai",
+   "cong": {
+    "viet": "Nicola Rijsdijk",
+    "ve": "Maya Marshak",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 4.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=9809",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0110",
+   "trang": [
+    {
+     "hinh": "0110/01.webp",
+     "am": "0110/01.mp3",
+     "zh": "一粒小种子：旺加里·马塔伊的故事",
+     "en": "A Tiny Seed: The Story of Wangari Maathai"
+    },
+    {
+     "hinh": "0110/02.webp",
+     "am": "0110/02.mp3",
+     "zh": "在东非肯尼亚山的山腰上，有一座小村庄，村庄里有一个小女孩和妈妈一起在田里劳作，这个女孩叫旺加里。",
+     "en": "In a village on the slopes of Mount Kenya in East Africa, a little girl worked in the fields with her mother. Her name was Wangari."
+    },
+    {
+     "hinh": "0110/03.webp",
+     "am": "0110/03.mp3",
+     "zh": "旺加里很喜欢呆在户外。在她家的农田里，旺加里用弯刀劈开土地，把小种子播撒到温暖的泥土里。",
+     "en": "Wangari loved being outside. In her family’s food garden she broke up the soil with her machete. She pressed tiny seeds into the warm earth."
+    },
+    {
+     "hinh": "0110/04.webp",
+     "am": "0110/04.mp3",
+     "zh": "她一天中最喜欢的时候就是日落时分。当天黑了，看不到花花草草时，旺加里就知道她该回家了。她走在农田里的小路上，还要过几条河。",
+     "en": "Her favourite time of day was just after sunset. When it got too dark to see the plants, Wangari knew it was time to go home. She would follow the narrow paths through the fields, crossing rivers as she went."
+    },
+    {
+     "hinh": "0110/05.webp",
+     "am": "0110/05.mp3",
+     "zh": "旺加里是个聪明的孩子，她迫不及待地想要去上学，但是她的父母希望她能在家，帮着干农活。当旺加里七岁的时候，她的哥哥说服了父母，让旺加里去上学。",
+     "en": "Wangari was a clever child and couldn’t wait to go to school. But her mother and father wanted her to stay and help them at home. When she was seven years old, her big brother persuaded her parents to let her go to school."
+    },
+    {
+     "hinh": "0110/06.webp",
+     "am": "0110/06.mp3",
+     "zh": "旺加里太喜欢学习了。旺加里读了很多书，学到很多知识。她的成绩非常好，最后收到了美国大学的录取信，邀请她去美国读书。旺加里太兴奋了，她真想去世界各地走走看看。",
+     "en": "She liked to learn! Wangari learnt more and more with every book she read. She did so well at school that she was invited to study in the United States of America. Wangari was excited! She wanted to know more about the world."
+    },
+    {
+     "hinh": "0110/07.webp",
+     "am": "0110/07.mp3",
+     "zh": "在美国的大学里，旺加里学到了很多新鲜事物。她研究植物，以及它们的生长过程。她想起她自己是怎么长大的：她和兄弟们在美丽的肯尼亚森林里玩耍。",
+     "en": "At the American university Wangari learnt many new things. She studied plants and how they grow. And she remembered how she grew: playing games with her brothers in the shade of the trees in the beautiful Kenyan forests."
+    },
+    {
+     "hinh": "0110/08.webp",
+     "am": "0110/08.mp3",
+     "zh": "她学得越多，就越热爱肯尼亚人民。她想要帮助肯尼亚人民过上自由、快乐的生活。她学得越多，就越想念自己在非洲的家乡。",
+     "en": "The more she learnt, the more she realised that she loved the people of Kenya. She wanted them to be happy and free. The more she learnt, the more she remembered her African home."
+    },
+    {
+     "hinh": "0110/09.webp",
+     "am": "0110/09.mp3",
+     "zh": "当旺加里完成学业时，她回到了肯尼亚，但是她的祖国已经今非昔比了。大地上建起了农场，妇女们找不到柴火做饭。人们过着穷苦的日子，孩子们饥肠辘辘。",
+     "en": "When she had finished her studies, she returned to Kenya. But her country had changed. Huge farms stretched across the land. Women had no wood to make cooking fires. The people were poor and the children were hungry."
+    },
+    {
+     "hinh": "0110/10.webp",
+     "am": "0110/10.mp3",
+     "zh": "旺加里知道自己要做什么。她教妇女们如何用种子种出大树。妇女们卖树赚钱，补贴家用。妇女们都很高兴。旺加里使她们觉得自己变得坚强勇敢了。",
+     "en": "Wangari knew what to do. She taught the women how to plant trees from seeds. The women sold the trees and used the money to look after their families. The women were very happy. Wangari had helped them to feel powerful and strong."
+    },
+    {
+     "hinh": "0110/11.webp",
+     "am": "0110/11.mp3",
+     "zh": "时光飞逝，小树长成了参天大树，又汇聚成了森林，河水穿流而过。旺加里的办法传遍了非洲。今天，因为旺加里当初的种子，已经长出了几百万棵大树。",
+     "en": "As time passed, the new trees grew into forests, and the rivers started flowing again. Wangari’s message spread across Africa. Today, millions of trees have grown from Wangari’s seeds."
+    },
+    {
+     "hinh": "0110/12.webp",
+     "am": "0110/12.mp3",
+     "zh": "旺加里努力工作，引起了全世界的注意，人们授予她诺贝尔和平奖，她是非洲第一位获得这份殊荣的女性。",
+     "en": "Wangari had worked hard. People all over the world took notice, and gave her a famous prize. It is called the Nobel Peace Prize, and she was the first African woman ever to receive it."
+    },
+    {
+     "hinh": "0110/13.webp",
+     "am": "0110/13.mp3",
+     "zh": "旺加里在2011年去世，但是每次我们看到大树时，都会想起这位杰出的女性。",
+     "en": "Wangari died in 2011, but we can think of her every time we see a beautiful tree."
+    }
+   ]
+  },
+  {
+   "id": "0111",
+   "zh": "为什么河马没有毛发",
+   "en": "Why hippos have no hair",
+   "cong": {
+    "viet": "Basilio Gimo, David Ker",
+    "ve": "Carol Liddiment",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=6160",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0111",
+   "trang": [
+    {
+     "hinh": "0111/01.webp",
+     "am": "0111/01.mp3",
+     "zh": "为什么河马没有毛发",
+     "en": "Why hippos have no hair"
+    },
+    {
+     "hinh": "0111/02.webp",
+     "am": "0111/02.mp3",
+     "zh": "有一天，兔子在河边散步。",
+     "en": "One day, Rabbit was walking by the riverside."
+    },
+    {
+     "hinh": "0111/03.webp",
+     "am": "0111/03.mp3",
+     "zh": "河马也在那儿，一边闲逛，一边找些美味的野草来吃。",
+     "en": "Hippo was there too, going for a stroll and eating some nice green grass."
+    },
+    {
+     "hinh": "0111/04.webp",
+     "am": "0111/04.mp3",
+     "zh": "河马没有看见兔子，她不小心踩到了兔子的脚。兔子尖叫了一声，朝着河马大喊：“该死的河马！没看到你踩到我的脚了吗？”",
+     "en": "Hippo didn’t see that Rabbit was there and she accidentally stepped on Rabbit’s foot. Rabbit started screaming at Hippo, “You Hippo! Can’t you see that you’re stepping on my foot?”"
+    },
+    {
+     "hinh": "0111/05.webp",
+     "am": "0111/05.mp3",
+     "zh": "河马赶紧给兔子道歉：“真不好意思，我的朋友！我没看见你！请原谅我！”兔子哪里会听河马的解释，他气极了，朝着河马大吼：“你肯定是故意的！总有一天你会受到惩罚！”",
+     "en": "Hippo apologised to Rabbit, “I’m so sorry. I didn’t see you. Please forgive me!” But Rabbit wouldn’t listen and he shouted at Hippo, “You did that on purpose! Someday, you’ll see! You’re going to pay!”"
+    },
+    {
+     "hinh": "0111/06.webp",
+     "am": "0111/06.mp3",
+     "zh": "兔子找到了火，他对火说：“趁河马从水里出来吃草的时候，朝她放一把火。她竟敢踩我的脚。”火回答说：“没问题，我的朋友！我这就按你说的做。”",
+     "en": "Rabbit went to find Fire and said, “Go, burn Hippo when she comes out of the water to eat grass. She stepped on me!” Fire answered, “No problem, Rabbit, my friend. I’ll do just what you ask.”"
+    },
+    {
+     "hinh": "0111/07.webp",
+     "am": "0111/07.mp3",
+     "zh": "过了一会儿，河马正在离河岸很远的地方吃草。呼的一声，火突然烧起来了，烧到了河马的身上。",
+     "en": "Later, Hippo was eating grass far from the river when, “Whoosh!” Fire burst into flame. The flames began to burn Hippo’s hair."
+    },
+    {
+     "hinh": "0111/08.webp",
+     "am": "0111/08.mp3",
+     "zh": "河马尖叫着，赶紧跑向河边，但是她的毛发已经全部烧毁了。河马伤心地说：“我的毛都被火烧掉了！你烧了我的毛！它们全都不见了！我美丽的毛！”",
+     "en": "Hippo started to cry and ran for the water. All her hair was burned off by the fire. Hippo kept crying, “My hair has burned in the fire! My hair is all gone! My beautiful hair!”"
+    },
+    {
+     "hinh": "0111/09.webp",
+     "am": "0111/09.mp3",
+     "zh": "兔子终于报了仇，他高兴坏了；直到现在，河马也不敢离河岸太远，因为她害怕又要被火烧。",
+     "en": "Rabbit was happy that Hippo’s hair was burned. And to this day, for fear of fire, the hippo never goes far from the water."
+    }
+   ]
+  },
+  {
+   "id": "0141",
+   "zh": "鸡和千足虫",
+   "en": "Chicken and Millipede",
+   "cong": {
+    "viet": "Winny Asara",
+    "ve": "Magriet Brink",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=9094",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0141",
+   "trang": [
+    {
+     "hinh": "0141/01.webp",
+     "am": "0141/01.mp3",
+     "zh": "鸡和千足虫",
+     "en": "Chicken and Millipede"
+    },
+    {
+     "hinh": "0141/02.webp",
+     "am": "0141/02.mp3",
+     "zh": "鸡和千足虫是好朋友，但是它们又互相竞争。有一天，它们决定进行一场足球比赛，看看谁是最棒的球员。",
+     "en": "Chicken and Millipede were friends. But they were always competing with each other. One day they decided to play football to see who the best player was."
+    },
+    {
+     "hinh": "0141/03.webp",
+     "am": "0141/03.mp3",
+     "zh": "它们去了球场，开始比赛。鸡跑得飞快，但是千足虫跑得更快。鸡把球踢得很远，但是千足虫踢得更远。鸡开始有点闷闷不乐。",
+     "en": "They went to the football field and started their game. Chicken was fast, but Millipede was faster. Chicken kicked far, but Millipede kicked further. Chicken started to feel grumpy."
+    },
+    {
+     "hinh": "0141/04.webp",
+     "am": "0141/04.mp3",
+     "zh": "最后，它们决定来一场点球大战。第一轮中，千足虫当守门员，鸡只拿到了一分。然后，在第二轮中，鸡做守门员。",
+     "en": "They decided to play a penalty shoot-out. First Millipede was goal keeper. Chicken scored only one goal. Then it was the chicken’s turn to defend the goal."
+    },
+    {
+     "hinh": "0141/05.webp",
+     "am": "0141/05.mp3",
+     "zh": "千足虫猛地一踢，球进了。千足虫运球飞快，又进了一球。千足虫跳起来，打了个头球，又得了一分。千足虫一共得了五分。",
+     "en": "Millipede kicked the ball and scored. Millipede dribbled the ball and scored. Millipede headed the ball and scored. Millipede scored five goals."
+    },
+    {
+     "hinh": "0141/06.webp",
+     "am": "0141/06.mp3",
+     "zh": "鸡输了，它很生气。千足虫哈哈大笑，因为它的朋友输了球，就无理取闹。",
+     "en": "Chicken was furious that she lost. She was a very bad loser. Millipede started laughing because his friend was making such a fuss."
+    },
+    {
+     "hinh": "0141/07.webp",
+     "am": "0141/07.mp3",
+     "zh": "鸡生气极了，它张开嘴，一口把千足虫吞了下去。",
+     "en": "Chicken was so angry that she opened her beak wide and swallowed the millipede."
+    },
+    {
+     "hinh": "0141/08.webp",
+     "am": "0141/08.mp3",
+     "zh": "鸡回家的路上，遇到了千足虫妈妈。千足虫妈妈问它：“你看见我的孩子了吗？”鸡什么都没说，千足虫妈妈很担心。",
+     "en": "As Chicken was walking home, she met Mother Millipede. Mother Millipede asked, “Have you seen my child?” Chicken didn’t say anything. Mother Millipede was worried."
+    },
+    {
+     "hinh": "0141/09.webp",
+     "am": "0141/09.mp3",
+     "zh": "千足虫妈妈突然听到了一阵微弱的声音：“快帮我，妈妈！”千足虫妈妈看了看周围，仔细地听着，声音是从鸡身体里传出来的。",
+     "en": "Then Mother Millipede heard a tiny voice. “Help me mom!” cried the voice. Mother Millipede looked around and listened carefully. The voice came from inside the chicken."
+    },
+    {
+     "hinh": "0141/10.webp",
+     "am": "0141/10.mp3",
+     "zh": "千足虫妈妈大喊道：“快用你神奇的能力！”千足虫会产生一种很难闻的味道，会让鸡觉得很恶心。",
+     "en": "Mother Millipede shouted, “Use your special power my child!” Millipedes can make a bad smell and a terrible taste. Chicken began to feel ill."
+    },
+    {
+     "hinh": "0141/11.webp",
+     "am": "0141/11.mp3",
+     "zh": "鸡打了一个嗝，咕噜咕噜要吐了，又是打喷嚏又是咳嗽。千足虫太恶心了！",
+     "en": "Chicken burped. Then she swallowed and spat. Then she sneezed and coughed. And coughed. The millipede was disgusting!"
+    },
+    {
+     "hinh": "0141/12.webp",
+     "am": "0141/12.mp3",
+     "zh": "鸡不停地咳嗽，直到把千足虫从胃里咳了出来。千足虫妈妈和孩子赶紧爬上树，藏了起来。",
+     "en": "Chicken coughed until she coughed out the millipede that was in her stomach. Mother Millipede and her child crawled up a tree to hide."
+    },
+    {
+     "hinh": "0141/13.webp",
+     "am": "0141/13.mp3",
+     "zh": "从此以后，鸡和千足虫就变成了敌人。",
+     "en": "From that time, chickens and millipedes were enemies."
+    }
+   ]
+  },
+  {
+   "id": "0156",
+   "zh": "很饿的鳄鱼",
+   "en": "The hungry crocodile",
+   "cong": {
+    "viet": "Christian G.",
+    "ve": "Wiehan de Jager",
+    "dich": "dohliam",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=7043",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0156",
+   "trang": [
+    {
+     "hinh": "0156/01.webp",
+     "am": "0156/01.mp3",
+     "zh": "很饿的鳄鱼",
+     "en": "The hungry crocodile"
+    },
+    {
+     "hinh": "0156/02.webp",
+     "am": "0156/02.mp3",
+     "zh": "从前有一条肚子很饿的鳄鱼。",
+     "en": "Once there was a very hungry crocodile."
+    },
+    {
+     "hinh": "0156/03.webp",
+     "am": "0156/03.mp3",
+     "zh": "他慢慢地、悄悄地去找东西吃。 然后……",
+     "en": "He searched for food slowly and quietly. And then…"
+    },
+    {
+     "hinh": "0156/04.webp",
+     "am": "0156/04.mp3",
+     "zh": "扑通！鳄鱼来了！",
+     "en": "POW!!! The crocodile strikes!"
+    },
+    {
+     "hinh": "0156/05.webp",
+     "am": "0156/05.mp3",
+     "zh": "然后他肚子就不再饿了，很高兴。",
+     "en": "After that he is no longer hungry, and he is happy."
+    },
+    {
+     "hinh": "0156/06.webp",
+     "am": "0156/06.mp3",
+     "zh": "直到肚子又饿起来了！",
+     "en": "Until he gets hungry again."
+    }
+   ]
+  },
+  {
+   "id": "0158",
+   "zh": "母鸡和老鹰",
+   "en": "Hen and Eagle",
+   "cong": {
+    "viet": "Ann Nduku",
+    "ve": "Wiehan de Jager",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=2084",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0158",
+   "trang": [
+    {
+     "hinh": "0158/01.webp",
+     "am": "0158/01.mp3",
+     "zh": "母鸡和老鹰",
+     "en": "Hen and Eagle"
+    },
+    {
+     "hinh": "0158/02.webp",
+     "am": "0158/02.mp3",
+     "zh": "很久很久以前，母鸡和老鹰是好朋友。他们和其他的鸟儿住在一起，相安无事，但是他们都不会飞。",
+     "en": "Once upon a time, Hen and Eagle were friends. They lived in peace with all the other birds. None of them could fly."
+    },
+    {
+     "hinh": "0158/03.webp",
+     "am": "0158/03.mp3",
+     "zh": "有一天，他们住的地方发生了饥荒。老鹰要走很远很远的路才能找到食物。她回来的时候看起来非常疲倦。老鹰说：“这样走太累了！肯定有一种更省力的方法。”",
+     "en": "One day, there was famine in the land. Eagle had to walk very far to find food. She came back very tired. “There must be an easier way to travel!” said Eagle."
+    },
+    {
+     "hinh": "0158/04.webp",
+     "am": "0158/04.mp3",
+     "zh": "母鸡饱饱地睡了一觉，想到了一个好主意。她开始搜集其他鸟儿掉下来的羽毛，说：“让我们把这些羽毛都缝在我们身上吧，也许这样我们走路就不吃力了。”",
+     "en": "After a good night’s sleep, Hen had a brilliant idea. She began collecting the fallen feathers from all their bird friends. “Let’s sew them together on top of our own feathers,” she said. “Perhaps that will make it easier to travel.”"
+    },
+    {
+     "hinh": "0158/05.webp",
+     "am": "0158/05.mp3",
+     "zh": "老鹰是村庄里唯一一个有银针的，所以她第一个开始缝羽毛。她给自己做了一双非常漂亮的翅膀，做完之后，在母鸡头上飞来飞去。母鸡问老鹰借了针，但她很快就厌烦了缝纫。她把银针留在柜子上，跑到厨房里，给她的孩子做饭。",
+     "en": "Eagle was the only one in the village with a needle, so she started sewing first. She made herself a pair of beautiful wings and flew high above Hen. Hen borrowed the needle but she soon got tired of sewing. She left the needle on the cupboard and went into the kitchen to prepare food for her children."
+    },
+    {
+     "hinh": "0158/06.webp",
+     "am": "0158/06.mp3",
+     "zh": "其他的鸟儿看到老鹰飞得又高又远，非常羡慕。他们问母鸡借了银针，这样他们也可以给自己做翅膀了。过了不久，其他的鸟儿也都能上天飞翔了。",
+     "en": "But the other birds had seen Eagle flying away. They asked Hen to lend them the needle to make wings for themselves too. Soon there were birds flying all over the sky."
+    },
+    {
+     "hinh": "0158/07.webp",
+     "am": "0158/07.mp3",
+     "zh": "当最后一只鸟儿归还银针的时候，母鸡不在家。她的孩子拿走了银针，玩来玩去。他们玩厌的时候，就把银针落在了沙地里。",
+     "en": "When the last bird returned the borrowed needle, Hen was not there. So her children took the needle and started playing with it. When they got tired of the game, they left the needle in the sand."
+    },
+    {
+     "hinh": "0158/08.webp",
+     "am": "0158/08.mp3",
+     "zh": "那天下午，老鹰回来了，她问母鸡要回自己的银针，因为她要修补一些松散的羽毛。母鸡找遍了柜子、厨房和后院，都找不到银针。",
+     "en": "Later that afternoon, Eagle returned. She asked for the needle to fix some feathers that had loosened on her journey. Hen looked on the cupboard. She looked in the kitchen. She looked in the yard. But the needle was nowhere to be found."
+    },
+    {
+     "hinh": "0158/09.webp",
+     "am": "0158/09.mp3",
+     "zh": "母鸡求老鹰：“再给我一天吧！明天你就能修补翅膀，飞着去找食物了。”老鹰说：“好，就一天。如果你找不到银针的话，你就要把一个孩子给我作为补偿。”",
+     "en": "“Just give me a day,” Hen begged Eagle. “Then you can fix your wing and fly away to get food again.” “Just one more day,” said Eagle. “If you can’t find the needle, you’ll have to give me one of your chicks as payment.”"
+    },
+    {
+     "hinh": "0158/10.webp",
+     "am": "0158/10.mp3",
+     "zh": "第二天，老鹰来了，她看到母鸡正在沙地里翻来翻去，但是银针还是没有找到。老鹰从天上俯冲下来，抓了一只小鸡就飞走了。从那以后，无论老鹰什么时候出现，她都看到母鸡在沙地里找银针。",
+     "en": "When Eagle came the next day, she found Hen scratching in the sand, but no needle. So Eagle flew down very fast and caught one of the chicks. She carried it away. Forever after that, whenever Eagle appears, she finds Hen scratching in the sand for the needle."
+    },
+    {
+     "hinh": "0158/11.webp",
+     "am": "0158/11.mp3",
+     "zh": "当母鸡在地上看到老鹰的影子时，她就警告自己的孩子：“快躲起来！别呆在这空旷干燥的地上。”孩子们回答她说：“我们不是傻瓜，我们会跑的。”",
+     "en": "As the shadow of Eagle’s wing falls on the ground, Hen warns her chicks. “Get out of the bare and dry land.” And they respond: “We are not fools. We will run.”"
+    }
+   ]
+  },
+  {
+   "id": "0201",
+   "zh": "驴孩子",
+   "en": "Donkey Child",
+   "cong": {
+    "viet": "Lindiwe Matshikiza",
+    "ve": "Meghan Judge",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 4.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=15028",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0201",
+   "trang": [
+    {
+     "hinh": "0201/01.webp",
+     "am": "0201/01.mp3",
+     "zh": "驴孩子",
+     "en": "Donkey Child"
+    },
+    {
+     "hinh": "0201/02.webp",
+     "am": "0201/02.mp3",
+     "zh": "有个女孩最先发现了远处有个奇怪的身影。",
+     "en": "It was a little girl who first saw the mysterious shape in the distance."
+    },
+    {
+     "hinh": "0201/03.webp",
+     "am": "0201/03.mp3",
+     "zh": "那个身影越靠越近，她看清楚了，那是一个快生孩子的妇女。",
+     "en": "As the shape moved closer, she saw that it was a heavily pregnant woman."
+    },
+    {
+     "hinh": "0201/04.webp",
+     "am": "0201/04.mp3",
+     "zh": "女孩有点儿害羞，但她还是勇敢地走上前去。和女孩随行的人们说：“我们必须和她呆在一起，我们必须保护她和她的孩子。”",
+     "en": "Shy but brave, the little girl moved nearer to the woman. “We must keep her with us,” the little girl’s people decided. “We’ll keep her and her child safe.”"
+    },
+    {
+     "hinh": "0201/05.webp",
+     "am": "0201/05.mp3",
+     "zh": "孩子很快就要降生了。“用力啊！”“快拿毯子来！”“水！”“再用点力！”",
+     "en": "The child was soon on its way. “Push!” “Bring blankets!” “Water!” “Puuuuussssshhh!!!”"
+    },
+    {
+     "hinh": "0201/06.webp",
+     "am": "0201/06.mp3",
+     "zh": "当他们看到孩子时，所有人都吓了一跳，“一头驴？”",
+     "en": "But when they saw the baby, everyone jumped back in shock. “A donkey?!”"
+    },
+    {
+     "hinh": "0201/07.webp",
+     "am": "0201/07.mp3",
+     "zh": "大家七嘴八舌吵起来。一些人说：“我们说过要保护母亲和孩子的，我们必须这样做。”但是还有一些人反驳说：“但是他们会给我们带来厄运。”",
+     "en": "Everyone began to argue. “We said we would keep mother and child safe, and that’s what we’ll do,” said some. “But they will bring us bad luck!” said others."
+    },
+    {
+     "hinh": "0201/08.webp",
+     "am": "0201/08.mp3",
+     "zh": "妇女发现自己又孤零零一人了。她不知道该拿这个奇怪的孩子怎么办，她也不知道自己该怎么办。",
+     "en": "And so the woman found herself alone again. She wondered what to do with this awkward child. She wondered what to do with herself."
+    },
+    {
+     "hinh": "0201/09.webp",
+     "am": "0201/09.mp3",
+     "zh": "最后，她决定接受这个孩子，做他的妈妈。",
+     "en": "But finally she had to accept that he was her child and she was his mother."
+    },
+    {
+     "hinh": "0201/10.webp",
+     "am": "0201/10.mp3",
+     "zh": "如果这个孩子一直这般大小，不长大的话，一切都会变得不一样。但是这个驴孩子越长越大，现在他再也不能趴在妈妈的背上。无论他多么努力，他始终不能像人类一样。他的妈妈累了，放弃了。有时候，她让他做一些动物会做的工作。",
+     "en": "Now, if the child had stayed that same, small size, everything might have been different. But the donkey child grew and grew until he could no longer fit on his mother’s back. And no matter how hard he tried, he could not behave like a human being. His mother was often tired and frustrated. Sometimes she made him do work meant for animals."
+    },
+    {
+     "hinh": "0201/11.webp",
+     "am": "0201/11.mp3",
+     "zh": "驴孩子感到迷茫，也很生气。他这个也不能做，那个也不能做。他不能这样，也不能那样。有一天，他太生气了，一脚把他的妈妈踹到地上。",
+     "en": "Confusion and anger built up inside Donkey. He couldn’t do this and he couldn’t do that. He couldn’t be like this and he couldn’t be like that. He became so angry that, one day, he kicked his mother to the ground."
+    },
+    {
+     "hinh": "0201/12.webp",
+     "am": "0201/12.mp3",
+     "zh": "驴孩子羞愧极了，他逃跑了，跑得越远越好。",
+     "en": "Donkey was filled with shame. He started to run away as far and fast as he could."
+    },
+    {
+     "hinh": "0201/13.webp",
+     "am": "0201/13.mp3",
+     "zh": "当他停下来的时候，天已经黑了，驴孩子迷路了。他在黑暗里哼哼，“咴咴”，黑暗中传来了回声，“咴咴”。他孤零零的一个人，卷成了一团，心中充满烦恼，沉沉地睡去。",
+     "en": "By the time he stopped running, it was night, and Donkey was lost. “Hee haw?” he whispered to the darkness. “Hee Haw?” it echoed back. He was alone. Curling himself into a tight ball, he fell into a deep and troubled sleep."
+    },
+    {
+     "hinh": "0201/14.webp",
+     "am": "0201/14.mp3",
+     "zh": "驴孩子醒了，他发现有个老人低头盯着他。他看着老人的眼睛，感觉到了一丝希望。",
+     "en": "Donkey woke up to find a strange old man staring down at him. He looked into the old man’s eyes and started to feel a twinkle of hope."
+    },
+    {
+     "hinh": "0201/15.webp",
+     "am": "0201/15.mp3",
+     "zh": "驴孩子和老人住在一起，老人教会他很多生存的本领。驴孩子认真地听着，学得很快。老人也学了很多。他们互相帮助，遇到开心的事情就一起哈哈大笑。",
+     "en": "Donkey went to stay with the old man, who taught him many different ways to survive. Donkey listened and learned, and so did the old man. They helped each other, and they laughed together."
+    },
+    {
+     "hinh": "0201/16.webp",
+     "am": "0201/16.mp3",
+     "zh": "一天早上，老人让驴孩子带他到山顶。",
+     "en": "One morning, the old man asked Donkey to carry him to the top of a mountain."
+    },
+    {
+     "hinh": "0201/17.webp",
+     "am": "0201/17.mp3",
+     "zh": "他们登上山顶，环绕在云雾中，睡着了。驴孩子梦到他的妈妈生病了，正在呼唤他，然后他就醒了……",
+     "en": "High up amongst the clouds they fell asleep. Donkey dreamed that his mother was sick and calling to him. And when he woke up…"
+    },
+    {
+     "hinh": "0201/18.webp",
+     "am": "0201/18.mp3",
+     "zh": "……云雾消失了，他的朋友——那个老人——也消失了。",
+     "en": "… the clouds had disappeared along with his friend, the old man."
+    },
+    {
+     "hinh": "0201/19.webp",
+     "am": "0201/19.mp3",
+     "zh": "驴孩子终于知道要做什么了。",
+     "en": "Donkey finally knew what to do."
+    },
+    {
+     "hinh": "0201/20.webp",
+     "am": "0201/20.mp3",
+     "zh": "驴孩子找到了他的妈妈，她孤零零一个人，正在为走失的孩子伤心。他们互相打量了很久，然后紧紧地抱在了一起。",
+     "en": "Donkey found his mother, alone and mourning her lost child. They stared at each other for a long time. And then hugged each other very hard."
+    },
+    {
+     "hinh": "0201/21.webp",
+     "am": "0201/21.mp3",
+     "zh": "驴孩子和妈妈住在一起，慢慢长大，学会了如何共同生活。渐渐的，其他的家庭也搬到他们附近，住了下来。",
+     "en": "The donkey child and his mother have grown together and found many ways of living side by side. Slowly, all around them, other families have started to settle."
+    }
+   ]
+  },
+  {
+   "id": "0210",
+   "zh": "丁吉和奶牛",
+   "en": "Tingi and the cows",
+   "cong": {
+    "viet": "Ingrid Schechter",
+    "ve": "Ingrid Schechter",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=7441",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0210",
+   "trang": [
+    {
+     "hinh": "0210/01.webp",
+     "am": "0210/01.mp3",
+     "zh": "丁吉和奶牛",
+     "en": "Tingi and the cows"
+    },
+    {
+     "hinh": "0210/02.webp",
+     "am": "0210/02.mp3",
+     "zh": "丁吉和奶奶住在一起。",
+     "en": "Tingi lived with his grandmother."
+    },
+    {
+     "hinh": "0210/03.webp",
+     "am": "0210/03.mp3",
+     "zh": "丁吉以前常常和奶奶一起照看奶牛。",
+     "en": "He used to look after the cows with her."
+    },
+    {
+     "hinh": "0210/04.webp",
+     "am": "0210/04.mp3",
+     "zh": "有一天，村里来了士兵。",
+     "en": "One day the soldiers came."
+    },
+    {
+     "hinh": "0210/05.webp",
+     "am": "0210/05.mp3",
+     "zh": "他们把奶牛带走了。",
+     "en": "They took the cows away."
+    },
+    {
+     "hinh": "0210/06.webp",
+     "am": "0210/06.mp3",
+     "zh": "丁吉和奶奶逃离了村庄，躲了起来。",
+     "en": "Tingi and his grandmother ran away and hid."
+    },
+    {
+     "hinh": "0210/07.webp",
+     "am": "0210/07.mp3",
+     "zh": "他们白天躲在树丛里。",
+     "en": "They hid in the bush until night."
+    },
+    {
+     "hinh": "0210/08.webp",
+     "am": "0210/08.mp3",
+     "zh": "士兵们又回来了。",
+     "en": "Then the soldiers came back."
+    },
+    {
+     "hinh": "0210/09.webp",
+     "am": "0210/09.mp3",
+     "zh": "奶奶把丁吉藏在树叶底下。",
+     "en": "Grandmother hid Tingi under the leaves."
+    },
+    {
+     "hinh": "0210/10.webp",
+     "am": "0210/10.mp3",
+     "zh": "有个士兵踩到了丁吉藏身的树叶，但是丁吉没有吱声。",
+     "en": "One of the soldiers put his foot right on him, but he kept quiet."
+    },
+    {
+     "hinh": "0210/11.webp",
+     "am": "0210/11.mp3",
+     "zh": "丁吉和奶奶直到安全了才走出来。",
+     "en": "When it was safe, Tingi and his grandmother came out."
+    },
+    {
+     "hinh": "0210/12.webp",
+     "am": "0210/12.mp3",
+     "zh": "他们悄悄地爬回家。",
+     "en": "They crept home very quietly."
+    }
+   ]
+  },
+  {
+   "id": "0243",
+   "zh": "和奶奶一起过暑假",
+   "en": "Holidays with grandmother",
+   "cong": {
+    "viet": "Violet Otieno",
+    "ve": "Catherine Groenewald",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 4.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=12084",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0243",
+   "trang": [
+    {
+     "hinh": "0243/01.webp",
+     "am": "0243/01.mp3",
+     "zh": "和奶奶一起过暑假",
+     "en": "Holidays with grandmother"
+    },
+    {
+     "hinh": "0243/02.webp",
+     "am": "0243/02.mp3",
+     "zh": "欧东格、阿皮尤和他们的爸爸一起生活在城市里。他们非常期待过暑假，因为那个时候他们不用去学校，而且他们还可以去看奶奶。他们的奶奶住在一个渔村里，靠近一片很大的湖泊。",
+     "en": "Odongo and Apiyo lived in the city with their father. They looked forward to the holidays. Not just because school was closed, but because they went to visit their grandmother. She lived in a fishing village near a large lake."
+    },
+    {
+     "hinh": "0243/03.webp",
+     "am": "0243/03.mp3",
+     "zh": "欧东格和阿皮尤又要去看奶奶了，他们非常高兴。前一天晚上，他们整理好了自己的行装，准备踏上前往渔村的旅程。他们晚上睡不着，整晚都在讨论这个暑假。",
+     "en": "Odongo and Apiyo were excited because it was time to visit their grandmother again. The night before, they packed their bags and got ready for the long journey to her village. They could not sleep and talked the whole night about the holiday."
+    },
+    {
+     "hinh": "0243/04.webp",
+     "am": "0243/04.mp3",
+     "zh": "第二天凌晨，他们坐着爸爸的车前往那个渔村。他们开过了山丘，路上看到了很多野生动物，经过了几个茶园。他们唱着歌数着路上的车辆。",
+     "en": "Early the next morning, they left for the village in their father’s car. They drove past mountains, wild animals and tea plantations. They counted cars and sang songs."
+    },
+    {
+     "hinh": "0243/05.webp",
+     "am": "0243/05.mp3",
+     "zh": "过了一会儿，孩子们累了，就在车里睡着了。",
+     "en": "After a while, the children were tired and fell asleep."
+    },
+    {
+     "hinh": "0243/06.webp",
+     "am": "0243/06.mp3",
+     "zh": "当他们到达那个渔村的时候，爸爸把欧东格和阿皮尤叫醒了。他们发现他们的奶奶——尼亚·坎亚达——在树荫里铺了一块垫子，正坐在上面休息。在当地的语言里，这个名字的意思是“坎亚达人民的女儿”。她是一个坚强美丽的女性。",
+     "en": "Father woke up Odongo and Apiyo as they arrived in the village. They found Nyar-Kanyada, their grandmother, resting on a mat under a tree. Nyar-Kanyada in Luo, means ‘daughter of the people of Kanyada’. She was a strong and beautiful woman."
+    },
+    {
+     "hinh": "0243/07.webp",
+     "am": "0243/07.mp3",
+     "zh": "尼亚·坎亚达欢迎他们来到自己的家里，和他们一起快乐地唱歌跳舞。他们的孙子也很高兴地把他们在城里买的礼物送给她。欧东格和阿皮尤吵着要奶奶先打开自己的礼物。",
+     "en": "Nyar-Kanyada welcomed them into the house and danced around the room singing with joy. Her grandchildren were excited to give her the presents they brought from the city. “First open my gift,” said Odongo. “No, my gift first!” said Apiyo."
+    },
+    {
+     "hinh": "0243/08.webp",
+     "am": "0243/08.mp3",
+     "zh": "尼亚·坎亚达打开了礼物后，用传统的习俗祝福了她的孙儿们。",
+     "en": "After she opened the presents, Nyar-Kanyada blessed her grandchildren in a traditional way."
+    },
+    {
+     "hinh": "0243/09.webp",
+     "am": "0243/09.mp3",
+     "zh": "欧东格和阿皮尤跑出去玩儿了，他们追着蝴蝶和鸟儿，在它们后面跑。",
+     "en": "Then Odongo and Apiyo went outside. They chased butterflies and birds."
+    },
+    {
+     "hinh": "0243/10.webp",
+     "am": "0243/10.mp3",
+     "zh": "他们还爬树，跳进湖里，溅起了很多水花。",
+     "en": "They climbed trees and splashed in the water of the lake."
+    },
+    {
+     "hinh": "0243/11.webp",
+     "am": "0243/11.mp3",
+     "zh": "天黑了，他们回到奶奶的家里吃晚饭，但他们太累了，还没吃完，就睡着了。",
+     "en": "When it was dark they returned to the house for dinner. Before they could finish eating, they were falling asleep!"
+    },
+    {
+     "hinh": "0243/12.webp",
+     "am": "0243/12.mp3",
+     "zh": "第二天，爸爸开车回城了，把孩子们留给奶奶。",
+     "en": "The next day, the children’s father drove back to the city leaving them with Nyar-Kanyada."
+    },
+    {
+     "hinh": "0243/13.webp",
+     "am": "0243/13.mp3",
+     "zh": "欧东格和阿皮尤帮助奶奶做家务。他们帮奶奶拎水，运柴。他们还帮奶奶从鸡窝里拿鸡蛋，在花园里摘蔬菜。",
+     "en": "Odongo and Apiyo helped their grandmother with household chores. They fetched water and firewood. They collected eggs from the chickens and picked greens from the garden."
+    },
+    {
+     "hinh": "0243/14.webp",
+     "am": "0243/14.mp3",
+     "zh": "尼亚·坎亚达教他们煮乌咖喱，还教他们怎么做和烤鱼一起吃的椰子饭。",
+     "en": "Nyar-Kanyada taught her grandchildren to make soft ugali to eat with stew. She showed them how to make coconut rice to eat with roast fish."
+    },
+    {
+     "hinh": "0243/15.webp",
+     "am": "0243/15.mp3",
+     "zh": "一天早上，欧东格帮奶奶去牧场上放牛，但是牛跑到了邻居的农场上，邻居很生气，威胁欧东格说，要没收了这些牛作为踩坏粮食的赔偿。从那天以后，欧东格很小心，不想再让这些牛惹麻烦了。",
+     "en": "One morning, Odongo took his grandmother’s cows to graze. They ran onto a neighbour’s farm. The farmer was angry with Odongo. He threatened to keep the cows for eating his crops. After that day, the boy made sure that the cows did not get into trouble again."
+    },
+    {
+     "hinh": "0243/16.webp",
+     "am": "0243/16.mp3",
+     "zh": "有一天，孩子们和尼亚·坎亚达一起去集市上。奶奶有一个卖蔬菜、糖和肥皂的摊位。阿皮尤给顾客们报价钱，欧东格帮着顾客打包。",
+     "en": "On another day, the children went to the marketplace with Nyar-Kanyada. She had a stall selling vegetables, sugar and soap. Apiyo liked to tell customers the price of items. Odongo would pack the items that customers bought."
+    },
+    {
+     "hinh": "0243/17.webp",
+     "am": "0243/17.mp3",
+     "zh": "这天的工作结束后，他们坐在一起喝茶，帮奶奶数了数这天赚到的钱。",
+     "en": "At the end of the day they drank chai tea together. They helped grandmother to count the money she earned."
+    },
+    {
+     "hinh": "0243/18.webp",
+     "am": "0243/18.mp3",
+     "zh": "很快，假期就结束了，孩子们要回城了。尼亚·坎亚达送给欧东格一顶帽子，送给阿皮尤一件毛衣。她帮孩子们装了点食物在路上吃。",
+     "en": "But too soon the holidays were over and the children had to go back to the city. Nyar-Kanyada gave Odongo a cap and Apiyo a sweater. She packed food for their journey."
+    },
+    {
+     "hinh": "0243/19.webp",
+     "am": "0243/19.mp3",
+     "zh": "当爸爸来接他们的时候，他们一点儿都不想走。孩子们求尼亚·坎亚达和他们一起去城里。她笑着说：“我太老了，不适合住在大城市里。我就在这个村子里面等你们，等你们下次再来。”",
+     "en": "When their father came to fetch them, they did not want to leave. The children begged Nyar-Kanyada to go with them to the city. She smiled and said, “I am too old for the city. I will be waiting for you to come to my village again.”"
+    },
+    {
+     "hinh": "0243/20.webp",
+     "am": "0243/20.mp3",
+     "zh": "欧东格和阿皮尤紧紧地抱着她，跟她告别。",
+     "en": "Odongo and Apiyo both hugged her tightly and said goodbye."
+    },
+    {
+     "hinh": "0243/21.webp",
+     "am": "0243/21.mp3",
+     "zh": "当欧东格和阿皮尤回到学校时，他们把村子里的生活告诉了伙伴们。一些人觉得城市生活很不错，另一些人觉得乡村生活更好。最重要的是，每个人都相信欧东格和阿皮尤的奶奶太棒啦！",
+     "en": "When Odongo and Apiyo went back to school they told their friends about life in the village. Some children felt that life in the city was good. Others felt that the village was better. But most of all, everyone agreed that Odongo and Apiyo had a wonderful grandmother!"
+    }
+   ]
+  },
+  {
+   "id": "0262",
+   "zh": "玛格威",
+   "en": "Magozwe",
+   "cong": {
+    "viet": "Lesley Koyi",
+    "ve": "Wiehan de Jager",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 4.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=13213",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0262",
+   "trang": [
+    {
+     "hinh": "0262/01.webp",
+     "am": "0262/01.mp3",
+     "zh": "玛格威",
+     "en": "Magozwe"
+    },
+    {
+     "hinh": "0262/02.webp",
+     "am": "0262/02.mp3",
+     "zh": "在内罗毕这座繁忙的城市里，住着一群流浪的男孩，他们日复一日地活着，从来不知道什么是舒适安逸的生活。一天早上，男孩们从冰冷的人行道上醒来，把他们用来睡觉的毯子叠起来。天太冷了，为了驱赶寒气，他们用拾来的垃圾燃起了一堆火。在这群男孩中有一个人叫玛格威。",
+     "en": "In the busy city of Nairobi, far away from a caring life at home, lived a group of homeless boys. They welcomed each day just as it came. On one morning, the boys were packing their mats after sleeping on cold pavements. To chase away the cold they lit a fire with rubbish. Among the group of boys was Magozwe. He was the youngest."
+    },
+    {
+     "hinh": "0262/03.webp",
+     "am": "0262/03.mp3",
+     "zh": "玛格威的父母过世时，他只有五岁，他搬去跟叔叔一起生活。叔叔从来不关心玛格威。玛格威在叔叔家挨饿受冻，还要干很多体力活。",
+     "en": "When Magozwe’s parents died, he was only five years old. He went to live with his uncle. This man did not care about the child. He did not give Magozwe enough food. He made the boy do a lot of hard work."
+    },
+    {
+     "hinh": "0262/04.webp",
+     "am": "0262/04.mp3",
+     "zh": "一旦玛格威稍有抱怨，叔叔就会对他拳打脚踢。有一次，玛格威问叔叔他能不能去上学，叔叔狠狠地打了他几下，说：“你这傻瓜，用得着上学吗？”玛格威过了三年这样的日子，终于离家出走，无家可归。",
+     "en": "If Magozwe complained or questioned, his uncle beat him. When Magozwe asked if he could go to school, his uncle beat him and said, “You’re too stupid to learn anything.” After three years of this treatment Magozwe ran away from his uncle. He started living on the street."
+    },
+    {
+     "hinh": "0262/05.webp",
+     "am": "0262/05.mp3",
+     "zh": "流浪生活非常艰辛，大多数男孩每天只能混个温饱。他们有时候会被抓起来，有时候会挨打。当他们生病的时候，没有人照顾他们。这群男孩就靠乞讨得来的一点点钱过活，他们有时候也会卖塑料品和旧货赚点钱。有时候别的流浪汉会来找茬，争夺领地，那时候生活就更艰难。",
+     "en": "Street life was difficult and most of the boys struggled daily just to get food. Sometimes they were arrested, sometimes they were beaten. When they were sick, there was no one to help. The group depended on the little money they got from begging, and from selling plastics and other recycling. Life was even more difficult because of fights with rival groups who wanted control of parts of the city."
+    },
+    {
+     "hinh": "0262/06.webp",
+     "am": "0262/06.mp3",
+     "zh": "有一天，玛格威正在翻垃圾箱，他找到了一本破旧不堪的故事书。他把书上的灰尘吹走，把书放进了袋子里。每天完工后，他会把书拿出来，翻着上面的图画，可惜他看不懂上面的文字。",
+     "en": "One day while Magozwe was looking through the dustbins, he found an old tattered storybook. He cleaned the dirt from it and put it in his sack. Every day after that he would take out the book and look at the pictures. He did not know how to read the words."
+    },
+    {
+     "hinh": "0262/07.webp",
+     "am": "0262/07.mp3",
+     "zh": "图画书讲的是一个男孩长大成为飞行员的故事。玛格威有时候会梦想自己成为一个飞行员。有时候，他想象着自己就是故事中的男孩。",
+     "en": "The pictures told the story of a boy who grew up to be a pilot. Magozwe would daydream of being a pilot. Sometimes, he imagined that he was the boy in the story."
+    },
+    {
+     "hinh": "0262/08.webp",
+     "am": "0262/08.mp3",
+     "zh": "有一天，天气很冷，玛格威站在街头乞讨。一个男人走过来，跟他打招呼：“你好，我叫托马斯。我在这儿附近工作，你可以到那儿拿点吃的。”他指着一座蓝顶黄墙的房子，“我希望你别客气，到那儿去拿点吃的吧！”玛格威看了看男人，又看了看房子，说：“可能吧！”然后他就走开了。",
+     "en": "It was cold and Magozwe was standing on the road begging. A man walked up to him. “Hello, I’m Thomas. I work near here, at a place where you can get something to eat,” said the man. He pointed to a yellow house with a blue roof. “I hope you will go there to get some food?” he asked. Magozwe looked at the man, and then at the house. “Maybe,” he said, and walked away."
+    },
+    {
+     "hinh": "0262/09.webp",
+     "am": "0262/09.mp3",
+     "zh": "接下来的几个月，流浪的男孩们渐渐认识了托马斯。他喜欢跟人聊天，特别是无家可归的人。托马斯听别人讲他们的故事。他不苟言笑，非常耐心、有礼貌，尊重他人。一些男孩开始在白天去蓝顶黄墙的房子里找吃的。",
+     "en": "Over the months that followed, the homeless boys got used to seeing Thomas around. He liked to talk to people, especially people living on the streets. Thomas listened to the stories of people’s lives. He was serious and patient, never rude or disrespectful. Some of the boys started going to the yellow and blue house to get food at midday."
+    },
+    {
+     "hinh": "0262/10.webp",
+     "am": "0262/10.mp3",
+     "zh": "有一天，玛格威正坐在人行道上看故事书，托马斯来了坐在他旁边。托马斯问：“这本书讲了什么故事？”玛格威回答说：“这是关于一个男孩成为飞行员的故事。”托马斯问：“男孩叫什么名字？”玛格威声音低了下去：“我不知道，我不识字。”",
+     "en": "Magozwe was sitting on the pavement looking at his picture book when Thomas sat down next to him. “What is the story about?” asked Thomas. “It’s about a boy who becomes a pilot,” replied Magozwe. “What’s the boy’s name?” asked Thomas. “I don’t know, I can’t read,” said Magozwe quietly."
+    },
+    {
+     "hinh": "0262/11.webp",
+     "am": "0262/11.mp3",
+     "zh": "当他们再次见面的时候，玛格威开始跟托马斯讲自己的故事，他的叔叔怎么对他，他怎么逃离了叔叔家。托马斯没说什么，也没有告诉玛格威该怎么做，但是他听得很仔细。有时候他们会一边在蓝顶黄墙的房子里吃东西，一边聊聊天。",
+     "en": "When they met, Magozwe began to tell his own story to Thomas. It was the story of his uncle and why he ran away. Thomas didn’t talk a lot, and he didn’t tell Magozwe what to do, but he always listened carefully. Sometimes they would talk while they ate at the house with the blue roof."
+    },
+    {
+     "hinh": "0262/12.webp",
+     "am": "0262/12.mp3",
+     "zh": "玛格威十岁生日的时候，托马斯给了他一本新的故事书，这是关于一个乡下男孩成为足球运动员的故事。托马斯给玛格威讲过这个故事很多次。有一天，托马斯说：“我觉得你应该去上学，去识字。你觉得呢？”托马斯说他知道一个地方，孩子们可以住在那儿，上学。",
+     "en": "Around Magozwe’s tenth birthday, Thomas gave him a new storybook. It was a story about a village boy who grew up to be a famous soccer player. Thomas read that story to Magozwe many times, until one day he said, “I think it’s time you went to school and learned to read. What do you think?” Thomas explained that he knew of a place where children could stay, and go to school."
+    },
+    {
+     "hinh": "0262/13.webp",
+     "am": "0262/13.mp3",
+     "zh": "玛格威想了想去新地方生活，上学。但是，如果他叔叔说得对，他太笨了上不了学怎么办？如果在新的地方，他又要挨打怎么办？他有点儿害怕，心想：“也许我注定就要睡在马路边。”",
+     "en": "Magozwe thought about this new place, and about going to school. What if his uncle was right and he was too stupid to learn anything? What if they beat him at this new place? He was afraid. “Maybe it is better to stay living on the street,” he thought."
+    },
+    {
+     "hinh": "0262/14.webp",
+     "am": "0262/14.mp3",
+     "zh": "他把自己的想法告诉了托马斯。托马斯对他循循善诱，终于说服了玛格威，他在新地方一定会过上更好的生活。",
+     "en": "He shared his fears with Thomas. Over time the man reassured the boy that life could be better at the new place."
+    },
+    {
+     "hinh": "0262/15.webp",
+     "am": "0262/15.mp3",
+     "zh": "玛格威搬到了新家，新家的屋顶是绿色的。他和两个男孩住一间房间。屋子里还住着其他十个孩子。和他们住在一起的是茜茜阿姨和她的丈夫，还有三只狗，一只猫，一头老山羊。",
+     "en": "And so Magozwe moved into a room in a house with a green roof. He shared the room with two other boys. Altogether there were ten children living at that house. Along with Auntie Cissy and her husband, three dogs, a cat, and an old goat."
+    },
+    {
+     "hinh": "0262/16.webp",
+     "am": "0262/16.mp3",
+     "zh": "玛格威开始读书，他遇到了不少困难，很难赶上他的同学们，有时候他差点就要放弃了。但他每次想起故事书里的飞行员和足球运动员，他都坚持了下来，就像他们一样。",
+     "en": "Magozwe started school and it was difficult. He had a lot to catch up. Sometimes he wanted to give up. But he thought about the pilot and the soccer player in the storybooks. Like them, he did not give up."
+    },
+    {
+     "hinh": "0262/17.webp",
+     "am": "0262/17.mp3",
+     "zh": "有一天，玛格威正在屋子后院里看书，托马斯来了，坐在他旁边：“这本书讲了什么故事？”玛格威回答说：“这是关于一个男孩变成老师的故事。”托马斯问：“那个男孩叫什么名字？”玛格威咧嘴一笑：“他叫玛格威。”",
+     "en": "Magozwe was sitting in the yard at the house with the green roof, reading a storybook from school. Thomas came up and sat next to him. “What is the story about?” asked Thomas. “It’s about a boy who becomes a teacher,” replied Magozwe. “What’s the boy’s name?” asked Thomas. “His name is Magozwe,” said Magozwe with a smile."
+    }
+   ]
+  },
+  {
+   "id": "0291",
+   "zh": "福思的姐姐说了什么",
+   "en": "What Vusi's sister said",
+   "cong": {
+    "viet": "Nina Orange",
+    "ve": "Wiehan de Jager",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=6895",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0291",
+   "trang": [
+    {
+     "hinh": "0291/01.webp",
+     "am": "0291/01.mp3",
+     "zh": "福思的姐姐说了什么",
+     "en": "What Vusi's sister said"
+    },
+    {
+     "hinh": "0291/02.webp",
+     "am": "0291/02.mp3",
+     "zh": "一天早上，福思的奶奶唤他过来说：“福思，你带着这个鸡蛋去你爸妈那儿吧！他们要为你姐姐的婚礼做一个大蛋糕。”",
+     "en": "Early one morning Vusi’s granny called him, “Vusi, please take this egg to your parents. They want to make a large cake for your sister’s wedding.”"
+    },
+    {
+     "hinh": "0291/03.webp",
+     "am": "0291/03.mp3",
+     "zh": "福思带着鸡蛋上了路，他遇到了两个正在采水果的男孩。其中一个男孩抓过鸡蛋，朝着果树扔过去，鸡蛋破了。",
+     "en": "On his way to his parents, Vusi met two boys picking fruit. One boy grabbed the egg from Vusi and shot it at a tree. The egg broke."
+    },
+    {
+     "hinh": "0291/04.webp",
+     "am": "0291/04.mp3",
+     "zh": "福思哭了：“你做了什么？那个鸡蛋是用来做蛋糕的，这个蛋糕是送给我姐姐结婚的礼物。没了蛋糕，我姐姐会说什么？”",
+     "en": "“What have you done?” cried Vusi. “That egg was for a cake. The cake was for my sister’s wedding. What will my sister say if there is no wedding cake?”"
+    },
+    {
+     "hinh": "0291/05.webp",
+     "am": "0291/05.mp3",
+     "zh": "男孩们觉得很抱歉，他们不应该嘲弄福思。其中一个男孩说：“我们没办法帮你做蛋糕，但是我们这儿有一根拐杖，可以送给你姐姐。”福思带上了拐杖，继续上路。",
+     "en": "The boys were sorry for teasing Vusi. “We can’t help with the cake, but here is a walking stick for your sister,” said one. Vusi continued on his journey."
+    },
+    {
+     "hinh": "0291/06.webp",
+     "am": "0291/06.mp3",
+     "zh": "福思在路上碰到了两个造房子的工人。其中一个工人问他：“我们可以借用一下那根木棍吗？”但是木棍不是很结实，它断了。",
+     "en": "Along the way he met two men building a house. “Can we use that strong stick?” asked one. But the stick was not strong enough for building, and it broke."
+    },
+    {
+     "hinh": "0291/07.webp",
+     "am": "0291/07.mp3",
+     "zh": "福思哭了：“你做了什么？那根木棍是摘水果的人给我的，因为他们打碎了用来做蛋糕的鸡蛋。那个蛋糕是送给我姐姐结婚的礼物。没了鸡蛋，没了蛋糕，没了礼物，我姐姐会说什么？”",
+     "en": "“What have you done?” cried Vusi. “That stick was a gift for my sister. The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for my sister’s wedding. Now there is no egg, no cake, and no gift. What will my sister say?”"
+    },
+    {
+     "hinh": "0291/08.webp",
+     "am": "0291/08.mp3",
+     "zh": "造房子的工人觉得很抱歉，因为他们弄断了木棍。其中一个工人说：“我们没办法帮着做蛋糕，但我这儿有一些茅草，可以送给你姐姐。”福思带上茅草，继续上路。",
+     "en": "The builders were sorry for breaking the stick. “We can’t help with the cake, but here is some thatch for your sister,” said one. And so Vusi continued on his journey."
+    },
+    {
+     "hinh": "0291/09.webp",
+     "am": "0291/09.mp3",
+     "zh": "在路上，福思遇到了一个农民和一头奶牛。奶牛说：“多么美味的茅草啊！我可以尝一尝吗？”但是茅草太美味了，奶牛把茅草全吃光了！",
+     "en": "Along the way, Vusi met a farmer and a cow. “What delicious thatch, can I have a nibble?” asked the cow. But the thatch was so tasty that the cow ate it all!"
+    },
+    {
+     "hinh": "0291/10.webp",
+     "am": "0291/10.mp3",
+     "zh": "福思哭了：“你做了什么？那些茅草是给我姐姐的礼物。造房子的工人给了我那些茅草，因为他们弄断了摘水果的人给我的木棍。摘水果的人给了我木棍，因为他们把做蛋糕的鸡蛋打破了。那个蛋糕是给我姐姐结婚的礼物。现在鸡蛋、蛋糕、礼物都没了。我的姐姐会说什么？”",
+     "en": "“What have you done?” cried Vusi. “That thatch was a gift for my sister. The builders gave me the thatch because they broke the stick from the fruit pickers. The fruit pickers gave me the stick because they broke the egg for my sister’s cake. The cake was for my sister’s wedding. Now there is no egg, no cake, and no gift. What will my sister say?”"
+    },
+    {
+     "hinh": "0291/11.webp",
+     "am": "0291/11.mp3",
+     "zh": "奶牛很抱歉，因为它太自私了。农民决定让奶牛跟着福思，作为礼物送给他姐姐。福思继续上路了。",
+     "en": "The cow was sorry she was greedy. The farmer agreed that the cow could go with Vusi as a gift for his sister. And so Vusi carried on."
+    },
+    {
+     "hinh": "0291/12.webp",
+     "am": "0291/12.mp3",
+     "zh": "但是，到了吃晚饭的时候，奶牛跑回农场了，福思也迷路了。他很晚才到姐姐的婚礼上，客人们已经在吃饭了。",
+     "en": "But the cow ran back to the farmer at supper time. And Vusi got lost on his journey. He arrived very late for his sister’s wedding. The guests were already eating."
+    },
+    {
+     "hinh": "0291/13.webp",
+     "am": "0291/13.mp3",
+     "zh": "福思哭了：“我该怎么办？奶牛本来是农民送给我的礼物，因为奶牛吃了建筑工人给我的茅草。建筑工人给我茅草，因为他们折断了摘水果的人给我的木棍。摘水果的人给了我木棍，因为他们打破了做蛋糕的鸡蛋。那个蛋糕是给我姐姐结婚的礼物。现在，鸡蛋没了，蛋糕没了，礼物也没了。”",
+     "en": "“What shall I do?” cried Vusi. “The cow that ran away was a gift, in return for the thatch the builders gave me. The builders gave me the thatch because they broke the stick from the fruit pickers. The fruit pickers gave me the stick because they broke the egg for the cake. The cake was for the wedding. Now there is no egg, no cake, and no gift.”"
+    },
+    {
+     "hinh": "0291/14.webp",
+     "am": "0291/14.mp3",
+     "zh": "福思的姐姐想了一会儿，她说：“我亲爱的兄弟，我不在乎有没有礼物。我们今天聚在这里，我就很高兴了。穿上你漂亮的衣服，我们一起庆祝吧！”福思就照着她的话做了。",
+     "en": "Vusi’s sister thought for a while, then she said, “Vusi my brother, I don’t really care about gifts. I don’t even care about the cake! We are all here together, I am happy. Now put on your smart clothes and let’s celebrate this day!” And so that’s what Vusi did."
+    }
+   ]
+  },
+  {
+   "id": "0294",
+   "zh": "奶奶的香蕉",
+   "en": "Grandma's bananas",
+   "cong": {
+    "viet": "Ursula Nafula",
+    "ve": "Catherine Groenewald",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=2094",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0294",
+   "trang": [
+    {
+     "hinh": "0294/01.webp",
+     "am": "0294/01.mp3",
+     "zh": "奶奶的香蕉",
+     "en": "Grandma's bananas"
+    },
+    {
+     "hinh": "0294/02.webp",
+     "am": "0294/02.mp3",
+     "zh": "奶奶有一座美丽的大花园，里面种满了高粱，杂谷和木薯，但里面最棒的是香蕉。奶奶虽然有很多孙子孙女，但我心里知道她最喜欢我。她常常邀请我去她家，告诉我一些小秘密。但是有一个秘密，她从来没有告诉我，那就是她催熟香蕉的办法。",
+     "en": "Grandma’s garden was wonderful, full of sorghum, millet, and cassava. But best of all were the bananas. Although Grandma had many grandchildren, I secretly knew that I was her favourite. She invited me often to her house. She also told me little secrets. But there was one secret she did not share with me: where she ripened bananas."
+    },
+    {
+     "hinh": "0294/03.webp",
+     "am": "0294/03.mp3",
+     "zh": "有一天，我看到奶奶在门外放了一个巨大的麦秆编成的篮子。我问奶奶这是做什么的，奶奶却只说：“这是我的神秘篮子。”篮子旁边放了几片香蕉叶子，奶奶把叶子来回翻动。我很好奇，问奶奶：“这些叶子是做什么的？”奶奶却只说：“这是我的神秘叶子。”",
+     "en": "One day I saw a big straw basket placed in the sun outside Grandma’s house. When I asked what it was for, the only answer I got was, “It’s my magic basket.” Next to the basket, there were several banana leaves that Grandma turned from time to time. I was curious. “What are the leaves for, Grandma?” I asked. The only answer I got was, “They are my magic leaves.”"
+    },
+    {
+     "hinh": "0294/04.webp",
+     "am": "0294/04.mp3",
+     "zh": "我好奇地看着奶奶，香蕉，香蕉叶子还有那个巨大的麦秆编成的篮子。但奶奶却把我打发到妈妈那儿跑腿。我求奶奶：“让我留下来看一看吧！”奶奶却坚持说：“别固执了，按我说的去做。”我只好跑开了。",
+     "en": "It was so interesting watching Grandma, the bananas, the banana leaves and the big straw basket. But Grandma sent me off to my mother on an errand. “Grandma, please, let me watch as you prepare…” “Don’t be stubborn, child, do as you are told,” she insisted. I took off running."
+    },
+    {
+     "hinh": "0294/05.webp",
+     "am": "0294/05.mp3",
+     "zh": "当我回来的时候，奶奶正坐在外面休息，但是篮子和香蕉都不见了！我问奶奶：“篮子去哪儿了？香蕉去哪儿了？还有那些……”奶奶却说：“它们都在一个神秘的地方。”我太沮丧了！",
+     "en": "When I returned, Grandma was sitting outside but with neither the basket nor the bananas. “Grandma, where is the basket, where are all the bananas, and where…” But the only answer I got was, “They are in my magic place.” It was so disappointing!"
+    },
+    {
+     "hinh": "0294/06.webp",
+     "am": "0294/06.mp3",
+     "zh": "过了两天，奶奶让我从她的卧室拿拐杖给她。我一打开门，就闻到了熟香蕉的味道。原来奶奶的神秘篮子就放在卧室里！它上面盖了一条旧毯子，我掀起毯子，使劲地闻着那香味。",
+     "en": "Two days later, Grandma sent me to fetch her walking stick from her bedroom. As soon as I opened the door, I was welcomed by the strong smell of ripening bananas. In the inner room was grandma’s big magic straw basket. It was well hidden by an old blanket. I lifted it and sniffed that glorious smell."
+    },
+    {
+     "hinh": "0294/07.webp",
+     "am": "0294/07.mp3",
+     "zh": "奶奶喊我的时候，我吓了一跳：“你在做什么？快把我的拐杖拿来。”我赶紧把拐杖拿出去给奶奶。奶奶看着我，问：“你在笑什么？”我这才意识到，我还在因为发现了这个神奇的秘密窃笑着。",
+     "en": "Grandma’s voice startled me when she called, “What are you doing? Hurry up and bring me the stick.” I hurried out with her walking stick. “What are you smiling about?” Grandma asked. Her question made me realise that I was still smiling at the discovery of her magic place."
+    },
+    {
+     "hinh": "0294/08.webp",
+     "am": "0294/08.mp3",
+     "zh": "第二天，奶奶来看我妈妈，我又跑到奶奶家去偷看那些熟香蕉。有一把香蕉已经非常熟了。我采了一根香蕉，把它藏在我的裙子里。我小心地盖好篮子，跑到房子后面，偷偷地把香蕉吃了：这是我吃过的最美味的香蕉！",
+     "en": "The following day when grandma came to visit my mother, I rushed to her house to check the bananas once more. There was a bunch of very ripe ones. I picked one and hid it in my dress. After covering the basket again, I went behind the house and quickly ate it. It was the sweetest banana I had ever tasted."
+    },
+    {
+     "hinh": "0294/09.webp",
+     "am": "0294/09.mp3",
+     "zh": "第二天，我趁奶奶在花园里摘蔬菜的时候，偷偷跑进房间，去看那些香蕉，香蕉差不多全都熟了。我禁不住诱惑，拿了四根香蕉。我踮起脚离开房间，听到奶奶在咳嗽。我把香蕉藏在裙子下面，若无其事地走开了。",
+     "en": "The following day, when grandma was in the garden picking vegetables, I sneaked in and peered at the bananas. Nearly all were ripe. I couldn’t help taking a bunch of four. As I tiptoed towards the door, I heard grandma coughing outside. I just managed to hide the bananas under my dress and walked past her."
+    },
+    {
+     "hinh": "0294/10.webp",
+     "am": "0294/10.mp3",
+     "zh": "第二天是奶奶赶集的日子。奶奶很早就醒来了，她把成熟的香蕉和木薯运到集市上去卖。我那天没有急着去看她，但我知道，我不可能永远躲着奶奶。",
+     "en": "The following day was market day. Grandma woke up early. She always took ripe bananas and cassava to sell at the market. I did not hurry to visit her that day. But I could not avoid her for long."
+    },
+    {
+     "hinh": "0294/11.webp",
+     "am": "0294/11.mp3",
+     "zh": "那天傍晚，我被爸爸、妈妈和奶奶叫过去。我知道他们为什么找我。那天晚上，当我上床睡觉的时候，我知道我再也不会偷东西了，不偷奶奶的，不偷爸妈的，不从任何人那里偷东西。",
+     "en": "Later that evening I was called by my mother and father, and Grandma. I knew why. That night as I lay down to sleep, I knew I could never steal again, not from grandma, not from my parents, and certainly not from anyone else."
+    }
+   ]
+  },
+  {
+   "id": "0296",
+   "zh": "卖香蕉的汤姆",
+   "en": "Tom the banana seller",
+   "cong": {
+    "viet": "Humphreys Odunga",
+    "ve": "Zablon Alex Nguku",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 4.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=13627",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0296",
+   "trang": [
+    {
+     "hinh": "0296/01.webp",
+     "am": "0296/01.mp3",
+     "zh": "卖香蕉的汤姆",
+     "en": "Tom the banana seller"
+    },
+    {
+     "hinh": "0296/02.webp",
+     "am": "0296/02.mp3",
+     "zh": "汤姆顶着一篮熟透的香蕉。",
+     "en": "Tom carries a tray of ripe bananas."
+    },
+    {
+     "hinh": "0296/03.webp",
+     "am": "0296/03.mp3",
+     "zh": "汤姆去集市上卖香蕉。",
+     "en": "Tom goes to the market to sell bananas."
+    },
+    {
+     "hinh": "0296/04.webp",
+     "am": "0296/04.mp3",
+     "zh": "很多人去集市上买水果。",
+     "en": "People at the market are buying fruit."
+    },
+    {
+     "hinh": "0296/05.webp",
+     "am": "0296/05.mp3",
+     "zh": "但是没有人去汤姆那儿，因为他们更喜欢去女人们那儿买。",
+     "en": "But no one is buying Tom’s bananas. They prefer to buy fruit from women."
+    },
+    {
+     "hinh": "0296/06.webp",
+     "am": "0296/06.mp3",
+     "zh": "人们说：“在我们这儿，只有女人会去卖水果”。他们问：“什么男人会去卖水果啊？”",
+     "en": "“In our community, only women sell fruit,” people say. “What kind of a man is this?” people ask."
+    },
+    {
+     "hinh": "0296/07.webp",
+     "am": "0296/07.mp3",
+     "zh": "但是汤姆没有放弃。他在集市上叫卖：“快来买我的香蕉！又大又甜的香蕉！”",
+     "en": "But Tom does not give up. He calls, “Buy my bananas! Buy my sweet ripe bananas!”"
+    },
+    {
+     "hinh": "0296/08.webp",
+     "am": "0296/08.mp3",
+     "zh": "有一个妇女从篮子里抓了一把香蕉，仔细地查看。",
+     "en": "One woman picks up a bunch of bananas from the tray. She looks at the bananas carefully."
+    },
+    {
+     "hinh": "0296/09.webp",
+     "am": "0296/09.mp3",
+     "zh": "然后她买了那把香蕉。",
+     "en": "The woman buys the bananas."
+    },
+    {
+     "hinh": "0296/10.webp",
+     "am": "0296/10.mp3",
+     "zh": "越来越多的人到汤姆的摊位前。他们买了汤姆的香蕉，吃得津津有味。",
+     "en": "More people come to the stall. They buy Tom’s bananas and eat them."
+    },
+    {
+     "hinh": "0296/11.webp",
+     "am": "0296/11.mp3",
+     "zh": "不一会儿，汤姆的篮子就空了，他数了数自己卖香蕉赚到的钱。",
+     "en": "Soon, the tray is empty. Tom counts the money he earned."
+    },
+    {
+     "hinh": "0296/12.webp",
+     "am": "0296/12.mp3",
+     "zh": "汤姆用这些钱买了肥皂、糖和面包。他把这些东西放在他的篮子里。",
+     "en": "Then Tom buys soap, sugar, and bread. He puts the things in his tray."
+    },
+    {
+     "hinh": "0296/13.webp",
+     "am": "0296/13.mp3",
+     "zh": "汤姆把篮子稳稳当当地顶在头上，回家了。",
+     "en": "Tom balances the tray on his head and goes home."
+    }
+   ]
+  },
+  {
+   "id": "0302",
+   "zh": "火",
+   "en": "Fire",
+   "cong": {
+    "viet": "Deborah Namugosa, Beatrice Nabune, Alison Tukei, Rose Sabano",
+    "ve": "Rob Owen",
+    "dich": "dohliam",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=8565",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0302",
+   "trang": [
+    {
+     "hinh": "0302/01.webp",
+     "am": "0302/01.mp3",
+     "zh": "火",
+     "en": "Fire"
+    },
+    {
+     "hinh": "0302/02.webp",
+     "am": "0302/02.mp3",
+     "zh": "你看，火！",
+     "en": "Look, fire!"
+    },
+    {
+     "hinh": "0302/03.webp",
+     "am": "0302/03.mp3",
+     "zh": "火烧。",
+     "en": "Fire burns."
+    },
+    {
+     "hinh": "0302/04.webp",
+     "am": "0302/04.mp3",
+     "zh": "火煮。",
+     "en": "Fire cooks."
+    },
+    {
+     "hinh": "0302/05.webp",
+     "am": "0302/05.mp3",
+     "zh": "火可以用来取暖。",
+     "en": "Fire gives warmth."
+    },
+    {
+     "hinh": "0302/06.webp",
+     "am": "0302/06.mp3",
+     "zh": "火可以带来光亮。",
+     "en": "Fire gives light."
+    },
+    {
+     "hinh": "0302/07.webp",
+     "am": "0302/07.mp3",
+     "zh": "你看，火！",
+     "en": "Look, fire!"
+    },
+    {
+     "hinh": "0302/08.webp",
+     "am": "0302/08.mp3",
+     "zh": "火很神奇。",
+     "en": "Fire is wonderful."
+    },
+    {
+     "hinh": "0302/09.webp",
+     "am": "0302/09.mp3",
+     "zh": "也很有力量。",
+     "en": "And it is powerful."
+    }
+   ]
+  },
+  {
+   "id": "0315",
+   "zh": "萨可满的歌声",
+   "en": "Sakima's song",
+   "cong": {
+    "viet": "Ursula Nafula",
+    "ve": "Peris Wachuka",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 4.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=13244",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0315",
+   "trang": [
+    {
+     "hinh": "0315/01.webp",
+     "am": "0315/01.mp3",
+     "zh": "萨可满的歌声",
+     "en": "Sakima's song"
+    },
+    {
+     "hinh": "0315/02.webp",
+     "am": "0315/02.mp3",
+     "zh": "萨可满和他的父母，还有四岁的妹妹住在一起，他们住在一个富人的土地上，他们的茅草屋在一排大树的后面。",
+     "en": "Sakima lived with his parents and his four year old sister. They lived on a rich man’s land. Their grass-thatched hut was at the end of a row of trees."
+    },
+    {
+     "hinh": "0315/03.webp",
+     "am": "0315/03.mp3",
+     "zh": "萨可满三岁的时候，生了一场大病，从此，萨可满就看不见了，其实萨可满是一个非常有天赋的孩子。",
+     "en": "When Sakima was three years old, he fell sick and lost his sight. Sakima was a talented boy."
+    },
+    {
+     "hinh": "0315/04.webp",
+     "am": "0315/04.mp3",
+     "zh": "萨可满今年六岁，他会做很多同龄的男孩不会做的事情，比如，萨可满能和村里的老人坐在一起讨论重要的事情。",
+     "en": "Sakima did many things that other six year old boys did not do. For example, he could sit with older members of the village and discuss important matters."
+    },
+    {
+     "hinh": "0315/05.webp",
+     "am": "0315/05.mp3",
+     "zh": "萨可满的父母在富人的家里工作。他们每天早出晚归，萨可满就和妹妹呆在家里。",
+     "en": "The parents of Sakima worked at the rich man’s house. They left home early in the morning and returned late in the evening. Sakima was left with his little sister."
+    },
+    {
+     "hinh": "0315/06.webp",
+     "am": "0315/06.mp3",
+     "zh": "萨可满很喜欢唱歌。有一天，他的妈妈问他：“萨可满，你从哪儿学了这些歌？”",
+     "en": "Sakima loved to sing songs. One day his mother asked him, “Where do you learn these songs from, Sakima?”"
+    },
+    {
+     "hinh": "0315/07.webp",
+     "am": "0315/07.mp3",
+     "zh": "萨可满回答说：“它们就这样出现在我的脑海里，我想到了这些歌，就把它们唱了出来。”",
+     "en": "Sakima answered, “They just come, mother. I hear them in my head and then I sing.”"
+    },
+    {
+     "hinh": "0315/08.webp",
+     "am": "0315/08.mp3",
+     "zh": "萨可满很喜欢给他的妹妹唱歌，特别是她肚子饿的时候。妹妹听着萨可满唱他最喜欢的歌，跟着甜美的歌声摆动起来。",
+     "en": "Sakima liked to sing for his little sister, especially, if she felt hungry. His sister would listen to him singing his favourite song. She would sway to the soothing tune."
+    },
+    {
+     "hinh": "0315/09.webp",
+     "am": "0315/09.mp3",
+     "zh": "萨可满的妹妹经常求他：“再唱一次吧！”萨可满唱了一遍又一遍。",
+     "en": "“Can you sing it again and again, Sakima,” his sister would beg him. Sakima would accept and sing it over and over again."
+    },
+    {
+     "hinh": "0315/10.webp",
+     "am": "0315/10.mp3",
+     "zh": "有一天晚上，萨可满的父母回到家以后一句话也不说。萨可满知道一定发生了什么不好的事情。",
+     "en": "One evening when his parents returned home, they were very quiet. Sakima knew that there was something wrong."
+    },
+    {
+     "hinh": "0315/11.webp",
+     "am": "0315/11.mp3",
+     "zh": "萨可满问爸爸妈妈发生了什么事，他这才知道，原来富人的儿子失踪了，富人孤单一人，很伤心。",
+     "en": "“What is wrong, mother, father?” Sakima asked. Sakima learned that the rich man’s son was missing. The man was very sad and lonely."
+    },
+    {
+     "hinh": "0315/12.webp",
+     "am": "0315/12.mp3",
+     "zh": "萨可满对父母说：“我可以给他唱歌，这样他就会高兴起来了。”但是萨可满的父母不喜欢这个主意：“他很有钱，而你只是一个看不见的小男孩。你以为你的歌声会帮到他吗？”",
+     "en": "“I can sing for him. He might be happy again,” Sakima told his parents. But his parents dismissed him. “He is very rich. You are only a blind boy. Do you think your song will help him?”"
+    },
+    {
+     "hinh": "0315/13.webp",
+     "am": "0315/13.mp3",
+     "zh": "但是萨可满没有放弃，他的妹妹也鼓励他。她说：“萨可满的歌声能赶走饥饿，他肯定也能安慰富人。”",
+     "en": "However, Sakima did not give up. His little sister supported him. She said, “Sakima’s songs soothe me when I am hungry. They will soothe the rich man too.”"
+    },
+    {
+     "hinh": "0315/14.webp",
+     "am": "0315/14.mp3",
+     "zh": "第二天，萨可满让他的妹妹带他去富人的房子。",
+     "en": "The following day, Sakima asked his little sister to lead him to the rich man’s house."
+    },
+    {
+     "hinh": "0315/15.webp",
+     "am": "0315/15.mp3",
+     "zh": "他站在一扇大窗户的下面，开始唱他最喜欢的歌。慢慢的，富人的脑袋从窗户里伸出来。",
+     "en": "He stood below one big window and began to sing his favourite song. Slowly, the head of the rich man began to show through the big window."
+    },
+    {
+     "hinh": "0315/16.webp",
+     "am": "0315/16.mp3",
+     "zh": "工人们停下了工作。他们仔细地听着萨可满唱歌。有一个人说：“从来没有人能安慰老板，这个看不见的男孩觉得他可以做到吗？”",
+     "en": "The workers stopped what they were doing. They listened to Sakima’s beautiful song. But one man said, “Nobody has been able to console the boss. Does this blind boy think he will console him?”"
+    },
+    {
+     "hinh": "0315/17.webp",
+     "am": "0315/17.mp3",
+     "zh": "萨可满唱完了，准备离开。富人跑出来，说：“请再唱一遍吧！”",
+     "en": "Sakima finished singing his song and turned to leave. But the rich man rushed out and said, “Please sing again.”"
+    },
+    {
+     "hinh": "0315/18.webp",
+     "am": "0315/18.mp3",
+     "zh": "就在那时，两个人抬着担架走来了，担架上是富人的儿子！他们发现这个人被打得面目全非，躺在路边。",
+     "en": "At that very moment, two men came carrying someone on a stretcher. They had found the rich man’s son beaten up and left on the side of the road."
+    },
+    {
+     "hinh": "0315/19.webp",
+     "am": "0315/19.mp3",
+     "zh": "富人很高兴儿子找回来了。为了感谢萨可满安慰他，他把萨可满和他的儿子一起送到了医院，萨可满很快就会恢复视力了。",
+     "en": "The rich man was so happy to see his son again. He rewarded Sakima for consoling him. He took his son and Sakima to hospital so Sakima could regain his sight."
+    }
+   ]
+  },
+  {
+   "id": "0324",
+   "zh": "离家进城的那一天",
+   "en": "The day I left home for the city",
+   "cong": {
+    "viet": "Lesley Koyi, Ursula Nafula",
+    "ve": "Brian Wambi",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 4.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=15029",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0324",
+   "trang": [
+    {
+     "hinh": "0324/01.webp",
+     "am": "0324/01.mp3",
+     "zh": "离家进城的那一天",
+     "en": "The day I left home for the city"
+    },
+    {
+     "hinh": "0324/02.webp",
+     "am": "0324/02.mp3",
+     "zh": "在我生活的村庄里，有一个小小的大巴车站。大巴车站虽然小，但是人来车往，非常热闹，地上常常堆满了装载的货物，售票员叫喊着大巴车开往的方向。",
+     "en": "The small bus stop in my village was busy with people and overloaded buses. On the ground were even more things to load. Touts were shouting the names where their buses were going."
+    },
+    {
+     "hinh": "0324/03.webp",
+     "am": "0324/03.mp3",
+     "zh": "我听到售票员喊“进城啦！进城啦！往西去！”这就是我要乘坐的大巴车。",
+     "en": "“City! City! Going west!” I heard a tout shouting. That was the bus I needed to catch."
+    },
+    {
+     "hinh": "0324/04.webp",
+     "am": "0324/04.mp3",
+     "zh": "进城的大巴车几乎坐满了，但是人们还是不停地往里面挤。一些人把行李放在车顶，还有一些人把行李放在车厢里的架子上。",
+     "en": "The city bus was almost full, but more people were still pushing to get on. Some packed their luggage under the bus. Others put theirs on the racks inside."
+    },
+    {
+     "hinh": "0324/05.webp",
+     "am": "0324/05.mp3",
+     "zh": "刚上车的乘客们紧紧地抓着他们的车票，在拥挤的车厢里寻找座位，带着小孩的妇女们都坐得舒舒服服的。",
+     "en": "New passengers clutched their tickets as they looked for somewhere to sit in the crowded bus. Women with young children made them comfortable for the long journey."
+    },
+    {
+     "hinh": "0324/06.webp",
+     "am": "0324/06.mp3",
+     "zh": "我挤到了窗边的一个座位里。旁边的乘客紧紧地抓着一个绿色的塑料包裹。他穿着破旧的凉鞋和外套，看起来很紧张。",
+     "en": "I squeezed in next to a window. The person sitting next to me was holding tightly to a green plastic bag. He wore old sandals, a worn out coat, and he looked nervous."
+    },
+    {
+     "hinh": "0324/07.webp",
+     "am": "0324/07.mp3",
+     "zh": "我朝窗外看去，这才意识到，我正在离开我长大的村庄，我要进城了！",
+     "en": "I looked outside the bus and realised that I was leaving my village, the place where I had grown up. I was going to the big city."
+    },
+    {
+     "hinh": "0324/08.webp",
+     "am": "0324/08.mp3",
+     "zh": "货物都装载完了，乘客们都坐好了。小商贩们还在努力地挤到车厢里，向乘客们大声叫卖着货物。他们的话听起来怪好笑的。",
+     "en": "The loading was completed and all passengers were seated. Hawkers still pushed their way into the bus to sell their goods to the passengers. Everyone was shouting the names of what was available for sale. The words sounded funny to me."
+    },
+    {
+     "hinh": "0324/09.webp",
+     "am": "0324/09.mp3",
+     "zh": "有一些乘客买了饮料，还有一些乘客买了零食，正准备拆开来吃。像我一样没有钱的人只能看着。",
+     "en": "A few passengers bought drinks, others bought small snacks and began to chew. Those who did not have any money, like me, just watched."
+    },
+    {
+     "hinh": "0324/10.webp",
+     "am": "0324/10.mp3",
+     "zh": "大巴车滴滴叫了两声，要开了，小商贩的活动戛然而止。售票员喊着，赶他们下车。",
+     "en": "These activities were interrupted by the hooting of the bus, a sign that we were ready to leave. The tout yelled at the hawkers to get out."
+    },
+    {
+     "hinh": "0324/11.webp",
+     "am": "0324/11.mp3",
+     "zh": "小商贩们推推搡搡下了车。一些人还在忙着找零钱，还有一些人赖着想最后再做点生意。",
+     "en": "Hawkers pushed each other to make their way out of the bus. Some gave back change to the travellers. Others made last minute attempts to sell more items."
+    },
+    {
+     "hinh": "0324/12.webp",
+     "am": "0324/12.mp3",
+     "zh": "大巴车缓缓离开了车站，我看着窗外，不知道今后会不会有机会回来了。",
+     "en": "As the bus left the bus stop, I stared out of the window. I wondered if I would ever go back to my village again."
+    },
+    {
+     "hinh": "0324/13.webp",
+     "am": "0324/13.mp3",
+     "zh": "旅程渐渐展开，车厢里慢慢热了起来，我闭上眼睛，想小睡一会儿。",
+     "en": "As the journey progressed, the inside of the bus got very hot. I closed my eyes hoping to sleep."
+    },
+    {
+     "hinh": "0324/14.webp",
+     "am": "0324/14.mp3",
+     "zh": "但我的思绪却飞回了家。我的妈妈安全吗？我的兔子会卖了赚钱吗？我的弟弟会帮着给小树苗浇水吗？",
+     "en": "But my mind drifted back home. Will my mother be safe? Will my rabbits fetch any money? Will my brother remember to water my tree seedlings?"
+    },
+    {
+     "hinh": "0324/15.webp",
+     "am": "0324/15.mp3",
+     "zh": "在路上，我努力记住我叔叔在城市里的地址。我迷迷糊糊地说着地址，沉沉地睡去。",
+     "en": "On the way, I memorised the name of the place where my uncle lived in the big city. I was still mumbling it when I fell asleep."
+    },
+    {
+     "hinh": "0324/16.webp",
+     "am": "0324/16.mp3",
+     "zh": "过了九个小时，我被售票员的叫喊声吵醒了，他在喊乘客坐车回村庄。我一把抓住我的包，跳下了车。",
+     "en": "Nine hours later, I woke up with loud banging and calling for passengers going back to my village. I grabbed my small bag and jumped out of the bus."
+    },
+    {
+     "hinh": "0324/17.webp",
+     "am": "0324/17.mp3",
+     "zh": "回程的大巴车很快就坐满了，不久就要开回东边的村庄去了。对我来说，现在最重要的事情就是找到我叔叔的家。",
+     "en": "The return bus was filling up quickly. Soon it would make its way back east. The most important thing for me now, was to start looking for my uncle’s house."
+    }
+   ]
+  },
+  {
+   "id": "0327",
+   "zh": "数数动物",
+   "en": "Counting animals",
+   "cong": {
+    "viet": "Zanele Buthelezi, Thembani Dladla, Clare Verbeek",
+    "ve": "Rob Owen",
+    "dich": "dohliam",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=9671",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0327",
+   "trang": [
+    {
+     "hinh": "0327/01.webp",
+     "am": "0327/01.mp3",
+     "zh": "数数动物",
+     "en": "Counting animals"
+    },
+    {
+     "hinh": "0327/02.webp",
+     "am": "0327/02.mp3",
+     "zh": "一头大象去喝水。",
+     "en": "One elephant is going to drink water."
+    },
+    {
+     "hinh": "0327/03.webp",
+     "am": "0327/03.mp3",
+     "zh": "两只长颈鹿去喝水。",
+     "en": "Two giraffes are going to drink water."
+    },
+    {
+     "hinh": "0327/04.webp",
+     "am": "0327/04.mp3",
+     "zh": "这里有三头水牛和四只鸟，全部都要去喝水。",
+     "en": "Three buffaloes and four birds are also going to drink water."
+    },
+    {
+     "hinh": "0327/05.webp",
+     "am": "0327/05.mp3",
+     "zh": "五只高角羚和六只疣猪走去喝水。",
+     "en": "Five impalas and six warthogs are walking to the water."
+    },
+    {
+     "hinh": "0327/06.webp",
+     "am": "0327/06.mp3",
+     "zh": "七匹斑馬跑去喝水。",
+     "en": "Seven zebras are running to the water."
+    },
+    {
+     "hinh": "0327/07.webp",
+     "am": "0327/07.mp3",
+     "zh": "水中有八只青蛙，也有九条鱼。",
+     "en": "Eight frogs and nine fish are swimming in the water."
+    },
+    {
+     "hinh": "0327/08.webp",
+     "am": "0327/08.mp3",
+     "zh": "一头狮子吼叫着。 他也想喝水。 谁怕狮子了？",
+     "en": "One lion roars. He also wants to drink. Who is afraid of the lion?"
+    },
+    {
+     "hinh": "0327/09.webp",
+     "am": "0327/09.mp3",
+     "zh": "一头大象和狮子一起喝水。",
+     "en": "One elephant is drinking water with the lion."
+    }
+   ]
+  },
+  {
+   "id": "0337",
+   "zh": "蜡做的孩子",
+   "en": "Children of wax",
+   "cong": {
+    "viet": "Southern African Folktale",
+    "ve": "Wiehan de Jager",
+    "dich": "Vicky Liu",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=2181",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0337",
+   "trang": [
+    {
+     "hinh": "0337/01.webp",
+     "am": "0337/01.mp3",
+     "zh": "蜡做的孩子",
+     "en": "Children of wax"
+    },
+    {
+     "hinh": "0337/02.webp",
+     "am": "0337/02.mp3",
+     "zh": "很久很久以前，有一家人快乐地生活在一起。",
+     "en": "Once upon a time, there lived a happy family."
+    },
+    {
+     "hinh": "0337/03.webp",
+     "am": "0337/03.mp3",
+     "zh": "孩子们从来不打架，还帮助爸爸妈妈做家务，干农活。",
+     "en": "They never fought with each other. They helped their parents at home and in the fields."
+    },
+    {
+     "hinh": "0337/04.webp",
+     "am": "0337/04.mp3",
+     "zh": "但是他们不能靠近火焰。",
+     "en": "But they were not allowed to go near a fire."
+    },
+    {
+     "hinh": "0337/05.webp",
+     "am": "0337/05.mp3",
+     "zh": "没办法，他们只能在晚上工作，因为他们都是用蜡做的！",
+     "en": "They had to do all their work during the night. Because they were made of wax!"
+    },
+    {
+     "hinh": "0337/06.webp",
+     "am": "0337/06.mp3",
+     "zh": "但是其中一个男孩非常想出门，他想走到太阳底下看看。",
+     "en": "But one of the boys longed to go out in the sunlight."
+    },
+    {
+     "hinh": "0337/07.webp",
+     "am": "0337/07.mp3",
+     "zh": "有一天，这种渴望太强烈了。虽然他的兄弟们警告过他……",
+     "en": "One day the longing was too strong. His brothers warned him…"
+    },
+    {
+     "hinh": "0337/08.webp",
+     "am": "0337/08.mp3",
+     "zh": "但是太晚了！他在太阳底下融化了。",
+     "en": "But it was too late! He melted in the hot sun."
+    },
+    {
+     "hinh": "0337/09.webp",
+     "am": "0337/09.mp3",
+     "zh": "其他蜡做的孩子看到他们的兄弟融化消失了，非常伤心。",
+     "en": "The wax children were so sad to see their brother melting away."
+    },
+    {
+     "hinh": "0337/10.webp",
+     "am": "0337/10.mp3",
+     "zh": "但是他们想出了一个好主意：他们把熔化的蜡块捏成了一只鸟。",
+     "en": "But they made a plan. They shaped the lump of melted wax into a bird."
+    },
+    {
+     "hinh": "0337/11.webp",
+     "am": "0337/11.mp3",
+     "zh": "他们把变成鸟的兄弟带到了一座高山上。",
+     "en": "They took their bird brother up to a high mountain."
+    },
+    {
+     "hinh": "0337/12.webp",
+     "am": "0337/12.mp3",
+     "zh": "太阳升起来了，他迎着晨光唱着歌，飞走了。",
+     "en": "And as the sun rose, he flew away singing into the morning light."
+    }
+   ]
+  },
+  {
+   "id": "0342",
+   "zh": "惩罚",
+   "en": "Punishment",
+   "cong": {
+    "viet": "Adelheid Marie Bwire",
+    "ve": "Melany Pietersen",
+    "dich": "dohliam",
+    "doc": "Zhuo Sun"
+   },
+   "giay_phep": "CC BY 3.0",
+   "nguon": "https://africanstorybook.org/reader.php?id=11989",
+   "trang_nguon": "https://global-asp.github.io/storybooks-english/stories/zh/0342",
+   "trang": [
+    {
+     "hinh": "0342/01.webp",
+     "am": "0342/01.mp3",
+     "zh": "惩罚",
+     "en": "Punishment"
+    },
+    {
+     "hinh": "0342/02.webp",
+     "am": "0342/02.mp3",
+     "zh": "有一天，妈妈买了很多水果。",
+     "en": "One day, mama got a lot of fruit."
+    },
+    {
+     "hinh": "0342/03.webp",
+     "am": "0342/03.mp3",
+     "zh": "我们都问她：“什么时候可以吃水果？”妈妈说：“等今天晚上再吃。”",
+     "en": "“When can we have some fruit?” we ask. “We will have the fruit tonight,” says mama."
+    },
+    {
+     "hinh": "0342/04.webp",
+     "am": "0342/04.mp3",
+     "zh": "我哥哥拉希姆很贪吃，所有的水果都想尝尝。结果他吃了很多。",
+     "en": "My brother Rahim is greedy. He tastes all the fruit. He eats a lot of it."
+    },
+    {
+     "hinh": "0342/05.webp",
+     "am": "0342/05.mp3",
+     "zh": "弟弟叫着说：“看看拉希姆做了什么！”。我跟着说：“拉希姆很调皮很自私。”",
+     "en": "“Look at what Rahim did!” shouts my little brother. “Rahim is naughty and selfish,” I say."
+    },
+    {
+     "hinh": "0342/06.webp",
+     "am": "0342/06.mp3",
+     "zh": "妈妈对拉希姆很生气。",
+     "en": "Mother is angry with Rahim."
+    },
+    {
+     "hinh": "0342/07.webp",
+     "am": "0342/07.mp3",
+     "zh": "我们也对拉希姆很生气。可是拉希姆并不感到惭愧。",
+     "en": "We are also angry with Rahim. But Rahim is not sorry."
+    },
+    {
+     "hinh": "0342/08.webp",
+     "am": "0342/08.mp3",
+     "zh": "小弟弟问：“拉希姆不是该罚了吗？”",
+     "en": "“Aren’t you going to punish Rahim?” asks little brother."
+    },
+    {
+     "hinh": "0342/09.webp",
+     "am": "0342/09.mp3",
+     "zh": "妈妈警告说：“拉希姆，你很快就会后悔的。”",
+     "en": "“Rahim, soon you will be sorry,” warns mama."
+    },
+    {
+     "hinh": "0342/10.webp",
+     "am": "0342/10.mp3",
+     "zh": "不久，拉希姆果然开始感到恶心起来。",
+     "en": "Rahim starts to feel sick."
+    },
+    {
+     "hinh": "0342/11.webp",
+     "am": "0342/11.mp3",
+     "zh": "拉希姆小声说：“我肚子很疼。”",
+     "en": "“My tummy is so sore,” whispers Rahim."
+    },
+    {
+     "hinh": "0342/12.webp",
+     "am": "0342/12.mp3",
+     "zh": "妈妈早料到会发生这样的事情。拉希姆受到了水果的惩罚！",
+     "en": "Mama knew this would happen. The fruit is punishing Rahim!"
+    },
+    {
+     "hinh": "0342/13.webp",
+     "am": "0342/13.mp3",
+     "zh": "后来，拉希姆跟我们道歉说：“以后我再也不会贪吃了。”而我们这次都相信他！",
+     "en": "Later, Rahim says sorry to us. “I will never be so greedy again,” he promises. And we all believe him."
+    }
+   ]
+  }
+ ]
+}

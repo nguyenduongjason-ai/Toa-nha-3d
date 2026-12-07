@@ -19,6 +19,20 @@ Bây giờ ghép thành một đoạn 4 câu, đọc to theo cô: "Hello, I'm Mi
 ## Bài tập nhỏ
 Viết đoạn giới thiệu 4 câu của chính bạn theo mẫu ở Đoạn 4 (thay tên, nghề, nơi ở). Đọc to 3 lần, lần cuối thu âm bằng điện thoại và nghe lại.
 
+## Từ vựng cốt lõi
+- name | tên | My name is Lan.
+- meet | gặp | Nice to meet you.
+- from | từ, đến từ | I am from Hanoi.
+- work | làm việc | I work at a bank.
+- live | sống | I live in Da Nang.
+- company | công ty | Our company is small.
+- job | công việc | I like my job.
+- friend | bạn | This is my friend, Nam.
+- family | gia đình | I have a big family.
+- call | gọi | Please call me Lan.
+- nice | dễ chịu, tốt | It is nice to see you again.
+- new | mới | I am new here.
+
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js
   "ta-1": {

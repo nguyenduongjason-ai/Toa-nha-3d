@@ -19,6 +19,20 @@ Từ chỉ mức độ thường xuyên: always (luôn luôn), usually (thườn
 ## Bài tập nhỏ
 Viết 5 câu về một ngày của bạn, ít nhất 2 câu có always, usually, sometimes hoặc never, và 1 câu về người thân bắt đầu bằng "He" hoặc "She" (nhớ chữ s).
 
+## Từ vựng cốt lõi
+- always | luôn luôn | I always drink tea in the morning.
+- usually | thường | I usually get up at six.
+- sometimes | đôi khi | I sometimes work on Saturday.
+- never | không bao giờ | She never drinks coffee.
+- often | hay, thường xuyên | We often eat out on Friday.
+- every | mỗi, mọi | I check emails every morning.
+- morning | buổi sáng | I go to work in the morning.
+- evening | buổi tối | We watch TV in the evening.
+- start | bắt đầu | Work starts at eight.
+- finish | xong, kết thúc | I finish work at five.
+- check | kiểm tra | I check orders first.
+- office | văn phòng | My office is on the third floor.
+
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js
   "ta-4": {

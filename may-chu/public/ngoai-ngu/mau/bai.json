@@ -1,0 +1,27 @@
+{
+ "khoa": {
+  "tieu_de": "Mẫu cấu trúc lớp ngoại ngữ (tiếng Đức, 1 bài thử)",
+  "lang": "de-DE",
+  "ngon_ngu": "tiếng Đức",
+  "vi_du_viet": "Hallo, ich heiße …",
+  "Dành cho": "người thử khuôn trang, không phải khóa học thật",
+  "Mục tiêu": "kiểm tra trang ngoai-ngu.html chạy đúng: bấm câu để nghe, từ vựng, bài tập, lưu tiến độ",
+  "Trạng thái": "BẢN NHÁP MẪU, chỉ để thử khuôn",
+  "phan": [ { "ten": "Phần 1: Thử khuôn", "bai": [1] } ]
+ },
+ "bai": [
+  {
+   "so": 1,
+   "ten": "Bài 1: Chào hỏi",
+   "doan": [
+    "Các bạn đọc theo cô nhé: \"Hallo, ich heiße Lan.\" (Xin chào, tôi tên là Lan.) \"Freut mich.\" (Rất vui được gặp bạn.)",
+    "Hỏi tên người khác: \"Wie heißen Sie?\" (Bạn tên là gì? - cách nói lịch sự.) Chào tạm biệt: \"Auf Wiedersehen.\" (Tạm biệt.)"
+   ],
+   "tu_vung": [
+    { "tu": "Hallo", "nghia": "xin chào", "hang": 0, "vd": "Hallo, wie geht es Ihnen?" },
+    { "tu": "danke", "nghia": "cảm ơn", "hang": 0, "vd": "Danke, gut." }
+   ],
+   "bai_tap": "Viết 2 câu: chào và nói tên của bạn bằng tiếng Đức, rồi đọc to 3 lần."
+  }
+ ]
+}

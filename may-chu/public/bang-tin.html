@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phòng kết nối</title>
+<style>
+  :root{
+    --nen:#f6f1e7;--the:#fffdf8;--muc:#2a2118;--mo:#6d5f4f;--vien:#e2d6c0;--nhan:#2a3f5c;--nhan-chu:#fff;--vang:#ffd36b;
+    --can:#b3402f;--can-nen:#fbe9e5;--co:#1f6b4a;--co-nen:#e3f4ea;--tang:#9a5b00;--tang-nen:#fff0d6;--doi:#2d5fa8;--doi-nen:#e4eefc;--tuyen:#6a3fa0;--tuyen-nen:#efe6fa;
+    --loi:#a12c2c;--ok:#1f6b4a
+  }
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+    --nen:#1b1610;--the:#2a2218;--muc:#f3e9d6;--mo:#b9a98f;--vien:#4a3d2a;--nhan:#2a3f5c;
+    --can:#ff9a8a;--can-nen:#4a2620;--co:#7fd9a8;--co-nen:#1d3a2b;--tang:#ffc46b;--tang-nen:#47341a;--doi:#9cc2ff;--doi-nen:#1f3250;--tuyen:#c9a8f2;--tuyen-nen:#352450;--loi:#ff9a9a;--ok:#7fd9a8
+  }}
+  :root[data-theme="dark"]{
+    --nen:#1b1610;--the:#2a2218;--muc:#f3e9d6;--mo:#b9a98f;--vien:#4a3d2a;--nhan:#2a3f5c;
+    --can:#ff9a8a;--can-nen:#4a2620;--co:#7fd9a8;--co-nen:#1d3a2b;--tang:#ffc46b;--tang-nen:#47341a;--doi:#9cc2ff;--doi-nen:#1f3250;--tuyen:#c9a8f2;--tuyen-nen:#352450;--loi:#ff9a9a;--ok:#7fd9a8
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--nen);color:var(--muc);font-family:"Times New Roman",Times,serif;font-size:18px;line-height:1.45}
+  button,input,textarea,select{font:inherit;color:inherit}
+  .khung{max-width:820px;margin:0 auto;padding:0 16px 80px}
+  header{background:var(--nhan);color:var(--nhan-chu);padding:10px 16px;padding-top:max(10px,env(safe-area-inset-top))}
+  header .trong{max-width:820px;margin:0 auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  header h1{margin:0;font-size:22px;flex:1;min-width:180px}
+  header a{color:var(--vang);text-decoration:none;font-size:16px}
+  .gioi-thieu{margin:14px 0 10px;color:var(--mo);font-size:17px}
+  .nut{min-height:44px;padding:8px 16px;border-radius:22px;border:1px solid var(--vien);background:var(--the);cursor:pointer;touch-action:manipulation}
+  .nut.chinh{background:var(--vang);border-color:#c79a2b;color:#2b1d08;font-weight:bold}
+  .nut.nho{min-height:38px;padding:4px 12px;font-size:16px}
+  .nut:disabled{opacity:.5;cursor:default}
+  .nut:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--doi);outline-offset:2px}
+  .thanh{position:sticky;top:0;z-index:5;background:var(--nen);padding:8px 0;border-bottom:1px solid var(--vien)}
+  .loc{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+  .loc .nut{white-space:nowrap;flex:none}
+  .loc .nut[aria-pressed="true"]{background:var(--nhan);color:#fff;border-color:var(--nhan)}
+  .tim{display:flex;gap:8px;margin-top:8px}
+  .tim input{flex:1;min-width:0;min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid var(--vien);background:var(--the)}
+  .bao{margin:12px 0;padding:10px 14px;border-radius:12px;background:var(--tang-nen);border:1px solid var(--vien);font-size:16px}
+  .bao.loi{background:var(--can-nen);color:var(--loi)}
+  .bao.ok{background:var(--co-nen);color:var(--ok)}
+  .nhac{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0;padding:12px 14px;border-radius:12px;background:var(--vang);color:#2b1d08;border:2px solid #c79a2b;font-weight:bold}
+  .nhac span{flex:1;min-width:200px}
+  .nhac .nut{background:#fffdf8;color:#2b1d08}
+  .the{background:var(--the);border:1px solid var(--vien);border-left-width:6px;border-radius:12px;padding:12px 14px;margin:12px 0}
+  .the[data-loai="can"]{border-left-color:var(--can)}.the[data-loai="co"]{border-left-color:var(--co)}.the[data-loai="tang"]{border-left-color:var(--tang)}.the[data-loai="doi"]{border-left-color:var(--doi)}.the[data-loai="tuyen"]{border-left-color:var(--tuyen)}
+  .the h2{margin:4px 0 4px;font-size:20px;line-height:1.3}
+  .nhan{display:inline-block;font-size:14px;font-weight:bold;padding:1px 10px;border-radius:12px}
+  .nhan[data-loai="can"]{background:var(--can-nen);color:var(--can)}.nhan[data-loai="co"]{background:var(--co-nen);color:var(--co)}.nhan[data-loai="tang"]{background:var(--tang-nen);color:var(--tang)}.nhan[data-loai="doi"]{background:var(--doi-nen);color:var(--doi)}.nhan[data-loai="tuyen"]{background:var(--tuyen-nen);color:var(--tuyen)}
+  .phu{font-size:15px;color:var(--mo)}
+  .nd{white-space:pre-wrap;margin:6px 0;word-break:break-word}
+  .hang{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center}
+  .the.xam{opacity:.7}
+  .lh{margin:8px 0;padding:8px 12px;border-radius:10px;background:var(--co-nen);color:var(--co);font-weight:bold;word-break:break-word}
+  .qt{border-top:1px dashed var(--vien);margin-top:8px;padding-top:6px}
+  .qt .ai{font-weight:bold}
+  label{display:block;margin:12px 0 4px;font-weight:bold}
+  label small{font-weight:normal;color:var(--mo)}
+  input[type=text],textarea{width:100%;min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--vien);background:var(--the)}
+  textarea{min-height:120px;resize:vertical}
+  .chon-loai{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+  .chon-loai .nut{border-radius:12px;text-align:left;min-height:64px}
+  .chon-loai .nut[aria-pressed="true"]{outline:3px solid var(--nhan);background:var(--vang);color:#2b1d08}
+  .chon-loai b{display:block}
+  .chon-loai span{font-size:14px;color:var(--mo)}
+  .chon-loai .nut[aria-pressed="true"] span{color:#5a4310}
+  dialog{border:1px solid var(--vien);border-radius:16px;background:var(--nen);color:var(--muc);padding:0;width:min(640px,calc(100vw - 24px));max-height:92dvh}
+  dialog::backdrop{background:rgba(0,0,0,.5)}
+  .hop{padding:14px 16px 18px;overflow:auto;max-height:92dvh}
+  .hop h3{margin:0 0 6px;font-size:22px}
+  .luu-y{font-size:15px;color:var(--mo);margin-top:14px;padding-top:10px;border-top:1px solid var(--vien)}
+  .trong-rong{text-align:center;color:var(--mo);padding:30px 10px}
+  footer{margin-top:24px;font-size:15px;color:var(--mo);border-top:1px solid var(--vien);padding-top:12px}
+  .nhung #ve{display:none}
+</style>
+</head>
+<body>
+<header><div class="trong"><h1>📌 Phòng kết nối</h1><a id="ve" href="index.html">← Tòa nhà</a></div></header>
+<div class="khung">
+  <p class="gioi-thieu">Nơi mọi người trong tòa nhà nhờ giúp, góp sức, tặng nhau và tìm người cùng làm. Phòng chỉ <b>kết nối</b>: không giữ tiền, không bảo lãnh. Cách liên hệ của bạn chỉ người bạn chọn mới thấy.</p>
+  <div id="nhac" role="status" aria-live="polite"></div>
+  <div id="bao" role="status" aria-live="polite"></div>
+  <div class="thanh">
+    <div class="loc" id="loc" role="group" aria-label="Lọc theo loại"></div>
+    <div class="tim">
+      <input id="q" type="search" placeholder="Tìm: máy lạnh, kế toán, sách…" aria-label="Tìm tin">
+      <button class="nut chinh" id="dang">＋ Đăng tin</button>
+    </div>
+  </div>
+  <div id="ds" aria-live="polite"></div>
+  <footer>
+    <b>An toàn khi trao đổi:</b> gặp nơi công cộng; không chuyển tiền trước cho người chưa quen; không chia sẻ mã OTP, mật khẩu, ảnh giấy tờ; thấy tin lạ hãy bấm “Báo cáo”.
+    Phòng không dành cho thuốc/hàng cấm, cho vay lãi, cờ bạc, tin tuyển dụng hứa thu nhập cao bất thường. Tin tự hết hạn (tặng 14 ngày, các loại khác 21–30 ngày).
+  </footer>
+</div>
+
+<dialog id="hopDang"><form method="dialog" class="hop" id="fDang" novalidate>
+  <h3>Đăng tin mới</h3>
+  <label id="lbLoai">Bạn muốn…</label>
+  <div class="chon-loai" id="chonLoai" role="group" aria-labelledby="lbLoai"></div>
+  <label for="tieuDe">Tiêu đề <small>(ngắn gọn, 5–80 chữ)</small></label>
+  <input type="text" id="tieuDe" maxlength="80" autocomplete="off">
+  <label for="noiDung">Nội dung <small>(nói rõ cần gì / có gì, khi nào, ở đâu. Đừng ghi số điện thoại ở đây)</small></label>
+  <textarea id="noiDung" maxlength="800"></textarea>
+  <label for="khuVuc">Khu vực <small>(không bắt buộc, ví dụ: Quận 7, TP.HCM, làm online)</small></label>
+  <input type="text" id="khuVuc" maxlength="60" autocomplete="off">
+  <label for="tenHien">Tên hiển thị <small>(không bắt buộc; để trống sẽ hiện “Thành viên …”)</small></label>
+  <input type="text" id="tenHien" maxlength="40" autocomplete="off">
+  <label for="lienHe">Cách liên hệ của bạn <small>(Zalo, số điện thoại… <b>chỉ người bạn chọn mới thấy</b>)</small></label>
+  <input type="text" id="lienHe" maxlength="80" autocomplete="off">
+  <div id="baoDang" role="alert"></div>
+  <div class="hang" style="margin-top:14px">
+    <button type="button" class="nut chinh" id="guiDang">Đăng tin</button>
+    <button type="button" class="nut" data-dong>Hủy</button>
+  </div>
+  <p class="luu-y">Tin đăng ở đây là tin công khai trong tòa nhà. Bạn đăng tối đa 3 tin đang mở. Đã xong việc thì bấm “Đã xong” để tin được gỡ.</p>
+</form></dialog>
+
+<dialog id="hopQt"><form method="dialog" class="hop" novalidate>
+  <h3>Tôi quan tâm</h3>
+  <p class="phu" id="qtTin"></p>
+  <label for="loiNhan">Lời nhắn cho người đăng <small>(giới thiệu ngắn, bạn giúp/nhận được gì)</small></label>
+  <textarea id="loiNhan" maxlength="300"></textarea>
+  <label for="tenToi">Tên bạn <small>(không bắt buộc)</small></label>
+  <input type="text" id="tenToi" maxlength="40" autocomplete="off">
+  <label for="lhToi">Cách liên hệ của bạn <small>(không bắt buộc. Người đăng sẽ thấy; nếu để trống, họ chọn bạn thì bạn sẽ thấy cách liên hệ của họ)</small></label>
+  <input type="text" id="lhToi" maxlength="80" autocomplete="off">
+  <div id="baoQt" role="alert"></div>
+  <div class="hang" style="margin-top:14px">
+    <button type="button" class="nut chinh" id="guiQt">Gửi</button>
+    <button type="button" class="nut" data-dong>Hủy</button>
+  </div>
+</form></dialog>
+
+<script src="tai-khoan.js"></script>
+<script>
+"use strict";
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const LOAI = {
+    can:   { i: "🙏", ten: "Cần",         mo: "Tôi đang cần…",            vd: "Cần người chỉnh sửa giúp video 3 phút" },
+    co:    { i: "🤝", ten: "Có thể giúp",  mo: "Tôi có thể giúp / cung cấp…", vd: "Nhận kèm tiếng Anh cho bé lớp 1, buổi tối" },
+    tang:  { i: "🎁", ten: "Tặng",         mo: "Tôi muốn tặng…",           vd: "Tặng bộ sách thiếu nhi còn mới" },
+    doi:   { i: "🔄", ten: "Đổi",          mo: "Tôi muốn đổi…",            vd: "Đổi xe đạp trẻ em lấy bàn học nhỏ" },
+    tuyen: { i: "🧑‍🔧", ten: "Tìm người",   mo: "Tôi tìm người cùng làm…",   vd: "Tìm 1 bạn phụ trách đăng bài mỗi ngày" }
+  };
+  if (/[?&]nhung=1/.test(location.search)) document.body.classList.add("nhung");
+  const nhungTrongKhung = /[?&]nhung=1/.test(location.search);
+  if (nhungTrongKhung) $("ve").style.display = "none";
+
+  const st = { loai: "", q: "", toi: false, dangNhap: false, tin: [], mo: null, loiTai: false };
+  const LOI = {
+    can_dang_nhap: "Bạn cần đăng nhập tài khoản để đăng hoặc đáp tin. Bấm nút Đăng nhập ở đầu trang.",
+    tieu_de: "Tiêu đề cần ít nhất 5 chữ.", noi_dung: "Nội dung cần ít nhất 10 chữ, nói rõ hơn một chút.",
+    lien_he: "Hãy ghi cách liên hệ (Zalo, số điện thoại…). Chỉ người bạn chọn mới thấy.",
+    so_dien_thoai: "Đừng ghi số điện thoại ở tiêu đề/nội dung (để tránh bị gọi làm phiền). Hãy ghi ở ô “Cách liên hệ”.",
+    lien_ket: "Chỉ được để tối đa 1 đường link trong tin.", noi_dung_cam: "Nội dung này không được đăng ở đây (hàng cấm, cho vay lãi, cờ bạc, hứa thu nhập cao bất thường…).",
+    het_luot_ngay: "Hôm nay bạn đã dùng hết lượt. Mai thử lại nhé.", du_tin_mo: "Bạn đang có 3 tin mở. Hãy bấm “Đã xong” ở một tin cũ trước.",
+    tin_cua_ban: "Đây là tin của bạn.", da_quan_tam: "Bạn đã gửi quan tâm tin này rồi.", het_han: "Tin này đã đóng hoặc hết hạn.",
+    dong_nguoi: "Tin này đã có quá nhiều người quan tâm.", loi_nhan: "Hãy viết vài chữ giới thiệu bản thân (ít nhất 5 chữ).",
+    khong_co: "Không tìm thấy tin này (có thể đã bị gỡ).", nguon: "Không gửi được từ trang này.", chua_bat: "Phòng kết nối chưa được bật trên máy chủ này.",
+    qua_dai: "Nội dung quá dài."
+  };
+  const noiLoi = (l) => LOI[l] || "Chưa làm được, thử lại sau một lát.";
+
+  function bao(chu, kieu) { const b = $("bao"); b.textContent = ""; if (!chu) return; const d = document.createElement("div"); d.className = "bao " + (kieu || ""); d.textContent = chu; b.appendChild(d); if (kieu === "ok") setTimeout(() => { if (b.firstChild === d) b.textContent = ""; }, 5000); }
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function ngayCon(han) { const n = Math.ceil((han - Date.now()) / 86400e3); return n <= 0 ? "hết hạn" : "còn " + n + " ngày"; }
+  function truoc(t) {
+    const p = Math.floor((Date.now() - t) / 60000);
+    if (p < 1) return "vừa xong"; if (p < 60) return p + " phút trước";
+    const g = Math.floor(p / 60); if (g < 24) return g + " giờ trước";
+    return Math.floor(g / 24) + " ngày trước";
+  }
+
+  async function goi(op, du) {
+    try {
+      const r = await fetch("/api/bang-tin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(Object.assign({ op: op }, du)) });
+      return await r.json();
+    } catch (e) { return { ok: false, loi: "mang" }; }
+  }
+
+  // ----- thanh lọc -----
+  function dungLoc() {
+    const c = $("loc"); c.textContent = "";
+    const them = (khoa, nhan, kieu) => {
+      const b = el("button", "nut", nhan); b.type = "button";
+      b.setAttribute("aria-pressed", String(kieu === "toi" ? st.toi : (!st.toi && st.loai === khoa)));
+      b.onclick = () => { if (kieu === "toi") { if (!st.dangNhap) { bao(noiLoi("can_dang_nhap"), "loi"); return; } st.toi = !st.toi; } else { st.toi = false; st.loai = khoa; } dungLoc(); tai(); };
+      c.appendChild(b);
+    };
+    them("", "Tất cả");
+    Object.keys(LOAI).forEach((k) => them(k, LOAI[k].i + " " + LOAI[k].ten));
+    them("", "📂 Tin của tôi", "toi");
+  }
+
+  // ----- báo trên màn hình khi có người mới quan tâm tin của mình -----
+  // So giờ người quan tâm với lần xem cuối (lưu ngay trong trình duyệt); máy chủ không cần biết.
+  const KHOA_THAY = "bangtin_thay_luc";
+  const docMoc = () => { try { return Number(localStorage.getItem(KHOA_THAY)) || 0; } catch (e) { return 0; } };
+  const ghiMoc = (v) => { try { localStorage.setItem(KHOA_THAY, String(v)); } catch (e) { /* trình duyệt chặn lưu: chỉ mất việc nhớ */ } };
+  const tieuDeGoc = document.title;
+  function nhacMoi() {
+    const o = $("nhac");
+    if (!st.dangNhap) { o.textContent = ""; document.title = tieuDeGoc; return; }
+    if (st.loai || st.q) return;   // đang lọc thì danh sách thiếu tin, đừng đổi thanh báo
+    const moc = docMoc();
+    let so = 0, max = moc;
+    st.tin.forEach((t) => {
+      if (!t.la_cua_toi || t.tt !== "mo" || !t.quan_tam) return;
+      t.quan_tam.forEach((q) => { if (q.t > moc) { so++; if (q.t > max) max = q.t; } });
+    });
+    if (st.toi) { if (max > moc) ghiMoc(max); o.textContent = ""; document.title = tieuDeGoc; return; }   // đang xem “Tin của tôi” = đã thấy
+    o.textContent = "";
+    if (!so) { document.title = tieuDeGoc; return; }
+    document.title = "(" + so + ") " + tieuDeGoc;
+    const d = el("div", "nhac");
+    d.appendChild(el("span", "", "🔔 Có " + so + " người mới quan tâm tin của bạn."));
+    const xem = el("button", "nut nho", "Xem ngay"); xem.type = "button";
+    xem.onclick = () => { st.toi = true; dungLoc(); tai(); };
+    const an = el("button", "nut nho", "Để sau"); an.type = "button";
+    an.onclick = () => { ghiMoc(max); o.textContent = ""; document.title = tieuDeGoc; };
+    d.appendChild(xem); d.appendChild(an); o.appendChild(d);
+  }
+
+  // ----- tải danh sách -----
+  let dem = 0;
+  async function tai() {
+    const so = ++dem;
+    const qs = new URLSearchParams(); if (st.loai && !st.toi) qs.set("loai", st.loai); if (st.q) qs.set("q", st.q); if (st.toi) qs.set("toi", "1");
+    let j;
+    try { j = await (await fetch("/api/bang-tin?" + qs, { cache: "no-store" })).json(); } catch (e) { j = { ok: false, loi: "mang" }; }
+    if (so !== dem) return;
+    if (!j.ok) { st.loiTai = true; st.tin = []; ve(); bao(j.loi === "chua_bat" ? noiLoi("chua_bat") : "Không tải được danh sách (mạng yếu?). Bấm lại sau một lát.", "loi"); return; }
+    st.loiTai = false; st.tin = j.tin || []; st.dangNhap = !!j.dang_nhap;
+    nhacMoi();
+    if (!st.dangNhap && !$("bao").firstChild) bao("Bạn đang xem ở chế độ khách. Muốn đăng hoặc đáp tin, hãy bấm Đăng nhập (hoặc Tạo tài khoản) ở đầu trang.", "");
+    if (st.dangNhap && $("bao").firstChild && /chế độ khách/.test($("bao").textContent)) bao("");
+    ve();
+  }
+
+  // ----- vẽ thẻ tin -----
+  function ve() {
+    const ds = $("ds"); ds.textContent = "";
+    if (!st.tin.length) {
+      const d = el("div", "trong-rong");
+      d.appendChild(el("p", "", st.toi ? "Bạn chưa có tin nào." : (st.q || st.loai ? "Chưa có tin nào khớp." : "Chưa có tin nào. Hãy là người đăng tin đầu tiên!")));
+      if (!st.toi && !st.q && !st.loai) {
+        const g = el("p", "phu", "Ví dụ: “Cần người chỉnh sửa giúp video 3 phút” · “Tặng bộ sách thiếu nhi còn mới” · “Tìm 1 bạn phụ trách đăng bài mỗi ngày”.");
+        d.appendChild(g);
+      }
+      ds.appendChild(d); return;
+    }
+    st.tin.forEach((t) => ds.appendChild(the(t)));
+  }
+  function the(t) {
+    const L = LOAI[t.loai] || LOAI.can;
+    const c = el("article", "the" + (t.tt !== "mo" ? " xam" : "")); c.dataset.loai = t.loai;
+    const dau = el("div", "phu");
+    const nh = el("span", "nhan", L.i + " " + L.ten); nh.dataset.loai = t.loai; dau.appendChild(nh);
+    dau.appendChild(document.createTextNode(" " + t.ten_hien + " · " + truoc(t.t) + (t.tt === "mo" ? " · " + ngayCon(t.han) : "")));
+    c.appendChild(dau);
+    c.appendChild(el("h2", "", t.tieu_de));
+    c.appendChild(el("div", "nd", t.noi_dung));
+    if (t.khu_vuc) c.appendChild(el("div", "phu", "📍 " + t.khu_vuc));
+    if (t.tt !== "mo") c.appendChild(el("div", "phu", { xong: "✔ Đã xong", het_han: "⌛ Đã hết hạn", an: "⚠ Đang bị ẩn, chờ quản trị xem lại" }[t.tt] || t.tt));
+    if (t.lien_he_chu) c.appendChild(el("div", "lh", "Cách liên hệ của người đăng: " + t.lien_he_chu));
+    const h = el("div", "hang");
+    if (t.la_cua_toi) {
+      c.appendChild(el("div", "phu", "Cách liên hệ của bạn (chỉ người bạn chọn mới thấy): " + t.lien_he));
+      if (t.quan_tam && t.quan_tam.length) {
+        const k = el("div", "qt"); k.appendChild(el("div", "ai", t.quan_tam.length + " người quan tâm"));
+        t.quan_tam.forEach((q) => {
+          const r = el("div", "qt"); r.appendChild(el("span", "ai", q.ten)); r.appendChild(document.createTextNode(" · " + truoc(q.t) + ": " + q.loi));
+          if (q.lien_he) r.appendChild(el("div", "phu", "Liên hệ họ để lại: " + q.lien_he));
+          if (t.tt === "mo") {
+            const b = el("button", "nut nho", q.chon ? "✔ Đã cho xem cách liên hệ của bạn" : "Chọn người này (cho họ xem cách liên hệ của tôi)"); b.type = "button"; b.disabled = !!q.chon;
+            b.onclick = async () => { b.disabled = true; const j = await goi("chon", { id: t.id, n: q.n }); if (j.ok) { bao("Đã cho người này xem cách liên hệ của bạn.", "ok"); tai(); } else { bao(noiLoi(j.loi), "loi"); b.disabled = false; } };
+            r.appendChild(el("div", "hang")).appendChild(b);
+          }
+          k.appendChild(r);
+        });
+        c.appendChild(k);
+      } else if (t.tt === "mo") c.appendChild(el("div", "phu", "Chưa có ai quan tâm."));
+      if (t.tt === "mo") {
+        const b = el("button", "nut nho", "✔ Đã xong, gỡ tin"); b.type = "button";
+        b.onclick = async () => { if (!confirm("Đánh dấu đã xong và gỡ tin này khỏi bảng?")) return; const j = await goi("xong", { id: t.id }); j.ok ? (bao("Đã gỡ tin. Cảm ơn bạn!", "ok"), tai()) : bao(noiLoi(j.loi), "loi"); };
+        h.appendChild(b);
+      }
+    } else if (t.tt === "mo") {
+      const b = el("button", "nut nho chinh", t.toi_quan_tam ? "✔ Bạn đã quan tâm" : "✋ Tôi quan tâm"); b.type = "button"; b.disabled = !!t.toi_quan_tam;
+      b.onclick = () => moQt(t); h.appendChild(b);
+      const r = el("button", "nut nho", "⚑ Báo cáo"); r.type = "button";
+      r.onclick = async () => {
+        if (!st.dangNhap) { bao(noiLoi("can_dang_nhap"), "loi"); return; }
+        const ly = prompt("Tin này có vấn đề gì? (ví dụ: lừa đảo, spam, nội dung không phù hợp)"); if (ly == null) return;
+        const j = await goi("bao_cao", { id: t.id, ly_do: ly }); j.ok ? bao("Đã nhận báo cáo, cảm ơn bạn.", "ok") : bao(noiLoi(j.loi), "loi");
+      };
+      h.appendChild(r);
+      if (t.so_quan_tam) h.appendChild(el("span", "phu", t.so_quan_tam + " người đã quan tâm"));
+    }
+    c.appendChild(h);
+    return c;
+  }
+
+  // ----- hộp thoại -----
+  document.querySelectorAll("[data-dong]").forEach((b) => b.addEventListener("click", () => b.closest("dialog").close()));
+  document.querySelectorAll("dialog").forEach((d) => d.addEventListener("click", (e) => { if (e.target === d) d.close(); }));
+  function moQt(t) {
+    if (!st.dangNhap) { bao(noiLoi("can_dang_nhap"), "loi"); return; }
+    st.mo = t; $("qtTin").textContent = (LOAI[t.loai].i + " " + t.tieu_de); $("loiNhan").value = ""; $("baoQt").textContent = "";
+    $("hopQt").showModal(); $("loiNhan").focus();
+  }
+  $("guiQt").onclick = async () => {
+    const b = $("guiQt"); b.disabled = true;
+    const j = await goi("quan_tam", { id: st.mo.id, loi_nhan: $("loiNhan").value, ten: $("tenToi").value, lien_he: $("lhToi").value });
+    b.disabled = false;
+    if (j.ok) { $("hopQt").close(); bao("Đã gửi. Nếu người đăng chọn bạn, cách liên hệ của họ sẽ hiện ngay trên tin này.", "ok"); tai(); }
+    else $("baoQt").appendChild(el("div", "bao loi", noiLoi(j.loi))), setTimeout(() => { $("baoQt").textContent = ""; }, 6000);
+  };
+
+  let loaiChon = "can";
+  function dungChonLoai() {
+    const c = $("chonLoai"); c.textContent = "";
+    Object.keys(LOAI).forEach((k) => {
+      const b = el("button", "nut"); b.type = "button"; b.setAttribute("aria-pressed", String(k === loaiChon));
+      b.appendChild(el("b", "", LOAI[k].i + " " + LOAI[k].ten)); b.appendChild(el("span", "", LOAI[k].mo));
+      b.onclick = () => { loaiChon = k; dungChonLoai(); $("tieuDe").placeholder = "Ví dụ: " + LOAI[k].vd; };
+      c.appendChild(b);
+    });
+  }
+  $("dang").onclick = () => {
+    if (!st.dangNhap) { bao(noiLoi("can_dang_nhap"), "loi"); return; }
+    dungChonLoai(); $("tieuDe").placeholder = "Ví dụ: " + LOAI[loaiChon].vd; $("baoDang").textContent = "";
+    $("hopDang").showModal(); $("tieuDe").focus();
+  };
+  $("guiDang").onclick = async () => {
+    const b = $("guiDang"); b.disabled = true;
+    const j = await goi("dang", { loai: loaiChon, tieu_de: $("tieuDe").value, noi_dung: $("noiDung").value, khu_vuc: $("khuVuc").value, ten_hien: $("tenHien").value, lien_he: $("lienHe").value });
+    b.disabled = false;
+    if (j.ok) {
+      ["tieuDe", "noiDung", "khuVuc"].forEach((x) => { $(x).value = ""; });   // giữ lại tên hiển thị + liên hệ cho lần sau
+      $("hopDang").close(); st.toi = true; dungLoc(); bao("Đã đăng tin. Khi có người quan tâm, bạn sẽ thấy ở “Tin của tôi”.", "ok"); tai();
+    } else { $("baoDang").textContent = ""; $("baoDang").appendChild(el("div", "bao loi", noiLoi(j.loi))); $("baoDang").scrollIntoView({ block: "center", behavior: "smooth" }); }   // form dài: cuộn tới chỗ báo lỗi để người dùng điện thoại thấy
+  };
+
+  let hen = 0;
+  $("q").addEventListener("input", () => { clearTimeout(hen); hen = setTimeout(() => { st.q = $("q").value.trim(); tai(); }, 350); });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) tai(); });
+  setInterval(() => { if (!document.hidden && !document.querySelector("dialog[open]")) tai(); }, 60000);
+  dungLoc(); tai();
+})();
+</script>
+<script>
+// Nút tài khoản ở góc trên (tai-khoan.js). Đăng nhập/đăng xuất xong thì tải lại danh sách tin.
+(function () {
+  if (!window.TK) return;
+  const b = document.createElement("button");
+  b.type = "button"; b.id = "tkNut";
+  b.style.cssText = "position:fixed;top:8px;right:8px;z-index:20;font:inherit;font-size:15px;min-height:40px;padding:6px 12px;border-radius:7px;border:1px solid #b58a2e;background:#fffaf0;cursor:pointer";
+  b.textContent = "Đăng nhập";
+  b.onclick = () => TK.mo(TK.tk ? "caidat" : "vao");
+  document.body.appendChild(b);
+  let lan = 0;
+  TK.khiDoi((tk) => {
+    if (!TK.bat) { b.remove(); return; }
+    b.textContent = tk ? "👤 " + tk.ten : "Đăng nhập";
+    if (lan++) location.reload();   // lần đầu là lúc mở trang, không cần tải lại
+  });
+  TK.tai();
+})();
+</script>
+</body>
+</html>

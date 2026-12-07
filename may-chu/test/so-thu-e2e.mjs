@@ -74,8 +74,9 @@ try {
   for (let i = 0; i < 40 && await ev("KDT.zooApi.Z.feeding"); i++) await sleep(150);
 
   console.log("5c. Bé đứng trước chuồng sư tử: bạn thú đi lại gần hàng rào phía bé");
-  await goPen("su-tu"); await sleep(12000);
-  const gan = await ev("(()=>{const p=KDT.zoo.pens.find(q=>q.id=='su-tu');return Math.min(...p.list.map(a=>p.p.d/2-a.z))})()");
+  await goPen("su-tu");
+  let gan = 99; const t5 = Date.now();   // chờ tới khi sư tử lại gần (máy thử dựng 3D bằng phần mềm nên ít khung hình, thú đi chậm hơn máy thật)
+  while (Date.now() - t5 < 30000) { await sleep(1000); gan = await ev("(()=>{const p=KDT.zoo.pens.find(q=>q.id=='su-tu');return Math.min(...p.list.map(a=>p.p.d/2-a.z))})()"); if (gan < 4) break; }
   assert.ok(gan < 4, "sư tử gần hàng rào trước (còn " + gan.toFixed(1) + " m)"); step("sư tử lại gần, cách rào " + gan.toFixed(1) + " m");
 
   console.log("6. Không đi xuyên vào chuồng");

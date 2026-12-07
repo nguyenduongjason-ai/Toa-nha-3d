@@ -10,6 +10,12 @@ export function lamSachTen(s) {
   const t = String(s ?? "").replace(/[\u0000-\u001f\u007f<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 24);
   return t || "Khách";
 }
+// Mã nhận ra "cùng một trình duyệt" (do máy khách tự sinh, lưu trong trình duyệt). Không công bố cho người khác.
+// Dùng để dọn kết nối cũ còn treo của chính mình, khỏi hiện thành "một người nữa" trong phòng.
+export function lamSachCid(s) {
+  const t = String(s ?? "");
+  return /^[A-Za-z0-9_-]{8,40}$/.test(t) ? t : "";
+}
 export function lamSachMau(n) {
   const k = Math.trunc(Number(n));
   return Number.isInteger(k) && k >= 0 && k < SO_MAU ? k : 0;

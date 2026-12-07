@@ -1,6 +1,6 @@
 import { DurableObject } from "cloudflare:workers";
 import { baoLark } from "./lark.js";
-import { MAX_NGUOI, MAX_SIG, lamSachSig, lamSachDm, lamSachTen, lamSachMau, lamSachNv, lamSachTuoi, lamSachBo, laMaGiaoVien, lamSachChat, kep, gocQuay } from "./giao-thuc.js";
+import { MAX_NGUOI, MAX_SIG, lamSachCid, lamSachSig, lamSachDm, lamSachTen, lamSachMau, lamSachNv, lamSachTuoi, lamSachBo, laMaGiaoVien, lamSachChat, kep, gocQuay } from "./giao-thuc.js";
 
 // Một phòng (một tầng, một bản sao) tối đa MAX_NGUOI người.
 // Vị trí không chuyển tiếp từng gói: gom lại và gửi mỗi 200 ms để tải không tăng theo bình phương số người.
@@ -53,8 +53,20 @@ export class Phong extends DurableObject {
       a.gv = laMaGiaoVien(m.maGv, this.env.MA_GV);   // dấu hiệu thầy cô: chỉ cấp khi mã khớp bí mật MA_GV của máy chủ
       const daVao = a.in;
       a.in = true;
+      if (!daVao) a.cid = lamSachCid(m.cid);
       ws.serializeAttachment(a);
       if (!daVao) {
+        // Cùng một trình duyệt mà còn kết nối cũ (điện thoại ngủ, mất mạng, mở hai cửa sổ): dọn bản cũ, người khác không thấy "hai bản" của bạn.
+        if (a.cid) {
+          for (const w of this.ctx.getWebSockets()) {
+            if (w === ws) continue;
+            const b = w.deserializeAttachment();
+            if (!b || !b.in || b.cid !== a.cid) continue;
+            this.guiTatCa({ t: "leave", id: b.id }, w);
+            b.in = false; w.serializeAttachment(b);
+            try { w.send(JSON.stringify({ t: "dup" })); w.close(4001, "mo o cua so khac"); } catch { /* đã đóng */ }
+          }
+        }
         const nguoiKhac = [];
         for (const w of this.ctx.getWebSockets()) {
           if (w === ws) continue;

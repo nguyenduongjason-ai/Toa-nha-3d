@@ -19,6 +19,20 @@ Cả lớp đọc email mẫu cùng cô: "Dear Ms. Lee, Thank you for your email
 ## Bài tập nhỏ
 Viết một email 4 đến 5 câu trả lời một khách hỏi giá, dùng ít nhất 3 câu mẫu trong bài.
 
+## Từ vựng cốt lõi
+- email | thư điện tử | I will send you an email.
+- send | gửi | Please send me the price list.
+- attach | đính kèm | I attach the file.
+- receive | nhận | Did you receive my email?
+- reply | trả lời | Thank you for your quick reply.
+- information | thông tin | Here is the information you need.
+- question | câu hỏi | Please let me know if you have any questions.
+- soon | sớm | I hope to hear from you soon.
+- regard | lời chúc (Best regards) | Best regards, Lan.
+- request | yêu cầu | We received your request.
+- please | làm ơn, vui lòng | Please check the file.
+- thank | cảm ơn | Thank you for your time.
+
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js
   "ta-7": {

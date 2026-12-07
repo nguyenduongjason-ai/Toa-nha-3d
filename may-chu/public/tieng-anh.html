@@ -16,6 +16,13 @@
   #canh3d{position:relative;overflow:hidden;background:#fff1c1;border-bottom:3px solid var(--vien)}
   #canh3d canvas{width:100%;height:100%;display:block}
   #canh3d.khong3d::after{content:"👩‍🏫";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:110px}
+  /* chế độ nhẹ (không 3D): thanh nhỏ phía trên, lời cô hiện ngay dưới, nhường chỗ cho vùng chạm của bé */
+  body.gon3d{grid-template-rows:auto 1fr!important;grid-template-columns:1fr!important}
+  #canh3d.gon{background:var(--nen);border-right:0!important;border-bottom:3px solid var(--vien);padding:8px 10px;display:flex;flex-direction:column;gap:6px}
+  #canh3d.gon::after{display:none}
+  #canh3d.gon #thanh,#canh3d.gon #loiCo{position:static}
+  #canh3d.gon #loiCo{max-height:none!important;font-size:19px!important}
+  #canh3d.gon #loiCo::before{content:"👩‍🏫 "}
   @media (max-aspect-ratio:4/3){#loiCo{left:44%!important;right:8px!important;bottom:8px!important;top:auto!important;font-size:15px!important;min-height:0!important;max-height:96px;overflow:auto}}
   #loiCo{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(255,255,255,.93);border:2px solid var(--vien);border-radius:16px;padding:8px 12px;font-size:19px;min-height:44px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
   #loiCo:empty{display:none}
@@ -49,6 +56,14 @@
   .nut.la{background:var(--la);box-shadow:0 4px 0 #3e9a4c}
   .nut.xam{background:#b9a77f;box-shadow:0 4px 0 #8a7a55}
   .nut:active{transform:translateY(3px);box-shadow:none}
+  .o.truyen{padding:8px;display:flex;flex-direction:column;align-items:center}.o.truyen img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+  .o.truyen .t{font-size:19px}.o.truyen .s{font-size:15px}
+  .sach-truyen{background:var(--the);border:3px solid var(--vien);border-radius:22px;padding:12px;text-align:center;max-width:900px;margin:0 auto}
+  .anh-truyen{max-width:100%;max-height:52vh;border-radius:14px;display:block;margin:0 auto}
+  .en-truyen{font-size:clamp(24px,4.2vmin,38px);font-weight:bold;margin:12px 0 4px;line-height:1.35}
+  .vi-truyen{font-size:clamp(18px,3vmin,26px);color:#8a6a2a;margin:4px 0}
+  .cong-truyen{font-size:13px;color:#8a6a2a;margin:10px 0 0}.cong-truyen a{color:inherit}
+  .nut:disabled{opacity:.4}
   .mic{width:110px;height:110px;border-radius:50%;font-size:52px;background:var(--do);box-shadow:0 5px 0 #c03e3e;border:none;color:#fff;cursor:pointer}
   .mic.nghe{animation:tho 1s infinite}
   @keyframes tho{50%{transform:scale(1.1);box-shadow:0 0 0 14px rgba(255,107,107,.25)}}
@@ -109,13 +124,9 @@
   <div id="loiCo"></div>
 </div>
 <main id="man"></main>
-<script src="three.min.js"></script>
-<script src="avatar.js"></script>
-<script src="tu-do/tu-do.js"></script>
-<script src="nhan-vat/ds.js"></script>
-<script src="nhan-vat-glb.js"></script>
-<script src="chibi-nv.js?v=20261111"></script>
-<script src="tieng-anh-3d.js"></script>
+<!-- Cô giáo 3D mặc định TẮT (nhẹ máy). Bật bằng nút "Bật 3D" hoặc ?3d=1. Xem canh3d-tuy-chon.js -->
+<script src="canh3d-tuy-chon.js" data-ten="Lop3D" data-ham="bang,noi,vui,buon" data-ds="three.min.js,avatar.js,tu-do/tu-do.js,nhan-vat/ds.js,nhan-vat-glb.js,chibi-nv.js?v=20261121a,tieng-anh-3d.js"></script>
+<script src="quay-ve.js"></script>
 <script src="tieng-anh.js"></script>
 </body>
 </html>

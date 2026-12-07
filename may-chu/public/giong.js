@@ -26,7 +26,13 @@
     "#cgnhan{background:#2e9b4f}#cgtu{background:#c8423b}@keyframes cgrung{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}" +
     "#gannhau{position:fixed;left:50%;bottom:150px;transform:translateX(-50%);z-index:4;display:none;align-items:center;gap:6px;padding:7px 10px;max-width:94vw;flex-wrap:wrap;justify-content:center;font-size:15px}" +
     "#gannhau button{min-height:38px;padding:2px 11px;font-size:15px}#ganten{font-weight:bold;max-width:60vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}" +
-    "#gtoast{position:fixed;left:50%;top:70px;transform:translateX(-50%);z-index:70;display:none;padding:8px 14px;max-width:90vw;font-size:15px}";
+    "#gtoast{position:fixed;left:50%;top:70px;transform:translateX(-50%);z-index:70;display:none;padding:8px 14px;max-width:90vw;font-size:15px}" +
+    // thanh điều khiển cuộc gọi: đồng hồ, mic, loa ngoài/trong, âm lượng, cúp máy
+    "#thanhgoi{position:fixed;left:50%;top:10px;transform:translateX(-50%);z-index:66;display:none;flex-direction:column;align-items:center;gap:6px;padding:10px 12px;width:min(360px,94vw);text-align:center;font-size:15px}" +
+    "#tgten{font-weight:bold;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#thanhgoi .tgrow{display:flex;gap:8px;width:100%}" +
+    "#thanhgoi button{flex:1;min-height:46px;font-size:15px;border-radius:23px;border:0;cursor:pointer;padding:2px 6px}" +
+    "#tgmic.tat{background:#c8423b;color:#fff}#tgend{background:#c8423b;color:#fff}#tgloa.ngoai{background:#2e9b4f;color:#fff}" +
+    "#tgvol{display:flex;gap:6px;align-items:center;width:100%}#tgvol input{flex:1}#tgghichu{font-size:12px;color:#7a5a20;line-height:1.35}";
   document.head.appendChild(css);
   const box = document.createElement("div");
   box.id = "people"; box.className = "panel";
@@ -76,6 +82,7 @@
     const coMic = Array.from(conns.values()).some((c) => c.kind !== "hear");
     $("callend").style.display = conns.size ? "block" : "none";
     $("callmute").style.display = coMic ? "block" : "none";
+    try { capNhatBar(); } catch (e) { /* thanh cuộc gọi chưa dựng xong */ }
   }
   function renderConns() {
     const st = $("cstat"); st.textContent = "";
@@ -183,6 +190,7 @@
   const dangMo = (id) => { const e = document.getElementById(id); return !!e && getComputedStyle(e).display !== "none"; };
   const khoangCach = (r) => Math.hypot(r.tx - player.pos.x, r.tz - player.pos.z);   // vị trí mới nhất máy chủ gửi về
   function xetGan() {
+    if (dangHoc) return;
     if (!ganBat || typeof player === "undefined") return;
     const ban = conns.size || rings.size || dangMo("lesson") || dangMo("lift") || dangMo("chaoDlg") || !net.ok;
     // Chỉ hiện khi hai người ĐI LẠI GẦN nhau (trước đó xa hơn GAN), để lúc mới vào tầng, đứng sát nhau ở thang máy, không bật lên.
@@ -210,6 +218,74 @@
   $("gannhan").onclick = () => { const id = ganId; if (!id) return; anGan(60000); nhanRieng(id); };
   $("gantat").onclick = () => anGan(120000);
   setInterval(xetGan, 400);
+
+  // ---------- thanh cuộc gọi: mic, loa ngoài / loa trong (như Zalo, Zoom), âm lượng, cúp máy ----------
+  // Web KHÔNG tự bật được loa ngoài: chỉ chọn được thiết bị phát khi trình duyệt cho liệt kê (Chrome/Edge trên Android và máy tính).
+  // iPhone (Safari) không cho web đổi loa: người dùng dùng tai nghe hoặc nút âm lượng/Trung tâm điều khiển của máy.
+  const UA = navigator.userAgent || "";
+  const diDong = /Android|iPhone|iPad|iPod/i.test(UA) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(UA));
+  const laIOS = /iPhone|iPad|iPod/i.test(UA) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(UA));
+  const RE_NGOAI = /speaker|loa|ngoài/i, RE_TRONG = /earpiece|receiver|handset|loa trong|听筒/i;
+  const loa = { ds: [], i: 0, sinkId: "", vol: 1, t0: 0, thu: false };
+  const bar = document.createElement("div");
+  bar.id = "thanhgoi"; bar.className = "panel";
+  bar.innerHTML = '<div id="tgten"></div><div class="tgrow"><button id="tgmic">🎤 Mic</button><button id="tgloa" style="display:none">🔊 Loa</button><button id="tgend">📵 Cúp máy</button></div>' +
+    '<div id="tgvol"><span>🔈</span><input id="tgvolr" type="range" min="0" max="100" value="100" aria-label="Âm lượng"><span>🔊</span></div><div id="tgghichu"></div>';
+  document.body.appendChild(bar);
+  const tenLoa = (d) => (RE_TRONG.test(d.label) ? "📱 Loa trong" : RE_NGOAI.test(d.label) ? "🔊 Loa ngoài" : "🎧 " + (d.label || "Tai nghe").slice(0, 18));
+  async function quetLoa() {
+    try {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.enumerateDevices) return [];
+      const all = (await navigator.mediaDevices.enumerateDevices()).filter((d) => d.kind === "audiooutput" && d.deviceId !== "communications");
+      const rieng = all.filter((d) => d.deviceId !== "default");
+      return rieng.length ? rieng : all;
+    } catch (e) { return []; }
+  }
+  const audios = () => Array.from(conns.values()).map((c) => c.audio).filter(Boolean);
+  async function ap(sinkId) {   // phát ra thiết bị đã chọn, cho mọi âm thanh đang có
+    loa.sinkId = sinkId;
+    for (const a of audios()) if (a.setSinkId) { try { await a.setSinkId(sinkId); } catch (e) { return false; } }
+    return true;
+  }
+  async function khoiLoa() {   // gọi sau khi đã có quyền micro (lúc đó trình duyệt mới cho thấy tên thiết bị)
+    if (loa.thu) return; loa.thu = true;
+    loa.ds = await quetLoa();
+    if (diDong && loa.ds.length >= 2 && audios().some((a) => a.setSinkId)) {
+      // Mặc định như cuộc gọi thường: loa trong (áp tai), không phát ra ngoài
+      const j = loa.ds.findIndex((d) => RE_TRONG.test(d.label));
+      if (j >= 0 && await ap(loa.ds[j].deviceId)) loa.i = j;
+    }
+    capNhatBar();
+  }
+  function capNhatBar() {
+    const dang = Array.from(conns.values());
+    bar.style.display = dang.length ? "flex" : "none";
+    if (!dang.length) { loa.t0 = 0; loa.thu = false; loa.ds = []; return; }
+    const c = dang.find((x) => x.kind === "call") || dang[0];
+    const noi = dang.some((x) => x.state === "connected");
+    if (noi && !loa.t0) loa.t0 = Date.now();
+    const gi = loa.t0 ? Math.floor((Date.now() - loa.t0) / 1000) : 0;
+    $("tgten").textContent = (c.kind === "hear" ? "🎧 " : "📞 ") + c.name + " · " + (noi ? String(Math.floor(gi / 60)).padStart(2, "0") + ":" + String(gi % 60).padStart(2, "0") : "đang nối…");
+    const coMic = dang.some((x) => x.kind !== "hear");
+    $("tgmic").style.display = coMic ? "" : "none";
+    $("tgmic").textContent = mic.muted ? "🔇 Mic tắt" : "🎤 Mic bật"; $("tgmic").classList.toggle("tat", !!mic.muted);
+    const nut = $("tgloa"), chon = diDong && loa.ds.length >= 2 && audios().some((a) => a.setSinkId);
+    nut.style.display = diDong ? "" : "none";
+    if (chon) { const d = loa.ds[loa.i % loa.ds.length]; nut.textContent = tenLoa(d); nut.classList.toggle("ngoai", RE_NGOAI.test(d.label) && !RE_TRONG.test(d.label)); nut.disabled = false; }
+    else { nut.textContent = "🔊 Loa"; nut.classList.remove("ngoai"); nut.disabled = true; }
+    $("tgvol").style.display = laIOS ? "none" : "flex";
+    $("tgghichu").textContent = diDong && !chon && noi ? (laIOS ? "iPhone: trình duyệt không cho web đổi loa. Dùng tai nghe, hoặc chọn loa ở Trung tâm điều khiển." : "Máy này không cho web chọn loa. Dùng tai nghe để không bị vang.") : (noi ? "Nếu bị vang: đeo tai nghe, hoặc đứng xa người kia." : "");
+  }
+  $("tgloa").onclick = async () => {
+    if (loa.ds.length < 2) return;
+    const j = (loa.i + 1) % loa.ds.length;
+    if (await ap(loa.ds[j].deviceId)) loa.i = j; else tin("Không đổi được loa.");
+    capNhatBar();
+  };
+  $("tgvolr").oninput = (e) => { loa.vol = e.target.value / 100; for (const a of audios()) a.volume = loa.vol; };
+  $("tgmic").onclick = () => $("callmute").onclick();
+  $("tgend").onclick = () => dongHet();
+  setInterval(capNhatBar, 1000);
 
   // ---------- micro và kết nối ----------
   async function layMic() {
@@ -241,11 +317,13 @@
     pc.onicecandidate = (e) => { if (e.candidate) sig(id, { k: "ice", c: e.candidate.toJSON() }); };
     pc.ontrack = (e) => {
       if (!c.audio) { c.audio = document.createElement("audio"); c.audio.autoplay = true; document.body.appendChild(c.audio); }
+      c.audio.setAttribute("playsinline", ""); c.audio.volume = loa.vol;
+      if (loa.sinkId && c.audio.setSinkId) c.audio.setSinkId(loa.sinkId).catch(() => {});
       c.audio.srcObject = e.streams[0]; c.audio.play().catch(() => {});
     };
     pc.onconnectionstatechange = () => {
       c.state = pc.connectionState;
-      if (c.state === "connected") { clearTimeout(c.timer); quayVe(id); renderConns(); }
+      if (c.state === "connected") { clearTimeout(c.timer); quayVe(id); renderConns(); khoiLoa(); }
       if (c.state === "failed" || c.state === "disconnected" || c.state === "closed") { if (conns.get(id) === c) { loi("Kết nối với " + c.name + " bị ngắt."); dongConn(id, false); } }
     };
     c.timer = setTimeout(() => { if (conns.get(id) === c && c.state !== "connected") { loi(c.name + " không trả lời."); dongConn(id, true, "het_gio"); } }, CHO);
@@ -287,7 +365,9 @@
   }
 
   // ---------- bên nhận ----------
+  let dangHoc = false;   // đang ở trong một lớp học: không nhận cuộc gọi, tắt mic (chỉ máy này)
   function dangDen(from, name, sdp, mode) {
+    if (dangHoc) { sig(from, { k: "bye", why: "ban" }); return; }
     if (conns.has(from) || rings.has(from)) { sig(from, { k: "bye", why: "ban" }); return; }
     if (mode !== "bc" && Array.from(conns.values()).some((c) => c.kind === "call")) { sig(from, { k: "bye", why: "ban" }); return; }
     const r = { name: name || tenCua(from), sdp, mode, pend: [], timer: setTimeout(() => tuChoi(from, "het_gio"), CHO) };
@@ -348,7 +428,8 @@
     mic.muted = !mic.muted;
     if (mic.stream) mic.stream.getAudioTracks().forEach((t) => (t.enabled = !mic.muted));
     $("callmute").textContent = mic.muted ? "Bật mic" : "Tắt mic";
+    capNhatBar();
   };
   setInterval(() => ve(false), 700);
-  window.Giong = { on, hangup: () => { for (const id of Array.from(conns.keys())) dongConn(id, false); for (const [id, r] of Array.from(rings)) { clearTimeout(r.timer); rings.delete(id); } veRings(); } };
+  window.Giong = { on, hoc: (b) => { dangHoc = !!b; if (b) { anGan(); dongHet(); } }, hangup: () => { for (const id of Array.from(conns.keys())) dongConn(id, false); for (const [id, r] of Array.from(rings)) { clearTimeout(r.timer); rings.delete(id); } veRings(); } };
 })();

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tiếng Trung qua truyện</title>
+<!-- Lớp Tiếng Trung (tầng 9): Góc truyện tranh Trung–Anh, giọng đọc người thật. Dữ liệu: tieng-trung/truyen/truyen.json
+     (dựng bằng tools/tai-truyen-trung.py, chỉ truyện CC BY / CC BY-SA). Chưa có bài giảng của cô giáo: bản đầu chỉ là nghe và đọc truyện. -->
+<style>
+:root{--nen:#f6f1e7;--giay:#fffdf8;--chu:#2a2118;--nhat:#6d5f4f;--vien:#e2d6c0;--chinh:#a33b3b;--chinh2:#fde4e4;--vang:#fff3cf;--xanh:#2f7a43}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--nen);color:var(--chu);font-family:"Times New Roman",Times,serif;font-size:19px;line-height:1.55}
+button{font:inherit}
+#thanh{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:8px;padding:8px 14px;background:#2a3f5c;color:#fff}
+#thanh b{flex:1;font-size:18px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#thanh a,#thanh button{color:#fff;background:rgba(255,255,255,.14);border:0;border-radius:18px;padding:6px 12px;font-size:15px;text-decoration:none;cursor:pointer;min-height:36px}
+main{max-width:860px;margin:0 auto;padding:14px 16px 60px}
+.nhap{background:#fde8e8;color:#9b2d22;border-radius:8px;padding:8px 12px;font-size:15px;margin:0 0 12px}
+h1{font-size:26px;margin:4px 0 6px}
+.nho{font-size:15px;color:var(--nhat)}
+.ds{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-top:12px}
+.the{background:var(--giay);border:1px solid var(--vien);border-radius:12px;padding:8px;cursor:pointer;text-align:center;color:inherit}
+.the:hover{border-color:var(--chinh)}
+.the img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#eee}
+.the .z{font-size:20px;margin-top:4px}.the .e{font-size:14px;color:var(--nhat)}
+.the.xong{border-color:var(--xanh);background:#eef8f0}
+.sach{background:var(--giay);border:1px solid var(--vien);border-radius:16px;padding:12px;text-align:center}
+.sach img{max-width:100%;max-height:48vh;border-radius:12px;display:block;margin:0 auto;background:#eee}
+.zh{font-size:clamp(28px,6vw,42px);margin:12px 0 4px;line-height:1.4}
+.en{font-size:19px;color:var(--nhat);font-style:italic}
+.hang{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:12px 0}
+.nut{border:1px solid var(--vien);background:var(--giay);color:var(--chu);border-radius:22px;padding:8px 16px;min-height:44px;cursor:pointer}
+.nut.chinh{background:var(--chinh);border-color:var(--chinh);color:#fff;font-weight:bold}
+.nut:disabled{opacity:.45;cursor:default}
+.cong{font-size:13px;color:var(--nhat);margin:10px 0 0}.cong a{color:inherit}
+.tien{height:8px;background:#e8dfcf;border-radius:4px;overflow:hidden;margin:6px 0}.tien i{display:block;height:100%;background:var(--xanh)}
+</style></head><body>
+<div id="thanh"><b id="tt">🇨🇳 Tiếng Trung qua truyện</b><a href="index.html">← Tòa nhà</a></div>
+<main id="m"><p class="nho">Đang mở lớp…</p></main>
+<script src="so-ghi.js" data-lop="trung"></script>
+<script src="quay-ve.js"></script>
+<script>
+"use strict";
+(function () {
+  const M = document.getElementById("m"), TT = document.getElementById("tt");
+  const GOC = "tieng-trung/truyen/";
+  let D = null, td = { xong: {} };
+  try { td = JSON.parse(localStorage.getItem("ttrung_tien_do") || "") || td; } catch (e) { /* chưa có */ }
+  const luu = () => { try { localStorage.setItem("ttrung_tien_do", JSON.stringify(td)); } catch (e) { /* bỏ qua */ } };
+  const au = new Audio();
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  function phat(f) { try { au.pause(); au.src = GOC + f; au.currentTime = 0; au.play().catch(() => {}); } catch (e) { /* bỏ qua */ } }
+
+  function danhSach() {
+    au.pause(); TT.textContent = "🇨🇳 Tiếng Trung qua truyện";
+    const xong = D.truyen.filter((t) => td.xong[t.id]).length;
+    M.innerHTML = '<p class="nhap">Bản nháp: chưa có bài giảng của cô giáo. Hiện là góc truyện tranh có giọng người Trung đọc thật, chữ Hán (giản thể) kèm nghĩa tiếng Anh.</p>' +
+      "<h1>Góc truyện tiếng Trung</h1>" +
+      '<p class="nho">' + D.truyen.length + " truyện ngắn. Mở truyện, bấm 🔊 nghe từng trang, đọc chữ Hán theo giọng đọc. Đã đọc " + xong + "/" + D.truyen.length + ".</p>" +
+      '<div class="tien"><i style="width:' + Math.round(100 * xong / D.truyen.length) + '%"></i></div>' +
+      '<div class="ds">' + D.truyen.map((t, i) =>
+        '<button class="the' + (td.xong[t.id] ? " xong" : "") + '" data-i="' + i + '"><img loading="lazy" src="' + GOC + esc(t.trang[0].hinh) + '" alt="">' +
+        '<div class="z">' + esc(t.zh) + '</div><div class="e">' + esc(t.en) + (td.xong[t.id] ? " ✓" : "") + "</div></button>").join("") + "</div>" +
+      '<p class="cong">' + esc(D.nguon) + "</p>";
+    M.querySelectorAll(".the").forEach((b) => { b.onclick = () => doc(+b.dataset.i, 0); });
+  }
+
+  function doc(i, p) {
+    const t = D.truyen[i], tr = t.trang[p], cuoi = p === t.trang.length - 1, c = t.cong || {};
+    TT.textContent = t.zh + " · " + (p + 1) + "/" + t.trang.length;
+    M.innerHTML = '<div class="sach">' + (tr.hinh ? '<img src="' + GOC + esc(tr.hinh) + '" alt="">' : "") +
+      '<div class="zh">' + esc(tr.zh) + '</div><div class="en">' + esc(tr.en) + "</div>" +
+      '<div class="hang"><button class="nut" id="lui"' + (p ? "" : " disabled") + ">‹ Trước</button>" +
+      '<button class="nut chinh" id="nghe">🔊 Nghe</button>' +
+      '<button class="nut" id="toi">' + (cuoi ? "Xong ✓" : "Sau ›") + "</button></div>" +
+      '<div class="hang"><button class="nut" id="ve">☰ Danh sách truyện</button></div>' +
+      '<p class="cong">' + [c.viet && "Viết: " + esc(c.viet), c.ve && "Vẽ: " + esc(c.ve), c.dich && "Dịch: " + esc(c.dich), c.doc && "Đọc: " + esc(c.doc)].filter(Boolean).join(" · ") +
+      " · " + esc(t.giay_phep) + (t.nguon ? ' · <a href="' + esc(t.nguon) + '" target="_blank" rel="noopener">nguồn</a>' : "") + "</p></div>";
+    document.getElementById("nghe").onclick = () => { phat(tr.am); if (window.SoGhi) SoGhi.tuongTac("truyen-" + t.id); };
+    document.getElementById("lui").onclick = () => doc(i, p - 1);
+    document.getElementById("ve").onclick = danhSach;
+    document.getElementById("toi").onclick = () => {
+      if (!cuoi) return doc(i, p + 1);
+      td.xong[t.id] = 1; luu(); if (window.SoGhi) SoGhi.xong("truyen-" + t.id); danhSach();
+    };
+    phat(tr.am);
+  }
+
+  fetch(GOC + "truyen.json").then((r) => r.json()).then((j) => { D = j; danhSach(); })
+    .catch(() => { M.innerHTML = '<p class="nhap">Không mở được danh sách truyện. Thử tải lại trang.</p>'; });
+})();
+</script></body></html>

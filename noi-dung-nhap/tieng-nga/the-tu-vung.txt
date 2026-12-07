@@ -1,0 +1,186 @@
+# Thẻ từ vựng tiếng Nga A1–A2 (bản nháp, cấp là dự kiến của người soạn, cần giáo viên duyệt)
+# Dạng mỗi dòng: cấp | chủ đề | từ (có dấu trọng âm) | nghĩa tiếng Việt
+A1 | Gia đình | оте́ц | cha, bố
+A1 | Gia đình | мать | mẹ (dạng đầy đủ)
+A1 | Gia đình | сын | con trai
+A1 | Gia đình | дочь | con gái
+A1 | Gia đình | муж | chồng
+A1 | Gia đình | ба́бушка | bà
+A1 | Gia đình | де́душка | ông
+A1 | Gia đình | друг | bạn (nam)
+A1 | Gia đình | подру́га | bạn (nữ)
+A1 | Gia đình | ребёнок | đứa trẻ
+A1 | Gia đình | семья́ | gia đình
+A2 | Gia đình | роди́тели | bố mẹ
+A1 | Cơ thể | рука́ | tay
+A1 | Cơ thể | нога́ | chân
+A1 | Cơ thể | голова́ | cái đầu
+A1 | Cơ thể | глаз | con mắt
+A1 | Cơ thể | лицо́ | khuôn mặt
+A2 | Cơ thể | се́рдце | trái tim
+A2 | Cơ thể | живо́т | cái bụng
+A2 | Cơ thể | спина́ | cái lưng
+A1 | Ăn uống | еда́ | đồ ăn
+A1 | Ăn uống | мя́со | thịt
+A1 | Ăn uống | ры́ба | cá
+A1 | Ăn uống | суп | súp, canh
+A1 | Ăn uống | рис | cơm, gạo
+A1 | Ăn uống | я́блоко | quả táo
+A1 | Ăn uống | сыр | phô mai
+A1 | Ăn uống | пи́во | bia
+A1 | Ăn uống | са́хар | đường
+A1 | Ăn uống | соль | muối
+A2 | Ăn uống | за́втрак | bữa sáng
+A2 | Ăn uống | обе́д | bữa trưa
+A2 | Ăn uống | у́жин | bữa tối
+A2 | Ăn uống | о́вощи | rau củ
+A2 | Ăn uống | фру́кты | trái cây
+A1 | Nhà cửa | ко́мната | căn phòng
+A1 | Nhà cửa | кварти́ра | căn hộ
+A1 | Nhà cửa | ку́хня | nhà bếp
+A1 | Nhà cửa | крова́ть | cái giường
+A2 | Nhà cửa | дива́н | ghế sô-pha
+A2 | Nhà cửa | ла́мпа | cái đèn
+A2 | Nhà cửa | ключ | chìa khoá
+A1 | Đi lại | маши́на | xe hơi
+A1 | Đi lại | авто́бус | xe buýt
+A1 | Đi lại | такси́ | taxi
+A1 | Đi lại | по́езд | tàu hoả
+A1 | Đi lại | самолёт | máy bay
+A1 | Đi lại | вокза́л | nhà ga
+A1 | Đi lại | аэропо́рт | sân bay
+A2 | Đi lại | остано́вка | trạm dừng
+A2 | Đi lại | биле́т | vé
+A2 | Đi lại | па́спорт | hộ chiếu
+A2 | Đi lại | ви́за | visa
+A1 | Địa điểm | больни́ца | bệnh viện
+A1 | Địa điểm | апте́ка | hiệu thuốc
+A1 | Địa điểm | гости́ница | khách sạn
+A1 | Địa điểm | рестора́н | nhà hàng
+A1 | Địa điểm | парк | công viên
+A2 | Địa điểm | университе́т | trường đại học
+A2 | Địa điểm | по́чта | bưu điện
+A1 | Thời gian | день | ngày
+A1 | Thời gian | ночь | đêm
+A1 | Thời gian | у́тро | buổi sáng
+A1 | Thời gian | ве́чер | buổi tối
+A1 | Thời gian | год | năm
+A1 | Thời gian | ме́сяц | tháng
+A1 | Thời gian | сейча́с | bây giờ
+A1 | Thời gian | всегда́ | luôn luôn
+A2 | Thời gian | ча́сто | thường
+A2 | Thời gian | иногда́ | thỉnh thoảng
+A2 | Thời gian | никогда́ | không bao giờ
+A2 | Thời gian | ра́но | sớm
+A2 | Thời gian | по́здно | muộn
+A1 | Tính từ | большо́й | lớn
+A1 | Tính từ | ма́ленький | nhỏ
+A1 | Tính từ | но́вый | mới
+A1 | Tính từ | ста́рый | cũ, già
+A1 | Tính từ | хоро́ший | tốt
+A1 | Tính từ | плохо́й | xấu, tệ
+A1 | Tính từ | краси́вый | đẹp
+A1 | Tính từ | молодо́й | trẻ
+A1 | Tính từ | ру́сский | thuộc Nga, người Nga
+A1 | Tính từ | вьетна́мский | thuộc Việt Nam
+A2 | Tính từ | холо́дный | lạnh
+A2 | Tính từ | горя́чий | nóng
+A2 | Tính từ | тёплый | ấm
+A2 | Tính từ | вку́сный | ngon
+A2 | Tính từ | дешёвый | rẻ
+A2 | Tính từ | дорого́й | đắt
+A2 | Tính từ | тру́дный | khó
+A2 | Tính từ | лёгкий | dễ, nhẹ
+A2 | Tính từ | бли́зкий | gần
+A2 | Tính từ | далёкий | xa
+A1 | Màu sắc | бе́лый | trắng
+A1 | Màu sắc | чёрный | đen
+A1 | Màu sắc | кра́сный | đỏ
+A1 | Màu sắc | си́ний | xanh dương
+A1 | Màu sắc | зелёный | xanh lá
+A1 | Màu sắc | жёлтый | vàng
+A1 | Động từ | быть | thì, là, có (ở)
+A1 | Động từ | мочь | có thể
+A1 | Động từ | ви́деть | nhìn thấy
+A1 | Động từ | смотре́ть | xem, nhìn
+A1 | Động từ | слу́шать | nghe
+A1 | Động từ | идти́ | đi (bộ, một chiều)
+A1 | Động từ | е́хать | đi (bằng xe)
+A1 | Động từ | спать | ngủ
+A1 | Động từ | дава́ть | cho
+A1 | Động từ | брать | lấy
+A1 | Động từ | ду́мать | nghĩ
+A1 | Động từ | покупа́ть | mua
+A2 | Động từ | продава́ть | bán
+A2 | Động từ | открыва́ть | mở
+A2 | Động từ | закрыва́ть | đóng
+A2 | Động từ | ждать | đợi
+A2 | Động từ | помога́ть | giúp đỡ
+A2 | Động từ | начина́ть | bắt đầu
+A2 | Động từ | учи́ться | học (ở trường, tự học)
+A2 | Động từ | ходи́ть | đi (bộ, thường xuyên)
+A2 | Động từ | име́ть | có (trang trọng)
+A2 | Động từ | отдыха́ть | nghỉ ngơi
+A2 | Động từ | гото́вить | nấu ăn, chuẩn bị
+A2 | Động từ | отвеча́ть | trả lời
+A2 | Động từ | спра́шивать | hỏi
+A1 | Từ hỏi | куда́ | đi đâu, tới đâu
+A1 | Từ hỏi | почему́ | tại sao
+A1 | Từ hỏi | как | thế nào
+A1 | Từ hỏi | како́й | cái nào, như thế nào
+A1 | Từ hỏi | отку́да | từ đâu
+A1 | Từ hỏi | когда́ | khi nào
+A1 | Đại từ | я | tôi
+A1 | Đại từ | ты | bạn (thân)
+A1 | Đại từ | он | anh ấy
+A1 | Đại từ | она́ | cô ấy
+A1 | Đại từ | мы | chúng tôi
+A1 | Đại từ | вы | các bạn, ngài
+A1 | Đại từ | они́ | họ
+A1 | Đại từ | мой | của tôi
+A1 | Đại từ | твой | của bạn
+A1 | Đại từ | наш | của chúng tôi
+A2 | Đại từ | ваш | của các bạn
+A2 | Đại từ | его́ | của anh ấy
+A2 | Đại từ | её | của cô ấy
+A2 | Đại từ | их | của họ
+A1 | Từ nối | и | và
+A1 | Từ nối | а | còn, thì
+A1 | Từ nối | но | nhưng
+A1 | Từ nối | и́ли | hoặc
+A2 | Từ nối | потому́ что | bởi vì
+A2 | Từ nối | е́сли | nếu
+A1 | Giới từ | с | cùng với
+A1 | Giới từ | для | dành cho
+A1 | Giới từ | без | không có
+A1 | Giới từ | о | về
+A1 | Giới từ | из | từ (trong ra)
+A1 | Giới từ | от | từ (xa ra)
+A1 | Giới từ | к | đến, về phía
+A1 | Giới từ | у | ở chỗ, ở bên
+A1 | Trạng từ | о́чень | rất
+A1 | Trạng từ | то́же | cũng
+A1 | Trạng từ | уже́ | đã, rồi
+A1 | Trạng từ | то́лько | chỉ
+A2 | Trạng từ | ну́жно | cần
+A2 | Trạng từ | мо́жно | có thể, được phép
+A2 | Trạng từ | на́до | cần phải
+A2 | Trạng từ | о́чень хорошо́ | rất tốt
+A1 | Nghề nghiệp | врач | bác sĩ
+A1 | Nghề nghiệp | учи́тель | giáo viên
+A1 | Nghề nghiệp | студе́нт | sinh viên
+A2 | Nghề nghiệp | инжене́р | kỹ sư
+A2 | Nghề nghiệp | продаве́ц | người bán hàng
+A2 | Nghề nghiệp | дире́ктор | giám đốc
+A2 | Nghề nghiệp | перево́дчик | thông dịch viên, biên dịch viên
+A2 | Công việc | компа́ния | công ty
+A2 | Công việc | би́знес | kinh doanh
+A2 | Công việc | де́ньги | tiền
+A2 | Công việc | рабо́тник | nhân viên
+A2 | Công việc | догово́р | hợp đồng
+A2 | Công việc | ка́рта | thẻ, bản đồ
+A1 | Địa danh | Вьетна́м | Việt Nam
+A1 | Địa danh | Хано́й | Hà Nội
+A1 | Địa danh | Москва́ | Mát-xcơ-va
+A2 | Địa danh | Росси́я | nước Nga
+A2 | Địa danh | страна́ | đất nước

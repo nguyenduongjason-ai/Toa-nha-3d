@@ -19,6 +19,20 @@ Từ chỉ thời gian quá khứ: yesterday (hôm qua), last week (tuần trư�
 ## Bài tập nhỏ
 Kể bằng 5 câu những gì bạn làm hôm qua, dùng ít nhất 3 động từ bất quy tắc trong danh sách ở Đoạn 2.
 
+## Từ vựng cốt lõi
+- yesterday | hôm qua | Yesterday I visited a customer.
+- last | trước (last week) | Last week I went to Hue.
+- ago | cách đây | I started my shop two years ago.
+- happen | xảy ra | What happened?
+- visit | thăm | We visited the factory.
+- before | trước đó | I worked in a bank before.
+- after | sau đó | After lunch, we had a meeting.
+- then | rồi, sau đó | Then we went home.
+- story | câu chuyện | Let me tell you a story.
+- remember | nhớ | I remember that day.
+- during | trong suốt | During the trip, it rained.
+- finally | cuối cùng | Finally, we signed the contract.
+
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js
   "ta-9": {

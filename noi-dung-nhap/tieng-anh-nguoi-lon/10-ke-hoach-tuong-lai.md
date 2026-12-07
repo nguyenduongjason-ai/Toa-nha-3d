@@ -19,6 +19,20 @@ Nói mục tiêu: "My goal is to ..." (Mục tiêu của tôi là ...), "I want 
 ## Bài tập nhỏ
 Viết 3 mục tiêu của bạn cho năm tới, mỗi câu dùng một cách: "I'm going to", "I will", "My goal is to". Đọc to cả 3 câu.
 
+## Từ vựng cốt lõi
+- plan | kế hoạch | What are your plans for next year?
+- goal | mục tiêu | My goal is to speak English well.
+- future | tương lai | In the future, we will open a new shop.
+- next | tới, sau | Next month I am going to Singapore.
+- hope | hy vọng | I hope to see you soon.
+- decide | quyết định | I decided to learn English.
+- grow | phát triển | Our business will grow.
+- improve | cải thiện | I want to improve my English.
+- increase | tăng | We will increase sales by 20 percent.
+- team | đội, nhóm | Our team is small but strong.
+- year | năm | This year we are going to hire two people.
+- will | sẽ | I will call you tomorrow.
+
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js
   "ta-10": {

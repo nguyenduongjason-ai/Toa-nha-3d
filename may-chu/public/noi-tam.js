@@ -1,11 +1,11 @@
 "use strict";
-// Phòng tĩnh tâm (tầng 7) - BẢN XEM THỬ. Chỉ chặng 1 có nội dung; 6 chặng còn lại hiện "sắp có".
+// Phòng tĩnh tâm (tầng 7) - BẢN XEM THỬ. Chặng 1 ở file này; chặng 2-7 ở noi-tam-hd.js (nạp trước file này).
 // Luồng một chặng: các thẻ ý (người dẫn nói) -> 3 câu hỏi tình huống -> thắp đèn. Bỏ phần thu âm (user bỏ ngày 2026-11-11).
 // Nội dung lấy từ noi-dung-nhap/tang-7/lo-trinh-noi-tam-7-chang.md: BẢN NHÁP AI soạn, chờ thầy Toàn duyệt.
-// Tiến độ: tạm lưu trong trình duyệt (localStorage); chưa nối tài khoản. Thêm ?mo=1 để mở hết chặng.
+// Tiến độ: tạm lưu trong trình duyệt (localStorage); chưa nối tài khoản. Mặc định mở hết 7 chặng; thêm ?khoa=1 để khóa theo thứ tự.
 (function () {
   const $man = document.getElementById("man"), $loi = document.getElementById("loiNguoi"), $xem = document.getElementById("xem");
-  const KEY = "nt_xong", moHet = /[?&]mo=1/.test(location.search);
+  const KEY = "nt_xong", moHet = !/[?&]khoa=1/.test(location.search); // mặc định mở hết 7 chặng (2026-11-20); thêm ?khoa=1 để khóa theo thứ tự
   let xong = {};
   try { xong = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { xong = {}; }
   const luu = () => { try { localStorage.setItem(KEY, JSON.stringify(xong)); } catch (e) { /* bị chặn: vẫn chạy */ } };
@@ -15,7 +15,7 @@
 
   // ---- Các hoạt động tương tác: mỗi hàm nhận (vùng, xongViec); gọi xongViec() khi người học làm xong ----
   let hen = null;                                        // bộ đếm của hoạt động đang chạy (dọn khi đổi thẻ)
-  const donDep = () => { if (hen) { clearInterval(hen); hen = null; } NoiTam3D.chiaSang(1); };
+  const donDep = () => { if (hen) { clearInterval(hen); hen = null; } window.NoiTamGiai = null; NoiTam3D.chiaSang(1); };
   function lamThuyen(v, xongViec) {
     v.innerHTML = '<div class="song"><span class="thuyen">⛵</span><span class="dich">🏁</span></div><div class="hang"></div><div class="giai"></div>';
     const song = v.querySelector(".song"), thuyen = v.querySelector(".thuyen"), gi = v.querySelector(".giai"), h = v.querySelector(".hang");
@@ -103,6 +103,8 @@
   const dem = () => TEN.filter((_, i) => xong[i]).length;
   function capNhatDen() { for (let i = 0; i < 7; i++) NoiTam3D.den(i + 1, !!xong[i]); $xem.textContent = "🪔 " + dem() + "/7 ngọn đèn"; }
   const tao = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt !== undefined) e.textContent = txt; return e; };
+  // Chặng 2-7 nằm ở noi-tam-hd.js (cùng khuôn với chặng 1). dangKy chỉ để bài thử tự động giải nhanh hoạt động hiện tại.
+  if (window.NoiTamChangMoi) NoiTamChangMoi({ tao, N: NoiTam3D, datHen: (id) => { hen = id; }, dangKy: (f) => { window.NoiTamGiai = f; } }).forEach((c) => CHANG.push(c));
 
   function trangChinh() {
     $man.textContent = ""; capNhatDen();
@@ -174,7 +176,8 @@
       d.appendChild(tao("div", "thang", "🪔")); d.appendChild(tao("h3", "", "Ngọn đèn thứ " + (i + 1) + " đã sáng!"));
       d.appendChild(tao("p", "", "Bạn đã đi hết chặng " + (i + 1) + ": " + TEN[i] + ". Trả lời đúng ngay lần đầu " + dungSo + "/" + C.hoi.length + " câu. Nhìn lên phía trên để thấy ngọn đèn."));
       const h = tao("div", "hang"), b = tao("button", "nut la", "Về danh sách chặng"); b.onclick = trangChinh; h.appendChild(b); d.appendChild(h); $man.appendChild(d);
-      NoiTam3D.vui(); nguoiNoi("Ngọn đèn đầu tiên đã sáng. Cảm ơn bạn đã đi cùng.");
+      NoiTam3D.vui();
+      nguoiNoi(i === 0 ? "Ngọn đèn đầu tiên đã sáng. Cảm ơn bạn đã đi cùng." : i === 6 ? "Cả bảy ngọn đèn đã sáng. Cảm ơn bạn đã đi cùng cả hành trình." : "Ngọn đèn thứ " + (i + 1) + " đã sáng. Nghỉ một chút rồi đi tiếp khi bạn muốn.");
     }
     the();
   }
@@ -183,5 +186,6 @@
   const th = /[?&]thu=(\d)/.exec(location.search);
   if (th) for (let i = 0; i < +th[1] && i < 7; i++) xong[i] = 1;
   trangChinh();
-  if (/[?&]chang=1/.test(location.search)) vaoChang(0);
+  const cg = /[?&]chang=([1-7])/.exec(location.search);
+  if (cg) vaoChang(+cg[1] - 1);
 })();

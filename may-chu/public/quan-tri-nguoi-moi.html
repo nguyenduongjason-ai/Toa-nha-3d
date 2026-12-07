@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sổ ai mời ai</title>
+<style>
+  :root { --nen: #fbfaf7; --chu: #1d1b18; --nhat: #6b665e; --vien: #ddd8cf; --nhan: #1f5f8b; --o: #fff; --loi: #a3261b; }
+  @media (prefers-color-scheme: dark) { :root { --nen: #171614; --chu: #ece8e1; --nhat: #a39d93; --vien: #3a3732; --nhan: #7fb8e0; --o: #211f1c; --loi: #f08a7e; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--nen); color: var(--chu); font: 17px/1.5 "Times New Roman", Times, serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 20px 16px 60px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .ghi { color: var(--nhat); margin: 0 0 18px; }
+  .hang { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+  input, button, select { font: inherit; padding: 7px 10px; border: 1px solid var(--vien); border-radius: 6px; background: var(--o); color: var(--chu); }
+  input { min-width: 0; flex: 1 1 180px; }
+  button { cursor: pointer; background: var(--nhan); color: #fff; border-color: var(--nhan); }
+  button.phu { background: var(--o); color: var(--chu); border-color: var(--vien); }
+  .the { background: var(--o); border: 1px solid var(--vien); border-radius: 8px; padding: 14px 16px; margin: 14px 0; }
+  .loi { color: var(--loi); }
+  table { border-collapse: collapse; width: 100%; }
+  td, th { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--vien); }
+  ul.cay { list-style: none; padding-left: 18px; margin: 2px 0; border-left: 1px dashed var(--vien); }
+  ul.cay.goc { border-left: 0; padding-left: 0; }
+  ul.cay li { margin: 2px 0; }
+  .cap { display: inline-block; min-width: 54px; color: var(--nhat); font-size: 14px; }
+  .ten { color: var(--nhat); }
+  a.nguoi { color: var(--nhan); cursor: pointer; text-decoration: underline; }
+  .xoa { color: var(--nhat); text-decoration: line-through; }
+  .chuoi a { margin-right: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sổ ai mời ai</h1>
+  <p class="ghi">Ghi lại mọi tầng giới thiệu trong tòa nhà. Chỉ để xem, không tính xu hay quyền lợi gì. Chỉ chủ hệ thống mở được (cần khóa quản trị).</p>
+
+  <div class="the">
+    <div class="hang">
+      <input id="khoa" type="password" placeholder="Khóa quản trị (QUAN_TRI_KEY)" autocomplete="off">
+    </div>
+    <div class="hang">
+      <input id="ten" placeholder="Tên đăng nhập cần xem, ví dụ duong.nguyen">
+      <select id="sau" title="Hiện chi tiết bao nhiêu tầng bên dưới">
+        <option value="3">3 tầng</option><option value="5">5 tầng</option><option value="10">10 tầng</option><option value="50">50 tầng</option>
+      </select>
+      <button id="xem">Xem</button>
+    </div>
+    <div class="hang">
+      <button class="phu" id="xuat">Tải cả sổ (CSV)</button>
+      <button class="phu" id="nhatky">Nhật ký sửa</button>
+    </div>
+    <div id="bao"></div>
+  </div>
+
+  <div id="kq"></div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const ngay = (t) => t ? new Date(t).toLocaleDateString("vi-VN") : "";
+const bao = (s, loi) => { $("bao").innerHTML = s ? `<p class="${loi ? "loi" : "ghi"}">${esc(s)}</p>` : ""; };
+async function goi(qs, init = {}) {
+  const r = await fetch("/api/quan-tri/nguoi-moi" + qs, { ...init, headers: { "X-Quan-Tri": $("khoa").value, "content-type": "application/json" } });
+  const d = await r.json().catch(() => ({ ok: false }));
+  if (r.status === 401) throw new Error("Khóa quản trị không đúng.");
+  if (r.status === 501) throw new Error("Máy chủ chưa bật sổ ai mời ai hoặc chưa đặt khóa quản trị.");
+  if (!d.ok) throw new Error(d.loi || "Có lỗi.");
+  return d;
+}
+const linkNguoi = (t, ten, xoa) => `<a class="nguoi${xoa ? " xoa" : ""}" data-t="${esc(t)}">${esc(t)}</a>${ten ? ` <span class="ten">(${esc(ten)})</span>` : ""}`;
+
+async function xem(t) {
+  if (t) $("ten").value = t;
+  bao("Đang tải…");
+  try {
+    const d = await goi(`?ten_dn=${encodeURIComponent($("ten").value.trim())}&sau=${$("sau").value}`);
+    bao("");
+    const n = d.nguoi;
+    // dựng cây lồng từ danh sách phẳng (mỗi người có cha + tầng)
+    const con = new Map();
+    for (const x of d.chi_tiet || []) { if (!con.has(x.cha)) con.set(x.cha, []); con.get(x.cha).push(x); }
+    const ve = (cha) => {
+      const ds = con.get(cha);
+      if (!ds) return "";
+      return `<ul class="cay">${ds.map((x) => `<li><span class="cap">Tầng ${x.cap}</span>${linkNguoi(x.ten_dn, x.ten, x.xoa)} <span class="ten">${ngay(x.tao)}</span>${ve(x.ten_dn)}</li>`).join("")}</ul>`;
+    };
+    const tren = d.tuyen_tren.length
+      ? d.tuyen_tren.slice().reverse().map((x) => linkNguoi(x.ten_dn, "")).join(" → ") + " → <b>" + esc(n.ten_dn) + "</b>"
+      : "Người gốc (không ai mời)";
+    $("kq").innerHTML = `
+      <div class="the">
+        <h2 style="margin:0 0 6px">${linkNguoi(n.ten_dn, n.ten, n.xoa)}</h2>
+        <p class="ghi" style="margin:0">Vào sổ ${ngay(n.tao)} · ${n.nguon === "tu_khai" ? "tự khai người mời" : "đăng ký"}${n.xoa ? " · tài khoản đã xóa" : ""}</p>
+        <p><b>Tuyến trên (${d.cap} tầng):</b><br><span class="chuoi">${tren}</span></p>
+        <p><b>Tuyến dưới:</b> ${d.tong} người${d.con_nua ? " (còn nữa, chưa đếm hết)" : ""}</p>
+        ${d.tang.length ? `<table><tr><th>Tầng</th><th>Số người</th></tr>${d.tang.map((x) => `<tr><td>${x.cap}</td><td>${x.so}</td></tr>`).join("")}</table>` : ""}
+      </div>
+      <div class="the">
+        <h3 style="margin:0 0 6px">Chi tiết ${d.sau} tầng bên dưới</h3>
+        ${ve(n.ten_dn) || '<p class="ghi">Chưa mời ai.</p>'}
+      </div>
+      <div class="the">
+        <h3 style="margin:0 0 6px">Sửa người mời của ${esc(n.ten_dn)}</h3>
+        <p class="ghi" style="margin:0">Cả nhánh bên dưới sẽ đi theo. Bỏ trống ô người mời = thành người gốc. Mỗi lần sửa đều được ghi nhật ký.</p>
+        <div class="hang"><input id="cha-moi" placeholder="Tên đăng nhập người mời mới" value="${esc(n.cha || "")}"><input id="ly-do" placeholder="Lý do"><button id="sua">Lưu</button></div>
+      </div>`;
+    $("sua").onclick = async () => {
+      try {
+        await goi("", { method: "POST", body: JSON.stringify({ ten_dn: n.ten_dn, nguoi_moi: $("cha-moi").value.trim(), ly_do: $("ly-do").value }) });
+        xem(n.ten_dn);
+      } catch (e) { bao(e.message, true); }
+    };
+  } catch (e) { bao(e.message, true); }
+}
+
+$("xem").onclick = () => xem();
+$("ten").onkeydown = (e) => { if (e.key === "Enter") xem(); };
+$("kq").onclick = (e) => { const a = e.target.closest("a.nguoi"); if (a) { xem(a.dataset.t); window.scrollTo(0, 0); } };
+
+$("xuat").onclick = async () => {
+  bao("Đang tải cả sổ…");
+  try {
+    let tiep = "", dong = [];
+    do {
+      const d = await goi(`?xuat=1&sau_khoa=${encodeURIComponent(tiep)}`);
+      dong = dong.concat(d.dong); tiep = d.tiep || "";
+    } while (tiep);
+    const q = (s) => `"${String(s).replace(/"/g, '""')}"`;
+    const csv = "﻿" + ["ten_dang_nhap,nguoi_moi,ten_hien_thi,ngay_vao_so,nguon,da_xoa"]
+      .concat(dong.map((x) => [x.ten_dn, x.nguoi_moi, x.ten, ngay(x.tao), x.nguon, x.xoa ? "co" : ""].map(q).join(","))).join("\r\n");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+    a.download = `so-ai-moi-ai-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.click();
+    bao(`Đã tải ${dong.length} người.`);
+  } catch (e) { bao(e.message, true); }
+};
+
+$("nhatky").onclick = async () => {
+  try {
+    const d = await goi("?nhat_ky=1");
+    bao("");
+    $("kq").innerHTML = `<div class="the"><h3 style="margin:0 0 6px">Nhật ký sửa người mời</h3>${d.ds.length ? `<table><tr><th>Lúc</th><th>Người</th><th>Từ</th><th>Sang</th><th>Ai sửa</th><th>Lý do</th></tr>${d.ds.map((x) => `<tr><td>${new Date(x.luc).toLocaleString("vi-VN")}</td><td>${linkNguoi(x.ten_dn, "")}</td><td>${esc(x.tu || "—")}</td><td>${esc(x.sang || "(gốc)")}</td><td>${x.loai === "tu_khai" ? "tự khai" : "quản trị"}</td><td>${esc(x.ly_do || "")}</td></tr>`).join("")}</table>` : '<p class="ghi">Chưa có lần sửa nào.</p>'}</div>`;
+  } catch (e) { bao(e.message, true); }
+};
+</script>
+</body>
+</html>

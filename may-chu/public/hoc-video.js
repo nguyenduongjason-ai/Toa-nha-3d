@@ -88,6 +88,7 @@
   // theo dõi tầng hiện tại (không động vào mã đổi tầng): chỉ hiện nút ở tầng có video
   setInterval(() => {
     const t = (typeof player !== "undefined" ? player.floor : -1) + 1;
-    btn.style.display = (cfg[t] && ov.style.display !== "flex") ? "block" : "none";
+    const nhung = window.LopNhung && window.LopNhung.TANG[t];   // tầng đã có lớp tương tác (lop-nhung.js) thì không hiện nút video
+    btn.style.display = (cfg[t] && !nhung && ov.style.display !== "flex") ? "block" : "none";
   }, 400);
 })();

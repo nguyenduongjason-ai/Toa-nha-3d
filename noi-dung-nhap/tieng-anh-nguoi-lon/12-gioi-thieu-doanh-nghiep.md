@@ -19,6 +19,20 @@ Tự kiểm cả khoá: bạn đã chào hỏi (Bài 1), đọc số và giá (B
 ## Bài tập nhỏ
 Viết bài giới thiệu 1 phút của chính bạn theo khung 5 câu, quay video bằng điện thoại, xem lại và tự chấm 3 điểm: âm cuối, tốc độ, nụ cười.
 
+## Từ vựng cốt lõi
+- business | kinh doanh, doanh nghiệp | We are a family business.
+- service | dịch vụ | We provide fast service.
+- market | thị trường | We sell to the local market.
+- customer | khách hàng | We have over 500 customers.
+- experience | kinh nghiệm | We have ten years of experience.
+- quality | chất lượng | Quality is our first priority.
+- staff | nhân viên | We have twenty staff.
+- provide | cung cấp | We provide windows and doors.
+- include | bao gồm | The price includes delivery.
+- partner | đối tác | We are looking for partners.
+- office | văn phòng | Our office is in District 7.
+- success | thành công | Your success is our success.
+
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js
   "ta-12": {

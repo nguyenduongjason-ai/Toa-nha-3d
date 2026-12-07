@@ -20,6 +20,25 @@
     '<div class="row"><button id="mcplay">▶ Chiếu</button><button id="mcbig">⤢ Phóng to</button><button id="mcstop">■ Dừng</button></div><div id="mcmsg"></div>';
   document.body.appendChild(box);
   const ov = document.createElement("div"); ov.id = "mcov"; document.body.appendChild(ov);
+  // Bảng mặc định ĐÓNG để không che cảnh (nhất là trên điện thoại); bấm nút 🎬 để mở, bấm ✕ hoặc chiếu xong để đóng.
+  let mo = false;
+  const tg = document.createElement("button");
+  tg.id = "mctg"; tg.type = "button"; tg.textContent = "🎬"; tg.setAttribute("aria-label", "Mở màn chiếu");
+  tg.style.cssText = "position:fixed;right:12px;top:232px;width:44px;height:44px;min-height:44px;border-radius:50%;font-size:22px;padding:0;display:none;z-index:5;cursor:pointer";
+  document.body.appendChild(tg);
+  const x = document.createElement("button");
+  x.id = "mcx"; x.type = "button"; x.textContent = "✕"; x.setAttribute("aria-label", "Đóng bảng màn chiếu");
+  x.style.cssText = "position:absolute;right:6px;top:4px;width:32px;min-height:32px;flex:none;padding:0;cursor:pointer";
+  box.appendChild(x);
+  function datMo(v) { mo = v; hienThi(); }
+  function hienThi() {
+    const trong = typeof player !== "undefined" && player.floor === 1 && !!window.manChieu;
+    box.style.display = trong && mo ? "block" : "none";
+    tg.style.display = trong && !mo ? "block" : "none";
+    return trong;
+  }
+  tg.onclick = () => datMo(true);
+  x.onclick = () => datMo(false);
   const $ = (id) => document.getElementById(id);
   const msg = (s) => { $("mcmsg").textContent = s || ""; };
 
@@ -64,6 +83,7 @@
       f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0";
       f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true;
       ov.appendChild(f); ov.style.display = "block"; st.yt = id; msg("Đang chiếu YouTube trong khung nổi.");
+      datMo(false);
       return;
     }
     const mesh = window.manChieu;
@@ -83,6 +103,7 @@
     st.video = vd; st.tex = tex; st.mesh = mesh;
     vd.onended = () => { msg("Video đã hết."); dung(); };
     msg("Đang chiếu lên màn. Bấm ⤢ để xem phóng to có thanh tua.");
+    datMo(false);
   }
 
   $("mcplay").onclick = () => {
@@ -103,8 +124,7 @@
 
   // Chỉ hiện bảng điều khiển khi đang ở Hội trường; đổi tầng thì tự dừng (màn cũ đã bị dựng lại).
   setInterval(() => {
-    const trongHoiTruong = typeof player !== "undefined" && player.floor === 1 && !!window.manChieu;
-    box.style.display = trongHoiTruong ? "block" : "none";
+    const trongHoiTruong = hienThi();
     if (!trongHoiTruong && (st.video || st.yt)) { dung(); msg(""); }
     else if (st.mesh && st.mesh !== window.manChieu) { dung(); msg(""); }
   }, 600);

@@ -14,14 +14,19 @@ let fails = 0;
 const ok = (c, m) => { console.log((c ? "OK   " : "LỖI ") + m); if (!c) fails++; };
 function xong() { try { spawnSync("taskkill", ["/PID", String(proc.pid), "/T", "/F"], { stdio: "ignore" }); } catch {} try { fs.rmSync(dir, { recursive: true, force: true }); } catch {} }
 async function trang(url) {
-  const t = await (await fetch("http://127.0.0.1:" + cdp + "/json/new?" + url, { method: "PUT" })).json();
+  const t = await (await fetch("http://127.0.0.1:" + cdp + "/json/new?about:blank", { method: "PUT" })).json();
   const ws = new WebSocket(t.webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
   let id = 0; const wait = new Map();
   ws.onmessage = (e) => { const m = JSON.parse(e.data); if (m.id && wait.has(m.id)) { wait.get(m.id)(m); wait.delete(m.id); } };
   const call = (method, params = {}) => new Promise((r) => { const i = ++id; wait.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); });
   const ev = async (expr) => { const r = await call("Runtime.evaluate", { expression: expr, returnByValue: true, awaitPromise: true }); return r.result && r.result.result ? r.result.result.value : undefined; };
   const until = async (expr, ms = 90000) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { try { if (await ev(expr)) return true; } catch {} await sleep(300); } return false; };
+  // mỗi thẻ một mã máy riêng: ba thẻ cùng trình duyệt dùng chung localStorage nên máy chủ tưởng là một người mở nhiều cửa sổ ("dup") và đá ra
+  await call("Page.enable");
+  await call("Page.addScriptToEvaluateOnNewDocument", { source: "try{localStorage.setItem('toanha_cid','e2e-'+Math.random().toString(36).slice(2,10)+Date.now());}catch(e){}" });
+  await call("Page.navigate", { url });
   const front = () => call("Page.bringToFront");   // thẻ bị che không vẽ hình, không gửi vị trí
+  await until("document.readyState==='complete'&&typeof CID!=='undefined'", 60000);   // đợi thẻ này đọc xong mã máy rồi mới mở thẻ kế (chung localStorage)
   return { ev, until, ws, front };
 }
 try {
@@ -86,6 +91,23 @@ try {
   await A.ev("document.getElementById('ganchao').click()");
   ok(await B.until("document.getElementById('chatlog').textContent.indexOf('Xin chào!')>=0&&" + hien("gtoast"), 15000), "bấm Chào: B nhận lời chào, có thông báo nổi");
   ok(!(await A.ev(hien("gannhau"))), "bấm xong thì bong bóng ẩn");
+  // 5) vào lớp học (lớp nhúng): cuộc gọi của người học tự tắt, và đang học thì không nhận cuộc gọi mới (chỉ máy người học)
+  const goiRow = () => A.ev("document.querySelector('#plist .row button:nth-of-type(2)').click()");
+  const aiDo = () => Promise.race([B.until("document.querySelectorAll('#ringlist button').length>0", 30000).then((v) => v && "B"), C.until("document.querySelectorAll('#ringlist button').length>0", 30000).then((v) => v && "C")]);
+  await A.front(); await goiRow();
+  const ai2 = await aiDo(); const [X2, Y2] = ai2 === "B" ? [B, C] : [C, B];
+  await X2.ev("document.getElementById('cgnhan').click()");
+  ok(await A.until("document.getElementById('cstat').textContent.indexOf('Đang nói chuyện')>=0", 30000) && await X2.until("document.getElementById('cstat').textContent.indexOf('Đang nói chuyện')>=0", 30000), "gọi lại: hai bên đang nói chuyện");
+  await X2.ev("LopNhung.mo('tieng-anh-nguoi-lon.html','Thử')");
+  ok(await X2.until("document.getElementById('cstat').textContent===''", 10000), "người vào lớp: cuộc gọi của họ tự tắt");
+  ok(await A.until("document.getElementById('cstat').textContent===''", 15000), "người gọi thấy cuộc gọi kết thúc (đã báo cho họ)");
+  await Y2.ev("LopNhung.mo('tieng-anh-nguoi-lon.html','Thử')");
+  await goiRow(); await sleep(4000);
+  ok((await B.ev("document.querySelectorAll('#ringlist button').length")) === 0 && (await C.ev("document.querySelectorAll('#ringlist button').length")) === 0, "cả hai đang học: không ai bị đổ chuông");
+  await X2.ev("LopNhung.dong()"); await Y2.ev("LopNhung.dong()"); await sleep(1500);
+  await A.ev("document.getElementById('callend')&&document.getElementById('callend').click()"); await sleep(500);
+  await goiRow();
+  ok(!!(await aiDo()), "ra khỏi lớp: lại nhận được cuộc gọi");
 } finally { xong(); }
 console.log(fails ? "CÓ " + fails + " LỖI" : "TẤT CẢ ĐẠT");
 process.exit(fails ? 1 : 0);

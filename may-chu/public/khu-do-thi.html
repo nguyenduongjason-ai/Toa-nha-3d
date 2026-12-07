@@ -51,6 +51,11 @@
   .seg .btn.on{background:var(--acc)}
   #chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 4px;scrollbar-width:none;touch-action:pan-x}
   #chips::-webkit-scrollbar{display:none}
+  /* 2026-11-14: nút ở dưới phải có nền tối để chữ không chìm vào cảnh; màn rộng thì hàng địa điểm xuống dòng, không bị cắt */
+  #modes>.btn{background:var(--panel);border:1px solid rgba(255,255,255,.14);text-shadow:0 1px 2px rgba(0,0,0,.5)}
+  #chips .btn,.seg .btn{text-shadow:0 1px 2px rgba(0,0,0,.45)}
+  #chips .btn.on,#chips .btn.learn,.seg .btn.on{text-shadow:none}
+  @media (min-width:700px){#chips{flex-wrap:wrap;justify-content:center;overflow:visible}}
   #chips .btn{background:var(--panel);border:1px solid rgba(255,255,255,.14);min-height:42px;font-size:16.5px;flex:0 0 auto}
   #chips .btn.on{background:var(--acc);color:#052a2e;font-weight:bold}
   #joy{position:fixed;z-index:9;left:20px;bottom:calc(128px + var(--sa));width:132px;height:132px;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.32);touch-action:none;display:none}
@@ -86,7 +91,7 @@
   #story .si b{font-size:14px;color:var(--warm);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#story .si small{font-size:12px;color:var(--mute)}
   #story p,#story .note{display:none}
   body.story-on #bottom,body.story-on #acts{display:none!important}
-  #storyBtn,#enterA,#enter,#shopbtn{position:fixed;z-index:12;left:50%;bottom:calc(190px + var(--sa));transform:translateX(-50%);display:none}
+  #storyBtn,#enterA,#enterH,#enter,#shopbtn{position:fixed;z-index:12;left:50%;bottom:calc(190px + var(--sa));transform:translateX(-50%);display:none}
   #toast{position:fixed;z-index:12;left:50%;top:calc(76px + var(--st));transform:translateX(-50%);padding:6px 14px;border-radius:14px;font-size:16px;display:none}
   #help,#ref{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;background:rgba(5,14,20,.72);padding:16px}
   #help .box,#ref .box{max-width:560px;max-height:92vh;overflow:auto;border-radius:20px;padding:20px 22px;touch-action:pan-y}
@@ -182,9 +187,11 @@
 <button id="shopbtn" class="btn warm" style="display:none"></button>
 <a id="enter" class="btn warm" href="index.html">Vào Tòa nhà tri thức</a>
 <button id="enterA" class="btn warm" style="display:none">Vào Tòa nhà Amway</button>
+<button id="enterH" class="btn warm" style="display:none">Vào nhà</button>
 <div id="lift"><div class="box glass"><div class="dh"><b>Thang máy · chọn tầng</b><button class="btn round" id="liftClose">✕</button></div><div id="liftList"></div></div></div>
 <button id="storyBtn" class="btn warm" style="display:none">Nghe câu chuyện</button>
 <button id="learnBtn" class="btn acc" style="display:none">📚 Học tại màn hình</button>
+<button id="lopBtn" class="btn warm" style="display:none;position:fixed;z-index:12;left:50%;bottom:calc(250px + var(--sa,0px));transform:translateX(-50%)">🎓 Vào lớp học</button>
 <div id="story" class="glass">
   <div class="sb"><button class="btn" id="stPrev" title="Trạm trước">‹</button><button class="btn acc" id="stPause" title="Dừng / tiếp tục">⏸</button><button class="btn" id="stNext" title="Trạm kế">›</button><button class="btn" id="stVoice" title="Bật / tắt giọng đọc">🔊</button><span class="si"><b id="stTitle"></b><small id="stStep"></small></span><button class="btn round" id="stClose" title="Đóng">✕</button></div>
   <p id="stText"></p>
@@ -259,18 +266,24 @@
 <script src="tu-do/tu-do.js"></script>
 <script src="nhan-vat/ds.js"></script>
 <script src="nhan-vat-glb.js?v=20261109d"></script>
-<script src="chibi-nv.js?v=20261111"></script>
-<script src="kdt-the-gioi.js?v=20261109d"></script>
+<script src="chibi-nv.js?v=20261121a"></script>
+<script src="kdt-the-gioi.js?v=20261121a"></script>
 <script src="kdt-amway.js"></script>
 <script src="kdt-amway-cau-chuyen.js"></script>
 <script src="giong/manifest.js"></script>
 <script src="kdt-amway-trong.js"></script>
+<script src="kdt-nha-trong.js"></script>
 <script src="kdt-amway-hoc.js"></script>
+<script src="lop-nhung.js"></script>
 <script src="kdt-nguoi.js"></script>
-<script src="kdt-so-thu.js?v=20261109d"></script>
+<script src="kdt-so-thu.js?v=20261121c"></script>
+<script src="kdt-ca-phe.js?v=20261121c"></script>
+<script src="kdt-ca-phe-do.js?v=20261121c"></script>
+<script src="ca-phe-goi.js?v=20261120a"></script>
 <script src="so-thu/manifest.js?v=20261109d"></script>
-<script src="kdt-dep.js"></script>
+<script src="kdt-cay.js?v=20261121a"></script>
+<script src="kdt-dep.js?v=20261121a"></script>
 <script src="kdt-glb.js"></script>
-<script src="khu-do-thi.js?v=20261109d"></script>
+<script src="khu-do-thi.js?v=20261121a"></script>
 </body>
 </html>

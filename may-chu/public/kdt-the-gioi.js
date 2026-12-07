@@ -384,37 +384,79 @@ var KDT = (function () {
     const W2 = (a, b) => [hc * a - hs * b, hs * a + hc * b];                   // vectơ cục bộ của chợ -> thế giới
     const H2W = (lx, lz) => { const v = W2(lx, lz); return [hallC[0] + v[0], hallC[1] + v[1]]; };
     KDT.H2W = H2W;
-    const hall = new T.Group(); hall.position.set(hallC[0], 0, hallC[1]); hall.rotation.y = -hallAng; world.add(hall);
-    mats.vault = new T.MeshPhongMaterial({ color: 0xffffff, map: X.metal, specular: 0xffffff, shininess: 60, side: T.DoubleSide });
-    const vault = new T.Mesh(vaultGeo(46, 12.5, 0.95, 28), mats.vault); vault.castShadow = true; vault.receiveShadow = true; hall.add(vault);
-    mats.hallEnd = new T.MeshPhongMaterial({ color: 0x7fb7c9, specular: 0xffffff, shininess: 80, emissive: 0xffd9a0, emissiveIntensity: 0, side: T.DoubleSide }); KDT.glowMats.push(mats.hallEnd);
-    [-23, 23].forEach((x) => { const sh = new T.Shape(); sh.moveTo(-12.5, 0); sh.absellipse(0, 0, 12.5, 12.5 * 0.95, PI, 0, true); sh.lineTo(-12.5, 0); const em = new T.Mesh(new T.ShapeGeometry(sh, 16), mats.hallEnd); em.rotation.y = x > 0 ? PI / 2 : -PI / 2; em.position.set(x, 0, 0); hall.add(em); });
-    obb(hallC[0], hallC[1], -hallAng, 23.5, 12.5, "cho-mai-vom"); kout(hallC[0], hallC[1], -hallAng, 28, 17);
+    // (2026-11-14: đã bỏ sảnh mái vòm theo yêu cầu; chỉ còn sân chợ và các dãy sạp)
     const deckC = H2W(0, 20); flatRect(deckC[0], deckC[1], 100, 84, hallAng, 0.08, mkPaving(18, 15));     // sân chợ
     const stallGB = new GB(), awnCols = [0xe53935, 0xff9800, 0xfdd835, 0x43a047, 0x1e88e5, 0x8e24aa, 0xec407a, 0x26c6da];
     let colorI = 0;
     // một dãy mái che: S,E là toạ độ cục bộ của chợ; f=+1 mở về bên trái hướng đi S->E
-    function stallStrip(S, E, f, w) {
-      const dx = E[0] - S[0], dz = E[1] - S[1], len = Math.hypot(dx, dz), n = Math.max(1, Math.round(len / w)), ww = len / n, d = [dx / len, dz / len], fl = [d[1] * f, -d[0] * f];
-      const wd = W2(d[0], d[1]), wf = W2(fl[0], fl[1]), th = Math.atan2(wf[0], wf[1]);
-      for (let i = 0; i < n; i++) {
-        const w0 = H2W(S[0] + d[0] * (i + .5) * ww, S[1] + d[1] * (i + .5) * ww), col = awnCols[colorI++ % awnCols.length];
-        const cc = [w0[0] - wf[0] * 0.4, w0[1] - wf[1] * 0.4];                                 // tâm mái che
-        stallGB.add(UBOX, mm(mT(cc[0], 3.4, cc[1]), mRy(th), mRx(0.16), mS(ww - 0.12, 0.16, 5.4)), col);
-        stallGB.add(UBOX, mm(mT(cc[0] + wf[0] * 2.6, 3.0, cc[1] + wf[1] * 2.6), mRy(th), mS(ww - 0.12, 0.45, 0.1)), 0xffffff);        // diềm vải phía trước
-        [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach((c) => stallGB.box(cc[0] + wd[0] * c[0] * (ww / 2 - 0.25) + wf[0] * c[1] * 2.4, 1.5, cc[1] + wd[1] * c[0] * (ww / 2 - 0.25) + wf[1] * c[1] * 2.4, 0.12, 3, 0.12, 0, 0x90959b));
-        KDT.stalls.push({ slot: "G" + String(KDT.stalls.length + 1).padStart(2, "0"), x: w0[0] - wf[0] * 3.0, z: w0[1] - wf[1] * 3.0, yaw: th });                // chỗ người bán đứng
-        const bx = w0[0] - wf[0] * 2.2, bz = w0[1] - wf[1] * 2.2;
-        stallGB.add(UBOX, mm(mT(bx, 0.55, bz), mRy(th), mS(ww - 0.5, 1.1, 1.1)), 0xf1ece0);                                            // quầy
-        for (let k = 0; k < 4; k++) { const o = (k - 1.5) * (ww - 1.2) / 4; stallGB.box(bx + wd[0] * o, 1.28, bz + wd[1] * o, 0.5, 0.36, 0.5, th, pick(awnCols)); }   // hàng hóa
+    // ---- đường vòng cắt ngang chợ: gian nào nằm trên đường (kể cả vỉa hè và làn chạy) thì dời vào khoảng trống giữa chợ ----
+    function onRoad(x, z) {
+      const lp = KDT_LOOP_P(), pts = lp.p, tt = lp.t; let m = 1e9, j = 0;
+      for (let q = 0; q < pts.length; q++) { const e = Math.hypot(pts[q][0] - x, pts[q][1] - z); if (e < m) { m = e; j = q; } }
+      if (m > 40) return false; const t = tt[j], off = (x - pts[j][0]) * t[1] - (z - pts[j][1]) * t[0];
+      return off > -12.5 && off < 17;                      // vỉa hè -9..14 cộng nửa bề sâu mái che
+    }
+    function KDT_LOOP_P() { return KDT.loop; }
+    let slotNo = 0; const moved = [];
+    // dựng một gian: w0 = tâm gian (thế giới), wd = hướng dọc dãy, wf = hướng mở (thế giới), th = góc quay, ww = bề rộng
+    function buildStall(w0, wd, wf, th, ww, col, slot, gcols, idx) {
+      const cc = [w0[0] - wf[0] * 0.4, w0[1] - wf[1] * 0.4];                                 // tâm mái che
+      stallGB.add(UBOX, mm(mT(cc[0], 3.4, cc[1]), mRy(th), mRx(0.16), mS(ww - 0.12, 0.16, 5.4)), col);
+      stallGB.add(UBOX, mm(mT(cc[0] + wf[0] * 2.6, 3.0, cc[1] + wf[1] * 2.6), mRy(th), mS(ww - 0.12, 0.45, 0.1)), 0xffffff);        // diềm vải phía trước
+      [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach((c) => stallGB.box(cc[0] + wd[0] * c[0] * (ww / 2 - 0.25) + wf[0] * c[1] * 2.4, 1.5, cc[1] + wd[1] * c[0] * (ww / 2 - 0.25) + wf[1] * c[1] * 2.4, 0.12, 3, 0.12, 0, 0x90959b));
+      KDT.stalls.push({ slot: slot, x: w0[0] - wf[0] * 3.0, z: w0[1] - wf[1] * 3.0, yaw: th });                // chỗ người bán đứng
+      const bx = w0[0] - wf[0] * 2.2, bz = w0[1] - wf[1] * 2.2;
+      stallGB.add(UBOX, mm(mT(bx, 0.55, bz), mRy(th), mS(ww - 0.5, 1.1, 1.1)), 0xf1ece0);                                            // quầy
+      for (let k = 0; k < 4; k++) { const o = (k - 1.5) * (ww - 1.2) / 4; stallGB.box(bx + wd[0] * o, 1.28, bz + wd[1] * o, 0.5, 0.36, 0.5, th, gcols[k]); }   // hàng hóa
+      // ---- nội thất gian (KHÔNG dùng rnd/pick để không đổi bố cục nhà và địa chỉ) ----
+      const at = (a, b) => [w0[0] + wd[0] * a + wf[0] * b, w0[1] + wd[1] * a + wf[1] * b];    // a dọc dãy, b về phía mở (+) / phía sau (-)
+      const put = (a, b, y, sx, sy, sz, c) => { const p = at(a, b); stallGB.box(p[0], y, p[1], sx, sy, sz, th, c); };
+      const wood = 0x9a6b3f, dark = 0x5a4631, cream = 0xf6f1e4;
+      put(0, 0.2, 0.02, ww - 0.3, 0.04, 4.6, col);                                           // thảm sàn cùng màu mái
+      put(0, -2.2, 1.13, ww - 0.4, 0.07, 1.25, wood);                                        // mặt quầy gỗ
+      put(0, -1.6, 0.5, ww - 0.5, 0.9, 0.05, col);                                           // dải màu mặt trước quầy
+      put(0, -3.9, 1.3, ww - 0.3, 2.6, 0.1, cream);                                          // vách lưng gian
+      for (let s = 0; s < 3; s++) {                                                          // kệ 3 tầng + hàng hóa trên kệ
+        const y = 0.8 + s * 0.62;
+        put(0, -3.68, y, ww - 0.5, 0.05, 0.42, wood);
+        for (let k = 0; k < 4; k++) put((k - 1.5) * (ww - 1.1) / 4, -3.68, y + 0.2, 0.5, 0.34, 0.3, awnCols[(idx * 3 + s * 2 + k * 5) % awnCols.length]);
       }
-      const mid = H2W((S[0] + E[0]) / 2, (S[1] + E[1]) / 2), cx = mid[0] - wf[0] * 2.2, cz = mid[1] - wf[1] * 2.2, ang = Math.atan2(-wd[1], wd[0]);
-      obb(cx, cz, ang, len / 2, 0.8, "quay"); kout(cx, cz, ang, len / 2, 3);
+      put(-ww / 2 + 0.3, -3.68, 0.7, 0.06, 1.4, 0.42, dark); put(ww / 2 - 0.3, -3.68, 0.7, 0.06, 1.4, 0.42, dark);       // hai cột kệ
+      put(ww / 2 - 0.9, -2.2, 1.27, 0.34, 0.22, 0.3, 0x2f3338); put(ww / 2 - 0.9, -2.22, 1.42, 0.3, 0.1, 0.04, 0x9fd8ef);  // máy tính tiền
+      put(-ww / 2 + 0.9, -1.95, 1.24, 0.5, 0.1, 0.3, cream);                                 // bảng giá đặt trên quầy
+      put(0, -3.0, 0.22, 0.4, 0.44, 0.4, dark);                                              // ghế đẩu cho người bán
+      put(-ww / 2 + 0.55, -0.9, 0.2, 0.55, 0.4, 0.45, wood); put(-ww / 2 + 0.55, -0.9, 0.58, 0.45, 0.36, 0.38, wood);       // thùng hàng xếp chồng
+      put(ww / 2 - 0.55, 0.4, 0.55, 0.9, 0.06, 0.9, wood); put(ww / 2 - 0.55, 0.4, 0.27, 0.8, 0.5, 0.8, dark);             // bàn trưng bày nhỏ phía khách
+      for (let k = 0; k < 5; k++) put((k - 2) * ww / 6, 1.9, 2.95 - (k % 2) * 0.35, 0.05, 0.4 + (k % 2) * 0.35, 0.05, 0xffffff);   // dây treo hàng dưới diềm mái
+      for (let k = 0; k < 5; k++) put((k - 2) * ww / 6, 1.9, 2.55 - (k % 2) * 0.35, 0.28, 0.34, 0.1, awnCols[(idx + k * 3) % awnCols.length]);
+      put(-ww / 2 + 0.4, 1.0, 2.9, 0.16, 0.16, 0.16, 0xfff3c4); put(ww / 2 - 0.4, 1.0, 2.9, 0.16, 0.16, 0.16, 0xfff3c4); // bóng đèn dưới mái
+
+      const bcx = w0[0] - wf[0] * 2.2, bcz = w0[1] - wf[1] * 2.2, ang = Math.atan2(-wd[1], wd[0]);
+      obb(bcx, bcz, ang, ww / 2, 0.8, "quay"); kout(bcx, bcz, ang, ww / 2, 3);
+      obb(w0[0] - wf[0] * 3.9, w0[1] - wf[1] * 3.9, ang, ww / 2, 0.3, "vach-gian");
+    }
+    // một dãy mái che: S,E là toạ độ cục bộ của chợ; f=+1 mở về bên trái hướng đi S->E; list = các gian đã dời tới đây
+    function stallStrip(S, E, f, w, list, whole) {
+      const dx = E[0] - S[0], dz = E[1] - S[1], len = Math.hypot(dx, dz), n = list ? list.length : Math.max(1, Math.round(len / w)), ww = len / n, d = [dx / len, dz / len], fl = [d[1] * f, -d[0] * f];
+      const wd = W2(d[0], d[1]), wf = W2(fl[0], fl[1]), th = Math.atan2(wf[0], wf[1]);
+      let all = false; if (whole && !list) for (let i = 0; i < n; i++) { const q = H2W(S[0] + d[0] * (i + .5) * ww, S[1] + d[1] * (i + .5) * ww); if (onRoad(q[0], q[1])) all = true; }   // dãy bị cắt: dời cả dãy để khỏi còn gian lẻ loi
+      for (let i = 0; i < n; i++) {
+        const w0 = H2W(S[0] + d[0] * (i + .5) * ww, S[1] + d[1] * (i + .5) * ww);
+        let col, slot, gcols;
+        if (list) { col = list[i].col; slot = list[i].slot; gcols = list[i].gcols; }
+        else {
+          col = awnCols[colorI++ % awnCols.length]; slot = "G" + String(++slotNo).padStart(2, "0"); gcols = [pick(awnCols), pick(awnCols), pick(awnCols), pick(awnCols)];   // rnd gọi đủ như cũ dù gian có bị dời hay không
+          if (all || onRoad(w0[0], w0[1])) { moved.push({ slot: slot, col: col, gcols: gcols }); continue; }
+        }
+        buildStall(w0, wd, wf, th, ww, col, slot, gcols, list ? i + 20 : i);
+      }
     }
     stallStrip([-26, 25], [26, 25], 1, 4.6);        // dãy trước sảnh, mở về phía vòm
     stallStrip([-26, 33], [26, 33], -1, 4.6);       // dãy lưng, mở ra phía trước
     stallStrip([-30, 9], [-54, 33], 1, 4.6);        // cánh trái
-    stallStrip([32, 8], [56, 30], -1, 4.6);         // cánh phải
+    stallStrip([32, 8], [56, 30], -1, 4.6, null, true);         // cánh phải (đường cắt qua nên dời cả cánh)
+    if (moved.length) { const hw = moved.length * 4.6 / 2; stallStrip([-hw, 12], [hw, 12], -1, 4.6, moved); }     // các gian bị đường cắt: dời vào chỗ trống giữa chợ (nơi từng có vòm)
+    KDT.stalls.sort((a, b) => (a.slot < b.slot ? -1 : 1));
     mats.stall = L(0xffffff, { vertexColors: true, side: T.DoubleSide }); addGB(stallGB, mats.stall, true);
     KDT.areas.market = [{ c: H2W(0, 18), ang: hallAng, rx: 22, rz: 4 }, { c: H2W(0, 41), ang: hallAng, rx: 24, rz: 3.5 }];
     // bãi đỗ xe
@@ -432,7 +474,9 @@ var KDT = (function () {
     // ---- Tòa nhà Amway (hệ thống 7Well), file kdt-amway.js; không dùng rnd nên không đổi bố cục nhà ----
     if (KDT.buildAmway) KDT.buildAmway({ T: T, world: world, L: L, lay: lay, canvasTex: canvasTex, flatRect: flatRect, obb: obb, kout: kout, mkPaving: mkPaving, glowMats: KDT.glowMats, mats: mats });
     // ---- Sở thú của bé (kdt-so-thu.js): phía nam đường vòng, ngoài vùng nhà phố, không dùng rnd ----
+    if (KDT.buildHouse) KDT.buildHouse({ T: T, world: world, canvasTex: canvasTex });      // nội thất nhà phố (không dùng rnd)
     if (KDT.buildZoo) KDT.buildZoo({ T: T, world: world, L: L, lay: lay, canvasTex: canvasTex, obb: obb, kout: kout, mats: mats });
+    if (KDT.buildCafe) KDT.buildCafe({ T: T, world: world, L: L, lay: lay, canvasTex: canvasTex, obb: obb, kout: kout, mats: mats });   // quán cà phê (không dùng rnd)
 
     // ---- lấp đầy các khối nhà phố còn trống (các cặp dãy lưng sát lưng, cách nhau 39 m, chung một con đường) ----
     kout(deckC[0], deckC[1], -hallAng, 52, 44); kout(towC[0] + towF[0] * 15, towC[1] + towF[1] * 15, towTh, 23, 19);
@@ -453,7 +497,37 @@ var KDT = (function () {
     KDT.roads = roads;
 
     // ---- cây (instanced) ----
-    function treeGeo() { const g = new GB(); g.add(new T.CylinderGeometry(0.18, 0.28, 3.2, 6), mT(0, 1.6, 0), 0x6b4a2f); g.add(new T.IcosahedronGeometry(1, 1), mm(mT(0, 4.6, 0), mS(2.3, 2.1, 2.3)), 0x58a84a); g.add(new T.IcosahedronGeometry(1, 0), mm(mT(0.9, 3.9, 0.3), mS(1.3, 1.1, 1.3)), 0x4a9a40); return g.build(); }
+    // cây chuyên nghiệp hơn: chân loe + cành, tán gồm nhiều cụm méo nhẹ (low-poly có mặt phẳng), màu tối ở trong/dưới, sáng ở trên
+    const hsh = (a, b, c) => { const s = Math.sin(a * 127.1 + b * 311.7 + c * 74.7) * 43758.5453; return s - Math.floor(s); };
+    function blob(g, cx, cy, cz, rx, ry, rz, color, seed) {
+      const geo = new T.IcosahedronGeometry(1, 1).toNonIndexed(), p = geo.attributes.position.array;
+      for (let i = 0; i < p.length; i += 3) { const k = 0.82 + 0.36 * hsh(Math.round(p[i] * 50) + seed, Math.round(p[i + 1] * 50), Math.round(p[i + 2] * 50)); p[i] *= k; p[i + 1] *= k * 0.9; p[i + 2] *= k; }
+      geo.computeVertexNormals();
+      g.add(geo, mm(mT(cx, cy, cz), mS(rx, ry, rz)), color);
+    }
+    function shadeCanopy(geo, y0, y1) { // tán: dưới/gần thân tối hơn, đỉnh sáng hơn
+      const p = geo.attributes.position.array, c = geo.attributes.color.array;
+      for (let i = 0; i < p.length; i += 3) { if (p[i + 1] < y0) continue; const t = Math.min(1, Math.max(0, (p[i + 1] - y0) / (y1 - y0))); const f = 0.62 + 0.55 * t; c[i] = Math.min(1, c[i] * f); c[i + 1] = Math.min(1, c[i + 1] * f); c[i + 2] = Math.min(1, c[i + 2] * f * (0.92 + 0.1 * t)); }
+      geo.attributes.color.needsUpdate = true; return geo;
+    }
+    function trunk(g, h) { // thân thon, chân loe, 3 cành đỡ tán
+      g.add(new T.CylinderGeometry(0.15, 0.3, h, 7), mT(0, h / 2, 0), 0x5e4129);
+      g.add(new T.CylinderGeometry(0.3, 0.55, 0.5, 7), mT(0, 0.25, 0), 0x57391f);
+      for (let i = 0; i < 3; i++) { const a = i * 2.1 + 0.4; g.add(new T.CylinderGeometry(0.05, 0.12, 1.7, 5), mm(mT(0, h - 0.7, 0), mRy(a), mRz(0.7), mT(0, 0.8, 0)), 0x5e4129); }
+    }
+    function treeGeo() { // cây lá rộng
+      const g = new GB(); trunk(g, 3.4);
+      blob(g, 0, 5.0, 0, 2.2, 1.8, 2.2, 0x4f9a43, 1);
+      blob(g, 1.3, 4.2, 0.5, 1.5, 1.2, 1.4, 0x3f8838, 2); blob(g, -1.2, 4.3, -0.6, 1.5, 1.25, 1.45, 0x428c3a, 3);
+      blob(g, 0.3, 4.0, -1.4, 1.3, 1.1, 1.3, 0x3a7f34, 4); blob(g, -0.4, 4.1, 1.4, 1.3, 1.1, 1.3, 0x448f3c, 5);
+      blob(g, -0.3, 6.1, 0.3, 1.5, 1.1, 1.5, 0x6bb856, 6); blob(g, 0.9, 5.8, -0.4, 1.0, 0.8, 1.0, 0x62ae4f, 7);
+      return shadeCanopy(g.build(), 3.0, 7.0);
+    }
+    function pineGeo() { // cây lá kim / tùng
+      const g = new GB(); trunk(g, 2.4);
+      [[2.0, 3.0, 2.4, 0x2f7a3e], [1.7, 2.8, 4.1, 0x2c7339], [1.35, 2.6, 5.7, 0x2f7d3f], [0.95, 2.4, 7.2, 0x3a8c48], [0.55, 2.0, 8.5, 0x4a9d54]].forEach((c, i) => g.add(new T.ConeGeometry(c[0], c[1], 8 + (i % 2)), mm(mT(0, c[2], 0), mRy(i * 0.5)), c[3]));
+      return shadeCanopy(g.build(), 2.0, 9.5);
+    }
     function palmGeo() { const g = new GB(); g.add(new T.CylinderGeometry(0.13, 0.22, 7, 7), mT(0, 3.5, 0), 0x8a6b4a);
       for (let i = 0; i < 8; i++) { const a = i / 8 * 2 * PI; g.add(new T.ConeGeometry(0.55, 4.4, 4), mm(mT(0, 7, 0), mRy(a), mRz(-1.2), mT(0, 2.1, 0), mS(1, 1, 0.28)), i % 2 ? 0x3d8f3a : 0x4aa243); }
       g.add(new T.SphereGeometry(0.35, 6, 5), mT(0, 7, 0), 0x6b5a2a); return g.build(); }
@@ -477,13 +551,44 @@ var KDT = (function () {
     // cọ quanh hồ bơi và hồ giữa
     for (let i = 0; i < 16; i++) { const lx = -POOL.L / 2 - 4 + i * (POOL.L + 8) / 15, sd = i % 2 ? 1 : -1, lz = sd * (POOL.W / 2 + 10.5 + rnd() * 2); palms.push({ x: POOL.cx + lx * Math.cos(pAng) - lz * Math.sin(pAng), y: 0, z: POOL.cz + lx * Math.sin(pAng) + lz * Math.cos(pAng), ry: rnd() * 6, s: rr(0.9, 1.25) }); }
     const lk = waterPolys[0].poly; for (let i = 0; i < lk.length; i += 3) { const p = lk[i]; if (rnd() < 0.5) { const o = offsetPoly([p, lk[(i + 1) % lk.length], lk[(i + 2) % lk.length]], 7)[0]; palms.push({ x: o[0], y: 0, z: o[1], ry: rnd() * 6, s: rr(0.8, 1.2) }); } }
-    const tcol = [new T.Color(0xffffff), new T.Color(0xe8f5e0), new T.Color(0xf4ffe9), new T.Color(0xd8ebc8), new T.Color(0xeaf0d0)];
-    const trm = new T.InstancedMesh(treeGeo(), treeMat, trees.length); const dummy = new T.Object3D();
-    trees.forEach((o, i) => { dummy.position.set(o.x, 0, o.z); dummy.rotation.set(0, o.ry, 0); dummy.scale.setScalar(o.s); dummy.updateMatrix(); trm.setMatrixAt(i, dummy.matrix); trm.setColorAt(i, tcol[i % tcol.length]); });
-    trm.castShadow = !opt.low && !opt.touch; trm.receiveShadow = false; world.add(trm); KDT.treeMesh = trm; KDT.treeCount = trees.length;
+    const tcol = [new T.Color(0xffffff), new T.Color(0xe8f5e0), new T.Color(0xf4ffe9), new T.Color(0xd8ebc8), new T.Color(0xeaf0d0), new T.Color(0xf2f5b8), new T.Color(0xc9e0d0), new T.Color(0xffe9b0)];
+    // chia 78% lá rộng, 22% lá kim; mỗi cây tỉ lệ cao/rộng hơi khác nhau
+    const treesB = [], treesP = []; trees.forEach((o, i) => (hsh(o.x, o.z, i) < 0.22 ? treesP : treesB).push(o));
+    const dummy = new T.Object3D();
+    function plant(list, geo) {
+      const m = new T.InstancedMesh(geo, treeMat, list.length);
+      list.forEach((o, i) => { const w = 0.85 + 0.3 * hsh(o.z, o.x, 3), h = 0.9 + 0.3 * hsh(o.x, o.z, 9); dummy.position.set(o.x, 0, o.z); dummy.rotation.set(0, o.ry, 0); dummy.scale.set(o.s * w, o.s * h, o.s * w); dummy.updateMatrix(); m.setMatrixAt(i, dummy.matrix); m.setColorAt(i, tcol[i % tcol.length]); });
+      m.castShadow = !opt.low && !opt.touch; m.receiveShadow = false; world.add(m); return m;
+    }
+    const trm = plant(treesB, treeGeo()), pnm = plant(treesP, pineGeo()); KDT.treeMesh = trm; KDT.treeCount = trees.length;
+    KDT.cay = { rong: trm, kim: pnm, mat: treeMat, opt: opt };   // kdt-cay.js dùng để chia cây 3 cấp xa-gần (2026-11-21)
     const plm = new T.InstancedMesh(palmGeo(), treeMat, palms.length);
     palms.forEach((o, i) => { dummy.position.set(o.x, 0, o.z); dummy.rotation.set(0, o.ry, 0); dummy.scale.setScalar(o.s); dummy.updateMatrix(); plm.setMatrixAt(i, dummy.matrix); });
     plm.castShadow = !opt.low && !opt.touch; world.add(plm);
+    // ---- cho sinh động: bụi cây, bồn hoa, ghế đá, thùng rác (đều là instanced, nhẹ) ----
+    const bushes = [], flowers = [], benches = [], bins = [];
+    // bụi cây quanh gốc ~40% cây
+    trees.forEach((o, i) => { if (hsh(o.x, o.z, 21) > 0.4) return; const n = 1 + (i % 2); for (let k = 0; k < n; k++) { const a = hsh(o.x, o.z, k) * 6.28, d = 1.6 + hsh(o.z, o.x, k) * 1.4, x = o.x + Math.cos(a) * d, z = o.z + Math.sin(a) * d; if (blockedFast(x, z, 0)) continue; bushes.push({ x: x, z: z, ry: a, sx: 0.8 + hsh(x, z, 1) * 0.7, sy: 0.7 + hsh(z, x, 2) * 0.6 }); } });
+    // bồn hoa / bụi hoa ven đường chính
+    for (let s = 20; s < loop.len; s += 38) { const q = loop.at(s, 12.4); bushes.push({ x: q.x, z: q.z, ry: 0, sx: 1.5, sy: 0.55 }); for (let k = 0; k < 7; k++) flowers.push({ x: q.x + (hsh(s, k, 1) - 0.5) * 2.4, z: q.z + (hsh(s, k, 2) - 0.5) * 2.4, y: 0.5 + hsh(s, k, 3) * 0.25 }); }
+    // vườn hoa trong công viên
+    for (let i = 0; i < 16; i++) { const lx = (hsh(i, 1, 5) - 0.5) * 38, lz = (hsh(i, 2, 5) - 0.5) * 18, x = parkC[0] + lx * Math.cos(parkAng) - lz * Math.sin(parkAng), z = parkC[1] + lx * Math.sin(parkAng) + lz * Math.cos(parkAng); bushes.push({ x: x, z: z, ry: i, sx: 1.2, sy: 0.5 }); for (let k = 0; k < 14; k++) flowers.push({ x: x + (hsh(i, k, 6) - 0.5) * 2.2, z: z + (hsh(i, k, 7) - 0.5) * 2.2, y: 0.45 + hsh(i, k, 8) * 0.2 }); }
+    // ghế đá + thùng rác dọc đường chính và công viên
+    for (let s = 40; s < loop.len; s += 76) { const q = loop.at(s, 12.9), ang = Math.atan2(-q.tz, q.tx); benches.push({ x: q.x, z: q.z, ry: ang }); const q2 = loop.at(s + 4, 12.9); bins.push({ x: q2.x, z: q2.z }); }
+    for (let i = 0; i < 6; i++) { const lx = -16 + i * 6.4, lz = (i % 2 ? 1 : -1) * 8; benches.push({ x: parkC[0] + lx * Math.cos(parkAng) - lz * Math.sin(parkAng), z: parkC[1] + lx * Math.sin(parkAng) + lz * Math.cos(parkAng), ry: parkAng + (i % 2 ? PI : 0) }); }
+    function bushGeo() { const g = new GB(); blob(g, 0, 0.55, 0, 0.9, 0.7, 0.9, 0x3f8f3a, 11); blob(g, 0.6, 0.45, 0.3, 0.6, 0.5, 0.6, 0x4a9d42, 12); blob(g, -0.55, 0.45, -0.25, 0.6, 0.5, 0.6, 0x37822f, 13); return shadeCanopy(g.build(), 0.0, 1.2); }
+    function flowerGeo() { const g = new GB(); g.add(new T.IcosahedronGeometry(0.14, 0), mT(0, 0, 0), 0xffffff); return g.build(); }
+    function benchGeo() { const g = new GB(); g.box(0, 0.5, 0, 1.8, 0.08, 0.5, 0, 0x8a5a33); g.box(0, 0.85, -0.22, 1.8, 0.4, 0.06, 0, 0x8a5a33); g.box(-0.8, 0.25, 0, 0.08, 0.5, 0.45, 0, 0x2f3338); g.box(0.8, 0.25, 0, 0.08, 0.5, 0.45, 0, 0x2f3338); return g.build(); }
+    function binGeo() { const g = new GB(); g.add(new T.CylinderGeometry(0.28, 0.24, 0.85, 8), mT(0, 0.43, 0), 0x2f6b46); g.add(new T.CylinderGeometry(0.3, 0.3, 0.06, 8), mT(0, 0.88, 0), 0x244f35); return g.build(); }
+    function scatter(list, geo, colorFn, scaleFn) {
+      if (!list.length) return; const m = new T.InstancedMesh(geo, treeMat, list.length);
+      list.forEach((o, i) => { const sc = scaleFn ? scaleFn(o) : [1, 1, 1]; dummy.position.set(o.x, o.y || 0, o.z); dummy.rotation.set(0, o.ry || 0, 0); dummy.scale.set(sc[0], sc[1], sc[2]); dummy.updateMatrix(); m.setMatrixAt(i, dummy.matrix); if (colorFn) m.setColorAt(i, colorFn(i)); });
+      m.castShadow = false; m.receiveShadow = false; world.add(m);
+    }
+    const fcol = [0xff5a7a, 0xffd23f, 0xffffff, 0xff8a3d, 0xb266ff, 0xff3b3b].map((c) => new T.Color(c));
+    scatter(bushes, bushGeo(), null, (o) => [o.sx, o.sy, o.sx]);
+    scatter(flowers, flowerGeo(), (i) => fcol[i % fcol.length], () => [0.7, 0.7, 0.7]);
+    scatter(benches, benchGeo(), null); scatter(bins, binGeo(), null);
     // thân cây cũng cản đường người đi bộ: dùng vòng tròn nhỏ cho cây gần đường đi? (bỏ qua để nhẹ)
 
     // ---- đèn đường ----
@@ -515,13 +620,14 @@ var KDT = (function () {
     KDT.fx = { jets: jets, boats: boats };
     const nhaM = [(P(208, 148)[0] + P(186, 218)[0]) / 2 + 20, (P(208, 148)[1] + P(186, 218)[1]) / 2 + 40];
     const trackPt = loop.at(loop.len * 0.34, 8.5);
-    Z.push({ id: "toan-canh", ten: "Toàn cảnh", gan: "Nhìn từ trên cao như ảnh phối cảnh.", mota: "Toàn khu: hồ giữa, hồ bơi và câu lạc bộ ở trung tâm, chợ mái vòm phía đông bắc, tháp kính 10 tầng bên phải, các dãy nhà phố mái đỏ và mái xám xung quanh, đường chạy đỏ xanh uốn quanh khu.", target: [0, 0, -183], dist: 195, yaw: 0, pitch: 19, spawn: [loop.at(loop.len * 0.46, 15).x, loop.at(loop.len * 0.46, 15).z, 0] });
+    Z.push({ id: "toan-canh", ten: "Toàn cảnh", gan: "Nhìn từ trên cao như ảnh phối cảnh.", mota: "Toàn khu: hồ giữa, hồ bơi và câu lạc bộ ở trung tâm, chợ phía đông bắc, tháp kính 10 tầng bên phải, các dãy nhà phố mái đỏ và mái xám xung quanh, đường chạy đỏ xanh uốn quanh khu.", target: [0, 0, -183], dist: 195, yaw: 0, pitch: 19, spawn: [loop.at(loop.len * 0.46, 15).x, loop.at(loop.len * 0.46, 15).z, 0] });
     Z.push({ id: "ho-boi", ten: "Hồ bơi", gan: "Hồ bơi dài và hồ trẻ em.", mota: "Hồ bơi dài khoảng 52 m cùng hồ tròn nhỏ cho trẻ em. Quanh hồ có ghế nằm, dù che nắng và hàng cọ. Bạn có thể bước xuống hồ và bơi.", target: [POOL.cx, 0, POOL.cz], dist: 62, yaw: 24, pitch: 30, spawn: [pw(-6, 14.5)[0], pw(-6, 14.5)[1], Math.atan2(-pn[0], -pn[1])] });
     Z.push({ id: "cau-lac-bo", ten: "Câu lạc bộ", gan: "Nhà kính hai tầng cạnh hồ bơi.", mota: "Nhà câu lạc bộ hai tầng: tầng trệt kính nhìn ra hồ bơi, tầng trên trắng nhô ra, mái bằng. Chỗ sinh hoạt chung của cư dân.", target: [clubC[0], 4, clubC[1]], dist: 70, yaw: 30, pitch: 20, spawn: [clubC[0] - pn[0] * 22, clubC[1] - pn[1] * 22, 0] });
     Z.push({ id: "thap", ten: "Nơi học tập", gan: "Tòa nhà tri thức: tháp kính xanh 10 tầng.", mota: "NƠI HỌC TẬP của khu là Tòa nhà tri thức, tháp kính xanh 10 tầng ở phía đông, cạnh đường vòng và gần câu lạc bộ. Đứng trước cửa rồi bấm “Vào Tòa nhà tri thức” để vào bản 3D bên trong 10 tầng (học, sức khỏe, sắc đẹp, quan hệ, tài chính, nội tâm, chợ…).", target: [towC[0], 20, towC[1]], dist: 118, yaw: 38, pitch: 14, spawn: [KDT.tower.door[0] + towF[0] * 4, KDT.tower.door[1] + towF[1] * 4, Math.atan2(-towF[0], -towF[1])], link: "index.html" });
     if (KDT.amway) { const A = KDT.amway; Z.push({ id: "amway", ten: "Tòa nhà Amway", gan: "Tòa nhà 10 tầng của hệ thống 7Well.", mota: KDT.AMWAY_INFO.mota, target: [A.x, 22, A.z], dist: 120, yaw: 40, pitch: 15, spawn: [A.door[0] + A.f[0] * 4, A.door[1] + A.f[1] * 4, Math.atan2(-A.f[0], A.f[1])] }); }
     if (KDT.zoo) Z.push(KDT.zoo.zone);
-    Z.push({ id: "cho", ten: "Chợ", gan: "Chợ mái vòm và dãy mái che nhiều màu.", mota: "Sảnh chợ mái vòm bạc ở giữa, bao quanh là các dãy sạp mái che đỏ, cam, vàng, xanh. Bãi đỗ xe ở phía trước. Người bán và người mua đang đi lại.", target: [hallC[0] + 2, 3, hallC[1] + 20], dist: 88, yaw: -8, pitch: 26, spawn: [H2W(0, 20)[0], H2W(0, 20)[1], 0] });
+    if (KDT.cafe) Z.push(KDT.cafe.zone);
+    Z.push({ id: "cho", ten: "Chợ", gan: "Dãy sạp mái che nhiều màu có nội thất.", mota: "Các dãy sạp mái che đỏ, cam, vàng, xanh, mỗi gian có quầy, kệ hàng và đèn. Bãi đỗ xe ở phía trước. Người bán và người mua đang đi lại.", target: [hallC[0] + 2, 3, hallC[1] + 20], dist: 88, yaw: -8, pitch: 26, spawn: [H2W(0, 20)[0], H2W(0, 20)[1], 0] });
     Z.push({ id: "duong-chay", ten: "Đường chạy bộ", gan: "Làn đỏ xanh uốn quanh khu.", mota: "Đường vòng quanh khu có làn chạy bộ đỏ viền xanh, vỉa hè hai bên và đèn đường. Có người chạy bộ và đi dạo suốt ngày.", target: [trackPt.x, 0, trackPt.z], dist: 62, yaw: 20, pitch: 26, spawn: [trackPt.x, trackPt.z, Math.atan2(trackPt.tx, -trackPt.tz)] });
     Z.push({ id: "ho-giua", ten: "Hồ trung tâm", gan: "Hồ cong, đường dạo và cọ.", mota: "Hồ cảnh quan ở giữa khu, viền đá sáng, quanh hồ trồng cọ và cây xanh. Hai bên là các dãy nhà phố nhìn ra mặt nước.", target: [lcx, 0, lcz], dist: 100, yaw: -22, pitch: 24, spawn: [lcx + 34, lcz + 38, 0] });
     Z.push({ id: "nha-pho", ten: "Nhà phố", gan: "Dãy nhà liền kề 3 tầng.", mota: "Nhà phố liền kề 3 tầng, tầng trệt kinh doanh, mái ngói đỏ và mái xám xen kẽ, đường nội khu rộng có cây xanh hai bên.", target: [nhaM[0], 4, nhaM[1]], dist: 90, yaw: 62, pitch: 22, spawn: [nhaM[0] + 16, nhaM[1] + 20, 0] });
@@ -541,6 +647,7 @@ var KDT = (function () {
     ];
     if (KDT.amwayGuides) KDT.guides.push.apply(KDT.guides, KDT.amwayGuides);
     if (KDT.zoo) KDT.guides.push(KDT.zoo.guide);
+    if (KDT.cafe) KDT.guides.push(KDT.cafe.guide);
     KDT.houseRows = KDT.houseCount;
 
     // chỉnh vật liệu cho thời gian trong ngày

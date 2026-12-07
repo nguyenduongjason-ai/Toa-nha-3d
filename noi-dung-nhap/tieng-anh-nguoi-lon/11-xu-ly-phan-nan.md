@@ -19,6 +19,20 @@ Xin lỗi đúng mức: "I'm sorry." (bình thường), "I'm very sorry for the 
 ## Bài tập nhỏ
 Nhớ lại một lần khách phàn nàn thật với bạn. Viết lại bằng tiếng Anh 4 câu theo thứ tự: lắng nghe, xin lỗi, kiểm tra, đưa cách giải quyết.
 
+## Từ vựng cốt lõi
+- sorry | xin lỗi | I'm so sorry about that.
+- problem | vấn đề | What is the problem?
+- mistake | sai sót | It was our mistake.
+- wrong | sai | You sent the wrong size.
+- fix | sửa | We will fix it today.
+- replace | thay thế, đổi | We will replace it for free.
+- wait | chờ | Sorry to keep you waiting.
+- understand | hiểu | I understand how you feel.
+- help | giúp | How can I help you?
+- solve | giải quyết | Let me solve this for you.
+- apologize | xin lỗi (trang trọng) | We apologize for the delay.
+- refund | hoàn tiền | We can give you a full refund.
+
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js
   "ta-11": {

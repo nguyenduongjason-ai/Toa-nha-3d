@@ -19,6 +19,20 @@ Nghe không kịp thì đừng giả vờ hiểu. Ba câu cứu nguy cô dặn t
 ## Bài tập nhỏ
 Tự đóng hai vai, viết một cuộc gọi 6 câu: chào, xin gặp một người, hẹn một ngày và giờ, cảm ơn. Đọc to như đang gọi thật, nhớ dùng ít nhất một câu cứu nguy ở Đoạn 4.
 
+## Từ vựng cốt lõi
+- phone | điện thoại | Can I have your phone number?
+- message | tin nhắn, lời nhắn | Can I leave a message?
+- available | rảnh, có mặt | Are you available on Monday?
+- busy | bận | Sorry, I'm busy now.
+- meeting | cuộc họp | Let's have a meeting on Friday.
+- free | rảnh | Are you free tomorrow afternoon?
+- back | lại (gọi lại) | I will call you back.
+- moment | một lát | Just a moment, please.
+- number | số | My number is 0903 123 456.
+- arrange | sắp xếp | Let's arrange a time to meet.
+- confirm | xác nhận | I'm calling to confirm our meeting.
+- speak | nói chuyện | May I speak to Mr. Nam?
+
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js
   "ta-6": {

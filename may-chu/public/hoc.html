@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vào học nhanh</title>
+<!-- Cổng học nhẹ: KHÔNG nạp three.js, không dựng tòa nhà 3D, không kết nối phòng chung. Chỉ là danh sách lớp trong lop.json.
+     Ai muốn đi dạo trong tòa nhà thì bấm liên kết cuối trang (index.html). -->
+<style>
+:root{--nen:#f6f1e7;--giay:#fffdf8;--chu:#2a2118;--nhat:#6d5f4f;--vien:#e2d6c0;--chinh:#1f5f9e}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--nen);color:var(--chu);font-family:"Times New Roman",Times,serif;font-size:19px;line-height:1.5}
+header{background:#2a3f5c;color:#fff;padding:12px 16px}
+header h1{margin:0;font-size:22px}header p{margin:2px 0 0;font-size:15px;opacity:.9}
+main{max-width:760px;margin:0 auto;padding:14px 16px 50px}
+h2{font-size:20px;margin:20px 0 8px;color:var(--nhat)}
+a.the{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit;background:var(--giay);border:1px solid var(--vien);border-radius:12px;padding:12px 14px;margin:0 0 10px;min-height:64px}
+a.the:hover,a.the:focus{border-color:var(--chinh)}
+a.the i{font-style:normal;font-size:32px;flex:none}
+a.the b{display:block;font-size:19px}a.the small{display:block;font-size:15px;color:var(--nhat)}
+.nhap{display:inline-block;font-size:12px;background:#fde8e8;color:#9b2d22;border-radius:8px;padding:0 6px;margin-left:6px;vertical-align:middle}
+.cuoi{margin-top:26px;font-size:16px;color:var(--nhat);border-top:1px solid var(--vien);padding-top:12px}
+.cuoi a{color:var(--chinh)}
+</style></head>
+<body>
+<header><h1>📚 Vào học nhanh</h1><p>Trang nhẹ như một trang web thường: không dựng tòa nhà 3D nên máy không nóng.</p></header>
+<main id="m"><p>Đang tải danh sách lớp…</p></main>
+<script>
+"use strict";
+(function () {
+  const m = document.getElementById("m");
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const cuoi = '<p class="cuoi">Muốn đi dạo, gặp mọi người trong tòa nhà 3D? <a href="index.html">Vào tòa nhà 3D</a> (máy sẽ nặng hơn).</p>';
+  fetch("lop.json").then((r) => r.json()).then((j) => {
+    const nhom = {};
+    (j.lop || []).forEach((l) => { (nhom[l.nhom || "Lớp học"] = nhom[l.nhom || "Lớp học"] || []).push(l); });
+    let h = "";
+    Object.keys(nhom).forEach((n) => {
+      h += "<h2>" + esc(n) + "</h2>";
+      nhom[n].forEach((l) => {
+        const u = l.url + (l.url.indexOf("?") >= 0 ? "&" : "?") + "tu=hoc";
+        h += '<a class="the" href="' + esc(u) + '"><i>' + esc(l.icon || "📖") + "</i><span><b>" + esc(l.ten) + (l.nhap ? '<span class="nhap">bản nháp</span>' : "") + "</b><small>" + esc(l.mo_ta || "") + "</small></span></a>";
+      });
+    });
+    m.innerHTML = h + cuoi;
+  }).catch(() => { m.innerHTML = '<p>Không tải được danh sách lớp. Kiểm tra mạng rồi tải lại trang.</p>' + cuoi; });
+})();
+</script>
+</body></html>

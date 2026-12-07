@@ -50,7 +50,7 @@ async function main() {
   assert.ok(info.people >= 60, "phải có người, có " + info.people);
   assert.ok(info.cars >= 10, "phải có xe");
   buoc(info.houses + " nhà, " + info.trees + " cây, " + info.people + " người, " + info.cars + " xe, " + info.calls + " lệnh vẽ");
-  assert.equal(await ev("document.querySelectorAll('#chips .btn').length"), 12, "11 nút khu (có Sở thú) + nút Nơi học tập");
+  assert.equal(await ev("document.querySelectorAll('#chips .btn').length"), 13, "12 nút khu (có Sở thú, Quán cà phê) + nút Nơi học tập");
   assert.equal(await ev("KDT_APP.state().mode"), "orbit");
 
   console.log("2. Kéo chuột để xoay, lăn chuột để phóng to");
@@ -90,7 +90,7 @@ async function main() {
   await waitFor("KDT_APP.fov()>56", "góc nhìn rộng hơn khi vào mắt người", 15000);
   assert.equal(await ev("document.body.classList.contains('fpv')"), true, "có viền mờ mắt người");
   const q0 = await ev("[KDT_APP.state().P.x,KDT_APP.state().P.z]");
-  await mouse("mousePressed", 640, 600); await mouse("mouseReleased", 640, 600);
+  await mouse("mousePressed", 640, 480); await mouse("mouseReleased", 640, 480);   // y=480: dưới đó là hàng nút địa điểm (13 nút từ 2026-11-20)
   const dest = await ev("JSON.stringify(KDT_APP.state().P.dest)"); assert.notEqual(dest, "null", "bấm mặt đất thì đặt điểm đến");
   await waitFor("!KDT_APP.state().P.dest", "tới nơi hoặc dừng", 60000).catch(() => {});
   const q1 = await ev("[KDT_APP.state().P.x,KDT_APP.state().P.z]"); assert.ok(Math.hypot(q1[0] - q0[0], q1[1] - q0[1]) > 1.5, "nhân vật tự đi tới điểm đã bấm");

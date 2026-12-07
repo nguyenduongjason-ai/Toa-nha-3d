@@ -1,0 +1,24 @@
+Mo hinh 3D cac con thu trong So thu cua be (tai tu poly.pizza, giay phep Creative Commons Attribution 3.0 - CC BY 3.0, duoc dung ca muc dich thuong mai khi ghi cong tac gia).
+Giay phep: https://creativecommons.org/licenses/by/3.0/
+
+Voi (Elephant)            - Poly by Google - https://poly.pizza/m/a27MA0rXyyj
+Huou cao co (Giraffe)     - Poly by Google - https://poly.pizza/m/80w8kwQU0QH
+Ngua van (Zebra)          - Poly by Google - https://poly.pizza/m/8Ut7mhb-aqK
+Su tu (Lion)              - Poly by Google - https://poly.pizza/m/3XAJojWxSWz
+Khi (Capuchin)            - Poly by Google - https://poly.pizza/m/29hG1_J1Uiq
+Ho (Tiger)                - Poly by Google - https://poly.pizza/m/5A3w06FXUup
+Gau truc (Panda)          - Poly by Google - https://poly.pizza/m/2T6A0o4Kq2h
+Chim canh cut (Penguin)   - Poly by Google - https://poly.pizza/m/fBXvsC6pe_V
+Hong hac (Flamingo)       - Khmara Sergey (Хмара Сергей) - https://poly.pizza/m/5hUIvLVFqet
+Tho (Rabbit)              - Poly by Google - https://poly.pizza/m/9OBTRVYUSmt
+
+--- Ban co xuong + hoat anh (file <loai>-a.glb), tai tu Sketchfab, giay phep CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) ---
+Da dong goi lai (giu vai hoat anh, thu nho anh) boi tai-ve-thu/dong_goi.py; mo hinh goc khong doi hinh dang.
+Voi (Elephant)              - Rukh3D - https://sketchfab.com/3d-models/elephant-4ae161372d6a4219a87340339d1ffe03
+Huou cao co (Giraffe)       - BlueMesh - https://sketchfab.com/3d-models/giraffe-522c042aad9f4348a74c2985ec3f99f9
+Ngua van (Zebra - Rigged)   - Noa Seller - https://sketchfab.com/3d-models/zebra-rigged-5d6ff2749afc438b9989f91ecb242574
+Ho (Running Tiger)          - Amil (francescolima74) - https://sketchfab.com/3d-models/running-tiger-fc2c7fd74dd04e39935803b884c77258
+Chim canh cut (African penguin low poly) - Major (majorgalah) - https://sketchfab.com/3d-models/african-penguin-spheniscus-demersus-low-poly-9e59070815fe451d93398e2ebdb9bb92
+Hong hac (Flamingosf)       - kenchoo - https://sketchfab.com/3d-models/flamingosf-1e3177972173413c9533f59395bd4910
+Tho (Rabbit Rigged)         - FourthGreen - https://sketchfab.com/3d-models/rabbit-rigged-e7213589744d436b9d96e2dbb31198a5
+Su tu, Khi, Gau truc: van dung ban Poly by Google (CC BY 3.0) o tren.

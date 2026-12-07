@@ -6,14 +6,21 @@
   "main": "src/worker.js",
   "compatibility_date": "2026-09-01",
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/ws", "/api/*"] },
-  "durable_objects": { "bindings": [{ "name": "PHONG", "class_name": "Phong" }, { "name": "HAN", "class_name": "HanMuc" }, { "name": "BE", "class_name": "LopTiengAnh" }, { "name": "GIOI", "class_name": "GioiHan" }] },
+  "durable_objects": { "bindings": [{ "name": "PHONG", "class_name": "Phong" }, { "name": "HAN", "class_name": "HanMuc" }, { "name": "BE", "class_name": "LopTiengAnh" }, { "name": "GIOI", "class_name": "GioiHan" }, { "name": "SU_KIEN", "class_name": "SoGhi" }, { "name": "DANH_BA", "class_name": "DanhBa" }, { "name": "BANG_TIN", "class_name": "BangTin" }, { "name": "TAI_KHOAN", "class_name": "TaiKhoan" }, { "name": "CAY_MOI", "class_name": "CayMoi" }] },
+  // CAY_MOI: sổ ai mời ai (src/cay-moi.js), chỉ ghi nhận, KHÔNG nối xu.
+  // TAI_KHOAN: tài khoản tòa nhà (src/tai-khoan.js). Cookie ký bằng bí mật TK_KEY, chưa đặt thì dùng PHIEN_KEY (đã có).
   // Nối thẳng tới hệ điểm (cùng tài khoản): xem src/diem.js.
   "services": [{ "binding": "HE_DIEM", "service": "he-diem-noi-bo" }],
   "migrations": [
     { "tag": "v1", "new_sqlite_classes": ["Phong"] },
     { "tag": "v2", "new_sqlite_classes": ["HanMuc"] },
     { "tag": "v3", "new_sqlite_classes": ["LopTiengAnh"] },
-    { "tag": "v4", "new_sqlite_classes": ["GioiHan"] }
+    { "tag": "v4", "new_sqlite_classes": ["GioiHan"] },
+    { "tag": "v5", "new_sqlite_classes": ["SoGhi"] },
+    { "tag": "v6", "new_sqlite_classes": ["DanhBa"] },
+    { "tag": "v7", "new_sqlite_classes": ["BangTin"] },
+    { "tag": "v8", "new_sqlite_classes": ["TaiKhoan"] },
+    { "tag": "v9", "new_sqlite_classes": ["CayMoi"] }
   ],
   // CHO_MO="1": người vận hành CHỦ ĐỘNG cho vào không cần mã mời (đang mở từ 2026-11-06). Muốn khóa lại: `npx wrangler secret put MA_MOI`
   // (có MA_MOI thì cổng kiểm mã, kèm khóa 15 phút sau 10 lần sai). Thiếu cả MA_MOI lẫn CHO_MO thì máy chủ từ chối (503) thay vì mở toang.

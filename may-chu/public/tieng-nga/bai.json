@@ -1,0 +1,3630 @@
+{
+ "khoa": {
+  "tieu_de": "Tiếng Nga từ số 0 đến B2",
+  "Dành cho": "người Việt chưa biết chữ Nga",
+  "Mục tiêu": "sau 12 bài đầu, đọc được mọi chữ Nga, tự giới thiệu, hỏi giá và mua bán, nói mình ở đâu, muốn gì, hôm qua làm gì; làm được bài thi thử dạng ТЭУ",
+  "Cách học": "mỗi bài 20–25 phút: 4 đoạn cùng cô, bấm câu để nghe, đọc to theo, bài tập nhỏ dưới 10 phút. Mỗi tuần 2–3 bài, khoảng 5 tuần xong khoá; sau đó ôn bằng thẻ từ vựng.",
+  "Quy ước": "chữ Nga luôn có dấu trọng âm (ма́ма); phiên âm tiếng Việt chỉ dùng ở 3 bài đầu rồi bỏ dần.",
+  "Trạng thái": "BẢN NHÁP, chờ chủ dự án và giáo viên tiếng Nga duyệt",
+  "phan": [
+   {
+    "ten": "Phần 1: Đọc được, chào được",
+    "bai": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "ten": "Phần 2: Danh từ và động từ đầu tiên",
+    "bai": [
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "ten": "Phần 3: Sống được ở Nga",
+    "bai": [
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "ten": "Phần 4: Đủ sáu cách, bước một (A2)",
+    "bai": [
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "ten": "Phần 5: Động từ khó và tính từ (A2)",
+    "bai": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "ten": "Phần 6: Sống và làm việc ở Nga (A2)",
+    "bai": [
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   {
+    "ten": "Phần 7: Số nhiều và tính từ đủ cách (B1)",
+    "bai": [
+     25,
+     26,
+     27,
+     28
+    ]
+   },
+   {
+    "ten": "Phần 8: Nói dài và nói chính xác (B1)",
+    "bai": [
+     29,
+     30,
+     31,
+     32
+    ]
+   },
+   {
+    "ten": "Phần 9: Công việc, đọc báo và thi ТРКИ-1 (B1)",
+    "bai": [
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   {
+    "ten": "Phần 10: Văn viết tiếng Nga (B2)",
+    "bai": [
+     37,
+     38,
+     39,
+     40
+    ]
+   },
+   {
+    "ten": "Phần 11: Văn bản, báo chí, bài nói (B2)",
+    "bai": [
+     41,
+     42,
+     43,
+     44
+    ]
+   },
+   {
+    "ten": "Phần 12: Cổng vào phiên dịch (B2)",
+    "bai": [
+     45,
+     46,
+     47,
+     48
+    ]
+   }
+  ]
+ },
+ "bai": [
+  {
+   "so": 1,
+   "ten": "Bài 1: Bảng chữ cái Kirin: 33 chữ trong một buổi",
+   "doan": [
+    "Chào các em. Nhìn chữ Nga lần đầu ai cũng thấy lạ, nhưng cô hứa: hết buổi này các em đọc được mọi chữ. Tiếng Nga có 33 chữ cái, và tin vui là chữ Nga đọc khá đúng như viết. Cô chia 33 chữ thành 3 nhóm: 5 chữ \"bạn thật\", 7 chữ \"bạn giả\", và 21 chữ mới. Mình học từng nhóm.",
+    "Nhóm 1, \"bạn thật\": trông giống chữ mình biết và đọc cũng giống: А (a), К (k), М (m), О (o), Т (t). Đọc theo cô: \"ма́ма\" (mẹ), \"кот\" (con mèo), \"там\" (ở đó). Nhóm 2, \"bạn giả\": trông quen nhưng đọc khác, phải nhớ kỹ: В đọc là \"v\", Е đọc là \"ie\", Н đọc là \"n\", Р đọc là \"r\" rung lưỡi, С đọc là \"s\", У đọc là \"u\", Х đọc là \"kh\" như tiếng Việt. Đọc theo cô: \"нос\" (cái mũi), \"сок\" (nước ép), \"нет\" (không).",
+    "Nhóm 3, 21 chữ mới. Nhiều chữ giống âm tiếng Việt: Б (b), Г (g), Д (đ), З (z), Л (l), П (p), Ф (ph), И (i), Э (e), Ц (ts). Ж giống \"r\" của người miền Nam, Ш giống \"s\" uốn lưỡi của người miền Nam, Щ là \"s\" mềm và dài hơn, Ч gần \"ch\". Bốn chữ có \"i\" đứng trước: Я (ia), Ю (iu), Ё (io), và Й là \"i\" rất ngắn như cuối chữ \"ai\". Chữ khó nhất là Ы: gần giống \"ư\" của mình, miệng căng, lưỡi lùi về sau. Còn Ь và Ъ không có âm: Ь làm mềm phụ âm đứng trước, Ъ tách âm ra. Đọc thử các từ có chữ mới: \"банк\" (ngân hàng), \"парк\" (công viên), \"жена́\" (vợ), \"шко́ла\" (trường học), \"рубль\" (rúp).",
+    "Giờ đọc từ thật, nhớ nhấn mạnh âm có dấu: \"вода́\" (nước), \"хорошо́\" (tốt), \"спаси́бо\" (cảm ơn), \"приве́т\" (chào bạn), \"здра́вствуйте\" (xin chào, lịch sự). Chữ \"здра́вствуйте\" có chữ В đầu tiên không đọc: nói là \"zdra-stvui-tie\". Đọc mỗi từ 3 lần: lần 1 tách từng chữ, lần 2 nối liền, lần 3 nhấn đúng trọng âm."
+   ],
+   "bai_tap": "Viết tên mình bằng chữ Nga (ví dụ: Лан, Минь, Зюнг) và đọc to. Rồi đọc 5 từ ở Đoạn 4, thu âm và so với tiếng mẫu.",
+   "tu_vung": [
+    {
+     "tu": "да",
+     "nghia": "có, vâng",
+     "vd": "Да, э́то я."
+    },
+    {
+     "tu": "нет",
+     "nghia": "không",
+     "vd": "Нет, спаси́бо."
+    },
+    {
+     "tu": "спаси́бо",
+     "nghia": "cảm ơn",
+     "vd": "Спаси́бо большо́е!"
+    },
+    {
+     "tu": "приве́т",
+     "nghia": "chào (thân mật)",
+     "vd": "Приве́т, А́нна!"
+    },
+    {
+     "tu": "здра́вствуйте",
+     "nghia": "xin chào (lịch sự)",
+     "vd": "Здра́вствуйте, Ива́н Петро́вич!"
+    },
+    {
+     "tu": "э́то",
+     "nghia": "đây là",
+     "vd": "Э́то дом."
+    },
+    {
+     "tu": "ма́ма",
+     "nghia": "mẹ",
+     "vd": "Э́то ма́ма."
+    },
+    {
+     "tu": "кот",
+     "nghia": "con mèo",
+     "vd": "Э́то кот."
+    },
+    {
+     "tu": "вода́",
+     "nghia": "nước",
+     "vd": "Э́то вода́."
+    },
+    {
+     "tu": "сок",
+     "nghia": "nước ép",
+     "vd": "Э́то сок."
+    },
+    {
+     "tu": "нос",
+     "nghia": "cái mũi",
+     "vd": "Э́то нос."
+    },
+    {
+     "tu": "хорошо́",
+     "nghia": "tốt",
+     "vd": "Всё хорошо́."
+    }
+   ]
+  },
+  {
+   "so": 2,
+   "ten": "Bài 2: Những âm khó với người Việt: ы, р, ш – щ – ж, cứng và mềm",
+   "doan": [
+    "Bài trước các em đã đọc được chữ. Hôm nay cô dạy những âm tiếng Việt không có, hoặc có mà dùng khác. Âm đầu tiên là Ы. Hãy nói \"ư\" của tiếng Việt, rồi kéo lưỡi lùi về sau một chút, môi không tròn. Đọc theo cô: \"мы\" (chúng tôi), \"ты\" (bạn), \"вы\" (các bạn, hoặc ngài). Phân biệt thật kỹ hai từ này: \"мы́ло\" (xà phòng) và \"ми́ло\" (dễ thương). Chữ И đọc \"i\" mảnh, chữ Ы đọc \"ư\" dày.",
+    "Âm thứ hai là Р, âm rung. Người Việt miền Bắc hay đọc \"r\" thành \"z\", người miền Nam hay đọc \"r\" uốn lưỡi và không rung. Cả hai đều chưa đúng: tiếng Nga rung đầu lưỡi chạm vào nướu sau răng trên, như tiếng máy nổ nhỏ. Cách tập: nói thật nhanh \"tờ-tờ-tờ-đờ-đờ-đờ\" rồi thêm hơi. Đọc theo cô: \"рад\" (vui), \"рот\" (miệng), \"рабо́та\" (công việc), \"хорошо́\" (tốt). Chưa rung được cũng không sao, cô sẽ nhắc lại ở các bài sau.",
+    "Nhóm \"xì xào\" Ж, Ш, Щ, Ч, Ц. Ж giống \"r\" miền Nam (uốn lưỡi, có rung dây thanh). Ш giống \"s\" miền Nam. Щ giống Ш nhưng mềm và dài hơn, đầu lưỡi hạ xuống. Ч gần \"ch\" của mình nhưng mềm hơn. Ц là \"ts\", như \"t\" và \"s\" ghép lại. Quy tắc dễ nhớ: Ж, Ш, Ц luôn cứng; Ч, Щ luôn mềm. Đọc theo cô: \"жена́\" (vợ), \"шко́ла\" (trường học), \"ещё\" (còn nữa), \"чай\" (trà), \"цена́\" (giá).",
+    "Phụ âm cứng và mềm là chỗ tiếng Nga khác tiếng Việt nhất. Phụ âm mềm là khi lưỡi áp lên vòm miệng, như khi nói \"ni\" hoặc \"li\" thật nhẹ. Dấu hiệu: chữ Ь, hoặc các nguyên âm Я, Ю, Е, Ё, И đứng sau. Nghe thật kỹ hai cặp từ: \"у́гол\" (góc) và \"у́голь\" (than). \"брат\" (anh, em trai) và \"брать\" (lấy). Chỉ khác độ mềm ở cuối, nhưng nghĩa khác hẳn. Đọc mỗi cặp 3 lần, chậm."
+   ],
+   "bai_tap": "Thu âm bạn đọc 5 từ: \"мы\", \"рабо́та\", \"шко́ла\", \"чай\", \"у́голь\". Nghe lại và tự chấm: bạn đã đọc đúng \"ы\" chưa, \"р\" đã rung chưa. Ngày mai thu lại, so hai bản.",
+   "tu_vung": [
+    {
+     "tu": "мы",
+     "nghia": "chúng tôi",
+     "vd": "Мы здесь."
+    },
+    {
+     "tu": "ты",
+     "nghia": "bạn (thân mật)",
+     "vd": "Ты студе́нт?"
+    },
+    {
+     "tu": "вы",
+     "nghia": "các bạn, ngài (lịch sự)",
+     "vd": "Вы врач?"
+    },
+    {
+     "tu": "рад",
+     "nghia": "vui (nam nói)",
+     "vd": "Я рад вас ви́деть."
+    },
+    {
+     "tu": "рабо́та",
+     "nghia": "công việc",
+     "vd": "Моя́ рабо́та здесь."
+    },
+    {
+     "tu": "шко́ла",
+     "nghia": "trường học",
+     "vd": "Э́то шко́ла."
+    },
+    {
+     "tu": "чай",
+     "nghia": "trà",
+     "vd": "Я люблю́ чай."
+    },
+    {
+     "tu": "цена́",
+     "nghia": "giá",
+     "vd": "Како́ва цена́?"
+    },
+    {
+     "tu": "брат",
+     "nghia": "anh, em trai",
+     "vd": "Э́то мой брат."
+    },
+    {
+     "tu": "у́гол",
+     "nghia": "góc",
+     "vd": "Банк за угло́м."
+    },
+    {
+     "tu": "ещё",
+     "nghia": "còn nữa, nữa",
+     "vd": "Ещё чай, пожа́луйста."
+    },
+    {
+     "tu": "жена́",
+     "nghia": "vợ",
+     "vd": "Э́то моя́ жена́."
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "ten": "Bài 3: Trọng âm, đọc \"o\" thành \"a\", ngữ điệu câu hỏi",
+   "doan": [
+    "Tiếng Việt có thanh điệu, tiếng Nga có trọng âm. Mỗi từ nhiều âm tiết có đúng một âm tiết nhấn: đọc to, rõ, kéo dài hơn. Các âm còn lại đọc nhẹ, nhanh, thậm chí nuốt bớt. Người Việt hay đọc đều từng âm như đọc tiếng Việt, người Nga nghe sẽ thấy lạ và khó hiểu. Trọng âm tiếng Nga không cố định: \"вода́\" (nước) nhấn âm cuối, còn \"во́ды\" (của nước) nhấn âm đầu. Vì vậy cô luôn ghi dấu, các em học từ nào thì học luôn dấu của từ đó.",
+    "Quy tắc quan trọng nhất: chữ О không nhấn đọc gần như chữ А. Nghe cô: \"молоко́\" (sữa) đọc là \"ma-la-ko\". \"Москва́\" (Mát-xcơ-va) đọc là \"mas-kva\". \"хорошо́\" (tốt) đọc là \"kha-ra-sho\". Chỉ chữ О đứng ngay dưới dấu nhấn mới đọc \"o\" tròn. Đọc theo cô, kéo dài âm có dấu, nuốt nhẹ các âm khác: \"молоко́\", \"Москва́\", \"хорошо́\".",
+    "Với chữ Е và Я không nhấn, âm đọc yếu đi, gần như \"i\". Ví dụ \"челове́к\" (người) đọc là \"chi-la-viek\", \"язы́к\" (ngôn ngữ) đọc là \"i-zyk\". Nghe có vẻ khó, nhưng người Nga cũng đọc như vậy, và các em sẽ quen dần khi nghe nhiều. Cách học hiệu quả nhất: nghe câu mẫu, đọc nhại lại đúng nhịp, đừng nhìn chữ khi đọc lần đầu. Đọc theo cô: \"челове́к\", \"язы́к\", \"доро́га\" (con đường).",
+    "Ngữ điệu câu hỏi. Câu kể kết thúc bằng giọng đi xuống: \"Э́то дом.\" (Đây là nhà.) Câu hỏi không có từ hỏi thì giọng lên ngay ở từ cần hỏi rồi hạ xuống: \"Э́то дом?\" (Đây là nhà à?). Câu có từ hỏi thì nhấn từ hỏi và hạ giọng ở cuối: \"Где банк?\" (Ngân hàng ở đâu?). Khác tiếng Việt: tiếng Nga không dùng \"à\", \"không\" cuối câu, chỉ dùng ngữ điệu. Đọc theo cô: \"Э́то дом.\" \"Э́то дом?\" \"Где банк?\""
+   ],
+   "bai_tap": "Chọn 5 từ ở phần từ vựng. Với mỗi từ, đọc 3 lần: lần 1 thật chậm, lần 2 nhấn mạnh âm có dấu, lần 3 nói thường. Thu âm lần 3 và nghe lại: âm nhấn có to hơn các âm khác không?",
+   "tu_vung": [
+    {
+     "tu": "молоко́",
+     "nghia": "sữa",
+     "vd": "Я хочу́ молоко́."
+    },
+    {
+     "tu": "Москва́",
+     "nghia": "Mát-xcơ-va",
+     "vd": "Я живу́ в Москве́."
+    },
+    {
+     "tu": "челове́к",
+     "nghia": "người",
+     "vd": "Он хоро́ший челове́к."
+    },
+    {
+     "tu": "язы́к",
+     "nghia": "ngôn ngữ, lưỡi",
+     "vd": "Ру́сский язы́к тру́дный."
+    },
+    {
+     "tu": "доро́га",
+     "nghia": "con đường",
+     "vd": "Э́то хоро́шая доро́га."
+    },
+    {
+     "tu": "го́род",
+     "nghia": "thành phố",
+     "vd": "Э́то большо́й го́род."
+    },
+    {
+     "tu": "страна́",
+     "nghia": "đất nước",
+     "vd": "Вьетна́м, э́то краси́вая страна́."
+    },
+    {
+     "tu": "у́лица",
+     "nghia": "đường phố",
+     "vd": "Э́то моя́ у́лица."
+    },
+    {
+     "tu": "дом",
+     "nghia": "nhà",
+     "vd": "Э́то мой дом."
+    },
+    {
+     "tu": "где",
+     "nghia": "ở đâu",
+     "vd": "Где мой дом?"
+    },
+    {
+     "tu": "банк",
+     "nghia": "ngân hàng",
+     "vd": "Банк здесь."
+    },
+    {
+     "tu": "хлеб",
+     "nghia": "bánh mì",
+     "vd": "Я хочу́ хлеб."
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "ten": "Bài 4: Chào hỏi và giới thiệu: Меня́ зову́т…, Я из Вьетна́ма",
+   "doan": [
+    "Hôm nay các em nói được câu đầu tiên với người Nga. Chào theo giờ: buổi sáng \"До́брое у́тро\", ban ngày \"До́брый день\", buổi tối \"До́брый ве́чер\". Chào chung, lịch sự với mọi lúc: \"Здра́вствуйте\". Với bạn bè: \"Приве́т\". Tạm biệt: \"До свида́ния\" (lịch sự) và \"Пока́\" (thân mật). Quy tắc của cô: gặp người lớn tuổi, người mới quen, khách hàng thì dùng \"Здра́вствуйте\" và \"вы\".",
+    "Hỏi thăm: \"Как дела́?\" (Dạo này thế nào?). Trả lời: \"Хорошо́, спаси́бо. А у вас?\" (Tốt, cảm ơn. Còn bạn thì sao?). Nếu bình thường thì nói \"Норма́льно\", nếu chưa tốt lắm thì \"Не о́чень\". Cảm ơn là \"Спаси́бо\", đáp lại là \"Пожа́луйста\". Xin lỗi, làm phiền là \"Извини́те\". Đọc theo cô: \"Как дела́?\" \"Хорошо́, спаси́бо.\" \"Пожа́луйста.\" \"Извини́те.\"",
+    "Tự giới thiệu. Hỏi tên: \"Как вас зову́т?\" Trả lời: \"Меня́ зову́т Лан.\" Nghĩa đen là \"Người ta gọi tôi là Lan\", nhớ nguyên cả cụm. Khi gặp: \"О́чень прия́тно.\" (Rất hân hạnh.) Nói mình từ đâu đến: \"Я из Вьетна́ма.\" Hỏi người kia: \"Отку́да вы?\" Đọc theo cô: \"Меня́ зову́т Лан. Я из Вьетна́ма. О́чень прия́тно.\"",
+    "Nói về ngôn ngữ. \"Вы говори́те по-ру́сски?\" (Bạn nói tiếng Nga không?). Trả lời khiêm tốn: \"Я немно́го говорю́ по-ру́сски.\" (Tôi nói được một chút tiếng Nga.) Nói chưa hiểu: \"Я не понима́ю.\" Nhờ nhắc lại: \"Повтори́те, пожа́луйста.\" Nhờ nói chậm: \"Говори́те ме́дленно, пожа́луйста.\" Học thuộc 3 câu này, các em sẽ không bao giờ bị \"đứng hình\" khi nghe không kịp."
+   ],
+   "bai_tap": "Thu âm một đoạn giới thiệu 4 câu: chào, tên, từ Việt Nam, nói được một chút tiếng Nga. Đọc chậm, nhấn đúng trọng âm. Nghe lại và sửa một chỗ chưa ưng.",
+   "tu_vung": [
+    {
+     "tu": "здра́вствуйте",
+     "nghia": "xin chào (lịch sự)",
+     "vd": "Здра́вствуйте, Анна Ивановна!"
+    },
+    {
+     "tu": "приве́т",
+     "nghia": "chào (thân mật)",
+     "vd": "Приве́т, Ми́ша!"
+    },
+    {
+     "tu": "до свида́ния",
+     "nghia": "tạm biệt",
+     "vd": "До свида́ния, до за́втра!"
+    },
+    {
+     "tu": "пока́",
+     "nghia": "tạm biệt (thân mật)",
+     "vd": "Пока́, увидимся!"
+    },
+    {
+     "tu": "как дела́",
+     "nghia": "dạo này thế nào",
+     "vd": "Как дела́, Анна?"
+    },
+    {
+     "tu": "спаси́бо",
+     "nghia": "cảm ơn",
+     "vd": "Большо́е спаси́бо!"
+    },
+    {
+     "tu": "пожа́луйста",
+     "nghia": "xin mời, không có gì",
+     "vd": "Пожа́луйста, садитесь."
+    },
+    {
+     "tu": "извини́те",
+     "nghia": "xin lỗi",
+     "vd": "Извини́те, где банк?"
+    },
+    {
+     "tu": "меня́ зову́т",
+     "nghia": "tên tôi là",
+     "vd": "Меня́ зову́т Лан."
+    },
+    {
+     "tu": "о́чень прия́тно",
+     "nghia": "rất hân hạnh",
+     "vd": "О́чень прия́тно познако́миться."
+    },
+    {
+     "tu": "по-ру́сски",
+     "nghia": "bằng tiếng Nga",
+     "vd": "Я говорю́ по-ру́сски."
+    },
+    {
+     "tu": "повтори́те",
+     "nghia": "xin nhắc lại",
+     "vd": "Повтори́те, пожа́луйста."
+    }
+   ]
+  },
+  {
+   "so": 5,
+   "ten": "Bài 5: Đây là gì? Giống đực, cái, trung và số nhiều",
+   "doan": [
+    "Câu dễ nhất tiếng Nga: \"Э́то стол.\" (Đây là cái bàn.) Tiếng Nga không có từ \"là\" ở hiện tại, nên các em chỉ ghép \"это\" với danh từ. Hỏi bằng \"Что э́то?\" (Đây là cái gì?) cho đồ vật, và \"Кто э́то?\" (Đây là ai?) cho người. Đọc theo cô: \"Что э́то?\" \"Э́то стол.\" \"Кто э́то?\" \"Э́то мой брат.\" Câu ngắn, mà đã dùng được ngay.",
+    "Mỗi danh từ tiếng Nga có giống. Giống đực thường tận cùng bằng phụ âm: \"стол\" (bàn), \"дом\" (nhà). Giống cái thường tận cùng bằng \"а\" hoặc \"я\": \"кни́га\" (sách), \"ма́ма\" (mẹ). Giống trung thường tận cùng bằng \"о\" hoặc \"е\": \"окно́\" (cửa sổ), \"мо́ре\" (biển). Giống quan trọng vì nó quyết định từ đi kèm: \"мой стол\", \"моя́ кни́га\", \"моё окно́\". Mỗi khi học từ mới, nhớ luôn giống của nó.",
+    "Từ tận cùng bằng ь có thể đực hoặc cái, phải học từng từ: \"день\" (ngày) là đực, \"дверь\" (cửa) là cái. Các em đừng lo, cô sẽ nhắc mỗi khi gặp. Tên người nữ thường tận cùng bằng \"а\" hoặc \"я\" nên là giống cái: \"Анна\", \"Мари́я\". Đọc theo cô: \"мой брат\", \"моя́ сестра́\", \"моё окно́\".",
+    "Số nhiều. Danh từ giống đực thêm \"ы\" hoặc \"и\": \"стол\" thành \"столы́\", \"дом\" thành \"дома́\". Giống cái đổi \"а\" thành \"ы\" hoặc \"и\": \"кни́га\" thành \"кни́ги\", \"сестра́\" thành \"сёстры\". Giống trung đổi \"о\" thành \"а\": \"окно́\" thành \"о́кна\". Số nhiều của \"мой\" là \"мои́\". Đọc theo cô: \"Э́то столы́.\" \"Э́то кни́ги.\" \"Э́то о́кна.\" \"Э́то мои́ дома́.\""
+   ],
+   "bai_tap": "Nhìn quanh phòng bạn đang ngồi, chọn 5 đồ vật. Với mỗi đồ vật, nói bằng tiếng Nga: \"Э́то…\" kèm tên, và nói rõ nó giống nào. Nếu chưa biết từ, đoán xem ở phần từ vựng bên dưới có từ nào dùng được không.",
+   "tu_vung": [
+    {
+     "tu": "стол",
+     "nghia": "cái bàn",
+     "vd": "Э́то мой стол."
+    },
+    {
+     "tu": "стул",
+     "nghia": "cái ghế",
+     "vd": "Э́то стул."
+    },
+    {
+     "tu": "кни́га",
+     "nghia": "quyển sách",
+     "vd": "Э́то моя́ кни́га."
+    },
+    {
+     "tu": "окно́",
+     "nghia": "cửa sổ",
+     "vd": "Э́то большо́е окно́."
+    },
+    {
+     "tu": "дверь",
+     "nghia": "cái cửa",
+     "vd": "Дверь здесь."
+    },
+    {
+     "tu": "ру́чка",
+     "nghia": "cái bút",
+     "vd": "Э́то моя́ ру́чка."
+    },
+    {
+     "tu": "телефо́н",
+     "nghia": "điện thoại",
+     "vd": "Мой телефо́н здесь."
+    },
+    {
+     "tu": "сестра́",
+     "nghia": "chị, em gái",
+     "vd": "Э́то моя́ сестра́."
+    },
+    {
+     "tu": "кто",
+     "nghia": "ai",
+     "vd": "Кто э́то?"
+    },
+    {
+     "tu": "что",
+     "nghia": "cái gì",
+     "vd": "Что э́то?"
+    },
+    {
+     "tu": "мой",
+     "nghia": "của tôi (giống đực)",
+     "vd": "Э́то мой брат."
+    },
+    {
+     "tu": "моя́",
+     "nghia": "của tôi (giống cái)",
+     "vd": "Э́то моя́ мама."
+    }
+   ]
+  },
+  {
+   "so": 6,
+   "ten": "Bài 6: Số đếm 1–100 và hỏi giá",
+   "doan": [
+    "Số từ 1 đến 10: \"оди́н\", \"два\", \"три\", \"четы́ре\", \"пять\", \"шесть\", \"семь\", \"во́семь\", \"де́вять\", \"де́сять\". Đọc to từng số theo cô, nhìn chữ và nghe. Chú ý \"оди́н\" đổi theo giống: \"оди́н стол\", \"одна́ кни́га\", \"одно́ окно́\". Số \"два\" cũng đổi: \"два стола́\" nhưng \"две кни́ги\". Từ 3 trở lên thì không đổi theo giống.",
+    "Số từ 11 đến 19 tạo bằng cách thêm \"-надцать\": \"оди́ннадцать\" (11), \"двена́дцать\" (12), \"трина́дцать\" (13), \"пятна́дцать\" (15), \"девятна́дцать\" (19). Các chục: \"два́дцать\" (20), \"три́дцать\" (30), \"со́рок\" (40), \"пятьдеся́т\" (50), \"шестьдеся́т\" (60), \"се́мьдесят\" (70), \"во́семьдесят\" (80), \"девяно́сто\" (90), \"сто\" (100). Ghép: \"два́дцать пять\" là 25, \"со́рок три\" là 43. Cứ chục đứng trước, đơn vị đứng sau, giống tiếng Việt.",
+    "Hỏi giá: \"Ско́лько э́то сто́ит?\" (Cái này giá bao nhiêu?). Trả lời: \"Э́то сто́ит со́рок рубле́й.\" Đơn vị tiền Nga là rúp (рубль) và có quy tắc: 1 là \"оди́н рубль\", 2–4 là \"два рубля́\", \"три рубля́\", \"четы́ре рубля́\", từ 5 trở lên là \"пять рубле́й\", \"сто рубле́й\". Với nghìn: \"ты́сяча\" (1000), \"две ты́сячи\" (2000), \"пять ты́сяч\" (5000). Đồng Việt Nam là \"до́нг\": \"пятьдеся́т ты́сяч до́нгов\" (năm mươi nghìn đồng).",
+    "Nhận xét về giá. Đắt: \"До́рого\". Rẻ: \"Дёшево\". Chấp nhận: \"Хорошо́, я беру́.\" Chưa quyết định: \"Я поду́маю.\" Đọc theo cô để mô phỏng một cuộc mua bán: \"Ско́лько сто́ит чай?\" \"Сто́ит сто рубле́й.\" \"Э́то до́рого.\" \"Хорошо́, вот двести рубле́й.\" Cô sẽ không bắt các em học hết cách chia danh từ cùng số. Chỉ cần nhớ: 1 rúp, 2–4 rúp-ya, 5+ rúp-ley, thế là đủ để đi chợ."
+   ],
+   "bai_tap": "Viết chữ Nga cho 5 số em chọn: một số nhỏ hơn 10, một số từ 11 đến 19, một chục tròn, một số hai chữ số, và giá 3 món đồ em hay mua. Đọc to và thu âm.",
+   "tu_vung": [
+    {
+     "tu": "оди́н",
+     "nghia": "một",
+     "vd": "Оди́н чай, пожа́луйста."
+    },
+    {
+     "tu": "два",
+     "nghia": "hai",
+     "vd": "Два ко́фе, пожа́луйста."
+    },
+    {
+     "tu": "пять",
+     "nghia": "năm",
+     "vd": "Пять рубле́й."
+    },
+    {
+     "tu": "де́сять",
+     "nghia": "mười",
+     "vd": "Де́сять мину́т."
+    },
+    {
+     "tu": "два́дцать",
+     "nghia": "hai mươi",
+     "vd": "Мне два́дцать лет."
+    },
+    {
+     "tu": "сто",
+     "nghia": "một trăm",
+     "vd": "Э́то сто́ит сто рубле́й."
+    },
+    {
+     "tu": "ты́сяча",
+     "nghia": "một nghìn",
+     "vd": "Ты́сяча рубле́й."
+    },
+    {
+     "tu": "рубль",
+     "nghia": "rúp",
+     "vd": "Оди́н рубль."
+    },
+    {
+     "tu": "ско́лько",
+     "nghia": "bao nhiêu",
+     "vd": "Ско́лько э́то сто́ит?"
+    },
+    {
+     "tu": "сто́ит",
+     "nghia": "có giá",
+     "vd": "Кни́га сто́ит сто рубле́й."
+    },
+    {
+     "tu": "до́рого",
+     "nghia": "đắt",
+     "vd": "Э́то о́чень до́рого."
+    },
+    {
+     "tu": "дёшево",
+     "nghia": "rẻ",
+     "vd": "Здесь дёшево."
+    }
+   ]
+  },
+  {
+   "so": 7,
+   "ten": "Bài 7: Động từ ở hiện tại: я рабо́таю, я говорю́",
+   "doan": [
+    "Tiếng Việt nói \"tôi làm việc\", \"bạn làm việc\", động từ không đổi. Tiếng Nga thì động từ đổi đuôi theo người nói, và đó là lý do khoá học này luôn đi kèm đại từ: \"я\" (tôi), \"ты\" (bạn), \"он\" (anh ấy), \"она́\" (cô ấy), \"мы\" (chúng tôi), \"вы\" (các bạn), \"они́\" (họ). Đừng sợ, chỉ có 2 mẫu chia chính, cô sẽ dạy từng mẫu một. Nhớ: tiếng Nga không có \"là\" ở hiện tại.",
+    "Mẫu 1, động từ tận cùng \"-ать\": \"рабо́тать\" (làm việc). Chia: \"я рабо́таю\", \"ты рабо́таешь\", \"он рабо́тает\", \"мы рабо́таем\", \"вы рабо́таете\", \"они́ рабо́тают\". Mẹo: phần đuôi là \"-ю, -ешь, -ет, -ем, -ете, -ют\". Các động từ cùng mẫu: \"чита́ть\" (đọc), \"понима́ть\" (hiểu), \"де́лать\" (làm), \"знать\" (biết). Cứ bỏ \"-ть\" rồi thêm đuôi.",
+    "Mẫu 2, động từ tận cùng \"-ить\": \"говори́ть\" (nói). Chia: \"я говорю́\", \"ты говори́шь\", \"он говори́т\", \"мы говори́м\", \"вы говори́те\", \"они́ говоря́т\". Đuôi là \"-ю, -ишь, -ит, -им, -ите, -ят\". Cùng mẫu có \"люби́ть\" (yêu, thích) nhưng thêm \"л\": \"я люблю́\", \"ты лю́бишь\". Hai động từ hay gặp mà chia riêng: \"жить\" (sống): \"я живу́, ты живёшь, он живёт\". \"писа́ть\" (viết): \"я пишу́, ты пи́шешь, он пи́шет\".",
+    "Phủ định chỉ cần thêm \"не\" trước động từ: \"Я не понима́ю.\" (Tôi không hiểu.) \"Я не зна́ю.\" (Tôi không biết.) Hỏi thì giữ nguyên câu, đổi giọng: \"Вы понима́ете?\" (Bạn hiểu không?) \"Вы говори́те по-ру́сски?\" Khi chưa nghe rõ, các em có thể nói \"Повтори́те, пожа́луйста.\" Học thuộc cả 6 dạng của hai động từ mẫu sẽ giúp các em chia được hơn một nửa động từ thông dụng."
+   ],
+   "bai_tap": "Viết 6 câu về bản thân bằng động từ mới: nơi làm việc, ngôn ngữ nói, điều thích đọc, điều không hiểu. Ví dụ: \"Я рабо́таю.\", \"Я говорю́ по-вьетна́мски.\", \"Я не понима́ю.\" Đọc to và thu âm.",
+   "tu_vung": [
+    {
+     "tu": "рабо́тать",
+     "nghia": "làm việc",
+     "vd": "Я рабо́таю в ба́нке."
+    },
+    {
+     "tu": "говори́ть",
+     "nghia": "nói",
+     "vd": "Он говори́т по-ру́сски."
+    },
+    {
+     "tu": "понима́ть",
+     "nghia": "hiểu",
+     "vd": "Я не понима́ю."
+    },
+    {
+     "tu": "знать",
+     "nghia": "biết",
+     "vd": "Вы зна́ете э́то сло́во?"
+    },
+    {
+     "tu": "чита́ть",
+     "nghia": "đọc",
+     "vd": "Я чита́ю кни́гу."
+    },
+    {
+     "tu": "писа́ть",
+     "nghia": "viết",
+     "vd": "Она́ пи́шет письмо́."
+    },
+    {
+     "tu": "жить",
+     "nghia": "sống",
+     "vd": "Мы живём в Ханое."
+    },
+    {
+     "tu": "люби́ть",
+     "nghia": "yêu, thích",
+     "vd": "Я люблю́ чай."
+    },
+    {
+     "tu": "де́лать",
+     "nghia": "làm",
+     "vd": "Что вы де́лаете?"
+    },
+    {
+     "tu": "они́",
+     "nghia": "họ",
+     "vd": "Они́ рабо́тают."
+    },
+    {
+     "tu": "он",
+     "nghia": "anh ấy, nó (giống đực)",
+     "vd": "Он до́ма."
+    },
+    {
+     "tu": "она́",
+     "nghia": "cô ấy, nó (giống cái)",
+     "vd": "Она́ здесь."
+    }
+   ]
+  },
+  {
+   "so": 8,
+   "ten": "Bài 8: Ở đâu? Cách 6 (в Москве́, на рабо́те)",
+   "doan": [
+    "Đây là bài đầu tiên về \"cách\". Tiếng Nga có 6 cách, mỗi cách là một đuôi khác của danh từ, dùng cho một việc cần nói. Hôm nay cô chỉ dạy cách 6 (предло́жный), dùng để trả lời câu hỏi \"ở đâu\". Hỏi: \"Где вы живёте?\" (Bạn sống ở đâu?). Trả lời bằng giới từ \"в\" hoặc \"на\" + danh từ ở cách 6. Các em chưa cần học các cách khác ngay, cứ nhớ \"ở đâu thì đuôi -е\".",
+    "Quy tắc chính: danh từ giống đực và giống cái thường thêm đuôi \"-е\". \"дом\" thành \"в до́ме\", \"банк\" thành \"в ба́нке\", \"Москва́\" thành \"в Москве́\", \"шко́ла\" thành \"в шко́ле\", \"рабо́та\" thành \"на рабо́те\". Tên thành phố giống đực cũng thế: \"в Хано́е\", \"в Хошимине\". Danh từ tận cùng \"-ия\" đổi thành \"-ии\": \"Росси́я\" thành \"в Росси́и\". Đọc theo cô: \"в до́ме\", \"в ба́нке\", \"в Москве́\", \"в Росси́и\".",
+    "Chọn \"в\" hay \"на\"? \"В\" dùng khi nói bên trong một không gian kín: \"в до́ме\", \"в магази́не\", \"в го́роде\", \"в стране́\". \"На\" dùng cho bề mặt, sự kiện, nơi mở: \"на рабо́те\", \"на у́лице\", \"на ры́нке\", \"на вокза́ле\", \"на ста́нции\". Hỏi: \"Где банк?\", trả lời: \"Банк там.\" \"Здесь\" là \"ở đây\", \"там\" là \"ở đó\". Đọc theo cô: \"Я живу́ в Хано́е.\" \"Я рабо́таю на ры́нке.\" \"Мой брат в магази́не.\"",
+    "Với tên nước Việt Nam, người Nga nói \"во Вьетна́ме\". Chữ \"во\" thay \"в\" khi từ sau bắt đầu bằng hai phụ âm, giúp dễ đọc hơn. Với các nơi hay hỏi: \"Где туале́т?\" (Nhà vệ sinh ở đâu?), \"Где метро́?\" (Tàu điện ngầm ở đâu?), \"Где магази́н?\" (Cửa hàng ở đâu?). Đọc theo cô để xin chỉ đường: \"Извини́те, где банк?\" \"Банк там.\" \"Спаси́бо большо́е.\""
+   ],
+   "bai_tap": "Viết 5 câu về nơi bạn thường ở trong ngày: nhà, nơi làm việc, quán ăn, chợ, thành phố. Ví dụ: \"Я до́ма.\", \"Я в офисе.\", \"Я на рынке.\" Với mỗi câu, hỏi: có dùng \"в\" hay \"на\"? Đọc to và thu âm.",
+   "tu_vung": [
+    {
+     "tu": "где",
+     "nghia": "ở đâu",
+     "vd": "Где вы живёте?"
+    },
+    {
+     "tu": "здесь",
+     "nghia": "ở đây",
+     "vd": "Я здесь."
+    },
+    {
+     "tu": "там",
+     "nghia": "ở đó",
+     "vd": "Банк там."
+    },
+    {
+     "tu": "в",
+     "nghia": "trong, ở",
+     "vd": "Я в магази́не."
+    },
+    {
+     "tu": "на",
+     "nghia": "trên, ở (bề mặt, sự kiện)",
+     "vd": "Я на рабо́те."
+    },
+    {
+     "tu": "до́ма",
+     "nghia": "ở nhà",
+     "vd": "Мама до́ма."
+    },
+    {
+     "tu": "магази́н",
+     "nghia": "cửa hàng",
+     "vd": "Магази́н здесь."
+    },
+    {
+     "tu": "ры́нок",
+     "nghia": "chợ",
+     "vd": "Я на ры́нке."
+    },
+    {
+     "tu": "о́фис",
+     "nghia": "văn phòng",
+     "vd": "Я в о́фисе."
+    },
+    {
+     "tu": "Росси́я",
+     "nghia": "nước Nga",
+     "vd": "Я хочу́ в Росси́ю."
+    },
+    {
+     "tu": "метро́",
+     "nghia": "tàu điện ngầm",
+     "vd": "Где метро́?"
+    },
+    {
+     "tu": "туале́т",
+     "nghia": "nhà vệ sinh",
+     "vd": "Где туале́т?"
+    }
+   ]
+  },
+  {
+   "so": 9,
+   "ten": "Bài 9: Muốn gì, mua gì? Cách 4 (Я хочу́ ко́фе)",
+   "doan": [
+    "Hôm nay cô dạy câu mua đồ, và thêm cách 4 (вини́тельный), cách của \"người hoặc vật bị tác động\". Động từ cần nhớ: \"хоте́ть\" (muốn), chia không theo quy tắc nào: \"я хочу́\", \"ты хо́чешь\", \"он хо́чет\", \"мы хоти́м\", \"вы хоти́те\", \"они́ хотя́т\". Với đồ giống đực và giống trung, cách 4 giống hệt dạng gốc: \"Я хочу́ чай.\", \"Я хочу́ молоко́.\" Dễ chưa nào?",
+    "Với danh từ giống cái đuôi \"-а\" đổi thành \"-у\", đuôi \"-я\" đổi thành \"-ю\": \"вода́\" thành \"во́ду\", \"кни́га\" thành \"кни́гу\", \"ма́ма\" thành \"ма́му\". Đọc theo cô: \"Я хочу́ во́ду.\" \"Я чита́ю кни́гу.\" \"Я люблю́ ма́му.\" Với người giống đực thì đuôi cũng đổi (như \"брат\" thành \"бра́та\"), nhưng cô để dành cho bài sau.",
+    "Mua đồ trong cửa hàng. Xin đồ: \"Да́йте, пожа́луйста, хлеб и во́ду.\" (Cho tôi bánh mì và nước.) Hỏi xem có không: \"У вас есть чай?\" Trả lời: \"Да, есть.\" hoặc \"Нет, сейча́с нет.\" Người bán hỏi: \"Что ещё?\" hoặc \"Ещё что-нибу́дь?\" (Còn gì nữa không?) Khách đáp: \"Всё, спаси́бо.\" (Đủ rồi, cảm ơn.) Hỏi giá: \"Ско́лько с меня́?\" (Tôi phải trả bao nhiêu?)",
+    "Đặt đồ uống ở quán. Nói: \"Я хочу́ ко́фе.\" hoặc lịch sự hơn \"Мне, пожа́луйста, ко́фе.\" Có thể thêm số lượng: \"Оди́н чай и две буты́лки воды́.\" Dùng \"хочу́\" với động từ: \"Я хочу́ купи́ть ко́фе.\" (Tôi muốn mua cà phê.), \"Я хочу́ пить.\" (Tôi muốn uống, tôi khát.) Cô khuyên các em: khi chưa chắc ngữ pháp, dùng \"Да́йте, пожа́луйста…\" vẫn lịch sự và đúng. Đọc theo cô: \"Да́йте, пожа́луйста, чай.\" \"Всё, спаси́бо.\""
+   ],
+   "bai_tap": "Đóng vai mua 3 món đồ ở một cửa hàng nhỏ. Viết đoạn hội thoại 6 câu giữa mình và người bán, dùng \"Да́йте, пожа́луйста…\", \"У вас есть…?\" và \"Ско́лько с меня́?\" Rồi thu âm cả hai vai.",
+   "tu_vung": [
+    {
+     "tu": "хоте́ть",
+     "nghia": "muốn",
+     "vd": "Я хочу́ чай."
+    },
+    {
+     "tu": "купи́ть",
+     "nghia": "mua",
+     "vd": "Я хочу́ купи́ть кни́гу."
+    },
+    {
+     "tu": "да́йте",
+     "nghia": "xin cho tôi",
+     "vd": "Да́йте, пожа́луйста, воду."
+    },
+    {
+     "tu": "есть",
+     "nghia": "có",
+     "vd": "У вас есть чай?"
+    },
+    {
+     "tu": "ещё",
+     "nghia": "còn nữa",
+     "vd": "Ещё что-нибу́дь?"
+    },
+    {
+     "tu": "всё",
+     "nghia": "tất cả, đủ rồi",
+     "vd": "Всё, спаси́бо."
+    },
+    {
+     "tu": "ко́фе",
+     "nghia": "cà phê",
+     "vd": "Я хочу́ ко́фе."
+    },
+    {
+     "tu": "чай",
+     "nghia": "trà",
+     "vd": "Я люблю́ чай."
+    },
+    {
+     "tu": "хлеб",
+     "nghia": "bánh mì",
+     "vd": "Да́йте хлеб."
+    },
+    {
+     "tu": "вода́",
+     "nghia": "nước",
+     "vd": "Я хочу́ во́ду."
+    },
+    {
+     "tu": "буты́лка",
+     "nghia": "cái chai",
+     "vd": "Одна́ буты́лка воды́."
+    },
+    {
+     "tu": "пить",
+     "nghia": "uống",
+     "vd": "Я хочу́ пить."
+    }
+   ]
+  },
+  {
+   "so": 10,
+   "ten": "Bài 10: Giờ, ngày trong tuần, hẹn gặp",
+   "doan": [
+    "Hỏi giờ: \"Кото́рый час?\" hoặc \"Ско́лько вре́мени?\" Trả lời: \"Сейча́с три часа́.\" (Bây giờ là ba giờ.) Quy tắc giống tiền: 1 giờ là \"час\", 2–4 giờ là \"два часа́\", \"три часа́\", \"четы́ре часа́\", từ 5 đến 12 giờ là \"пять часо́в\" … \"двена́дцать часо́в\". Phút nói là \"мину́та\": \"пять мину́т\", \"два́дцать мину́т\". Nói đơn giản: \"Сейча́с де́вять часо́в три́дцать мину́т.\" (9 giờ 30). Cách này rõ ràng, người Nga nào cũng hiểu.",
+    "Nói \"vào lúc mấy giờ\": dùng \"в\" + giờ. \"Я рабо́таю в во́семь часо́в.\" (Tôi làm việc lúc 8 giờ.) \"Встре́ча в три часа́.\" (Cuộc gặp lúc 3 giờ.) Buổi sáng \"у́тром\", buổi trưa và chiều \"днём\", buổi tối \"ве́чером\", ban đêm \"но́чью\". Hỏi: \"Во ско́лько?\" (Lúc mấy giờ?). Đọc theo cô: \"Во ско́лько встре́ча?\" \"В три часа́ днём.\"",
+    "Các ngày trong tuần: \"понеде́льник\" (thứ hai), \"вто́рник\", \"среда́\", \"четве́рг\", \"пя́тница\", \"суббо́та\", \"воскресе́нье\" (chủ nhật). Nói \"vào thứ…\" thì dùng \"в\", với thứ ba \"во вто́рник\", thứ tư \"в сре́ду\", thứ sáu \"в пя́тницу\", thứ bảy \"в суббо́ту\". Hôm nay là \"сего́дня\", ngày mai là \"за́втра\", hôm qua là \"вчера́\". Hỏi: \"Како́й сего́дня день?\" (Hôm nay thứ mấy?).",
+    "Hẹn gặp. Hỏi lịch: \"Когда́ вы свобо́дны?\" (Khi nào bạn rảnh?). Đề nghị: \"Дава́йте встре́тимся в сре́ду в три часа́.\" (Mình gặp nhau thứ tư lúc 3 giờ nhé.) Đồng ý: \"Хорошо́, договори́лись.\" (Được, thống nhất rồi.) Nếu không được: \"К сожале́нию, я не могу́.\" (Tiếc là tôi không thể.) Đọc theo cô để thực hành, rồi thử với lịch của chính mình."
+   ],
+   "bai_tap": "Viết 4 câu về lịch tuần này của bạn: một cuộc gặp, một buổi làm việc, một ngày nghỉ, một việc vào buổi tối. Mỗi câu có giờ hoặc thứ. Đọc to và thu âm.",
+   "tu_vung": [
+    {
+     "tu": "час",
+     "nghia": "giờ",
+     "vd": "Сейча́с оди́н час."
+    },
+    {
+     "tu": "мину́та",
+     "nghia": "phút",
+     "vd": "Пять мину́т."
+    },
+    {
+     "tu": "когда́",
+     "nghia": "khi nào",
+     "vd": "Когда́ встре́ча?"
+    },
+    {
+     "tu": "сего́дня",
+     "nghia": "hôm nay",
+     "vd": "Сего́дня понеде́льник."
+    },
+    {
+     "tu": "за́втра",
+     "nghia": "ngày mai",
+     "vd": "За́втра я рабо́таю."
+    },
+    {
+     "tu": "вчера́",
+     "nghia": "hôm qua",
+     "vd": "Вчера́ я был до́ма."
+    },
+    {
+     "tu": "неде́ля",
+     "nghia": "tuần",
+     "vd": "Э́то на э́той неде́ле."
+    },
+    {
+     "tu": "понеде́льник",
+     "nghia": "thứ hai",
+     "vd": "В понеде́льник я рабо́таю."
+    },
+    {
+     "tu": "пя́тница",
+     "nghia": "thứ sáu",
+     "vd": "В пя́тницу встре́ча."
+    },
+    {
+     "tu": "встре́ча",
+     "nghia": "cuộc gặp",
+     "vd": "Встре́ча в три часа́."
+    },
+    {
+     "tu": "свобо́ден",
+     "nghia": "rảnh (nam nói)",
+     "vd": "Я свобо́ден в сре́ду."
+    },
+    {
+     "tu": "договори́лись",
+     "nghia": "thống nhất rồi",
+     "vd": "Хорошо́, договори́лись."
+    }
+   ]
+  },
+  {
+   "so": 11,
+   "ten": "Bài 11: Hôm qua làm gì? Thì quá khứ",
+   "doan": [
+    "Tin vui: thì quá khứ tiếng Nga dễ hơn hiện tại. Không chia theo người, chỉ chia theo giống. Cách làm: bỏ \"-ть\" ở cuối, thêm \"-л\" cho giống đực, \"-ла\" cho giống cái, \"-ло\" cho giống trung, \"-ли\" cho số nhiều. \"рабо́тать\" thành \"рабо́тал\", \"рабо́тала\", \"рабо́тало\", \"рабо́тали\". Nam nói \"Я рабо́тал\", nữ nói \"Я рабо́тала\", các em phải theo giới của người đang nói.",
+    "Động từ \"быть\" (thì, là, ở) ở quá khứ rất hay dùng: \"был\", \"была́\", \"бы́ло\", \"бы́ли\". Nam nói \"Я был до́ма.\" Nữ nói \"Я была́ до́ма.\" \"Мы бы́ли в магази́не.\" (Chúng tôi đã ở cửa hàng.) Nhớ thêm \"жить\" thành \"жил, жила́, жи́ли\", \"говори́ть\" thành \"говори́л, говори́ла, говори́ли\". Đọc theo cô: \"Вчера́ я был на рабо́те.\" \"Вчера́ она́ была́ до́ма.\"",
+    "Hỏi chuyện hôm qua: \"Что вы де́лали вчера́?\" (Hôm qua bạn đã làm gì?). Trả lời: \"Вчера́ я рабо́тал, а ве́чером чита́л кни́гу.\" (Hôm qua tôi làm việc, buổi tối thì đọc sách. Nam nói.) Nữ nói \"рабо́тала\" và \"чита́ла\". Các từ nối hay dùng: \"а\" (còn, thì), \"и\" (và), \"пото́м\" (sau đó). Đọc theo cô: \"Вчера́ я рабо́тала, а пото́м чита́ла.\"",
+    "Phủ định bằng cách thêm \"не\": \"Я не рабо́тал.\" (Tôi đã không làm việc.) \"Она́ не понима́ла.\" (Cô ấy đã không hiểu.) Hỏi một sự việc: \"Вы бы́ли в Москве́?\" (Bạn đã từng ở Mát-xcơ-va chưa?). Trả lời: \"Да, я был.\", \"Нет, я не́ был.\" Lưu ý nhỏ: \"не́ был\" chuyển trọng âm lên \"не\" khi nói nam, nhưng cô không bắt học ngay, chỉ cần nói \"Нет, я не был\" cũng được người Nga hiểu."
+   ],
+   "bai_tap": "Viết 5 câu về ngày hôm qua của bạn, dùng đúng đuôi giống của mình. Dùng ít nhất một câu có \"не\". Đọc to, rồi thu âm và nghe lại xem có đọc đúng đuôi \"-л\" hay \"-ла\" không.",
+   "tu_vung": [
+    {
+     "tu": "был",
+     "nghia": "đã ở, đã là (nam)",
+     "vd": "Я был до́ма."
+    },
+    {
+     "tu": "была́",
+     "nghia": "đã ở, đã là (nữ)",
+     "vd": "Она́ была́ на рабо́те."
+    },
+    {
+     "tu": "вчера́",
+     "nghia": "hôm qua",
+     "vd": "Вчера́ я рабо́тал."
+    },
+    {
+     "tu": "до́ма",
+     "nghia": "ở nhà",
+     "vd": "Вчера́ я был до́ма."
+    },
+    {
+     "tu": "де́лал",
+     "nghia": "đã làm (nam)",
+     "vd": "Что ты де́лал?"
+    },
+    {
+     "tu": "чита́л",
+     "nghia": "đã đọc (nam)",
+     "vd": "Я чита́л кни́гу."
+    },
+    {
+     "tu": "жил",
+     "nghia": "đã sống (nam)",
+     "vd": "Я жил в Хано́е."
+    },
+    {
+     "tu": "говори́л",
+     "nghia": "đã nói (nam)",
+     "vd": "Он говори́л по-ру́сски."
+    },
+    {
+     "tu": "понима́л",
+     "nghia": "đã hiểu (nam)",
+     "vd": "Я не понима́л."
+    },
+    {
+     "tu": "звони́ть",
+     "nghia": "gọi điện",
+     "vd": "Я звони́л ма́ме."
+    },
+    {
+     "tu": "пото́м",
+     "nghia": "sau đó",
+     "vd": "Пото́м я чита́л."
+    },
+    {
+     "tu": "а",
+     "nghia": "còn, thì",
+     "vd": "Я рабо́тал, а ма́ма была́ до́ма."
+    }
+   ]
+  },
+  {
+   "so": 12,
+   "ten": "Bài 12: Ôn tập và bài thi thử theo định dạng ТЭУ",
+   "doan": [
+    "Chúc mừng các em đã đi hết 11 bài! Hôm nay ôn lại và làm quen với kỳ thi đầu tiên, ТЭУ (Элемента́рный у́ровень, trình độ sơ cấp, tương đương A1). Bài thi chia thành 5 phần: từ vựng và ngữ pháp, đọc, viết, nghe, nói. Khung này giúp các em biết mình đang học để làm gì. Còn số câu, thời gian và điểm đạt, các em cần hỏi trực tiếp Trung tâm Khoa học và Văn hóa Nga tại Hà Nội, vì có thể thay đổi theo năm.",
+    "Ôn các điểm chính. Chữ cái và trọng âm: đọc được mọi chữ, nhấn đúng âm. Câu \"Э́то…\" cho đồ vật, \"Кто э́то?\" cho người. Giống đực, cái, trung và số nhiều. Số 1–100 và hỏi giá \"Ско́лько сто́ит?\" Động từ hiện tại: \"я рабо́таю\", \"я говорю́\". Cách 6 trả lời \"ở đâu\": \"в Хано́е\", \"на рабо́те\". Cách 4 khi muốn: \"Я хочу́ чай\", \"во́ду\". Quá khứ: \"-л, -ла\". Kiểm tra bản thân, nếu có phần nào chưa chắc, quay lại bài tương ứng.",
+    "Mẫu nói để thi: giám khảo hỏi \"Расскажи́те о себе́.\" (Hãy kể về bản thân.) Em có thể trả lời: \"Меня́ зову́т Лан. Я из Вьетна́ма. Я живу́ в Хано́е. Я рабо́таю в ба́нке. Я говорю́ по-вьетна́мски и немно́го по-ру́сски. Вчера́ я была́ на рабо́те. Я хочу́ изуча́ть ру́сский язы́к.\" Tám câu, đủ ý. Nhớ nữ nói \"была́\", nam nói \"был\".",
+    "Kế hoạch tiếp theo: khoá A2 (chặng 2), học đủ 6 cách số ít, thêm thể động từ. Mỗi ngày đọc to một đoạn ngắn, ôn thẻ từ vựng 10 phút, thu âm đọc một câu. Duy trì thói quen, tiến bộ sẽ rất nhanh. Còn bây giờ, hãy làm bài thi thử bên dưới, rồi tự chấm: phần nào dưới 70% thì quay lại ôn bài liên quan."
+   ],
+   "bai_tap": "Thi thử 5 phần, mỗi phần khoảng 5–10 phút. 1) Từ vựng: viết nghĩa 10 từ trong các bài 4, 6, 8. 2) Đọc: đọc đoạn tự giới thiệu ở Đoạn 3 và trả lời 3 câu hỏi (tên, nơi sống, làm gì). 3) Viết: viết 5 câu giới thiệu bản thân. 4) Nghe: nghe lại một đoạn ngắn và ghi lại các từ nghe được. 5) Nói: thu âm \"Расскажи́те о себе́\" khoảng 1 phút. Lưu bài, 2 tuần sau làm lại để so sánh.",
+   "tu_vung": [
+    {
+     "tu": "расскажи́те",
+     "nghia": "hãy kể",
+     "vd": "Расскажи́те о себе́."
+    },
+    {
+     "tu": "о себе́",
+     "nghia": "về bản thân",
+     "vd": "Я рассказа́л о себе́."
+    },
+    {
+     "tu": "язы́к",
+     "nghia": "ngôn ngữ",
+     "vd": "Ру́сский язы́к."
+    },
+    {
+     "tu": "по-вьетна́мски",
+     "nghia": "bằng tiếng Việt",
+     "vd": "Я говорю́ по-вьетна́мски."
+    },
+    {
+     "tu": "немно́го",
+     "nghia": "một chút",
+     "vd": "Я немно́го говорю́."
+    },
+    {
+     "tu": "изуча́ть",
+     "nghia": "học, nghiên cứu",
+     "vd": "Я изуча́ю ру́сский язы́к."
+    },
+    {
+     "tu": "экза́мен",
+     "nghia": "kỳ thi",
+     "vd": "Экза́мен в суббо́ту."
+    },
+    {
+     "tu": "сертифика́т",
+     "nghia": "chứng chỉ",
+     "vd": "Я хочу́ сертифика́т."
+    },
+    {
+     "tu": "вопро́с",
+     "nghia": "câu hỏi",
+     "vd": "У меня́ вопро́с."
+    },
+    {
+     "tu": "отве́т",
+     "nghia": "câu trả lời",
+     "vd": "Э́то хоро́ший отве́т."
+    },
+    {
+     "tu": "уро́к",
+     "nghia": "bài học",
+     "vd": "Э́то мой пе́рвый уро́к."
+    },
+    {
+     "tu": "тест",
+     "nghia": "bài kiểm tra",
+     "vd": "Я де́лаю тест."
+    }
+   ]
+  },
+  {
+   "so": 13,
+   "ten": "Bài 13: Có và không có: cách 2 (У меня́ есть / нет)",
+   "doan": [
+    "Hôm nay cô dạy cách 2, trả lời câu hỏi \"кого́? чего́?\" (của ai, của cái gì, không có ai). Công dụng đầu tiên và quan trọng nhất là nói \"có\" và \"không có\". \"У меня́ есть брат.\" (Tôi có một người anh hoặc em trai.) Muốn nói \"không có\", đổi \"есть\" thành \"нет\" và đổi danh từ sang cách 2: \"У меня́ нет бра́та.\" Cụm \"у меня́\" nghĩa đen là \"ở chỗ tôi\". Đọc theo cô: \"У меня́ есть дом.\" \"У меня́ нет до́ма.\"",
+    "Cách tạo cách 2 số ít. Giống đực: thêm \"-а\", hoặc \"-я\" nếu tận cùng \"-ь\" hay \"-й\": \"брат\" thành \"бра́та\", \"друг\" thành \"дру́га\", \"учи́тель\" thành \"учи́теля\". Giống cái: \"-а\" thành \"-ы\", \"-я\" thành \"-и\": \"сестра́\" thành \"сестры́\", \"ма́ма\" thành \"ма́мы\", \"семья́\" thành \"семьи́\". Sau г, к, х, ж, ш, ч, щ luôn viết \"-и\": \"кни́га\" thành \"кни́ги\", \"подру́га\" thành \"подру́ги\". Giống trung: \"-о\" thành \"-а\", \"-е\" thành \"-я\": \"письмо́\" thành \"письма́\", \"мо́ре\" thành \"мо́ря\".",
+    "Hỏi có hay không: \"У вас есть вода́?\" (Bạn có nước không?) Trả lời: \"Да, есть.\" hoặc \"Нет, воды́ нет.\" Khi nói số lượng, danh từ đứng sau đơn vị ở cách 2: \"буты́лка воды́\" (chai nước), \"ча́шка ча́я\" (tách trà), \"стака́н молока́\" (cốc sữa), \"ку́сок хле́ба\" (miếng bánh mì). Đọc theo cô: \"Мне, пожа́луйста, стака́н воды́.\"",
+    "Cách 2 còn đi sau nhiều giới từ: \"без\" (không có): \"чай без са́хара\". \"для\" (cho): \"пода́рок для ма́мы\". \"из\" (từ trong ra): \"Я из Вьетна́ма.\" \"от\" (từ ai): \"письмо́ от дру́га\". \"до\" (đến): \"от до́ма до шко́лы\". \"о́коло\" (gần): \"магази́н о́коло шко́лы\". Hội thoại cuối bài: \"У вас есть чай?\" \"Да, есть.\" \"Мне, пожа́луйста, чай без са́хара.\" \"Хорошо́. Ещё что́-нибудь?\" \"Нет, спаси́бо.\""
+   ],
+   "bai_tap": "Viết 6 câu về bản thân: 3 câu \"У меня́ есть ...\" và 3 câu \"У меня́ нет ...\". Nhớ đổi danh từ sang cách 2 ở câu phủ định. Đọc to, rồi đọc lại và kiểm đuôi từng chữ.",
+   "tu_vung": [
+    {
+     "tu": "есть",
+     "nghia": "có",
+     "vd": "У меня́ есть дом."
+    },
+    {
+     "tu": "нет",
+     "nghia": "không có",
+     "vd": "У меня́ нет маши́ны."
+    },
+    {
+     "tu": "у меня́",
+     "nghia": "tôi có (ở chỗ tôi)",
+     "vd": "У меня́ есть сестра́."
+    },
+    {
+     "tu": "без",
+     "nghia": "không có, thiếu",
+     "vd": "Чай без са́хара."
+    },
+    {
+     "tu": "для",
+     "nghia": "cho (ai, mục đích)",
+     "vd": "Э́то для ма́мы."
+    },
+    {
+     "tu": "из",
+     "nghia": "từ (trong ra)",
+     "vd": "Я из Вьетна́ма."
+    },
+    {
+     "tu": "от",
+     "nghia": "từ (ai gửi)",
+     "vd": "Письмо́ от дру́га."
+    },
+    {
+     "tu": "до",
+     "nghia": "đến, cho đến",
+     "vd": "От до́ма до шко́лы."
+    },
+    {
+     "tu": "о́коло",
+     "nghia": "gần, khoảng",
+     "vd": "О́коло шко́лы."
+    },
+    {
+     "tu": "буты́лка",
+     "nghia": "cái chai",
+     "vd": "буты́лка воды́"
+    },
+    {
+     "tu": "ча́шка",
+     "nghia": "tách",
+     "vd": "ча́шка ча́я"
+    },
+    {
+     "tu": "стака́н",
+     "nghia": "cốc, ly",
+     "vd": "стака́н молока́"
+    }
+   ]
+  },
+  {
+   "so": 14,
+   "ten": "Bài 14: Cho ai? Cách 3 và các câu \"Мне нра́вится, мне на́до\"",
+   "doan": [
+    "Cách 3 trả lời câu hỏi \"кому́? чему́?\" (cho ai, với ai). Cô dạy đại từ trước vì dùng nhiều nhất: \"я\" thành \"мне\", \"ты\" thành \"тебе́\", \"он\" thành \"ему́\", \"она́\" thành \"ей\", \"мы\" thành \"нам\", \"вы\" thành \"вам\", \"они́\" thành \"им\". Với danh từ: giống đực thêm \"-у\" (\"брат\" thành \"бра́ту\", \"друг\" thành \"дру́гу\"), giống cái \"-а\" thành \"-е\" (\"ма́ма\" thành \"ма́ме\", \"сестра́\" thành \"сестре́\").",
+    "Nói tuổi bằng cách 3, không dùng \"tôi\": \"Ско́лько вам лет?\" (Bạn bao nhiêu tuổi?) \"Мне три́дцать лет.\" Số 1 đi với \"год\", số 2 đến 4 đi với \"го́да\", từ 5 trở lên đi với \"лет\": \"Мне два́дцать оди́н год.\" \"Ему́ три го́да.\" \"Ей пятна́дцать лет.\" Đọc theo cô: \"Мне два́дцать пять лет.\"",
+    "Hai khuôn câu rất hay dùng. Thứ nhất \"Мне нра́вится\" (tôi thích): \"Мне нра́вится Москва́.\" \"Мне нра́вится чита́ть.\" Thứ hai \"Мне на́до\" hoặc \"Мне ну́жно\" (tôi cần, tôi phải) đi với động từ nguyên thể: \"Мне на́до идти́.\" \"Ей ну́жно рабо́тать.\" Cảm giác của cơ thể cũng dùng cách 3: \"Мне хо́лодно.\" (Tôi thấy lạnh.) \"Ему́ жа́рко.\" (Anh ấy thấy nóng.)",
+    "Có những động từ luôn đi với cách 3: \"звони́ть\" (gọi điện), \"писа́ть\" (viết cho), \"помога́ть\" (giúp), \"дава́ть\" (đưa cho). \"Я звоню́ ма́ме.\" \"Она́ пи́шет дру́гу.\" \"Помоги́те мне, пожа́луйста.\" \"Да́йте мне во́ду, пожа́луйста.\" Chú ý \"во́ду\" là cách 4 của \"вода́\", cô nhắc lại để các em nhớ."
+   ],
+   "bai_tap": "Viết 6 câu: tuổi của bạn và 2 người trong nhà, 2 câu \"Мне нра́вится ...\", 1 câu \"Мне на́до ...\". Đọc to và kiểm lại số \"год, го́да, лет\".",
+   "tu_vung": [
+    {
+     "tu": "мне",
+     "nghia": "tôi (cách 3)",
+     "vd": "Мне два́дцать лет."
+    },
+    {
+     "tu": "тебе́",
+     "nghia": "bạn (cách 3, thân)",
+     "vd": "Тебе́ жа́рко?"
+    },
+    {
+     "tu": "ему́",
+     "nghia": "anh ấy (cách 3)",
+     "vd": "Ему́ три го́да."
+    },
+    {
+     "tu": "ей",
+     "nghia": "cô ấy (cách 3)",
+     "vd": "Ей пятна́дцать лет."
+    },
+    {
+     "tu": "нам",
+     "nghia": "chúng tôi (cách 3)",
+     "vd": "Нам на́до идти́."
+    },
+    {
+     "tu": "вам",
+     "nghia": "các bạn, ngài (cách 3)",
+     "vd": "Ско́лько вам лет?"
+    },
+    {
+     "tu": "лет",
+     "nghia": "tuổi (từ 5 trở lên)",
+     "vd": "Мне три́дцать лет."
+    },
+    {
+     "tu": "нра́виться",
+     "nghia": "được ai thích",
+     "vd": "Мне нра́вится чай."
+    },
+    {
+     "tu": "на́до",
+     "nghia": "cần, phải",
+     "vd": "Мне на́до рабо́тать."
+    },
+    {
+     "tu": "помога́ть",
+     "nghia": "giúp",
+     "vd": "Я помога́ю ма́ме."
+    },
+    {
+     "tu": "писа́ть",
+     "nghia": "viết",
+     "vd": "Я пишу́ дру́гу."
+    },
+    {
+     "tu": "жа́рко",
+     "nghia": "nóng (cảm giác)",
+     "vd": "Мне жа́рко."
+    }
+   ]
+  },
+  {
+   "so": 15,
+   "ten": "Bài 15: Cùng với ai, làm nghề gì? Cách 5",
+   "doan": [
+    "Cách 5 trả lời \"кем? чем?\" (với ai, bằng cái gì, làm nghề gì). Dấu hiệu quen thuộc nhất là giới từ \"с\" (cùng, với): \"Я иду́ с дру́гом.\" (Tôi đi cùng bạn.) \"чай с лимо́ном\" (trà chanh), \"ко́фе с молоко́м\" (cà phê sữa). Cách 5 số ít: giống đực thêm \"-ом\" hoặc \"-ем\": \"друг\" thành \"дру́гом\", \"брат\" thành \"бра́том\", \"учи́тель\" thành \"учи́телем\". Giống cái \"-а\" thành \"-ой\", \"-я\" thành \"-ей\": \"ма́ма\" thành \"ма́мой\", \"сестра́\" thành \"сестро́й\", \"семья́\" thành \"семьёй\". Giống trung \"-о\" thành \"-ом\": \"молоко́\" thành \"молоко́м\".",
+    "Nói mình làm nghề gì: động từ \"рабо́тать\" đi với cách 5 của nghề. \"Кем вы рабо́таете?\" (Bạn làm nghề gì?) \"Я рабо́таю учи́телем.\" \"Он рабо́тает врачо́м.\" \"Она́ рабо́тает продавцо́м.\" \"Мой муж рабо́тает инжене́ром.\" Chú ý trọng âm nhảy sang đuôi: \"врач\" thành \"врачо́м\", \"продаве́ц\" thành \"продавцо́м\". Nữ giới vẫn thường dùng nghề dạng nam: \"Она́ рабо́тает врачо́м.\"",
+    "Hỏi ai ở cùng ai: \"С кем вы живёте?\" \"Я живу́ с семьёй.\" \"Мы за́втракаем с дру́гом.\" Cách 5 còn dùng với một số động từ: \"занима́ться\" (tập, theo học một môn): \"Я занима́юсь спо́ртом.\" \"Она́ занима́ется му́зыкой.\" Cô nhắc: \"спорт\" thành \"спо́ртом\", \"му́зыка\" thành \"му́зыкой\".",
+    "Hội thoại cuối bài, đọc theo cặp. \"Кем вы рабо́таете?\" \"Я рабо́таю продавцо́м.\" \"С кем вы живёте?\" \"Я живу́ с семьёй.\" \"А кем рабо́тает ваш муж?\" \"Он рабо́тает инжене́ром.\" \"Вы занима́етесь спо́ртом?\" \"Да, я занима́юсь спо́ртом с дру́гом.\""
+   ],
+   "bai_tap": "Viết 5 câu: nghề của bạn, nghề của một người trong nhà, bạn sống với ai, bạn đi chơi với ai, bạn tập hoặc học môn gì. Dùng đúng cách 5. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "с",
+     "nghia": "cùng, với",
+     "vd": "Я иду́ с дру́гом."
+    },
+    {
+     "tu": "кем",
+     "nghia": "ai (cách 5)",
+     "vd": "Кем вы рабо́таете?"
+    },
+    {
+     "tu": "чем",
+     "nghia": "cái gì (cách 5)",
+     "vd": "Чем вы занима́етесь?"
+    },
+    {
+     "tu": "учи́тель",
+     "nghia": "giáo viên",
+     "vd": "Я рабо́таю учи́телем."
+    },
+    {
+     "tu": "врач",
+     "nghia": "bác sĩ",
+     "vd": "Он рабо́тает врачо́м."
+    },
+    {
+     "tu": "продаве́ц",
+     "nghia": "người bán hàng",
+     "vd": "Она́ рабо́тает продавцо́м."
+    },
+    {
+     "tu": "инжене́р",
+     "nghia": "kỹ sư",
+     "vd": "Муж рабо́тает инжене́ром."
+    },
+    {
+     "tu": "лимо́н",
+     "nghia": "quả chanh",
+     "vd": "чай с лимо́ном"
+    },
+    {
+     "tu": "молоко́",
+     "nghia": "sữa",
+     "vd": "ко́фе с молоко́м"
+    },
+    {
+     "tu": "семья́",
+     "nghia": "gia đình",
+     "vd": "Я живу́ с семьёй."
+    },
+    {
+     "tu": "спорт",
+     "nghia": "thể thao",
+     "vd": "Я занима́юсь спо́ртом."
+    },
+    {
+     "tu": "занима́ться",
+     "nghia": "tập, theo học, làm",
+     "vd": "Я занима́юсь му́зыкой."
+    }
+   ]
+  },
+  {
+   "so": 16,
+   "ten": "Bài 16: Sắp làm gì? Thì tương lai và kế hoạch",
+   "doan": [
+    "Thì tương lai của động từ chưa hoàn thành rất dễ: dùng \"быть\" chia theo người rồi thêm động từ nguyên thể. \"я бу́ду\", \"ты бу́дешь\", \"он, она́ бу́дет\", \"мы бу́дем\", \"вы бу́дете\", \"они́ бу́дут\". \"За́втра я бу́ду рабо́тать.\" (Ngày mai tôi sẽ làm việc.) \"Мы бу́дем у́жинать до́ма.\" (Chúng tôi sẽ ăn tối ở nhà.) Chữ \"бу́ду\" gắn với \"рабо́тать\" chứ không cần đổi đuôi gì thêm.",
+    "Từ chỉ thời gian trong tương lai: \"сего́дня\" (hôm nay), \"за́втра\" (ngày mai), \"послеза́втра\" (ngày kia), \"на сле́дующей неде́ле\" (tuần sau). Muốn nói \"sau bao lâu\" dùng \"че́рез\" với cách 4: \"че́рез час\" (sau một giờ), \"че́рез два дня\" (sau hai ngày), \"че́рез неде́лю\" (sau một tuần). Đọc theo cô: \"Я бу́ду до́ма че́рез час.\"",
+    "Hỏi về kế hoạch: \"Что вы бу́дете де́лать за́втра?\" (Ngày mai bạn sẽ làm gì?) Trả lời: \"За́втра я бу́ду отдыха́ть.\" \"Ве́чером мы бу́дем в кино́.\" \"Я собира́юсь учи́ть ру́сский язы́к.\" Cụm \"собира́ться\" nghĩa là \"định, có ý định\", đi với động từ nguyên thể.",
+    "Hội thoại cuối bài. \"Что ты бу́дешь де́лать в суббо́ту?\" \"Я бу́ду рабо́тать у́тром, а ве́чером бу́ду отдыха́ть.\" \"А что де́лает твоя́ жена́?\" \"Она́ бу́дет до́ма с детьми́.\" Cô nhắc: \"с детьми́\" là cách 5 số nhiều của \"де́ти\", các em chưa cần học, chỉ cần đọc thuộc cả cụm. Đọc theo cô và thử nói kế hoạch ngày mai của bạn."
+   ],
+   "bai_tap": "Viết 6 câu về kế hoạch của bạn: ngày mai, ngày kia, tuần sau, và sau một giờ. Dùng \"бу́ду\" đủ cả bốn dạng (я, мы, он hoặc она́, они́). Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "бу́ду",
+     "nghia": "tôi sẽ",
+     "vd": "Я бу́ду рабо́тать."
+    },
+    {
+     "tu": "бу́дешь",
+     "nghia": "bạn sẽ",
+     "vd": "Что ты бу́дешь де́лать?"
+    },
+    {
+     "tu": "бу́дет",
+     "nghia": "anh, cô ấy sẽ",
+     "vd": "Она́ бу́дет до́ма."
+    },
+    {
+     "tu": "за́втра",
+     "nghia": "ngày mai",
+     "vd": "За́втра я бу́ду до́ма."
+    },
+    {
+     "tu": "послеза́втра",
+     "nghia": "ngày kia",
+     "vd": "Послеза́втра мы бу́дем в кино́."
+    },
+    {
+     "tu": "че́рез",
+     "nghia": "sau (khoảng thời gian)",
+     "vd": "Я бу́ду до́ма че́рез час."
+    },
+    {
+     "tu": "сле́дующий",
+     "nghia": "tiếp theo, sau",
+     "vd": "на сле́дующей неде́ле"
+    },
+    {
+     "tu": "отдыха́ть",
+     "nghia": "nghỉ ngơi",
+     "vd": "За́втра я бу́ду отдыха́ть."
+    },
+    {
+     "tu": "у́жинать",
+     "nghia": "ăn tối",
+     "vd": "Мы бу́дем у́жинать до́ма."
+    },
+    {
+     "tu": "собира́ться",
+     "nghia": "định, có ý định",
+     "vd": "Я собира́юсь учи́ть ру́сский язы́к."
+    },
+    {
+     "tu": "кино́",
+     "nghia": "rạp phim",
+     "vd": "Ве́чером мы бу́дем в кино́."
+    },
+    {
+     "tu": "пла́ны",
+     "nghia": "kế hoạch",
+     "vd": "У меня́ есть пла́ны."
+    }
+   ]
+  },
+  {
+   "so": 17,
+   "ten": "Bài 17: Thể động từ bước đầu: đang làm hay làm xong?",
+   "doan": [
+    "Đây là chỗ khó nhất của tiếng Nga, nên cô dạy từng bước nhỏ. Hầu hết động từ có hai dạng gọi là hai \"thể\". Thể chưa hoàn thành nói về quá trình, thói quen, việc lặp lại: \"Я чита́л кни́гу.\" (Tôi đã đọc sách, đang đọc, chưa chắc xong.) Thể hoàn thành nói về kết quả, việc đã xong: \"Я прочита́л кни́гу.\" (Tôi đã đọc xong cuốn sách.) Tiếng Việt dùng \"đã, xong, rồi\", tiếng Nga dùng hai động từ khác nhau.",
+    "Các em học theo cặp, luôn học cả hai dạng cùng lúc. Chưa hoàn thành thứ nhất, hoàn thành thứ hai: \"де́лать, сде́лать\" (làm), \"чита́ть, прочита́ть\" (đọc), \"писа́ть, написа́ть\" (viết), \"покупа́ть, купи́ть\" (mua), \"смотре́ть, посмотре́ть\" (xem), \"говори́ть, сказа́ть\" (nói). Thường hay gặp tiền tố \"по-, на-, про-, с-\" ở dạng hoàn thành, nhưng cũng có cặp đổi hẳn gốc như \"говори́ть, сказа́ть\".",
+    "Ở hiện tại chỉ dùng thể chưa hoàn thành: \"Я чита́ю.\" Ở tương lai có hai cách. Chưa hoàn thành dùng \"бу́ду\": \"Я бу́ду чита́ть кни́гу.\" (Tôi sẽ đọc sách, quá trình.) Hoàn thành chia như hiện tại nhưng mang nghĩa tương lai: \"Я прочита́ю кни́гу.\" (Tôi sẽ đọc xong.) \"Я куплю́, ты ку́пишь.\" \"Я сде́лаю, ты сде́лаешь.\" \"Я напишу́, ты напи́шешь.\" Tuyệt đối không nói \"бу́ду\" với thể hoàn thành.",
+    "Mẹo nhận biết. Từ báo hiệu thể chưa hoàn thành: \"ка́ждый день\", \"всегда́\", \"ча́сто\", \"до́лго\". \"Я пишу́ письмо́ ка́ждый день.\" Từ báo hiệu thể hoàn thành: \"наконе́ц\" (cuối cùng), \"уже́\" (đã), \"за час\" (trong một giờ). \"Я наконе́ц написа́л письмо́.\" Hỏi: \"Что вы де́лали?\" (Bạn đã làm gì, quá trình) khác \"Что вы сде́лали?\" (Bạn đã làm xong gì)."
+   ],
+   "bai_tap": "Chọn 3 cặp động từ ở đoạn 2. Với mỗi cặp viết 2 câu: một câu thể chưa hoàn thành có \"ка́ждый день\", một câu thể hoàn thành có \"наконе́ц\". Đọc to và nói cho cô biết hai câu khác nhau chỗ nào.",
+   "tu_vung": [
+    {
+     "tu": "сде́лать",
+     "nghia": "làm xong",
+     "vd": "Я сде́лал рабо́ту."
+    },
+    {
+     "tu": "прочита́ть",
+     "nghia": "đọc xong",
+     "vd": "Я прочита́л кни́гу."
+    },
+    {
+     "tu": "написа́ть",
+     "nghia": "viết xong",
+     "vd": "Я написа́л письмо́."
+    },
+    {
+     "tu": "купи́ть",
+     "nghia": "mua được",
+     "vd": "Я купи́л хлеб."
+    },
+    {
+     "tu": "посмотре́ть",
+     "nghia": "xem, xem xong",
+     "vd": "Мы посмотре́ли фильм."
+    },
+    {
+     "tu": "сказа́ть",
+     "nghia": "nói (một lần)",
+     "vd": "Я скажу́ пра́вду."
+    },
+    {
+     "tu": "наконе́ц",
+     "nghia": "cuối cùng",
+     "vd": "Я наконе́ц написа́л письмо́."
+    },
+    {
+     "tu": "всегда́",
+     "nghia": "luôn luôn",
+     "vd": "Я всегда́ рабо́таю у́тром."
+    },
+    {
+     "tu": "ча́сто",
+     "nghia": "thường",
+     "vd": "Мы ча́сто чита́ем."
+    },
+    {
+     "tu": "до́лго",
+     "nghia": "lâu",
+     "vd": "Я до́лго писа́л."
+    },
+    {
+     "tu": "уже́",
+     "nghia": "đã, rồi",
+     "vd": "Я уже́ купи́л."
+    },
+    {
+     "tu": "ка́ждый",
+     "nghia": "mỗi",
+     "vd": "ка́ждый день"
+    }
+   ]
+  },
+  {
+   "so": 18,
+   "ten": "Bài 18: Đi bằng gì, đi đâu? Động từ chuyển động",
+   "doan": [
+    "Tiếng Nga chia động từ \"đi\" theo cách đi và theo thói quen. Đi bộ có hai động từ: \"идти́\" (đang đi, một chiều, một lần) và \"ходи́ть\" (đi lại nhiều lần, thường xuyên, hoặc đi rồi về). Đi bằng phương tiện cũng có hai: \"е́хать\" (đang đi một chiều) và \"е́здить\" (đi lại nhiều lần). Cô hay nói: \"Я иду́ в шко́лу.\" (Bây giờ tôi đang đi đến trường.) \"Я хожу́ в шко́лу.\" (Tôi đi học hằng ngày.)",
+    "Chia hiện tại, các em đọc to theo cô. \"идти́\": \"я иду́, ты идёшь, он идёт, мы идём, вы идёте, они́ иду́т\". \"ходи́ть\": \"я хожу́, ты хо́дишь, он хо́дит, мы хо́дим, вы хо́дите, они́ хо́дят\". \"е́хать\": \"я е́ду, ты е́дешь, он е́дет, мы е́дем, вы е́дете, они́ е́дут\". \"е́здить\": \"я е́зжу, ты е́здишь, он е́здит, мы е́здим, вы е́здите, они́ е́здят\". Quá khứ của \"идти́\" bất quy tắc: \"шёл, шла, шло, шли\".",
+    "Hỏi đi đâu: \"Куда́ вы идёте?\" (Bạn đi đâu?) Trả lời bằng \"в\" hoặc \"на\" với cách 4: \"Я иду́ в магази́н.\" \"Мы е́дем на рабо́ту.\" So sánh với \"ở đâu\" ở bài 8 dùng cách 6: \"Я в магази́не.\" \"Я на рабо́те.\" Hai câu cùng giới từ \"в, на\" nhưng cách khác nhau: đi tới thì cách 4, đang ở thì cách 6. Đây là cặp các em phải nhớ.",
+    "Nói đi bằng phương tiện: \"на авто́бусе\" (bằng xe buýt), \"на метро́\" (bằng tàu điện ngầm), \"на такси́\" (bằng taxi), \"пешко́м\" (đi bộ). \"Я е́зжу на рабо́ту на авто́бусе.\" \"Мы идём на вокза́л пешко́м.\" Hội thoại: \"Куда́ ты е́дешь?\" \"Я е́ду в аэропо́рт.\" \"На чём?\" \"На такси́.\""
+   ],
+   "bai_tap": "Viết 6 câu về cách bạn đi lại: đi làm bằng gì (dùng \"е́зжу\" hoặc \"хожу́\"), hôm nay bạn đang đi đâu (dùng \"иду́\" hoặc \"е́ду\"). Đọc to và kiểm tra giới từ \"в, на\" đã đúng cách 4 chưa.",
+   "tu_vung": [
+    {
+     "tu": "идти́",
+     "nghia": "đi bộ (một chiều)",
+     "vd": "Я иду́ в шко́лу."
+    },
+    {
+     "tu": "ходи́ть",
+     "nghia": "đi bộ (nhiều lần)",
+     "vd": "Я хожу́ на рабо́ту."
+    },
+    {
+     "tu": "е́хать",
+     "nghia": "đi bằng xe (một chiều)",
+     "vd": "Мы е́дем в Москву́."
+    },
+    {
+     "tu": "е́здить",
+     "nghia": "đi bằng xe (nhiều lần)",
+     "vd": "Я е́зжу на авто́бусе."
+    },
+    {
+     "tu": "куда́",
+     "nghia": "đi đâu",
+     "vd": "Куда́ вы идёте?"
+    },
+    {
+     "tu": "пешко́м",
+     "nghia": "đi bộ",
+     "vd": "Я иду́ пешко́м."
+    },
+    {
+     "tu": "авто́бус",
+     "nghia": "xe buýt",
+     "vd": "на авто́бусе"
+    },
+    {
+     "tu": "метро́",
+     "nghia": "tàu điện ngầm",
+     "vd": "на метро́"
+    },
+    {
+     "tu": "такси́",
+     "nghia": "taxi",
+     "vd": "на такси́"
+    },
+    {
+     "tu": "вокза́л",
+     "nghia": "nhà ga",
+     "vd": "Мы идём на вокза́л."
+    },
+    {
+     "tu": "аэропо́рт",
+     "nghia": "sân bay",
+     "vd": "Я е́ду в аэропо́рт."
+    },
+    {
+     "tu": "биле́т",
+     "nghia": "vé",
+     "vd": "Где биле́т?"
+    }
+   ]
+  },
+  {
+   "so": 19,
+   "ten": "Bài 19: Tính từ, màu sắc và so sánh",
+   "doan": [
+    "Tính từ tiếng Nga đổi đuôi theo giống của danh từ. Ở cách 1: giống đực \"-ый, -ой\", giống cái \"-ая\", giống trung \"-ое\", số nhiều \"-ые\". \"но́вый дом\" (nhà mới), \"но́вая маши́на\" (xe mới), \"но́вое окно́\" (cửa sổ mới), \"но́вые кни́ги\" (sách mới). Hỏi tính chất: \"Како́й?\" (giống đực), \"Кака́я?\" (giống cái), \"Како́е?\" (giống trung), \"Каки́е?\" (số nhiều). \"Кака́я э́то маши́на?\" \"Э́то но́вая маши́на.\"",
+    "Các tính từ hay dùng: \"большо́й\" và \"ма́ленький\" (to, nhỏ), \"хоро́ший\" và \"плохо́й\" (tốt, xấu), \"дорого́й\" và \"дешёвый\" (đắt, rẻ), \"ста́рый\" và \"но́вый\" (cũ, mới). Màu sắc: \"бе́лый\" (trắng), \"чёрный\" (đen), \"кра́сный\" (đỏ), \"си́ний\" (xanh dương), \"зелёный\" (xanh lá), \"жёлтый\" (vàng). Đọc theo cô: \"Э́то кра́сная су́мка.\" \"Э́то чёрный чай.\"",
+    "So sánh hơn rất tiện, đa số ở dạng một chữ không đổi đuôi theo giống: \"бо́льше\" (nhiều hơn), \"ме́ньше\" (ít hơn), \"лу́чше\" (tốt hơn), \"ху́же\" (kém hơn), \"доро́же\" (đắt hơn), \"деше́вле\" (rẻ hơn). Muốn so sánh với cái gì thì thêm \"чем\": \"Э́то доро́же, чем то.\" (Cái này đắt hơn cái kia.) \"Здесь деше́вле, чем там.\" (Ở đây rẻ hơn ở kia.)",
+    "So sánh nhất dùng \"са́мый\" đứng trước tính từ và đổi đuôi theo giống: \"са́мый дорого́й\" (đắt nhất), \"са́мая хоро́шая маши́на\" (chiếc xe tốt nhất). Hội thoại ở cửa hàng. \"Покажи́те, пожа́луйста, э́ту су́мку.\" \"Каку́ю? Кра́сную и́ли чёрную?\" \"Кра́сную. Она́ доро́же?\" \"Да, она́ доро́же, чем чёрная.\" Cô nhắc: \"каку́ю\", \"кра́сную\", \"чёрную\" là cách 4 của giống cái, đuôi \"-ую\"."
+   ],
+   "bai_tap": "Nhìn quanh phòng, chọn 5 đồ vật. Với mỗi cái, viết một câu có màu và tính chất: \"Э́то ... (màu) ... (đồ vật).\" Rồi viết thêm 2 câu so sánh có \"чем\". Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "но́вый",
+     "nghia": "mới",
+     "vd": "но́вый дом"
+    },
+    {
+     "tu": "ста́рый",
+     "nghia": "cũ, già",
+     "vd": "ста́рая кни́га"
+    },
+    {
+     "tu": "большо́й",
+     "nghia": "to, lớn",
+     "vd": "большо́й го́род"
+    },
+    {
+     "tu": "ма́ленький",
+     "nghia": "nhỏ",
+     "vd": "ма́ленькая кварти́ра"
+    },
+    {
+     "tu": "хоро́ший",
+     "nghia": "tốt, đẹp",
+     "vd": "хоро́ший день"
+    },
+    {
+     "tu": "плохо́й",
+     "nghia": "xấu, tệ",
+     "vd": "плоха́я пого́да"
+    },
+    {
+     "tu": "дорого́й",
+     "nghia": "đắt",
+     "vd": "дорога́я су́мка"
+    },
+    {
+     "tu": "дешёвый",
+     "nghia": "rẻ",
+     "vd": "дешёвый чай"
+    },
+    {
+     "tu": "бо́льше",
+     "nghia": "nhiều hơn",
+     "vd": "Здесь бо́льше люде́й."
+    },
+    {
+     "tu": "лу́чше",
+     "nghia": "tốt hơn",
+     "vd": "Э́то лу́чше, чем то."
+    },
+    {
+     "tu": "са́мый",
+     "nghia": "nhất",
+     "vd": "са́мый дорого́й"
+    },
+    {
+     "tu": "како́й",
+     "nghia": "thế nào, loại nào",
+     "vd": "Како́й э́то цвет?"
+    }
+   ]
+  },
+  {
+   "so": 20,
+   "ten": "Bài 20: Ở nhà hàng: gọi món, hỏi giá, thanh toán",
+   "doan": [
+    "Cô dạy các câu sống còn khi ăn ở Nga. Xin thực đơn: \"Мо́жно меню́, пожа́луйста?\" Gọi món: \"Я хочу́ заказа́ть суп.\" hoặc lịch sự hơn: \"Принеси́те, пожа́луйста, суп.\" Hỏi gợi ý: \"Что вы рекоменду́ете?\" (Bạn gợi ý món nào?) Chữ \"Мо́жно\" nghĩa là \"có thể, được phép\", xin gì cũng bắt đầu bằng \"Мо́жно\".",
+    "Các món thường gặp: \"суп\" (súp), \"борщ\" (súp củ cải đỏ, món quốc dân), \"мя́со\" (thịt), \"ку́рица\" (gà), \"ры́ба\" (cá), \"сала́т\" (rau trộn), \"хлеб\" (bánh mì), \"десе́рт\" (tráng miệng). Đồ uống: \"чай\", \"ко́фе\", \"сок\", \"вода́\". Đọc theo cô: \"Мне, пожа́луйста, борщ и сала́т.\" \"Принеси́те ещё хлеб.\"",
+    "Nói khẩu vị hoặc kiêng: \"Я не ем мя́со.\" (Tôi không ăn thịt.) \"У меня́ аллерги́я.\" \"Без са́хара, пожа́луйста.\" Khen: \"Как вку́сно!\" (Ngon quá!) Nếu muốn thêm món: \"Принеси́те ещё чай.\" Chữ \"ещё\" nghĩa là \"thêm nữa\", rất tiện.",
+    "Hội thoại hoàn chỉnh. Официа́нт: \"Здра́вствуйте! Вот меню́.\" Гость: \"Спаси́бо. Что вы рекоменду́ете?\" Официа́нт: \"Сего́дня о́чень вку́сный борщ.\" Гость: \"Хорошо́. Борщ и сала́т, пожа́луйста. И ча́шку ча́я.\" Cuối bữa: \"Счёт, пожа́луйста.\" Nhân viên đáp: \"С вас ты́сяча рубле́й.\" Khi người Nga chúc \"Прия́тного аппети́та!\" thì đáp \"Спаси́бо, вам та́кже!\""
+   ],
+   "bai_tap": "Đóng vai khách ở nhà hàng. Viết hội thoại 8 câu với nhân viên: xin thực đơn, gọi 2 món và 1 đồ uống, hỏi gợi ý, xin tính tiền. Đọc to, tự đóng cả hai vai.",
+   "tu_vung": [
+    {
+     "tu": "меню́",
+     "nghia": "thực đơn",
+     "vd": "Мо́жно меню́?"
+    },
+    {
+     "tu": "заказа́ть",
+     "nghia": "gọi (món)",
+     "vd": "Я хочу́ заказа́ть суп."
+    },
+    {
+     "tu": "принести́",
+     "nghia": "mang đến",
+     "vd": "Принеси́те, пожа́луйста, чай."
+    },
+    {
+     "tu": "счёт",
+     "nghia": "hóa đơn",
+     "vd": "Счёт, пожа́луйста."
+    },
+    {
+     "tu": "суп",
+     "nghia": "súp",
+     "vd": "Я хочу́ суп."
+    },
+    {
+     "tu": "борщ",
+     "nghia": "súp củ cải đỏ",
+     "vd": "Мне, пожа́луйста, борщ."
+    },
+    {
+     "tu": "мя́со",
+     "nghia": "thịt",
+     "vd": "Я не ем мя́со."
+    },
+    {
+     "tu": "ры́ба",
+     "nghia": "cá",
+     "vd": "Я люблю́ ры́бу."
+    },
+    {
+     "tu": "сала́т",
+     "nghia": "rau trộn",
+     "vd": "Мне сала́т, пожа́луйста."
+    },
+    {
+     "tu": "десе́рт",
+     "nghia": "món tráng miệng",
+     "vd": "Како́й у вас десе́рт?"
+    },
+    {
+     "tu": "вку́сно",
+     "nghia": "ngon",
+     "vd": "Как вку́сно!"
+    },
+    {
+     "tu": "официа́нт",
+     "nghia": "nhân viên phục vụ",
+     "vd": "Официа́нт принёс меню́."
+    }
+   ]
+  },
+  {
+   "so": 21,
+   "ten": "Bài 21: Sức khoẻ: đau chỗ nào, mua thuốc",
+   "doan": [
+    "Bài học ngôn ngữ, không thay lời bác sĩ. Khi thấy không khỏe: \"Я пло́хо себя́ чу́вствую.\" (Tôi thấy không khỏe.) Đau chỗ nào thì nói \"У меня́ боли́т\" cộng bộ phận. \"У меня́ боли́т голова́.\" (Tôi đau đầu.) \"У меня́ боли́т го́рло.\" (Tôi đau họng.) \"У меня́ боли́т живо́т.\" (Tôi đau bụng.) Nếu đau nhiều chỗ thì đổi \"боли́т\" thành \"боля́т\": \"У меня́ боля́т но́ги.\" (Chân tôi đau.)",
+    "Các triệu chứng khác: \"У меня́ температу́ра.\" (Tôi bị sốt.) \"У меня́ ка́шель.\" (Tôi bị ho.) \"У меня́ на́сморк.\" (Tôi bị sổ mũi.) Từ khóa: \"здоро́вье\" (sức khỏe), \"боле́ть\" (ốm, đau), \"врач\" (bác sĩ), \"апте́ка\" (hiệu thuốc). Đọc theo cô: \"Мне ну́жен врач.\" (Tôi cần bác sĩ.) \"Где здесь апте́ка?\"",
+    "Ở hiệu thuốc, nói thẳng nhu cầu: \"У вас есть лека́рство от ка́шля?\" (Bạn có thuốc ho không?) \"Да́йте, пожа́луйста, табле́тки от головно́й бо́ли.\" (Cho tôi thuốc đau đầu.) Chữ \"от\" cộng cách 2 nghĩa là \"chống, trị\". Dược sĩ có thể dặn: \"Принима́йте по одно́й табле́тке три ра́за в день.\" (Uống mỗi lần một viên, ngày ba lần.) Cô nhắc: câu dặn cần hỏi lại cho chắc.",
+    "Khi khẩn cấp: \"Вы́зовите ско́рую по́мощь!\" (Gọi cấp cứu đi!) \"Мне пло́хо!\" (Tôi khó chịu quá, thấy mệt lắm.) Số cấp cứu ở Nga là \"103\", số chung là \"112\". Hội thoại ngắn: \"Что у вас боли́т?\" \"У меня́ боли́т голова́ и есть температу́ра.\" \"С како́го дня?\" \"С вчера́шнего дня.\" Chữ \"с вчера́шнего дня\" nghĩa là \"từ hôm qua\", các em đọc thuộc cả cụm."
+   ],
+   "bai_tap": "Viết 5 câu về một lần bạn bị ốm: đau chỗ nào, có sốt hay ho không, từ hôm nào (\"с вчера́шнего дня\" hoặc \"три дня\"), bạn mua thuốc gì. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "боли́т",
+     "nghia": "đau (một chỗ)",
+     "vd": "У меня́ боли́т голова́."
+    },
+    {
+     "tu": "боля́т",
+     "nghia": "đau (nhiều chỗ)",
+     "vd": "У меня́ боля́т но́ги."
+    },
+    {
+     "tu": "голова́",
+     "nghia": "cái đầu",
+     "vd": "Боли́т голова́."
+    },
+    {
+     "tu": "го́рло",
+     "nghia": "họng",
+     "vd": "У меня́ боли́т го́рло."
+    },
+    {
+     "tu": "живо́т",
+     "nghia": "bụng",
+     "vd": "Боли́т живо́т."
+    },
+    {
+     "tu": "температу́ра",
+     "nghia": "sốt, nhiệt độ",
+     "vd": "У меня́ температу́ра."
+    },
+    {
+     "tu": "ка́шель",
+     "nghia": "ho",
+     "vd": "У меня́ ка́шель."
+    },
+    {
+     "tu": "врач",
+     "nghia": "bác sĩ",
+     "vd": "Мне ну́жен врач."
+    },
+    {
+     "tu": "апте́ка",
+     "nghia": "hiệu thuốc",
+     "vd": "Где здесь апте́ка?"
+    },
+    {
+     "tu": "лека́рство",
+     "nghia": "thuốc",
+     "vd": "Лека́рство от ка́шля."
+    },
+    {
+     "tu": "табле́тка",
+     "nghia": "viên thuốc",
+     "vd": "Одна́ табле́тка три ра́за в день."
+    },
+    {
+     "tu": "здоро́вье",
+     "nghia": "sức khỏe",
+     "vd": "Бе́регите здоро́вье!"
+    }
+   ]
+  },
+  {
+   "so": 22,
+   "ten": "Bài 22: Hỏi đường và chỉ đường",
+   "doan": [
+    "Hỏi đường là bài rất thiết thực khi đến Nga. Mở đầu lịch sự: \"Извини́те, как пройти́ к музе́ю?\" (Xin lỗi, đi đến bảo tàng thế nào?) \"К\" đi với cách 3: \"музе́й\" thành \"музе́ю\". Nếu đi bằng xe: \"Как прое́хать до вокза́ла?\" \"До\" đi với cách 2: \"вокза́л\" thành \"вокза́ла\". Hỏi vị trí: \"Где нахо́дится апте́ка?\" (Hiệu thuốc nằm ở đâu?)",
+    "Các từ chỉ hướng cần thuộc: \"пря́мо\" (thẳng), \"нале́во\" (sang trái), \"напра́во\" (sang phải), \"на углу́\" (ở góc), \"ря́дом с\" (cạnh), \"напро́тив\" (đối diện), \"далеко́\" (xa), \"бли́зко\" (gần). Đọc theo cô: \"Иди́те пря́мо, пото́м поверни́те нале́во.\" Chữ \"иди́те\" và \"поверни́те\" là dạng mệnh lệnh lịch sự với \"вы\", các em chưa cần chia, cứ học thuộc cả câu.",
+    "Hỏi khoảng cách và thời gian: \"Э́то далеко́?\" (Có xa không?) Người chỉ đường đáp: \"Нет, э́то бли́зко. Пять мину́т пешко́м.\" hoặc \"Да, далеко́. На́до е́хать на авто́бусе.\" Từ \"остано́вка\" nghĩa là trạm xe: \"Где остано́вка авто́буса?\" \"Остано́вка ря́дом с ба́нком.\" Cô nhắc: \"ря́дом с\" đi với cách 5, \"с ба́нком\".",
+    "Hội thoại cuối bài, đọc theo cặp. \"Извини́те, где нахо́дится метро́?\" \"Иди́те пря́мо, а на углу́ поверни́те напра́во.\" \"Э́то далеко́?\" \"Нет, о́коло пяти́ мину́т пешко́м.\" \"Большо́е спаси́бо!\" \"Пожа́луйста!\" Đọc xong, cô muốn các em tự thay \"метро́\" bằng \"банк\", \"апте́ка\", \"вокза́л\" và đọc lại ba lần."
+   ],
+   "bai_tap": "Vẽ một sơ đồ nhỏ từ nhà bạn đến chợ hoặc trường. Viết 5 câu chỉ đường bằng tiếng Nga dùng \"пря́мо, нале́во, напра́во, на углу́\". Đọc to như đang chỉ cho người nước ngoài.",
+   "tu_vung": [
+    {
+     "tu": "пройти́",
+     "nghia": "đi bộ tới (hoàn thành)",
+     "vd": "Как пройти́ к музе́ю?"
+    },
+    {
+     "tu": "пря́мо",
+     "nghia": "thẳng",
+     "vd": "Иди́те пря́мо."
+    },
+    {
+     "tu": "нале́во",
+     "nghia": "sang trái",
+     "vd": "Поверни́те нале́во."
+    },
+    {
+     "tu": "напра́во",
+     "nghia": "sang phải",
+     "vd": "Поверни́те напра́во."
+    },
+    {
+     "tu": "далеко́",
+     "nghia": "xa",
+     "vd": "Э́то далеко́?"
+    },
+    {
+     "tu": "бли́зко",
+     "nghia": "gần",
+     "vd": "Нет, э́то бли́зко."
+    },
+    {
+     "tu": "ря́дом",
+     "nghia": "bên cạnh",
+     "vd": "Ря́дом с ба́нком."
+    },
+    {
+     "tu": "напро́тив",
+     "nghia": "đối diện",
+     "vd": "Напро́тив апте́ки."
+    },
+    {
+     "tu": "у́гол",
+     "nghia": "góc",
+     "vd": "на углу́"
+    },
+    {
+     "tu": "остано́вка",
+     "nghia": "trạm xe",
+     "vd": "Где остано́вка?"
+    },
+    {
+     "tu": "мину́та",
+     "nghia": "phút",
+     "vd": "Пять мину́т пешко́м."
+    },
+    {
+     "tu": "нахо́дится",
+     "nghia": "nằm ở",
+     "vd": "Где нахо́дится банк?"
+    }
+   ]
+  },
+  {
+   "so": 23,
+   "ten": "Bài 23: Điện thoại, tin nhắn và thư công việc",
+   "doan": [
+    "Cô dạy các câu điện thoại. Khi nhấc máy người Nga nói: \"Алло́!\" hoặc \"Слу́шаю вас.\" (Tôi nghe đây.) Bạn tự giới thiệu: \"Здра́вствуйте, э́то Мин.\" Xin gặp ai: \"Мо́жно Ива́на Петро́вича?\" (Cho tôi gặp ông Ivan Petrovich.) Người nhận trả lời: \"Одну́ мину́точку, не клади́те тру́бку.\" (Một phút nhé, đừng gác máy.) Tên Nga có ba phần: tên, tên đệm theo cha, họ, và khi lịch sự người ta gọi cả hai phần đầu.",
+    "Khi người cần gặp không có mặt: \"Его́ сейча́с нет.\" (Hiện ông ấy không có.) Bạn có thể nói: \"Переда́йте, пожа́луйста, что я звони́л.\" (Xin nhắn là tôi đã gọi.) hoặc \"Я вам перезвоню́.\" (Tôi sẽ gọi lại.) Nếu không nghe rõ: \"Повтори́те, пожа́луйста.\" (Xin nhắc lại.) \"Говори́те ме́дленнее, пожа́луйста.\" (Xin nói chậm hơn.) Hai câu này cứu bạn rất nhiều lần.",
+    "Tin nhắn và thư công việc theo khuôn trang trọng. Mở đầu: \"Здра́вствуйте, Ива́н Петро́вич!\" Kết thúc: \"С уваже́нием, Мин.\" (Trân trọng, Mịn.) Câu hay dùng: \"Спаси́бо за ваш отве́т.\" (Cảm ơn câu trả lời của bạn.) \"Прикрепля́ю файл.\" (Tôi đính kèm tệp.) \"Бу́ду ждать ваш отве́т.\" (Tôi chờ trả lời của ông.) \"Пришли́те, пожа́луйста, по электро́нной по́чте.\" (Xin gửi qua thư điện tử.)",
+    "Hội thoại hoàn chỉnh. \"Алло́! Слу́шаю вас.\" \"Здра́вствуйте! Мо́жно О́льгу Петро́вну?\" \"Её сейча́с нет. Что переда́ть?\" \"Переда́йте, что звони́л Мин. Я пришлю́ ей письмо́ по по́чте.\" \"Хорошо́. Всего́ до́брого!\" \"До свида́ния!\" Cô nhắc: \"Всего́ до́брого\" nghĩa là \"chúc mọi điều tốt đẹp\", cách chào tạm biệt lịch sự."
+   ],
+   "bai_tap": "Viết một tin nhắn hoặc thư ngắn 5 dòng cho một đối tác Nga: lời chào, một câu nói bạn đính kèm báo giá, một câu hỏi, lời kết. Dùng khuôn \"Здра́вствуйте ... С уваже́нием, ...\". Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "алло́",
+     "nghia": "alô",
+     "vd": "Алло́! Слу́шаю вас."
+    },
+    {
+     "tu": "телефо́н",
+     "nghia": "điện thoại",
+     "vd": "Мой телефо́н здесь."
+    },
+    {
+     "tu": "тру́бка",
+     "nghia": "ống nghe",
+     "vd": "Не клади́те тру́бку."
+    },
+    {
+     "tu": "переда́ть",
+     "nghia": "nhắn lại, chuyển",
+     "vd": "Переда́йте, что я звони́л."
+    },
+    {
+     "tu": "перезвони́ть",
+     "nghia": "gọi lại",
+     "vd": "Я вам перезвоню́."
+    },
+    {
+     "tu": "повтори́ть",
+     "nghia": "nhắc lại",
+     "vd": "Повтори́те, пожа́луйста."
+    },
+    {
+     "tu": "письмо́",
+     "nghia": "thư",
+     "vd": "Я пишу́ письмо́."
+    },
+    {
+     "tu": "по́чта",
+     "nghia": "thư, bưu điện",
+     "vd": "электро́нная по́чта"
+    },
+    {
+     "tu": "сообще́ние",
+     "nghia": "tin nhắn",
+     "vd": "Я получи́л сообще́ние."
+    },
+    {
+     "tu": "отве́т",
+     "nghia": "câu trả lời",
+     "vd": "Спаси́бо за отве́т."
+    },
+    {
+     "tu": "файл",
+     "nghia": "tệp",
+     "vd": "Прикрепля́ю файл."
+    },
+    {
+     "tu": "уваже́ние",
+     "nghia": "sự tôn trọng",
+     "vd": "С уваже́нием, Мин."
+    }
+   ]
+  },
+  {
+   "so": 24,
+   "ten": "Bài 24: Ôn tập A2 và bài thi thử ТБУ",
+   "doan": [
+    "Bài cuối cô cùng các em ôn tập toàn bộ khoá A2. Kỳ thi tương ứng là ТБУ (Ба́зовый у́ровень, trình độ cơ sở A2), cũng chia 5 phần giống bài 12: từ vựng và ngữ pháp, đọc, viết, nghe, nói. Khác với ТЭУ, đề ТБУ đòi hỏi dùng đủ 6 cách số ít, nói về quá khứ và tương lai, và viết thư ngắn. Cô khuyên các em ôn theo thứ tự: cách 2 (bài 13), cách 3 (bài 14), cách 5 (bài 15), tương lai (bài 16), thể động từ (bài 17), chuyển động (bài 18).",
+    "Bảng nhắc nhanh các câu hỏi cách. Cách 1: \"кто? что?\" (ai, cái gì). Cách 2: \"кого́? чего́?\" (không có ai). Cách 3: \"кому́? чему́?\" (cho ai). Cách 4: \"кого́? что?\" (thấy, mua cái gì). Cách 5: \"кем? чем?\" (cùng ai, làm nghề gì). Cách 6: \"о ком? о чём?\" (về ai, ở đâu). Ví dụ: \"Э́то мой друг.\" (1) \"У меня́ нет дру́га.\" (2) \"Я звоню́ дру́гу.\" (3) \"Я ви́жу дру́га.\" (4) \"Я иду́ с дру́гом.\" (5) \"Я ду́маю о дру́ге.\" (6) Cô muốn các em đọc đi đọc lại sáu câu này.",
+    "Bài kiểm tra từ vựng và ngữ pháp, điền từ đúng dạng. Một: \"У меня́ нет ___ (брат).\" Hai: \"Я звоню́ ___ (ма́ма).\" Ba: \"Я рабо́таю ___ (врач).\" Bốn: \"За́втра я ___ (быть) до́ма.\" Năm: \"Вчера́ я ___ (чита́ть) кни́гу.\" Sáu: \"Мы ___ (идти́) в магази́н.\" Đáp án để các em đối chiếu: \"бра́та\", \"ма́ме\", \"врачо́м\", \"бу́ду\", \"чита́л hoặc чита́ла\", \"идём\". Chấm: đúng 5 câu trở lên là vững.",
+    "Bài nói 1 phút để các em thu âm. Mẫu của cô: \"Меня́ зову́т Мин. Я из Вьетна́ма. Я живу́ во Вьетна́ме. Я рабо́таю продавцо́м. У меня́ есть семья́. Я хочу́ учи́ться в Москве́. За́втра я бу́ду звони́ть в университе́т. Мне нра́вится ру́сский язы́к.\" Các em thay thông tin của mình, đọc ba lần, lần cuối không nhìn giấy. Thu âm, nghe lại, rồi đối chiếu đuôi của cách 5 (\"продавцо́м\") và cách 6 (\"в Москве́\")."
+   ],
+   "bai_tap": "Làm đủ 3 việc: (1) làm 6 câu điền từ ở Đoạn 3 và đối chiếu đáp án, (2) viết 6 câu tự giới thiệu của bạn thay cho mẫu, (3) thu âm bài nói 1 phút và nghe lại. Ghi lại chỗ nào còn vấp để ôn tiếp bằng thẻ từ vựng.",
+   "tu_vung": [
+    {
+     "tu": "ТБУ",
+     "nghia": "kỳ thi cơ sở (A2)",
+     "vd": "Я гото́влюсь к ТБУ."
+    },
+    {
+     "tu": "уро́вень",
+     "nghia": "trình độ",
+     "vd": "Мой уро́вень А2."
+    },
+    {
+     "tu": "экза́мен",
+     "nghia": "kỳ thi",
+     "vd": "За́втра экза́мен."
+    },
+    {
+     "tu": "гото́виться",
+     "nghia": "chuẩn bị, ôn thi",
+     "vd": "Я гото́влюсь к экза́мену."
+    },
+    {
+     "tu": "повторе́ние",
+     "nghia": "sự ôn tập",
+     "vd": "повторе́ние гра́мматики"
+    },
+    {
+     "tu": "оши́бка",
+     "nghia": "lỗi sai",
+     "vd": "Я сде́лал оши́бку."
+    },
+    {
+     "tu": "пра́вильно",
+     "nghia": "đúng",
+     "vd": "Э́то пра́вильно."
+    },
+    {
+     "tu": "отве́т",
+     "nghia": "câu trả lời",
+     "vd": "Како́й ваш отве́т?"
+    },
+    {
+     "tu": "вопро́с",
+     "nghia": "câu hỏi",
+     "vd": "У меня́ есть вопро́с."
+    },
+    {
+     "tu": "университе́т",
+     "nghia": "trường đại học",
+     "vd": "Я хочу́ учи́ться в университе́те."
+    },
+    {
+     "tu": "учи́ться",
+     "nghia": "học (ở trường)",
+     "vd": "Я хочу́ учи́ться в Москве́."
+    },
+    {
+     "tu": "ру́сский",
+     "nghia": "thuộc Nga, tiếng Nga",
+     "vd": "Мне нра́вится ру́сский язы́к."
+    }
+   ]
+  },
+  {
+   "so": 25,
+   "ten": "Bài 25: Số nhiều (1): cách 1 và cách 2",
+   "doan": [
+    "Bước vào B1 là bước vào số nhiều của mọi cách. Hôm nay cô dạy hai cách đầu. Cách 1 số nhiều của giống đực và giống cái thêm \"-ы\" hoặc \"-и\": \"стол\" thành \"столы́\", \"кни́га\" thành \"кни́ги\", \"сестра́\" thành \"сёстры\". Giống trung \"-о\" thành \"-а\", \"-е\" thành \"-я\": \"окно́\" thành \"о́кна\", \"мо́ре\" thành \"моря́\". Chú ý quy tắc chính tả: sau г, к, х, ж, ш, ч, щ luôn viết \"-и\".",
+    "Có những danh từ số nhiều bất quy tắc nhưng rất thường gặp, các em phải thuộc: \"друг\" thành \"друзья́\", \"брат\" thành \"бра́тья\", \"ребёнок\" thành \"де́ти\", \"челове́к\" thành \"лю́ди\", \"мать\" thành \"ма́тери\", \"дочь\" thành \"до́чери\". Một số danh từ giống đực có số nhiều đuôi \"-а\" và trọng âm nhảy sang đuôi: \"дом\" thành \"дома́\", \"го́род\" thành \"города́\", \"учи́тель\" thành \"учителя́\".",
+    "Cách 2 số nhiều. Giống đực thêm \"-ов\" hoặc \"-ев\", sau ж, ш, ч, щ và với danh từ tận cùng \"-ь\" thì thêm \"-ей\": \"стол\" thành \"столо́в\", \"музе́й\" thành \"музе́ев\", \"врач\" thành \"враче́й\". Giống cái và giống trung thường bỏ đuôi: \"кни́га\" thành \"книг\", \"сестра́\" thành \"сестёр\", \"шко́ла\" thành \"школ\", \"окно́\" thành \"о́кон\". Cô nhắc: \"челове́к\" ở cách 2 số nhiều là \"люде́й\", còn sau số từ lại dùng \"челове́к\".",
+    "Quy tắc số từ rất quan trọng. 1 đi với số ít cách 1: \"оди́н стол\". Từ 2 đến 4 đi với cách 2 số ít: \"два стола́\", \"три кни́ги\". Từ 5 trở lên (kể cả 11 đến 14) đi với cách 2 số nhiều: \"пять столо́в\", \"де́сять книг\". Hỏi số lượng: \"Ско́лько у вас книг?\" (Bạn có bao nhiêu cuốn sách?) \"У меня́ пять книг.\" Đọc theo cô: \"Здесь де́сять студе́нтов и три учи́теля.\""
+   ],
+   "bai_tap": "Viết 8 câu về đồ vật và người xung quanh bạn có số lượng: 1, 2, 3, 5, 10, 21, 25, 100. Dùng đúng cách theo bảng số từ. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "стол",
+     "nghia": "cái bàn",
+     "vd": "У нас пять столо́в."
+    },
+    {
+     "tu": "кни́га",
+     "nghia": "quyển sách",
+     "vd": "У меня́ де́сять книг."
+    },
+    {
+     "tu": "друг",
+     "nghia": "bạn (nam)",
+     "vd": "У меня́ три дру́га."
+    },
+    {
+     "tu": "друзья́",
+     "nghia": "bạn bè (số nhiều)",
+     "vd": "Мои́ друзья́ в Москве́."
+    },
+    {
+     "tu": "ребёнок",
+     "nghia": "đứa trẻ",
+     "vd": "У них оди́н ребёнок."
+    },
+    {
+     "tu": "де́ти",
+     "nghia": "trẻ em, con cái",
+     "vd": "У нас дво́е дете́й."
+    },
+    {
+     "tu": "челове́к",
+     "nghia": "người",
+     "vd": "Здесь пять челове́к."
+    },
+    {
+     "tu": "лю́ди",
+     "nghia": "người, người ta",
+     "vd": "Лю́ди рабо́тают."
+    },
+    {
+     "tu": "го́род",
+     "nghia": "thành phố",
+     "vd": "Во Вьетна́ме мно́го городо́в."
+    },
+    {
+     "tu": "сестра́",
+     "nghia": "chị, em gái",
+     "vd": "У меня́ две сестры́."
+    },
+    {
+     "tu": "ско́лько",
+     "nghia": "bao nhiêu",
+     "vd": "Ско́лько у вас книг?"
+    },
+    {
+     "tu": "мно́го",
+     "nghia": "nhiều",
+     "vd": "У нас мно́го рабо́ты."
+    }
+   ]
+  },
+  {
+   "so": 26,
+   "ten": "Bài 26: Số nhiều (2): cách 3, 4, 5, 6",
+   "doan": [
+    "Hôm nay cô dạy phần còn lại của số nhiều. Mẹo cực dễ: ba cách còn lại có đuôi cố định cho mọi danh từ. Cách 3: \"-ам\" hoặc \"-ям\". Cách 5: \"-ами\" hoặc \"-ями\". Cách 6: \"-ах\" hoặc \"-ях\". Ví dụ \"друг\": cách 3 \"друзья́м\", cách 5 \"друзья́ми\", cách 6 \"о друзья́х\". \"Студе́нт\": \"студе́нтам\", \"студе́нтами\", \"о студе́нтах\". Giống cái: \"кни́га\" thành \"кни́гам\", \"кни́гами\", \"о кни́гах\".",
+    "Cách 4 số nhiều. Với đồ vật (không có sự sống) cách 4 giống cách 1: \"Я чита́ю кни́ги.\" \"Я покупа́ю столы́.\" Với người và động vật (có sự sống) cách 4 giống cách 2: \"Я ви́жу студе́нтов.\" \"Я зна́ю э́тих враче́й.\" \"Он лю́бит живо́тных.\" Đọc theo cô và hỏi bản thân khi nói: danh từ này là người hay đồ vật?",
+    "Hai danh từ bất quy tắc phải thuộc. \"Де́ти\": cách 2 và cách 4 là \"дете́й\", cách 3 \"де́тям\", cách 5 \"детьми́\", cách 6 \"о де́тях\". \"Лю́ди\": cách 2 và cách 4 \"люде́й\", cách 3 \"лю́дям\", cách 5 \"людьми́\", cách 6 \"о лю́дях\". Đọc theo cô: \"Я люблю́ свои́х дете́й.\" \"Она́ говори́т с людьми́.\"",
+    "Dùng số nhiều trong câu thực tế. \"Я звоню́ друзья́м.\" (cách 3) \"Мы говори́м о проблема́х.\" (cách 6) \"Он рабо́тает с кли́ентами.\" (cách 5) \"Я не ви́жу вопро́сов.\" (cách 2 sau phủ định) Giới từ nhắc lại: \"с\" đi với cách 5, \"о\" với cách 6, \"к\" với cách 3. Hội thoại: \"С кем вы рабо́таете?\" \"Я рабо́таю с други́ми людьми́.\" Cô nhắc: sau giới từ \"с\" cả tính từ lẫn danh từ đều phải ở cách 5."
+   ],
+   "bai_tap": "Viết 6 câu dùng cách 3, 4, 5, 6 số nhiều mỗi cách ít nhất một câu. Gạch dưới đuôi của từng danh từ. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "студе́нт",
+     "nghia": "sinh viên",
+     "vd": "Я ви́жу студе́нтов."
+    },
+    {
+     "tu": "клие́нт",
+     "nghia": "khách hàng",
+     "vd": "Мы рабо́таем с клие́нтами."
+    },
+    {
+     "tu": "пробле́ма",
+     "nghia": "vấn đề",
+     "vd": "Мы говори́м о проблема́х."
+    },
+    {
+     "tu": "вопро́с",
+     "nghia": "câu hỏi",
+     "vd": "У меня́ есть вопро́сы."
+    },
+    {
+     "tu": "учи́тель",
+     "nghia": "giáo viên",
+     "vd": "Я звоню́ учителя́м."
+    },
+    {
+     "tu": "враче́й",
+     "nghia": "các bác sĩ (cách 2 số nhiều)",
+     "vd": "Я зна́ю э́тих враче́й."
+    },
+    {
+     "tu": "живо́тное",
+     "nghia": "động vật",
+     "vd": "Он лю́бит живо́тных."
+    },
+    {
+     "tu": "звони́ть",
+     "nghia": "gọi điện",
+     "vd": "Я звоню́ друзья́м."
+    },
+    {
+     "tu": "говори́ть о",
+     "nghia": "nói về",
+     "vd": "Мы говори́м о де́лах."
+    },
+    {
+     "tu": "рабо́тать с",
+     "nghia": "làm việc với",
+     "vd": "Я рабо́таю с людьми́."
+    },
+    {
+     "tu": "други́е",
+     "nghia": "những người khác",
+     "vd": "Други́е лю́ди э́то зна́ют."
+    },
+    {
+     "tu": "свои́",
+     "nghia": "của mình (số nhiều)",
+     "vd": "Я люблю́ свои́х дете́й."
+    }
+   ]
+  },
+  {
+   "so": 27,
+   "ten": "Bài 27: Tính từ đủ sáu cách",
+   "doan": [
+    "Tính từ đổi đuôi theo giống, số và cách của danh từ nó đi kèm. Bảng cho tính từ \"cứng\" như \"но́вый\". Giống đực: cách 1 \"-ый\", cách 2 \"-ого\", cách 3 \"-ому\", cách 5 \"-ым\", cách 6 \"-ом\". Giống cái: cách 1 \"-ая\", cách 2, 3, 5, 6 đều \"-ой\", cách 4 \"-ую\". Giống trung: như giống đực, riêng cách 1 và 4 là \"-ое\". Số nhiều: cách 1 \"-ые\", cách 2 \"-ых\", cách 3 \"-ым\", cách 5 \"-ыми\", cách 6 \"-ых\".",
+    "Quy tắc cách 4 giống đực: đồ vật thì như cách 1, người thì như cách 2. \"Я покупа́ю но́вый дом.\" (cách 4 như cách 1) \"Я ви́жу но́вого учи́теля.\" (cách 4 như cách 2). Cách 4 giống cái luôn là \"-ую\": \"Я чита́ю интере́сную кни́гу.\" Cách 4 giống trung và số nhiều đồ vật như cách 1. Đọc theo cô: \"Мы смо́трим но́вый фильм.\"",
+    "Tính từ \"mềm\" như \"после́дний\" (cuối cùng) và các tính từ sau ж, ш, ч, щ như \"хоро́ший\": thay \"ы\" bằng \"и\", \"о\" bằng \"е\" trong đuôi. \"хоро́ший\" thành \"хоро́шего\", \"хоро́шему\", \"хоро́шим\", \"о хоро́шем\". Giống cái \"-ая\" thành \"-яя\" với tính từ mềm: \"после́дняя\". Ví dụ: \"в но́вом до́ме\" (cách 6), \"с хоро́шим дру́гом\" (cách 5), \"о ста́рой кни́ге\" (cách 6, giống cái), \"у большо́го го́рода\" (cách 2).",
+    "Hội thoại thực hành. \"Како́й дом вы и́щете?\" (Bạn tìm nhà thế nào?) \"Мы и́щем большо́й дом с краси́вым са́дом.\" Động từ \"иска́ть\" (tìm) chia \"я ищу́, ты и́щешь, мы и́щем\". \"У нас в це́нтре го́рода есть хоро́шая кварти́ра.\" \"Хоро́шая кварти́ра в но́вом до́ме — э́то то, что нам ну́жно.\" Cả lớp đọc ba lần và chỉ vào đuôi từng tính từ."
+   ],
+   "bai_tap": "Chọn 6 danh từ (cả giống đực, cái, trung, số nhiều) và viết mỗi từ trong một cụm với tính từ, ở sáu cách khác nhau. Ví dụ \"с хоро́шим дру́гом\", \"о ста́рой кни́ге\". Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "но́вый",
+     "nghia": "mới",
+     "vd": "в но́вом до́ме"
+    },
+    {
+     "tu": "ста́рый",
+     "nghia": "cũ",
+     "vd": "о ста́рой кни́ге"
+    },
+    {
+     "tu": "хоро́ший",
+     "nghia": "tốt",
+     "vd": "с хоро́шим дру́гом"
+    },
+    {
+     "tu": "большо́й",
+     "nghia": "to",
+     "vd": "у большо́го го́рода"
+    },
+    {
+     "tu": "кра́сивый",
+     "nghia": "đẹp",
+     "vd": "краси́вый сад"
+    },
+    {
+     "tu": "интере́сный",
+     "nghia": "thú vị",
+     "vd": "интере́сная кни́га"
+    },
+    {
+     "tu": "после́дний",
+     "nghia": "cuối cùng",
+     "vd": "после́дний день"
+    },
+    {
+     "tu": "дру́гой",
+     "nghia": "khác",
+     "vd": "дру́гая кварти́ра"
+    },
+    {
+     "tu": "ну́жный",
+     "nghia": "cần thiết",
+     "vd": "ну́жные докуме́нты"
+    },
+    {
+     "tu": "любо́й",
+     "nghia": "bất kỳ",
+     "vd": "в любо́м слу́чае"
+    },
+    {
+     "tu": "весь",
+     "nghia": "cả, toàn bộ",
+     "vd": "весь день"
+    },
+    {
+     "tu": "свой",
+     "nghia": "của mình",
+     "vd": "своя́ рабо́та"
+    }
+   ]
+  },
+  {
+   "so": 28,
+   "ten": "Bài 28: Động từ chuyển động có tiền tố",
+   "doan": [
+    "Ở bài 18 các em học \"идти́, ходи́ть, е́хать, е́здить\". Giờ cô thêm tiền tố để chỉ hướng. \"при-\" là đến: \"прийти́\" (đến, đi bộ), \"прие́хать\" (đến, bằng xe). \"у-\" là rời đi: \"уйти́\", \"уе́хать\". \"в-\" là vào: \"войти́\", \"въе́хать\". \"вы-\" là ra: \"вы́йти\", \"вы́ехать\". Các tiền tố này biến động từ thành thể hoàn thành khi đi với \"идти́, е́хать\". Dạng chưa hoàn thành: \"приходи́ть, уходи́ть, входи́ть, выходи́ть, приезжа́ть, уезжа́ть\".",
+    "Chia quá khứ cần thuộc vì rất hay dùng. \"прийти́\": \"пришёл, пришла́, пришло́, пришли́\". \"уйти́\": \"ушёл, ушла́, ушло́, ушли́\". \"войти́\": \"вошёл, вошла́, вошли́\". \"вы́йти\": \"вы́шел, вы́шла, вы́шли\". Với \"е́хать\": \"прие́хал, прие́хала, прие́хали\", \"уе́хал, уе́хала\". Ví dụ: \"Я пришёл в де́вять.\" (nam) \"Она́ пришла́ ра́но.\" \"Они́ прие́хали вчера́.\"",
+    "Giới từ đi với từng động từ. \"Входи́ть в\" cộng cách 4: \"Он вошёл в ко́мнату.\" \"Выходи́ть из\" cộng cách 2: \"Я вы́шел из до́ма.\" \"Приходи́ть к\" cộng cách 3 (đến chỗ người): \"Я пришёл к дру́гу.\" \"Приезжа́ть в\" cộng cách 4: \"Я приезжа́ю в Москву́.\" \"Уезжа́ть из\" cộng cách 2: \"Они́ уе́хали из Москвы́.\" \"Уезжа́ть в\": \"уе́хать в Хано́й\".",
+    "Hội thoại ở ga. \"Когда́ приезжа́ет по́езд?\" (Mấy giờ tàu đến?) \"Он приезжа́ет в пять часо́в.\" \"А когда́ он уезжа́ет?\" \"В де́сять мину́т шесто́го.\" \"Вы встреча́ете кого́-то?\" \"Да, ко мне прие́хал дру́г.\" Cô nhắc: \"ко мне\" là \"к\" thêm \"о\" để dễ đọc, vì đứng trước \"мне\". Đọc theo cô và thử hỏi giờ tàu của chuyến bạn hay đi."
+   ],
+   "bai_tap": "Viết 6 câu về lịch của một ngày: mấy giờ bạn ra khỏi nhà, mấy giờ đến chỗ làm, ai đến chỗ bạn, ai rời đi. Dùng ít nhất 4 tiền tố khác nhau (при-, у-, в-, вы-). Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "прийти́",
+     "nghia": "đến (đi bộ)",
+     "vd": "Я пришёл в де́вять."
+    },
+    {
+     "tu": "прие́хать",
+     "nghia": "đến (bằng xe)",
+     "vd": "Они́ прие́хали вчера́."
+    },
+    {
+     "tu": "уйти́",
+     "nghia": "rời đi (đi bộ)",
+     "vd": "Она́ ушла́ домо́й."
+    },
+    {
+     "tu": "уе́хать",
+     "nghia": "rời đi (bằng xe)",
+     "vd": "Он уе́хал в Москву́."
+    },
+    {
+     "tu": "войти́",
+     "nghia": "đi vào",
+     "vd": "Войди́те, пожа́луйста."
+    },
+    {
+     "tu": "вы́йти",
+     "nghia": "đi ra",
+     "vd": "Я вы́шел из до́ма."
+    },
+    {
+     "tu": "приходи́ть",
+     "nghia": "đến (thường xuyên)",
+     "vd": "Он ча́сто приходи́т к нам."
+    },
+    {
+     "tu": "приезжа́ть",
+     "nghia": "đến (bằng xe, thường xuyên)",
+     "vd": "Я приезжа́ю в понеде́льник."
+    },
+    {
+     "tu": "уходи́ть",
+     "nghia": "rời đi (thường xuyên)",
+     "vd": "Мы ухо́дим в шесть."
+    },
+    {
+     "tu": "встреча́ть",
+     "nghia": "đón, gặp",
+     "vd": "Я встреча́ю дру́га на вокза́ле."
+    },
+    {
+     "tu": "по́езд",
+     "nghia": "tàu hỏa",
+     "vd": "По́езд уезжа́ет в пять."
+    },
+    {
+     "tu": "ра́но",
+     "nghia": "sớm",
+     "vd": "Она́ пришла́ ра́но."
+    }
+   ]
+  },
+  {
+   "so": 29,
+   "ten": "Bài 29: Mệnh lệnh, xin phép và cấm đoán",
+   "doan": [
+    "Mệnh lệnh dùng khi nhờ vả, ra lệnh nhẹ, dặn dò. Với \"ты\" cô lấy gốc động từ ngôi \"они́\" rồi thêm \"-й\" nếu gốc tận cùng nguyên âm, hoặc \"-и\" nếu tận cùng phụ âm và trọng âm ở đuôi. \"чита́ть\" thành \"чита́й\" (đọc đi), \"говори́ть\" thành \"говори́\" (nói đi), \"писа́ть\" thành \"пиши́\" (viết đi), \"идти́\" thành \"иди́\". Với \"вы\" hoặc số nhiều, thêm \"-те\": \"чита́йте, говори́те, пиши́те, иди́те\".",
+    "Mệnh lệnh có hai thể. Thể hoàn thành khi nhờ làm một việc cụ thể: \"Позвони́те мне за́втра.\" (Hãy gọi tôi ngày mai.) \"Напиши́те ему́.\" \"Помоги́те мне, пожа́луйста.\" Thể chưa hoàn thành khi mời, khuyên chung chung hoặc khi cấm: \"Звони́те мне ка́ждый день.\" \"Не говори́те так бы́стро.\" \"Не опа́здывайте.\" Quy tắc dễ nhớ: câu phủ định \"đừng\" dùng thể chưa hoàn thành.",
+    "Xin phép và cấm đoán. \"Мо́жно\" là được phép: \"Мо́жно войти́?\" (Tôi vào được không?) \"Мо́жно здесь кури́ть?\" \"Нельзя́\" là không được, cấm: \"Здесь нельзя́ кури́ть.\" \"Не на́до\" là không cần, đừng: \"Не на́до беспоко́иться.\" \"Не на́до так говори́ть.\" Chú ý \"нельзя́\" mạnh hơn \"не на́до\". Đọc theo cô: \"Мо́жно мне позвони́ть?\" \"Да, коне́чно.\" \"Нет, нельзя́.\"",
+    "Những câu lịch sự quen thuộc. \"Сади́тесь, пожа́луйста.\" (Mời ngồi.) \"Проходи́те.\" (Mời vào.) \"Извини́те, пожа́луйста.\" \"Подожди́те мину́тку.\" (Chờ một phút.) \"Не беспоко́йтесь.\" (Đừng lo.) \"Дава́йте начнём.\" (Chúng ta bắt đầu nhé, đưa ra đề nghị chung.) Hội thoại: \"Мо́жно к вам?\" \"Войди́те!\" \"Спаси́бо. Мо́жно сесть?\" \"Коне́чно, сади́тесь.\""
+   ],
+   "bai_tap": "Viết 8 câu dặn dò: 2 câu nhờ làm việc cụ thể (thể hoàn thành), 2 câu mời, 2 câu cấm (nельзя́), 2 câu đừng (не на́до). Dùng \"вы\" hoặc \"ты\" nhất quán. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "чита́й",
+     "nghia": "đọc đi (thân)",
+     "vd": "Чита́й вслух!"
+    },
+    {
+     "tu": "пиши́",
+     "nghia": "viết đi (thân)",
+     "vd": "Пиши́ мне."
+    },
+    {
+     "tu": "говори́те",
+     "nghia": "hãy nói (lịch sự)",
+     "vd": "Говори́те ме́дленно."
+    },
+    {
+     "tu": "позвони́те",
+     "nghia": "hãy gọi (một lần)",
+     "vd": "Позвони́те мне за́втра."
+    },
+    {
+     "tu": "помоги́те",
+     "nghia": "hãy giúp",
+     "vd": "Помоги́те мне, пожа́луйста."
+    },
+    {
+     "tu": "мо́жно",
+     "nghia": "được phép",
+     "vd": "Мо́жно войти́?"
+    },
+    {
+     "tu": "нельзя́",
+     "nghia": "không được",
+     "vd": "Здесь нельзя́ кури́ть."
+    },
+    {
+     "tu": "не на́до",
+     "nghia": "không cần, đừng",
+     "vd": "Не на́до беспоко́иться."
+    },
+    {
+     "tu": "сади́тесь",
+     "nghia": "mời ngồi",
+     "vd": "Сади́тесь, пожа́луйста."
+    },
+    {
+     "tu": "подожди́те",
+     "nghia": "hãy chờ",
+     "vd": "Подожди́те мину́тку."
+    },
+    {
+     "tu": "дава́йте",
+     "nghia": "nào, chúng ta hãy",
+     "vd": "Дава́йте начнём."
+    },
+    {
+     "tu": "опа́здывать",
+     "nghia": "đến muộn",
+     "vd": "Не опа́здывайте."
+    }
+   ]
+  },
+  {
+   "so": 30,
+   "ten": "Bài 30: Điều kiện, mong muốn và \"что́бы\"",
+   "doan": [
+    "Câu điều kiện thật dùng \"е́сли\" (nếu) với thì thông thường. \"Е́сли за́втра бу́дет хоро́шая пого́да, мы пойдём в парк.\" (Nếu mai trời đẹp, chúng ta đi công viên.) \"Е́сли у вас есть вре́мя, позвони́те мне.\" Mệnh đề chính có thể dùng tương lai hoặc mệnh lệnh. Dấu phẩy luôn tách hai mệnh đề trong tiếng Nga, các em nhớ đặt dấu phẩy.",
+    "Điều kiện không có thật dùng \"бы\" cộng quá khứ. \"Е́сли бы я знал, я бы позвони́л.\" (Nếu tôi biết thì tôi đã gọi rồi.) \"Е́сли бы у меня́ бы́ло вре́мя, я бы пое́хал в Москву́.\" \"Я бы хоте́л\" nghĩa là \"tôi muốn (một cách lịch sự)\": \"Я бы хоте́л заказа́ть сто́лик.\" Chữ \"бы\" luôn đi với động từ chia quá khứ, đứng gần chủ ngữ hoặc động từ.",
+    "Chữ \"что́бы\" có hai nghĩa chính. Thứ nhất \"để\", chỉ mục đích, khi cùng chủ ngữ thì đi với động từ nguyên thể: \"Я учу́ ру́сский, что́бы рабо́тать в Москве́.\" Thứ hai \"(muốn) rằng\", khi khác chủ ngữ thì đi với quá khứ: \"Я хочу́, что́бы вы пришли́.\" (Tôi muốn bạn đến.) \"Он про́сит, что́бы мы позвони́ли.\" Đọc theo cô và so sánh: \"Я хочу́ прийти́\" khác \"Я хочу́, что́бы он пришёл.\"",
+    "Hội thoại ngắn. \"Что бы вы сде́лали, е́сли бы вы вы́играли в лотере́ю?\" (Nếu thắng xổ số bạn sẽ làm gì?) \"Я бы купи́л дом и пое́хал бы путеше́ствовать.\" \"А я бы помо́г семье́ и откры́л бы своё де́ло.\" Cô nhắc: \"бы\" tách ra được, không bắt buộc đứng liền động từ. Các em tự đặt thêm 2 câu \"Е́сли бы я был(а) ... , я бы ...\""
+   ],
+   "bai_tap": "Viết 3 câu điều kiện thật (\"е́сли\" + tương lai), 3 câu điều kiện giả (\"е́сли бы ... бы\"), và 2 câu dùng \"что́бы\" (một câu cùng chủ ngữ, một câu khác chủ ngữ). Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "е́сли",
+     "nghia": "nếu",
+     "vd": "Е́сли ты придёшь, я бу́ду рад."
+    },
+    {
+     "tu": "бы",
+     "nghia": "(tiểu từ điều kiện)",
+     "vd": "Я бы пошёл."
+    },
+    {
+     "tu": "что́бы",
+     "nghia": "để, mong rằng",
+     "vd": "Я хочу́, что́бы вы пришли́."
+    },
+    {
+     "tu": "хоте́ть",
+     "nghia": "muốn",
+     "vd": "Я бы хоте́л заказа́ть."
+    },
+    {
+     "tu": "пого́да",
+     "nghia": "thời tiết",
+     "vd": "Хоро́шая пого́да."
+    },
+    {
+     "tu": "знать",
+     "nghia": "biết",
+     "vd": "Е́сли бы я знал."
+    },
+    {
+     "tu": "вре́мя",
+     "nghia": "thời gian",
+     "vd": "У меня́ нет вре́мени."
+    },
+    {
+     "tu": "путеше́ствовать",
+     "nghia": "du lịch",
+     "vd": "Я бы хоте́л путеше́ствовать."
+    },
+    {
+     "tu": "вы́играть",
+     "nghia": "thắng",
+     "vd": "Е́сли бы я вы́играл."
+    },
+    {
+     "tu": "откры́ть",
+     "nghia": "mở, thành lập",
+     "vd": "откры́ть своё де́ло"
+    },
+    {
+     "tu": "помо́чь",
+     "nghia": "giúp (hoàn thành)",
+     "vd": "Я бы помо́г семье́."
+    },
+    {
+     "tu": "де́ло",
+     "nghia": "việc, công việc kinh doanh",
+     "vd": "своё де́ло"
+    }
+   ]
+  },
+  {
+   "so": 31,
+   "ten": "Bài 31: Câu phức: \"кото́рый\", \"что\", \"потому́ что\"",
+   "doan": [
+    "Câu phức giúp nói dài và rõ hơn. Từ nối hay nhất là \"кото́рый\" (mà, người mà). Nó đổi đuôi theo giống và số của danh từ đứng trước nó, và theo cách theo vai trò trong mệnh đề sau. \"Э́то мой друг, кото́рый живёт в Москве́.\" (cách 1, giống đực, làm chủ ngữ.) \"Кни́га, кото́рую я чита́ю, интере́сная.\" (cách 4, giống cái, làm tân ngữ.) \"Челове́к, с кото́рым я рабо́таю, из Росси́и.\" (cách 5 vì có \"с\".)",
+    "Bảng đuôi \"кото́рый\" cô khuyên học dần. Giống đực: \"кото́рый, кото́рого, кото́рому, кото́рым, о кото́ром\". Giống cái: \"кото́рая, кото́рой, кото́рую, кото́рой, о кото́рой\". Số nhiều: \"кото́рые, кото́рых, кото́рым, кото́рыми, о кото́рых\". Đọc theo cô: \"Де́ти, кото́рых я ви́жу, мои́ сосе́ди.\" \"Го́род, в кото́ром я живу́, большо́й.\"",
+    "Các từ nối khác. \"Что\" là rằng: \"Я зна́ю, что вы заня́ты.\" \"Потому́ что\" là vì (đứng trước vế nguyên nhân): \"Я не пришёл, потому́ что был бо́лен.\" \"Поэ́тому\" là vì vậy (đứng trước vế kết quả): \"Я был бо́лен, поэ́тому не пришёл.\" \"Хотя́\" là mặc dù: \"Хотя́ шёл дождь, мы гуля́ли.\" \"Когда́\" là khi: \"Когда́ я прие́хал, он уже́ ушёл.\" \"Пока́\" là trong khi, cho đến khi: \"Подожди́те, пока́ я позвоню́.\"",
+    "Hội thoại cuối bài. \"Кто э́тот челове́к, кото́рый стои́т у окна́?\" \"Э́то наш но́вый дире́ктор.\" \"Откуда́ вы зна́ете?\" \"Потому́ что я ви́дел его́ на фо́то в газе́те.\" \"Он, ка́жется, о́чень стро́гий.\" \"Хотя́ он стро́гий, он справедли́вый.\" Cô nhắc: nghĩ trước khi nói câu dài, chia thành hai mệnh đề, nối bằng một từ nối đơn giản."
+   ],
+   "bai_tap": "Viết 6 câu phức: 2 câu dùng \"кото́рый\" (một câu làm chủ ngữ, một câu làm tân ngữ), 1 câu \"потому́ что\", 1 câu \"поэ́тому\", 1 câu \"хотя́\", 1 câu \"когда́\". Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "кото́рый",
+     "nghia": "mà, người mà",
+     "vd": "Друг, кото́рый живёт в Москве́."
+    },
+    {
+     "tu": "что",
+     "nghia": "rằng",
+     "vd": "Я зна́ю, что вы заня́ты."
+    },
+    {
+     "tu": "потому́ что",
+     "nghia": "vì",
+     "vd": "Я не пришёл, потому́ что был бо́лен."
+    },
+    {
+     "tu": "поэ́тому",
+     "nghia": "vì vậy",
+     "vd": "Я был бо́лен, поэ́тому не пришёл."
+    },
+    {
+     "tu": "хотя́",
+     "nghia": "mặc dù",
+     "vd": "Хотя́ шёл дождь, мы гуля́ли."
+    },
+    {
+     "tu": "когда́",
+     "nghia": "khi",
+     "vd": "Когда́ я прие́хал, он ушёл."
+    },
+    {
+     "tu": "пока́",
+     "nghia": "trong khi, cho đến khi",
+     "vd": "Подожди́те, пока́ я позвоню́."
+    },
+    {
+     "tu": "сосе́д",
+     "nghia": "hàng xóm",
+     "vd": "Э́то мой сосе́д."
+    },
+    {
+     "tu": "стро́гий",
+     "nghia": "nghiêm",
+     "vd": "Он стро́гий."
+    },
+    {
+     "tu": "справедли́вый",
+     "nghia": "công bằng",
+     "vd": "Он справедли́вый."
+    },
+    {
+     "tu": "каза́ться",
+     "nghia": "có vẻ",
+     "vd": "Он, ка́жется, у́стал."
+    },
+    {
+     "tu": "заня́т",
+     "nghia": "bận",
+     "vd": "Вы заня́ты?"
+    }
+   ]
+  },
+  {
+   "so": 32,
+   "ten": "Bài 32: Mô tả người, thuê nhà, đời sống",
+   "doan": [
+    "Mô tả người bằng tính từ và cấu trúc \"у + cách 2 + есть\". \"Он высо́кий и стро́йный.\" \"Она́ невысо́кая.\" \"У него́ тёмные во́лосы и кори́чневые глаза́.\" (Anh ấy tóc đen, mắt nâu.) \"У неё дли́нные све́тлые во́лосы.\" Các tính từ: \"высо́кий, невысо́кий, то́лстый, худо́й, мо́лодой, пожило́й, весёлый, серьёзный\". Hỏi: \"Како́й он?\" \"Как он вы́глядит?\" (Anh ấy trông thế nào?)",
+    "Tính cách. \"До́брый\" (hiền), \"злой\" (dữ), \"трудолюби́вый\" (chăm chỉ), \"лени́вый\" (lười), \"скро́мный\" (khiêm tốn), \"общи́тельный\" (hòa đồng), \"терпели́вый\" (kiên nhẫn). Ví dụ: \"Моя́ сестра́ о́чень общи́тельная.\" \"Мой нача́льник стро́гий, но справедли́вый.\" Cô nhắc: trong tiếng Nga khen ai thường dùng \"о́чень\", \"дово́льно\" (khá), \"немно́го\" (hơi), nhắc tránh chê trắng trợn.",
+    "Thuê nhà. \"Я снима́ю кварти́ру в це́нтре.\" (Tôi thuê nhà ở trung tâm.) \"Ско́лько стои́т аре́нда в ме́сяц?\" (Tiền thuê một tháng bao nhiêu?) \"Коммуна́льные услу́ги\" là tiền điện nước. \"Вход по́сле зало́га\" là phải đặt cọc: \"Зало́г — оди́н ме́сяц.\" Hỏi thêm: \"Мо́жно с домаши́ми живо́тными?\" (Có được nuôi thú cưng không?) \"Есть ли ме́бель?\" (Có đồ nội thất không?) Bài kiểm khi ký: \"догово́р аре́нды\".",
+    "Hội thoại với chủ nhà. \"Здра́вствуйте! Я звоню́ по объявле́нию.\" \"Да, кварти́ра свобо́дна. Две ко́мнаты, 50 квадра́тных ме́тров.\" \"Ско́лько стои́т аре́нда?\" \"Три́дцать ты́сяч в ме́сяц, без коммуна́льных.\" \"Когда́ мо́жно посмотре́ть?\" \"Приезжа́йте за́втра в шесть.\" Cô nhắc \"по объявле́нию\" nghĩa là theo tin rao, \"квадра́тных ме́тров\" là cách 2 số nhiều sau số từ 50."
+   ],
+   "bai_tap": "Viết một đoạn 8 câu: mô tả một người bạn quý (ngoại hình 3 câu, tính cách 3 câu) và 2 câu hỏi bạn sẽ đặt cho chủ nhà khi thuê nhà ở Nga. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "высо́кий",
+     "nghia": "cao",
+     "vd": "Он высо́кий."
+    },
+    {
+     "tu": "стро́йный",
+     "nghia": "mảnh dẻ, cân đối",
+     "vd": "Она́ стро́йная."
+    },
+    {
+     "tu": "во́лосы",
+     "nghia": "tóc",
+     "vd": "У неё све́тлые во́лосы."
+    },
+    {
+     "tu": "глаз",
+     "nghia": "con mắt",
+     "vd": "У него́ тёмные глаза́."
+    },
+    {
+     "tu": "до́брый",
+     "nghia": "tốt bụng",
+     "vd": "Мой друг до́брый."
+    },
+    {
+     "tu": "общи́тельный",
+     "nghia": "hòa đồng",
+     "vd": "Она́ общи́тельная."
+    },
+    {
+     "tu": "трудолюби́вый",
+     "nghia": "chăm chỉ",
+     "vd": "Он трудолюби́вый."
+    },
+    {
+     "tu": "снима́ть",
+     "nghia": "thuê",
+     "vd": "Я снима́ю кварти́ру."
+    },
+    {
+     "tu": "аре́нда",
+     "nghia": "tiền thuê, sự thuê",
+     "vd": "Ско́лько стои́т аре́нда?"
+    },
+    {
+     "tu": "коммуна́льные услу́ги",
+     "nghia": "tiền điện nước",
+     "vd": "Коммуна́льные услу́ги включены́."
+    },
+    {
+     "tu": "зало́г",
+     "nghia": "tiền đặt cọc",
+     "vd": "Зало́г — оди́н ме́сяц."
+    },
+    {
+     "tu": "объявле́ние",
+     "nghia": "tin rao, thông báo",
+     "vd": "Я звоню́ по объявле́нию."
+    }
+   ]
+  },
+  {
+   "so": 33,
+   "ten": "Bài 33: Việc làm, CV, phỏng vấn",
+   "doan": [
+    "Cô dạy từ vựng khi tìm việc ở Nga. \"Рабо́тодатель\" là người sử dụng lao động. \"Резюме́\" là CV. \"Собесе́дование\" là buổi phỏng vấn. \"Вака́нсия\" là vị trí còn trống. \"Зарпла́та\" là lương. \"О́пыт рабо́ты\" là kinh nghiệm làm việc. \"Образова́ние\" là học vấn. \"Обя́занности\" là nhiệm vụ. Ví dụ: \"Я ищу́ рабо́ту в сфе́ре торго́вли.\" (Tôi tìm việc trong lĩnh vực thương mại.)",
+    "Cấu trúc CV bằng tiếng Nga có các mục: \"Ли́чные да́нные\" (thông tin cá nhân), \"Цель\" (mục tiêu), \"О́пыт рабо́ты\" (kinh nghiệm), \"Образова́ние\", \"Навы́ки\" (kỹ năng), \"Языки́\" (ngoại ngữ). Viết ngắn, dùng động từ quá khứ ở dạng hoàn thành: \"организова́л\" (đã tổ chức), \"разрабо́тал\" (đã phát triển), \"руководи́л\" (đã quản lý). Ví dụ: \"Руководи́л кома́ндой из пяти́ челове́к.\" (cách 5 sau \"руководи́ть\").",
+    "Câu hỏi hay gặp khi phỏng vấn. \"Расскажи́те о себе́.\" (Hãy nói về bản thân.) \"Почему́ вы хоти́те рабо́тать у нас?\" (Vì sao bạn muốn làm ở chỗ chúng tôi?) \"Каки́е у вас си́льные и сла́бые сто́роны?\" (Điểm mạnh và yếu của bạn là gì?) \"Каку́ю зарпла́ту вы хоти́те?\" (Bạn muốn mức lương nào?) Trả lời mẫu: \"Я о́пытный продаве́ц, я бы́стро учу́сь и уме́ю рабо́тать в кома́нде.\"",
+    "Hội thoại phỏng vấn. \"Здра́вствуйте, меня́ зову́т Мин. Я пришёл на собесе́дование.\" \"Здра́вствуйте, сади́тесь. Расскажи́те о себе́.\" \"Я рабо́тал пять лет в компа́нии, кото́рая торгу́ет канцеля́рскими това́рами. Я зна́ю ру́сский язы́к на у́ровне B1.\" \"Каки́е у вас пла́ны на бу́дущее?\" \"Я хочу́ расти́ профессиона́льно и ра́звиваться в ва́шей компа́нии.\" Cô nhắc: nói thẳng trình độ, đừng nói quá."
+   ],
+   "bai_tap": "Viết CV ngắn 8 dòng bằng tiếng Nga theo 6 mục ở Đoạn 2, rồi viết 3 câu trả lời cho câu hỏi phỏng vấn ở Đoạn 3. Đọc to và thu âm.",
+   "tu_vung": [
+    {
+     "tu": "рабо́тодатель",
+     "nghia": "người sử dụng lao động",
+     "vd": "Рабо́тодатель и́щет продавца́."
+    },
+    {
+     "tu": "резюме́",
+     "nghia": "sơ yếu lý lịch, CV",
+     "vd": "Я отпра́вил резюме́."
+    },
+    {
+     "tu": "собесе́дование",
+     "nghia": "buổi phỏng vấn",
+     "vd": "У меня́ собесе́дование за́втра."
+    },
+    {
+     "tu": "вака́нсия",
+     "nghia": "vị trí tuyển dụng",
+     "vd": "Есть ли вака́нсия?"
+    },
+    {
+     "tu": "зарпла́та",
+     "nghia": "lương",
+     "vd": "Каку́ю зарпла́ту вы хоти́те?"
+    },
+    {
+     "tu": "о́пыт",
+     "nghia": "kinh nghiệm",
+     "vd": "У меня́ есть о́пыт."
+    },
+    {
+     "tu": "образова́ние",
+     "nghia": "học vấn",
+     "vd": "Вы́сшее образова́ние."
+    },
+    {
+     "tu": "обя́занность",
+     "nghia": "nhiệm vụ",
+     "vd": "Мои́ обя́занности."
+    },
+    {
+     "tu": "навы́ки",
+     "nghia": "kỹ năng",
+     "vd": "Ва́жные навы́ки."
+    },
+    {
+     "tu": "сфе́ра",
+     "nghia": "lĩnh vực",
+     "vd": "в сфе́ре торго́вли"
+    },
+    {
+     "tu": "руководи́ть",
+     "nghia": "quản lý, lãnh đạo",
+     "vd": "Я руководи́л кома́ндой."
+    },
+    {
+     "tu": "расти́",
+     "nghia": "phát triển, lớn lên",
+     "vd": "Я хочу́ расти́ профессиона́льно."
+    }
+   ]
+  },
+  {
+   "so": 34,
+   "ten": "Bài 34: Đọc báo, tin tức ngắn",
+   "doan": [
+    "Bài hôm nay chuẩn bị cho phần đọc của kỳ thi và cho phiên dịch sau này. Tin tức tiếng Nga có thói quen dùng vài cấu trúc cố định. \"Сообща́ют, что...\" (Người ta đưa tin rằng...). \"По да́нным...\" (Theo số liệu của...). \"Как сообща́ет...\" (Như ... đưa tin). \"В понеде́льник в Москве́ состоя́лась встре́ча...\" (Thứ Hai tại Matxcơva đã diễn ra cuộc gặp...). Chữ \"состоя́ться\" là \"diễn ra\", rất hay gặp.",
+    "Tin ngắn mẫu để đọc chậm cùng cô. \"Сего́дня в Хано́е подписа́ли соглаше́ние о сотру́дничестве в сфе́ре образова́ния. Докуме́нт предусма́тривает обме́н студе́нтами и препода́вателями. Как сообща́ет пресс-слу́жба, соглаше́ние вступи́т в си́лу че́рез ме́сяц.\" Cô giải thích: \"подписа́ли\" là dạng không chủ ngữ, dùng khi không nói ai ký, \"предусма́тривает\" là quy định, \"вступи́т в си́лу\" là có hiệu lực.",
+    "Phân từ nhập môn. Tiếng Nga báo chí dùng rất nhiều phân từ, các em nên làm quen nhận mặt dù chưa dùng. \"Рабо́тающий\" nghĩa là đang làm việc (hiện tại chủ động): \"рабо́тающие лю́ди\". \"Постро́енный\" nghĩa là được xây (quá khứ bị động): \"постро́енный в 1990 году́ мост\". \"Подпи́санный\" là đã được ký: \"подпи́санный догово́р\". Mẹo: gặp từ lạ tận cùng \"-щий, -вший, -нный, -тый\" thì thường là phân từ, hãy thử đoán gốc.",
+    "Bài đọc để làm quen. \"Росси́я и Вьетна́м ра́звивают торго́вые свя́зи. За после́дние пять лет това́рооборо́т ме́жду страна́ми вы́рос почти́ на 30 проце́нтов. Вьетна́м поставля́ет в Росси́ю ко́фе, чай, ры́бу и электро́нику, а Росси́я — зерно́, удобре́ния и оборудова́ние. Экспе́рты счита́ют, что в бу́дущем торго́вля бу́дет расти́ ещё бы́стрее.\" Cô muốn các em tóm tắt bằng 2 câu tiếng Việt. Số liệu này chỉ là ví dụ học tập, không phải số thật."
+   ],
+   "bai_tap": "Chọn một tin ngắn tiếng Nga bất kỳ (cô gợi ý lấy từ nguồn công khai cho phép dùng) hoặc dùng bài đọc Đoạn 4. Gạch dưới 5 từ lạ, đoán nghĩa, rồi tra. Tóm tắt bằng 2 câu tiếng Việt và 2 câu tiếng Nga.",
+   "tu_vung": [
+    {
+     "tu": "сообща́ть",
+     "nghia": "đưa tin, thông báo",
+     "vd": "Сообща́ют, что встре́ча состоя́лась."
+    },
+    {
+     "tu": "по да́нным",
+     "nghia": "theo số liệu",
+     "vd": "По да́нным мини́стерства."
+    },
+    {
+     "tu": "состоя́ться",
+     "nghia": "diễn ra",
+     "vd": "Встре́ча состоя́лась в понеде́льник."
+    },
+    {
+     "tu": "подписа́ть",
+     "nghia": "ký",
+     "vd": "Подписа́ли соглаше́ние."
+    },
+    {
+     "tu": "предусма́тривать",
+     "nghia": "quy định, dự kiến",
+     "vd": "Догово́р предусма́тривает."
+    },
+    {
+     "tu": "вступи́ть в си́лу",
+     "nghia": "có hiệu lực",
+     "vd": "Зако́н вступи́т в си́лу."
+    },
+    {
+     "tu": "пресс-слу́жба",
+     "nghia": "bộ phận báo chí",
+     "vd": "Сообща́ет пресс-слу́жба."
+    },
+    {
+     "tu": "товарооборо́т",
+     "nghia": "kim ngạch thương mại",
+     "vd": "Товарооборо́т вы́рос."
+    },
+    {
+     "tu": "вы́расти",
+     "nghia": "tăng lên, lớn lên",
+     "vd": "Це́ны вы́росли."
+    },
+    {
+     "tu": "экспе́рт",
+     "nghia": "chuyên gia",
+     "vd": "Экспе́рты счита́ют."
+    },
+    {
+     "tu": "поставля́ть",
+     "nghia": "cung cấp",
+     "vd": "Вьетна́м поставля́ет ко́фе."
+    },
+    {
+     "tu": "свя́зи",
+     "nghia": "mối quan hệ, liên hệ",
+     "vd": "Торго́вые свя́зи."
+    }
+   ]
+  },
+  {
+   "so": 35,
+   "ten": "Bài 35: Thư trang trọng và đơn từ",
+   "doan": [
+    "Thư công việc trang trọng tiếng Nga có khuôn cố định. Mở đầu: \"Уважа́емый господи́н Ивано́в!\" hoặc \"Уважа́емая А́нна Серге́евна!\" (khi biết tên và tên đệm). Nếu viết cho cả công ty: \"Уважа́емые господа́!\" Kết thúc: \"С уваже́нием,\" rồi tên và chức danh. Ngày tháng viết ở đầu thư hoặc cuối thư: \"20 ноября́ 2026 го́да\" (cách 2).",
+    "Các câu mở đầu nêu mục đích. \"Обраща́юсь к вам с про́сьбой...\" (Tôi viết thư này để đề nghị...) \"Пишу́ вам в связи́ с...\" (Tôi viết liên quan đến...) \"Хоте́л(а) бы уточни́ть...\" (Tôi muốn làm rõ...) \"Прошу́ вас рассмотре́ть...\" (Xin ông xem xét...) \"Благодарю́ за бы́стрый отве́т.\" Cô nhắc: nữ viết \"хоте́ла бы\", nam viết \"хоте́л бы\".",
+    "Phần thân. Câu chuyển ý: \"Кро́ме того́,\" (ngoài ra), \"Таки́м о́бразом,\" (như vậy), \"В свя́зи с э́тим,\" (liên quan đến điều này), \"К сожале́нию,\" (tiếc là). Kết: \"Бу́ду благода́рен(на) за скоре́йший отве́т.\" (Tôi sẽ biết ơn nếu được trả lời sớm.) \"Приложе́ние:\" rồi liệt kê tệp. Ví dụ: \"Приложе́ние: прайс-лист на 3 листа́х.\"",
+    "Thư mẫu hoàn chỉnh. \"Уважа́емый господи́н Ивано́в! Пишу́ вам в связи́ с ва́шим предложе́нием от 15 ноября́. Мы заинтересо́ваны в поста́вке обору́дования. К сожале́нию, цена́, кото́рую вы указа́ли, превыша́ет наш бюдже́т. Прошу́ вас рассмотре́ть возмо́жность ски́дки при зака́зе 10 еди́ниц. Бу́ду благода́рен за ваш отве́т. С уваже́нием, Нгуе́н Минь, дире́ктор по заку́пкам.\" Cô nhắc: viết thư dài một lần rồi đọc lại hai lần để soát cách và đuôi."
+   ],
+   "bai_tap": "Viết một thư trang trọng 8 đến 10 dòng cho đối tác Nga: chào, nêu mục đích, nêu một yêu cầu, lời cảm ơn, kết thư. Dùng ít nhất 4 câu mẫu ở các đoạn 2 và 3. Đọc to và nhờ giáo viên soát.",
+   "tu_vung": [
+    {
+     "tu": "уважа́емый",
+     "nghia": "kính thưa",
+     "vd": "Уважа́емый господи́н Ивано́в!"
+    },
+    {
+     "tu": "господи́н",
+     "nghia": "ông",
+     "vd": "Уважа́емый господи́н!"
+    },
+    {
+     "tu": "господа́",
+     "nghia": "các ông (số nhiều)",
+     "vd": "Уважа́емые господа́!"
+    },
+    {
+     "tu": "обраща́ться",
+     "nghia": "liên hệ, đề nghị",
+     "vd": "Обраща́юсь к вам с про́сьбой."
+    },
+    {
+     "tu": "про́сьба",
+     "nghia": "lời đề nghị",
+     "vd": "У меня́ к вам про́сьба."
+    },
+    {
+     "tu": "в связи́ с",
+     "nghia": "liên quan đến",
+     "vd": "Пишу́ в связи́ с зака́зом."
+    },
+    {
+     "tu": "уточни́ть",
+     "nghia": "làm rõ",
+     "vd": "Хоте́л бы уточни́ть."
+    },
+    {
+     "tu": "предложе́ние",
+     "nghia": "đề nghị, chào hàng",
+     "vd": "Благодарю́ за предложе́ние."
+    },
+    {
+     "tu": "ски́дка",
+     "nghia": "giảm giá",
+     "vd": "Ски́дка при зака́зе."
+    },
+    {
+     "tu": "приложе́ние",
+     "nghia": "phụ lục, đính kèm",
+     "vd": "Приложе́ние: прайс-лист."
+    },
+    {
+     "tu": "заку́пки",
+     "nghia": "mua sắm, thu mua",
+     "vd": "дире́ктор по заку́пкам"
+    },
+    {
+     "tu": "благода́рен",
+     "nghia": "biết ơn (nam)",
+     "vd": "Бу́ду благода́рен за отве́т."
+    }
+   ]
+  },
+  {
+   "so": 36,
+   "ten": "Bài 36: Ôn tập B1 và bài thi thử ТРКИ-1",
+   "doan": [
+    "Bài cuối khoá B1. Kỳ thi tương ứng là ТРКИ-1 (пе́рвый сертификацио́нный у́ровень, B1), cũng chia 5 phần: từ vựng và ngữ pháp, đọc, nghe, viết, nói. Đây là mức nhà nước Nga đòi hỏi để vào học đại học Nga, nên được xem là mốc quan trọng. Cô khuyên ôn theo thứ tự các bài 25 đến 35 và làm bài thi thử dưới đây.",
+    "Bài kiểm tra từ vựng và ngữ pháp (6 câu, điền dạng đúng). Một: \"У меня́ пять ___ (кни́га).\" Hai: \"Я звоню́ ___ (друзья́).\" Ba: \"Я живу́ в ___ (но́вый) до́ме.\" Bốn: \"Вчера́ он ___ (прийти́) ра́но.\" Năm: \"Вчера́ мы ___ (идти́) в магази́н.\" Sáu: \"Э́то де́вушка, ___ (кото́рый) живёт в Москве́.\" Cô cố ý để một số chỗ khó, các em ghi lại chỗ nào còn phân vân để ôn tiếp. Đáp án: \"книг\", \"друзья́м\", \"но́вом\", \"пришёл\", \"шли\", \"кото́рая\".",
+    "Phần đọc và viết. Đọc một bài báo ngắn 150 chữ rồi trả lời 5 câu hỏi đúng sai. Viết thư 100 chữ cho bạn: hỏi thăm, kể một sự việc tuần qua, mời họ đến chơi. Phần nghe: nghe một đoạn hội thoại 2 phút, điền thông tin còn thiếu (giờ, địa điểm, giá). Cô khuyên mỗi tuần luyện một đề đầy đủ và tự thu âm phần nói.",
+    "Phần nói: 3 chủ đề, bốc thăm, mỗi chủ đề 2 phút. \"Расскажи́те о свое́й семье́ и рабо́те.\" \"Что вы де́лаете в свобо́дное вре́мя?\" \"Как вы ду́маете, ну́жно ли изуча́ть иностра́нные языки́?\" Gợi ý nói mẫu: \"Я живу́ в Хошими́не. У меня́ ма́ленькая семья́: муж, дво́е дете́й и я. Я рабо́таю продавцо́м в магази́не, кото́рый торгу́ет канцеля́рскими това́рами.\" Các em thay bằng thông tin của mình, nói trôi chảy ba lần. Chúc mừng các em đã hoàn thành khoá B1!"
+   ],
+   "bai_tap": "Làm đủ 4 việc: (1) làm 6 câu điền từ ở Đoạn 2 và đối chiếu đáp án, (2) viết thư 100 chữ ở Đoạn 3, (3) thu âm bài nói 2 phút cho một trong 3 chủ đề, (4) nghe lại bản thu và ghi 5 lỗi đuôi từ hay mắc. Lên kế hoạch thi ТРКИ-1 nếu muốn lấy chứng chỉ.",
+   "tu_vung": [
+    {
+     "tu": "ТРКИ-1",
+     "nghia": "chứng chỉ tiếng Nga B1",
+     "vd": "Я гото́влюсь к ТРКИ-1."
+    },
+    {
+     "tu": "серти́фикат",
+     "nghia": "chứng chỉ",
+     "vd": "Я хочу́ получи́ть серти́фикат."
+    },
+    {
+     "tu": "сда́ть экза́мен",
+     "nghia": "thi đỗ",
+     "vd": "Я сдал экза́мен."
+    },
+    {
+     "tu": "экза́мен",
+     "nghia": "kỳ thi",
+     "vd": "Я сдал экза́мен."
+    },
+    {
+     "tu": "свобо́дное вре́мя",
+     "nghia": "thời gian rảnh",
+     "vd": "Что вы де́лаете в свобо́дное вре́мя?"
+    },
+    {
+     "tu": "изуча́ть",
+     "nghia": "học (nghiên cứu), tìm hiểu",
+     "vd": "Я изуча́ю ру́сский язы́к."
+    },
+    {
+     "tu": "иностра́нный язы́к",
+     "nghia": "ngoại ngữ",
+     "vd": "Иностра́нные языки́ ну́жны."
+    },
+    {
+     "tu": "торгова́ть",
+     "nghia": "buôn bán",
+     "vd": "Магази́н торгу́ет канцтова́рами."
+    },
+    {
+     "tu": "канцеля́рские това́ры",
+     "nghia": "văn phòng phẩm",
+     "vd": "Мы продаём канцеля́рские това́ры."
+    },
+    {
+     "tu": "у́ровень",
+     "nghia": "trình độ",
+     "vd": "Мой у́ровень B1."
+    },
+    {
+     "tu": "повторе́ние",
+     "nghia": "sự ôn tập",
+     "vd": "Повторе́ние ва́жно."
+    },
+    {
+     "tu": "гото́виться",
+     "nghia": "chuẩn bị, ôn thi",
+     "vd": "Я гото́влюсь к экза́мену."
+    }
+   ]
+  },
+  {
+   "so": 37,
+   "ten": "Bài 37: Phân từ chủ động",
+   "doan": [
+    "Bước vào B2 là bước vào ngôn ngữ viết của người Nga. Phân từ là hình thức động từ làm vai trò tính từ, thay cho mệnh đề \"кото́рый\". Phân từ chủ động hiện tại: lấy ngôi \"они́\" bỏ \"-т\" rồi thêm \"-щий\". \"чита́ть\" thành \"чита́ющий\" (người đang đọc), \"говори́ть\" thành \"говоря́щий\", \"писа́ть\" thành \"пи́шущий\". Câu: \"Челове́к, чита́ющий кни́гу, мой друг.\" tương đương \"Челове́к, кото́рый чита́ет кни́гу, мой друг.\"",
+    "Phân từ chủ động quá khứ: lấy nguyên thể bỏ \"-ть\" thêm \"-вший\". \"чита́ть\" thành \"чита́вший\", \"рабо́тать\" thành \"рабо́тавший\". Với động từ có \"-ти\" như \"прийти́\" có dạng đặc biệt: \"прише́дший\". Ví dụ: \"Студе́нт, прише́дший ра́ньше всех, сел у окна́.\" Nó đổi đuôi theo giống, số, cách như tính từ: \"рабо́тающая же́нщина\" (giống cái), \"рабо́тающие лю́ди\" (số nhiều), \"рабо́тающему челове́ку\" (cách 3).",
+    "Dấu phẩy là điều cần nhớ. Khi phân từ đi kèm từ phụ nghĩa thì tạo thành \"cụm phân từ\", và dấu phẩy tách cụm ra khi nó đứng sau danh từ. \"Студе́нты, изуча́ющие ру́сский язы́к, у́чатся в на́шем це́нтре.\" Nếu đứng trước danh từ thì không dùng dấu phẩy: \"изуча́ющие ру́сский язы́к студе́нты\". Cô khuyên khi đọc, tìm đuôi \"-щий, -вший\" để nhận diện, rồi đặt câu hỏi \"кто? что?\" để hiểu vai trò.",
+    "Phân từ trong văn bản kinh doanh. \"Компа́ния, занима́ющаяся поста́вками обору́дования, расши́рила произво́дство.\" (Công ty chuyên cung cấp thiết bị đã mở rộng sản xuất.) \"Лю́ди, не зна́ющие языка́, не могли́ поня́ть.\" Cô nhắc: \"занима́ющаяся\" có \"-ся\" ở cuối và vẫn giữ nguyên \"-ся\" ở mọi dạng. Các em thử chuyển ba câu ở đoạn này sang dạng \"кото́рый\" để so sánh."
+   ],
+   "bai_tap": "Chọn 5 câu có \"кото́рый\" trong các bài trước (bài 31) và viết lại bằng phân từ chủ động. Đọc to cả hai dạng và nói cho cô biết khác nhau thế nào về văn phong.",
+   "tu_vung": [
+    {
+     "tu": "чита́ющий",
+     "nghia": "đang đọc (phân từ)",
+     "vd": "чита́ющий студе́нт"
+    },
+    {
+     "tu": "говоря́щий",
+     "nghia": "đang nói",
+     "vd": "говоря́щий по-ру́сски"
+    },
+    {
+     "tu": "пи́шущий",
+     "nghia": "đang viết",
+     "vd": "пи́шущий письмо́"
+    },
+    {
+     "tu": "рабо́тающий",
+     "nghia": "đang làm việc",
+     "vd": "рабо́тающие лю́ди"
+    },
+    {
+     "tu": "изуча́ющий",
+     "nghia": "đang học, nghiên cứu",
+     "vd": "изуча́ющие язы́к"
+    },
+    {
+     "tu": "занима́ющийся",
+     "nghia": "làm (nghề), tham gia",
+     "vd": "компа́ния, занима́ющаяся поста́вками"
+    },
+    {
+     "tu": "прише́дший",
+     "nghia": "người đã đến",
+     "vd": "студе́нт, прише́дший ра́ньше"
+    },
+    {
+     "tu": "рабо́тавший",
+     "nghia": "đã từng làm việc",
+     "vd": "рабо́тавший здесь"
+    },
+    {
+     "tu": "живу́щий",
+     "nghia": "đang sống",
+     "vd": "живу́щий в Москве́"
+    },
+    {
+     "tu": "сидя́щий",
+     "nghia": "đang ngồi",
+     "vd": "сидя́щий у окна́"
+    },
+    {
+     "tu": "расши́рить",
+     "nghia": "mở rộng",
+     "vd": "расши́рить произво́дство"
+    },
+    {
+     "tu": "произво́дство",
+     "nghia": "sản xuất",
+     "vd": "на произво́дстве"
+    }
+   ]
+  },
+  {
+   "so": 38,
+   "ten": "Bài 38: Phân từ bị động và dạng ngắn",
+   "doan": [
+    "Phân từ bị động nói về vật chịu tác động. Quá khứ bị động hình thành từ động từ hoàn thành: thêm \"-нный\" hoặc \"-тый\". \"прочита́ть\" thành \"прочи́танный\" (đã được đọc), \"написа́ть\" thành \"напи́санный\", \"постро́ить\" thành \"постро́енный\", \"откры́ть\" thành \"откры́тый\", \"закры́ть\" thành \"закры́тый\". Ví dụ: \"кни́га, напи́санная в 1990 году́\" (cuốn sách được viết năm 1990).",
+    "Phân từ bị động hiện tại hiếm hơn, hình thành từ động từ chưa hoàn thành, thêm \"-ем-\" hoặc \"-им-\": \"чита́ть\" thành \"чита́емый\", \"люби́ть\" thành \"люби́мый\", \"изуча́ть\" thành \"изуча́емый\". Ví dụ: \"люби́мый друг\" (người bạn được yêu quý), \"изуча́емый язы́к\" (ngôn ngữ đang được học). Cô nhắc: các từ này thường gặp trong báo, hợp đồng và văn kiện, nên các em chỉ cần nhận ra và hiểu.",
+    "Dạng ngắn của phân từ bị động dùng làm vị ngữ, thường gặp trong văn kiện. Giống đực chỉ \"-н\" hoặc \"-т\", giống cái \"-на, -та\", trung \"-но, -то\", số nhiều \"-ны, -ты\". \"Догово́р подпи́сан.\" (Hợp đồng đã được ký.) \"Зда́ние постро́ено в 2020 году́.\" (Tòa nhà đã được xây năm 2020.) \"Все докуме́нты гото́вы.\" \"Магази́н закры́т.\" \"Дверь откры́та.\" Đọc theo cô và chú ý đuôi theo giống của chủ ngữ.",
+    "Dạng bị động có người thực hiện dùng cách 5: \"Догово́р подпи́сан дире́ктором.\" (Hợp đồng được giám đốc ký.) \"Письмо́ напи́сано секретарём.\" Câu không nêu người thực hiện thường gặp trong báo: \"Подпи́сано соглаше́ние.\" \"Реше́ние при́нято.\" Hội thoại: \"Вы получи́ли докуме́нты?\" \"Да, все докуме́нты получе́ны и прове́рены.\" Các em tự đặt thêm 3 câu bị động dạng ngắn về công việc của mình."
+   ],
+   "bai_tap": "Chọn 5 động từ hoàn thành và viết 5 câu với dạng ngắn của phân từ bị động (ví dụ \"Догово́р подпи́сан\"). Rồi viết 3 câu có cụm phân từ bị động đứng sau danh từ. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "прочи́танный",
+     "nghia": "đã được đọc",
+     "vd": "прочи́танная кни́га"
+    },
+    {
+     "tu": "напи́санный",
+     "nghia": "đã được viết",
+     "vd": "напи́санное письмо́"
+    },
+    {
+     "tu": "постро́енный",
+     "nghia": "đã được xây",
+     "vd": "постро́енный дом"
+    },
+    {
+     "tu": "откры́тый",
+     "nghia": "đã mở, mở",
+     "vd": "откры́тая дверь"
+    },
+    {
+     "tu": "закры́тый",
+     "nghia": "đã đóng",
+     "vd": "закры́тый магази́н"
+    },
+    {
+     "tu": "люби́мый",
+     "nghia": "được yêu quý",
+     "vd": "люби́мый друг"
+    },
+    {
+     "tu": "изуча́емый",
+     "nghia": "đang được học",
+     "vd": "изуча́емый язы́к"
+    },
+    {
+     "tu": "подпи́сан",
+     "nghia": "đã được ký",
+     "vd": "Догово́р подпи́сан."
+    },
+    {
+     "tu": "при́нято",
+     "nghia": "đã được thông qua, nhận",
+     "vd": "Реше́ние при́нято."
+    },
+    {
+     "tu": "получе́ны",
+     "nghia": "đã được nhận (số nhiều)",
+     "vd": "Докуме́нты получе́ны."
+    },
+    {
+     "tu": "прове́рен",
+     "nghia": "đã được kiểm tra",
+     "vd": "Докуме́нт прове́рен."
+    },
+    {
+     "tu": "гото́в",
+     "nghia": "đã sẵn sàng",
+     "vd": "Зака́з гото́в."
+    }
+   ]
+  },
+  {
+   "so": 39,
+   "ten": "Bài 39: Trạng động từ",
+   "doan": [
+    "Trạng động từ (деепричасти́е) là hình thức động từ không đổi đuôi, nói về hành động phụ diễn ra cùng lúc hoặc trước hành động chính, với cùng chủ thể. Thể chưa hoàn thành: thêm \"-я\" hoặc \"-а\" vào gốc ngôi \"они́\". \"чита́ть\" thành \"чита́я\", \"говори́ть\" thành \"говоря́\", \"слу́шать\" thành \"слу́шая\". Ví dụ: \"Он идёт по у́лице, слу́шая му́зыку.\" (Anh ấy đi trên đường, vừa nghe nhạc.)",
+    "Thể hoàn thành: thêm \"-в\" hoặc \"-вши\" vào nguyên thể bỏ \"-ть\", hoặc \"-я\" khi động từ có \"-ти\". \"прочита́ть\" thành \"прочита́в\", \"уви́деть\" thành \"уви́дев\", \"прийти́\" thành \"придя́\". Ví dụ: \"Прочита́в письмо́, он сра́зу позвони́л.\" (Đọc xong thư, anh ấy gọi ngay.) Nghĩa là hành động phụ xảy ra trước, hành động chính xảy ra sau.",
+    "Quy tắc vàng: chủ thể của trạng động từ và động từ chính phải là cùng một người. \"Прочита́в письмо́, я позвони́л.\" (cùng một người, đúng.) Không nói \"Прочита́в письмо́, мне ста́ло гру́стно.\" vì chủ thể không cùng. Phủ định: \"не\" cộng trạng động từ: \"Не зна́я языка́, он не смог разгова́ривать.\" Cô khuyên khi viết văn bản trang trọng, thay \"и\" nối mệnh đề bằng trạng động từ cho câu gọn.",
+    "Dùng trong văn bản. \"Подпи́сав догово́р, сто́роны обменя́лись экземпля́рами.\" (Sau khi ký hợp đồng, các bên trao đổi bản gốc.) \"Обсу́див вопро́сы, делега́ции перешли́ к ужи́ну.\" \"Руководя́ коллекти́вом, он научи́лся слу́шать.\" Cô nhắc: một số trạng động từ đã thành giới từ: \"несмотря́ на\" (mặc dù), \"благодаря́\" (nhờ), \"согла́сно\" (theo). Đọc theo cô: \"Благодаря́ вам, мы успе́ли.\""
+   ],
+   "bai_tap": "Viết 6 câu, mỗi câu có một trạng động từ (3 chưa hoàn thành, 3 hoàn thành). Kiểm tra chủ thể của hai hành động có cùng một người không. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "чита́я",
+     "nghia": "vừa đọc",
+     "vd": "Он идёт, чита́я кни́гу."
+    },
+    {
+     "tu": "говоря́",
+     "nghia": "vừa nói",
+     "vd": "Говоря́ по телефо́ну, он ходи́л."
+    },
+    {
+     "tu": "слу́шая",
+     "nghia": "vừa nghe",
+     "vd": "Слу́шая му́зыку, она́ рабо́тает."
+    },
+    {
+     "tu": "прочита́в",
+     "nghia": "đọc xong",
+     "vd": "Прочита́в письмо́, я позвони́л."
+    },
+    {
+     "tu": "уви́дев",
+     "nghia": "thấy, sau khi thấy",
+     "vd": "Уви́дев меня́, он улыбну́лся."
+    },
+    {
+     "tu": "придя́",
+     "nghia": "đến nơi rồi",
+     "vd": "Придя́ домо́й, она́ отдохну́ла."
+    },
+    {
+     "tu": "подпи́сав",
+     "nghia": "ký xong",
+     "vd": "Подпи́сав догово́р, мы ушли́."
+    },
+    {
+     "tu": "обсу́див",
+     "nghia": "bàn xong",
+     "vd": "Обсу́див вопро́сы, мы разошли́сь."
+    },
+    {
+     "tu": "несмотря́ на",
+     "nghia": "mặc dù",
+     "vd": "Несмотря́ на дождь, мы идём."
+    },
+    {
+     "tu": "благодаря́",
+     "nghia": "nhờ",
+     "vd": "Благодаря́ вам, мы успе́ли."
+    },
+    {
+     "tu": "согла́сно",
+     "nghia": "theo (cách 3)",
+     "vd": "Согла́сно догово́ру."
+    },
+    {
+     "tu": "обменя́ться",
+     "nghia": "trao đổi",
+     "vd": "Сто́роны обменя́лись пода́рками."
+    }
+   ]
+  },
+  {
+   "so": 40,
+   "ten": "Bài 40: Danh từ hóa động từ và văn phong viết",
+   "doan": [
+    "Văn viết tiếng Nga hay dùng danh từ chỉ hành động (отглаго́льные существи́тельные) thay cho động từ. Đuôi \"-ние, -ание, -ение, -ция, -ка\". \"реши́ть\" thành \"реше́ние\" (quyết định), \"осуществи́ть\" thành \"осуществле́ние\" (thực hiện), \"расши́рить\" thành \"расшире́ние\" (mở rộng), \"подписа́ть\" thành \"подписа́ние\" (việc ký), \"обсужда́ть\" thành \"обсужде́ние\" (thảo luận). Ví dụ: \"по́сле подписа́ния догово́ра\" (sau khi ký hợp đồng) thay cho \"по́сле того́, как мы подписа́ли догово́р\".",
+    "Cách dùng thường gặp: danh từ chỉ hành động cộng cách 2 của đối tượng. \"осуществле́ние прое́кта\" (thực hiện dự án), \"расшире́ние произво́дства\" (mở rộng sản xuất), \"заключе́ние догово́ра\" (ký kết hợp đồng), \"повыше́ние цен\" (tăng giá), \"сниже́ние нало́гов\" (giảm thuế). Động từ đi kèm cũng quen thuộc: \"осуществля́ть, заключа́ть, проводи́ть, принима́ть\": \"заключи́ть догово́р\", \"провести́ перегово́ры\", \"приня́ть реше́ние\".",
+    "Cô nhắc vì sao người Nga viết kiểu này: văn phong trang trọng, tránh nhắc chủ thể, dùng nhiều cấu trúc cố định. \"В хо́де перегово́ров бы́ло дости́гнуто соглаше́ние.\" (Trong quá trình đàm phán đã đạt được thỏa thuận.) \"Проведе́ние встре́чи запланиро́вано на сре́ду.\" (Cuộc gặp dự kiến vào thứ Tư.) Khi dịch sang tiếng Việt, hãy chuyển về dạng động từ tự nhiên: \"Cuộc gặp dự kiến vào thứ Tư\" thay vì \"Việc tiến hành cuộc gặp\".",
+    "Hội thoại thực hành. \"Како́е реше́ние бы́ло при́нято?\" \"Бы́ло при́нято реше́ние о расшире́нии произво́дства.\" \"Когда́ запланиро́вано заключе́ние догово́ра?\" \"На сле́дующей неде́ле.\" Cô nhắc: các cụm \"о расшире́нии\", \"о заключе́нии\" dùng cách 6 sau \"о\". Các em tự tìm 5 danh từ hóa trong báo hoặc văn kiện và nói cho cô nghe gốc động từ của chúng."
+   ],
+   "bai_tap": "Chuyển 6 câu sau sang dạng danh từ hóa: \"Мы подписа́ли догово́р\", \"Компа́ния расши́рила произво́дство\", \"Они́ реши́ли\", \"Це́ны повы́сились\", \"Мы обсужда́ем план\", \"Сто́роны провели́ перегово́ры\". Đọc to cả hai dạng.",
+   "tu_vung": [
+    {
+     "tu": "реше́ние",
+     "nghia": "quyết định, giải pháp",
+     "vd": "Реше́ние при́нято."
+    },
+    {
+     "tu": "осуществле́ние",
+     "nghia": "việc thực hiện",
+     "vd": "осуществле́ние прое́кта"
+    },
+    {
+     "tu": "расшире́ние",
+     "nghia": "sự mở rộng",
+     "vd": "расшире́ние произво́дства"
+    },
+    {
+     "tu": "подписа́ние",
+     "nghia": "việc ký",
+     "vd": "по́сле подписа́ния догово́ра"
+    },
+    {
+     "tu": "обсужде́ние",
+     "nghia": "sự thảo luận",
+     "vd": "в хо́де обсужде́ния"
+    },
+    {
+     "tu": "заключе́ние",
+     "nghia": "việc ký kết, kết luận",
+     "vd": "заключе́ние догово́ра"
+    },
+    {
+     "tu": "повыше́ние",
+     "nghia": "sự tăng",
+     "vd": "повыше́ние цен"
+    },
+    {
+     "tu": "сниже́ние",
+     "nghia": "sự giảm",
+     "vd": "сниже́ние нало́гов"
+    },
+    {
+     "tu": "проведе́ние",
+     "nghia": "việc tiến hành",
+     "vd": "проведе́ние встре́чи"
+    },
+    {
+     "tu": "в хо́де",
+     "nghia": "trong quá trình",
+     "vd": "в хо́де перегово́ров"
+    },
+    {
+     "tu": "дости́гнуто",
+     "nghia": "đã đạt được",
+     "vd": "дости́гнуто соглаше́ние"
+    },
+    {
+     "tu": "запланиро́вано",
+     "nghia": "đã được lên kế hoạch",
+     "vd": "запланиро́вано на сре́ду"
+    }
+   ]
+  },
+  {
+   "so": 41,
+   "ten": "Bài 41: Giới từ phức và văn phong hành chính",
+   "doan": [
+    "Văn bản hành chính, hợp đồng, thông cáo dùng nhiều giới từ phức. Cô dạy những giới từ cần thuộc và cách chúng chi phối. \"в соотве́тствии с\" cộng cách 5: \"в соотве́тствии с догово́ром\" (theo đúng hợp đồng). \"на основа́нии\" cộng cách 2: \"на основа́нии зако́на\" (căn cứ luật). \"в це́лях\" cộng cách 2: \"в це́лях разви́тия торго́вли\" (nhằm phát triển thương mại). \"в рамка́х\" cộng cách 2: \"в рамка́х прое́кта\" (trong khuôn khổ dự án).",
+    "Thêm các giới từ khác. \"по причи́не\" cộng cách 2: \"по причи́не боле́зни\" (do bệnh). \"ввиду́\" cộng cách 2: \"ввиду́ того́, что\" (xét thấy rằng). \"в связи́ с\" cộng cách 5: \"в связи́ с измене́нием цен\" (liên quan đến thay đổi giá). \"по ини́циативе\" cộng cách 2: \"по ини́циативе сто́роны\" (theo sáng kiến của bên). \"при усло́вии\" cộng cách 2: \"при усло́вии опла́ты\" (với điều kiện thanh toán). Dùng đúng cách là điểm phân loại người dịch giỏi.",
+    "Cấu trúc cố định trong hợp đồng và thông báo. \"Сто́роны договори́лись о нижесле́дующем:\" (Các bên đã thoả thuận như sau:) \"Настоя́щий догово́р вступа́ет в си́лу с моме́нта подписа́ния.\" (Hợp đồng này có hiệu lực từ lúc ký.) \"Сто́роны несу́т отве́тственность в соотве́тствии с де́йствующим законода́тельством.\" (Các bên chịu trách nhiệm theo pháp luật hiện hành.) \"Все спо́ры реша́ются путём перегово́ров.\" (Mọi tranh chấp giải quyết bằng thương lượng.)",
+    "Cô dạy một vài từ nối trang trọng để chuyển ý. \"Кро́ме того́,\" (ngoài ra), \"Вме́сте с тем,\" (đồng thời), \"Одна́ко,\" (tuy nhiên), \"Тем са́мым,\" (như vậy), \"Таки́м о́бразом,\" (do đó), \"В ча́стности,\" (đặc biệt là), \"В то же вре́мя,\" (trong khi đó). Ví dụ: \"Одна́ко це́ны вы́росли. Тем са́мым компа́ния была́ вы́нуждена пересмотре́ть бюдже́т.\" Đọc theo cô và tự đặt thêm hai câu dùng hai từ nối khác nhau."
+   ],
+   "bai_tap": "Viết một đoạn 6 câu thông báo trang trọng của công ty cho đối tác, dùng ít nhất 6 giới từ phức và 3 từ nối trang trọng. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "в соотве́тствии с",
+     "nghia": "theo đúng",
+     "vd": "в соотве́тствии с догово́ром"
+    },
+    {
+     "tu": "на основа́нии",
+     "nghia": "căn cứ vào",
+     "vd": "на основа́нии зако́на"
+    },
+    {
+     "tu": "в це́лях",
+     "nghia": "nhằm",
+     "vd": "в це́лях разви́тия"
+    },
+    {
+     "tu": "в рамка́х",
+     "nghia": "trong khuôn khổ",
+     "vd": "в рамка́х прое́кта"
+    },
+    {
+     "tu": "по причи́не",
+     "nghia": "do",
+     "vd": "по причи́не боле́зни"
+    },
+    {
+     "tu": "ввиду́",
+     "nghia": "xét thấy, do",
+     "vd": "ввиду́ того́, что"
+    },
+    {
+     "tu": "по ини́циативе",
+     "nghia": "theo sáng kiến",
+     "vd": "по ини́циативе сто́роны"
+    },
+    {
+     "tu": "при усло́вии",
+     "nghia": "với điều kiện",
+     "vd": "при усло́вии опла́ты"
+    },
+    {
+     "tu": "настоя́щий",
+     "nghia": "hiện nay, này (trong văn bản)",
+     "vd": "настоя́щий догово́р"
+    },
+    {
+     "tu": "де́йствующий",
+     "nghia": "hiện hành",
+     "vd": "де́йствующее законода́тельство"
+    },
+    {
+     "tu": "путём",
+     "nghia": "bằng cách",
+     "vd": "путём перегово́ров"
+    },
+    {
+     "tu": "кро́ме того́",
+     "nghia": "ngoài ra",
+     "vd": "Кро́ме того́, мы бу́дем..."
+    }
+   ]
+  },
+  {
+   "so": 42,
+   "ten": "Bài 42: Văn phong báo chí và dịch tin",
+   "doan": [
+    "Cô dạy cách đọc một bản tin tiếng Nga có hệ thống. Tin thường có ba phần: tiêu đề (заголо́вок), đoạn dẫn trả lời ai, cái gì, ở đâu, khi nào, và phần thân giải thích. Đoạn dẫn thường là câu dài nhất: \"В Москве́ в пя́тницу на́чался междунаро́дный фо́рум, в кото́ром уча́ствуют представи́тели 40 стран.\" Khi dịch, nên tách thành hai câu ngắn tiếng Việt.",
+    "Từ vựng báo chí cần thuộc. \"уча́ствовать в\" (tham gia), \"заяви́ть\" (tuyên bố), \"подчеркну́ть\" (nhấn mạnh), \"отме́тить\" (lưu ý, ghi nhận), \"сообщи́ть\" (thông báo), \"подтверди́ть\" (xác nhận), \"ожида́ется\" (dự kiến), \"после́дние да́нные\" (số liệu mới nhất), \"официа́льный представи́тель\" (người phát ngôn). Ví dụ: \"Официа́льный представи́тель заяви́л, что перегово́ры бу́дут продо́лжены.\"",
+    "Tiêu đề báo hay dùng danh từ thay cho động từ và lược bớt từ. \"Подпи́сано соглаше́ние\" (Hiệp định đã được ký), \"Рост цен продо́лжается\" (Giá tiếp tục tăng), \"Президе́нт встре́тится с премье́р-мини́стром\" (Tổng thống sẽ gặp thủ tướng). Khi dịch tiêu đề, giữ ngắn và rõ như tiêu đề báo tiếng Việt, không giải thích dài. Cô nhắc khác biệt: tiếng Nga dùng nhiều thì hiện tại cho sự kiện vừa xảy ra, tiếng Việt thường dùng \"đã\".",
+    "Bài đọc tập dịch. \"На междунаро́дном фо́руме в Москве́ Вьетна́м и Росси́я подписа́ли мемора́ндум о сотру́дничестве в сфе́ре возобновля́емой эне́ргии. Как заяви́л представи́тель вьетна́мской делега́ции, докуме́нт предусма́тривает совме́стные прое́кты в о́бласти со́лнечной энерге́тики. Ожида́ется, что пе́рвые прое́кты нача́нут реализо́вываться в ближа́йшие два го́да.\" Các em dịch sang tiếng Việt, 4 câu, rồi so với bản của bạn."
+   ],
+   "bai_tap": "Dịch bài đọc ở Đoạn 4 sang tiếng Việt (4 câu), rồi dịch một tin ngắn tiếng Việt về hợp tác kinh tế sang tiếng Nga (3 câu). Đọc to cả hai và thu âm.",
+   "tu_vung": [
+    {
+     "tu": "заголо́вок",
+     "nghia": "tiêu đề",
+     "vd": "Заголо́вок статьи́."
+    },
+    {
+     "tu": "уча́ствовать",
+     "nghia": "tham gia",
+     "vd": "Он уча́ствует в фо́руме."
+    },
+    {
+     "tu": "заяви́ть",
+     "nghia": "tuyên bố",
+     "vd": "Он заяви́л, что..."
+    },
+    {
+     "tu": "подчеркну́ть",
+     "nghia": "nhấn mạnh",
+     "vd": "Он подчеркну́л ва́жность."
+    },
+    {
+     "tu": "отме́тить",
+     "nghia": "lưu ý, ghi nhận",
+     "vd": "Хоти́м отме́тить."
+    },
+    {
+     "tu": "сообщи́ть",
+     "nghia": "thông báo",
+     "vd": "Мы сообщи́ли об э́том."
+    },
+    {
+     "tu": "подтверди́ть",
+     "nghia": "xác nhận",
+     "vd": "Он подтверди́л да́нные."
+    },
+    {
+     "tu": "ожида́ется",
+     "nghia": "dự kiến",
+     "vd": "Ожида́ется, что..."
+    },
+    {
+     "tu": "представи́тель",
+     "nghia": "đại diện, người phát ngôn",
+     "vd": "официа́льный представи́тель"
+    },
+    {
+     "tu": "фо́рум",
+     "nghia": "diễn đàn",
+     "vd": "междунаро́дный фо́рум"
+    },
+    {
+     "tu": "возобновля́емая эне́ргия",
+     "nghia": "năng lượng tái tạo",
+     "vd": "в сфе́ре возобновля́емой эне́ргии"
+    },
+    {
+     "tu": "совме́стный",
+     "nghia": "chung, cùng",
+     "vd": "совме́стный прое́кт"
+    }
+   ]
+  },
+  {
+   "so": 43,
+   "ten": "Bài 43: Nghe hiểu: bài nói công khai và từ nối diễn ngôn",
+   "doan": [
+    "Nghe bài nói công khai (phát biểu, bài giảng, họp báo) cần chiến lược khác nghe hội thoại. Cô dạy bốn bước. Một, đoán chủ đề từ tiêu đề và vài từ đầu. Hai, tìm \"từ khoá\" (từ được lặp lại). Ba, theo dõi từ nối diễn ngôn để biết ý đang chuyển hướng ở đâu. Bốn, nghe phần kết, vì người nói hay tóm lại ý chính ở cuối. Mỗi bước các em tự luyện bằng bài nghe thật.",
+    "Từ nối diễn ngôn báo hiệu ý. Nêu thứ tự: \"во-пе́рвых, во-вторы́х, в-тре́тьих\", \"снача́ла, пото́м, наконе́ц\". Chuyển ý: \"что каса́ется\", \"в то же вре́мя\", \"кро́ме того́\". Đối lập: \"но\", \"одна́ко\", \"тем не ме́нее\", \"зато́\". Kết quả: \"поэ́тому\", \"сле́довательно\", \"в результа́те\". Tóm lại: \"и́так\", \"таки́м о́бразом\", \"в заключе́ние\". Cô muốn các em ghi lại từ nối khi nghe, vì chúng cho biết cấu trúc bài nói mà không cần hiểu hết từng từ.",
+    "Cách ghi chú khi nghe để chuẩn bị cho phiên dịch sau này. Ghi bằng ngôn ngữ nguồn hoặc đích, chỉ ghi từ khoá và từ nối. Ví dụ bài nói về phát triển kinh tế: \"1. рост ВВП 6%, 2. инфля́ция 3%, 3. пробле́ма: нехва́тка рабо́чей си́лы\". Sau khi nghe, các em nhìn ghi chú và nói lại ý bằng 3 câu. Nếu quên ý nào, tự hỏi: ý này nằm sau từ nối nào?",
+    "Bài luyện nghe mẫu để cô đọc chậm hai lần. \"Во-пе́рвых, хочу́ поблагодари́ть всех за приглаше́ние. Что каса́ется на́шей компа́нии, то за после́дний год мы увели́чили объём прода́ж на пятна́дцать проце́нтов. Одна́ко мы столкну́лись с пробле́мой: не хвата́ет квалифици́рованных рабо́чих. Поэ́тому мы начина́ем програ́мму обуче́ния для молодёжи. В заключе́ние скажу́: бу́дущее за те́ми, кто у́чится.\" Các em nghe, ghi từ nối và số liệu, rồi tóm tắt."
+   ],
+   "bai_tap": "Nghe một bài phát biểu hoặc bản tin tiếng Nga 2 đến 3 phút (nguồn công khai được phép dùng). Ghi 5 từ nối và 5 từ khoá. Tóm tắt miệng 3 câu bằng tiếng Việt, rồi 3 câu bằng tiếng Nga.",
+   "tu_vung": [
+    {
+     "tu": "во-пе́рвых",
+     "nghia": "thứ nhất",
+     "vd": "Во-пе́рвых, хочу́ поблагодари́ть."
+    },
+    {
+     "tu": "в-тре́тьих",
+     "nghia": "thứ ba",
+     "vd": "В-тре́тьих, ва́жно отме́тить."
+    },
+    {
+     "tu": "снача́ла",
+     "nghia": "trước hết",
+     "vd": "Снача́ла мы обсу́дим."
+    },
+    {
+     "tu": "наконе́ц",
+     "nghia": "cuối cùng",
+     "vd": "Наконе́ц, подведём ито́ги."
+    },
+    {
+     "tu": "что каса́ется",
+     "nghia": "còn về, liên quan đến",
+     "vd": "Что каса́ется цены́..."
+    },
+    {
+     "tu": "тем не ме́нее",
+     "nghia": "tuy vậy",
+     "vd": "Тем не ме́нее, мы продо́лжили."
+    },
+    {
+     "tu": "зато́",
+     "nghia": "đổi lại",
+     "vd": "Дорого́, зато́ ка́чество хоро́шее."
+    },
+    {
+     "tu": "сле́довательно",
+     "nghia": "do đó",
+     "vd": "Сле́довательно, мы пра́вы."
+    },
+    {
+     "tu": "в результа́те",
+     "nghia": "kết quả là",
+     "vd": "В результа́те прода́жи вы́росли."
+    },
+    {
+     "tu": "и́так",
+     "nghia": "vậy thì",
+     "vd": "И́так, подведём ито́ги."
+    },
+    {
+     "tu": "в заключе́ние",
+     "nghia": "tóm lại, để kết thúc",
+     "vd": "В заключе́ние скажу́..."
+    },
+    {
+     "tu": "увели́чить",
+     "nghia": "tăng lên",
+     "vd": "Мы увели́чили объём."
+    }
+   ]
+  },
+  {
+   "so": 44,
+   "ten": "Bài 44: Ngôn ngữ hợp đồng: điều khoản và cụm cố định",
+   "doan": [
+    "Hợp đồng tiếng Nga có khung cố định, người dịch cần quen. Mở đầu: \"Настоя́щий Догово́р заключён ме́жду...\" (Hợp đồng này được ký giữa...) kèm \"име́нуемое в да́льнейшем\" (sau đây gọi là). Điều khoản: \"Предме́т догово́ра\" (Đối tượng hợp đồng), \"Цена́ и поря́док расчётов\" (Giá và cách thanh toán), \"Сро́ки поста́вки\" (Thời hạn giao hàng), \"Ка́чество това́ра\" (Chất lượng hàng), \"Отве́тственность сторо́н\" (Trách nhiệm các bên), \"Фо́рс-мажо́р\" (Bất khả kháng), \"Поря́док разреше́ния спо́ров\" (Giải quyết tranh chấp), \"Срок де́йствия\" (Thời hạn hiệu lực), \"Юриди́ческие а́дреса и рекви́зиты сторо́н\" (Địa chỉ pháp lý và thông tin thanh toán).",
+    "Động từ và cấu trúc đặc trưng. \"Поставщи́к обя́зуется поста́вить...\" (Nhà cung cấp cam kết giao...). \"Покупа́тель обя́зуется оплати́ть...\" (Bên mua cam kết thanh toán...). \"Сто́роны впра́ве...\" (Các bên có quyền...). \"Сто́роны освобожда́ются от отве́тственности, е́сли...\" (Các bên được miễn trách nhiệm nếu...). \"В слу́чае наруше́ния\" (Trường hợp vi phạm). \"Не по́зднее чем\" (Chậm nhất là). \"С моме́нта\" (kể từ lúc).",
+    "Số liệu và thời hạn trong hợp đồng. \"в тече́ние пяти́ рабо́чих дней\" (trong vòng 5 ngày làm việc), \"не по́зднее 10 числа́ ка́ждого ме́сяца\" (chậm nhất ngày 10 hằng tháng), \"в разме́ре 30% от су́ммы догово́ра\" (ở mức 30% giá trị hợp đồng), \"в ва́люте Росси́йской Федера́ции\" (bằng đồng tiền của Liên bang Nga), \"с учётом НДС\" (đã tính VAT). Cô nhắc: \"рабо́чий день\" là ngày làm việc, khác \"календа́рный день\" là ngày theo lịch.",
+    "Mẫu một điều khoản. \"Цена́ догово́ра составля́ет 500 000 (пятьсо́т ты́сяч) рубле́й, в том числе́ НДС 20%. Опла́та производи́тся в тече́ние пяти́ ба́нковских дней с моме́нта подписа́ния а́кта приёма-переда́чи. В слу́чае про́срочки платежа́ Покупа́тель выпла́чивает Поставщику́ неусто́йку в разме́ре 0,1% от су́ммы за ка́ждый день про́срочки.\" Các em dịch sang tiếng Việt, rồi thử dịch một điều khoản Việt về phạt chậm giao sang tiếng Nga."
+   ],
+   "bai_tap": "Dịch Đoạn 4 sang tiếng Việt. Viết lại ở dạng tiếng Nga 3 điều khoản tương tự về: thời hạn giao hàng, thanh toán, phạt chậm giao. Đọc to và nhờ giáo viên soát.",
+   "tu_vung": [
+    {
+     "tu": "заключён",
+     "nghia": "được ký (hợp đồng)",
+     "vd": "Догово́р заключён."
+    },
+    {
+     "tu": "име́нуемое",
+     "nghia": "được gọi là",
+     "vd": "име́нуемое в да́льнейшем"
+    },
+    {
+     "tu": "предме́т",
+     "nghia": "đối tượng, chủ đề",
+     "vd": "Предме́т догово́ра."
+    },
+    {
+     "tu": "обя́зуется",
+     "nghia": "cam kết (một bên)",
+     "vd": "Поставщи́к обя́зуется поста́вить."
+    },
+    {
+     "tu": "впра́ве",
+     "nghia": "có quyền",
+     "vd": "Сто́роны впра́ве..."
+    },
+    {
+     "tu": "освобожда́ться",
+     "nghia": "được miễn",
+     "vd": "освобожда́ться от отве́тственности"
+    },
+    {
+     "tu": "про́срочка",
+     "nghia": "sự chậm trễ",
+     "vd": "про́срочка платежа́"
+    },
+    {
+     "tu": "рабо́чий день",
+     "nghia": "ngày làm việc",
+     "vd": "в тече́ние пяти́ рабо́чих дней"
+    },
+    {
+     "tu": "акт приёма-переда́чи",
+     "nghia": "biên bản bàn giao",
+     "vd": "подписа́ть акт приёма-переда́чи"
+    },
+    {
+     "tu": "в разме́ре",
+     "nghia": "ở mức",
+     "vd": "в разме́ре 30%"
+    },
+    {
+     "tu": "рекви́зиты",
+     "nghia": "thông tin thanh toán, pháp lý",
+     "vd": "юриди́ческие рекви́зиты"
+    },
+    {
+     "tu": "выпла́чивать",
+     "nghia": "trả",
+     "vd": "выпла́чивать неусто́йку"
+    }
+   ]
+  },
+  {
+   "so": 45,
+   "ten": "Bài 45: Thành ngữ, tục ngữ và cách nói bóng",
+   "doan": [
+    "Người nói tiếng Nga rất hay dùng thành ngữ. Người phiên dịch phải nhận ra chúng, vì dịch từng chữ sẽ vô nghĩa. Cô dạy một vài thành ngữ phổ biến. \"Ни пу́ха ни пера́!\" nghĩa đen \"không lông không cánh\", dùng để chúc ai thi may mắn, câu đáp quen thuộc là \"К чёрту!\". \"Брать быка́ за рога́\" nghĩa đen \"nắm sừng bò\", nghĩa bóng \"đi thẳng vào vấn đề\". \"Как две ка́пли воды́\" nghĩa \"giống hệt nhau\".",
+    "Thêm thành ngữ. \"В двух слова́х\" (nói ngắn gọn). \"Ме́жду на́ми говоря́\" (nói riêng với nhau). \"Ничего́ не поде́лаешь\" (chẳng làm gì được). \"Вре́мя — де́ньги\" (thời gian là tiền bạc). \"Не всё то зо́лото, что бле́щет\" (Không phải mọi thứ lấp lánh đều là vàng). \"Семь раз отме́рь, оди́н раз отре́жь\" (Cân nhắc kỹ trước khi làm). Cô nhắc: nhiều thành ngữ có tương đương tiếng Việt, hãy học cả hai.",
+    "Cách dịch thành ngữ. Ba chiến lược: một, dùng thành ngữ tương đương tiếng Việt nếu có (ví dụ \"Семь раз отме́рь, оди́н раз отре́жь\" tương đương \"Nghĩ kỹ rồi hãy làm\"). Hai, dịch ý nếu không có tương đương. Ba, dịch nghĩa đen kèm giải thích ngắn nếu cần giữ màu sắc. Trong phiên dịch, thường chọn cách hai vì không có thời gian giải thích. Luôn tránh dịch từng chữ làm người nghe hoang mang.",
+    "Hội thoại thực hành, đọc theo cặp. \"Что вы ду́маете об э́том предложе́нии?\" \"Е́сли ме́жду на́ми говоря́, цена́ высо́кая.\" \"Тогда́ возьмём быка́ за рога́: каку́ю ски́дку вы мо́жете дать?\" \"В двух слова́х: де́сять проце́нтов.\" \"Хорошо́. Семь раз отме́рь, оди́н раз отре́жь. Мы поду́маем.\" Cô muốn các em chỉ ra câu nào dùng thành ngữ và nghĩ cách dịch ý từng câu sang tiếng Việt."
+   ],
+   "bai_tap": "Chọn 5 thành ngữ ở bài này. Với mỗi cái viết: nghĩa đen, nghĩa bóng, một thành ngữ tiếng Việt tương đương nếu có, và một câu ví dụ bằng tiếng Nga. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "посло́вица",
+     "nghia": "tục ngữ",
+     "vd": "Ру́сская посло́вица."
+    },
+    {
+     "tu": "погово́рка",
+     "nghia": "thành ngữ",
+     "vd": "Э́та погово́рка популя́рна."
+    },
+    {
+     "tu": "в двух слова́х",
+     "nghia": "nói ngắn gọn",
+     "vd": "Скажи́те в двух слова́х."
+    },
+    {
+     "tu": "ме́жду на́ми",
+     "nghia": "riêng giữa chúng ta",
+     "vd": "Ме́жду на́ми говоря́."
+    },
+    {
+     "tu": "брать быка́ за рога́",
+     "nghia": "vào thẳng vấn đề",
+     "vd": "Дава́йте брать быка́ за рога́."
+    },
+    {
+     "tu": "как две ка́пли воды́",
+     "nghia": "giống hệt",
+     "vd": "Они́ похо́жи, как две ка́пли воды́."
+    },
+    {
+     "tu": "ничего́ не поде́лаешь",
+     "nghia": "chẳng làm gì được",
+     "vd": "Ничего́ не поде́лаешь."
+    },
+    {
+     "tu": "вре́мя — де́ньги",
+     "nghia": "thời gian là tiền bạc",
+     "vd": "Вре́мя — де́ньги."
+    },
+    {
+     "tu": "отме́рить",
+     "nghia": "cân nhắc, đo",
+     "vd": "Семь раз отме́рь."
+    },
+    {
+     "tu": "отре́зать",
+     "nghia": "cắt",
+     "vd": "Оди́н раз отре́жь."
+    },
+    {
+     "tu": "бле́стеть",
+     "nghia": "lấp lánh",
+     "vd": "Не всё то зо́лото, что бле́щет."
+    },
+    {
+     "tu": "смысл",
+     "nghia": "ý nghĩa",
+     "vd": "в перено́сном смы́сле"
+    }
+   ]
+  },
+  {
+   "so": 46,
+   "ten": "Bài 46: Nghi thức, phát biểu và chúc từ",
+   "doan": [
+    "Phát biểu trang trọng ở Nga có khuôn. Mở đầu: \"Уважа́емые да́мы и господа́!\" (Kính thưa quý bà quý ông), \"Уважа́емые колле́ги!\" (Kính thưa các đồng nghiệp), \"Позво́льте мне приве́тствовать вас\" (Cho phép tôi chào mừng quý vị). Với khách cao cấp, người Nga thường dùng \"господи́н\" kèm chức danh hoặc họ, và \"Ива́н Петро́вич\" với tên đệm. Cô nhắc: tránh dùng \"това́рищ\" vì mang sắc thái thời Xô Viết.",
+    "Lời cảm ơn và tri ân. \"Позво́льте поблагодари́ть вас за тёплый приём.\" (Cho phép tôi cảm ơn quý vị đã đón tiếp nồng hậu.) \"Мы глубоко́ при́знательны...\" (Chúng tôi vô cùng biết ơn...) \"Выража́ю глубо́кую благода́рность за приглаше́ние.\" \"Э́то для нас больша́я честь.\" (Đây là vinh dự lớn đối với chúng tôi.) \"Рад возмо́жности вы́ступить пе́ред ва́ми.\" (Rất vui được phát biểu trước quý vị.)",
+    "Chúc từ và nâng ly. Người Nga rất coi trọng nghi thức nâng ly. \"Я хочу́ подня́ть бока́л за...\" (Tôi xin nâng ly vì...) \"За здоро́вье!\" (Chúc sức khỏe.) \"За дру́жбу ме́жду на́шими стра́нами!\" (Vì tình hữu nghị giữa hai nước.) \"За успе́х на́шего сотру́дничества!\" (Vì sự thành công của hợp tác.) \"Бу́дем здоро́вы!\" (Chúc sức khỏe.) Cô nhắc: khi người Nga mời ly, nên đứng dậy, nhìn mắt, chạm ly rồi mới uống.",
+    "Lời kết trang trọng. \"В заключе́ние позво́льте пожела́ть вам успе́хов, здоро́вья и благополу́чия.\" (Cuối cùng xin chúc quý vị thành công, sức khỏe và hạnh phúc.) \"Спаси́бо за внима́ние.\" (Cảm ơn sự chú ý.) \"Благодарю́ вас за сотру́дничество.\" Đối thoại giữa hai người lãnh đạo: \"Рад вас ви́деть в Хано́е.\" \"Благодарю́ за приглаше́ние. Для меня́ больша́я честь нахо́диться здесь.\" \"Добро́ пожа́ловать!\" Đọc theo cô và chú ý giọng trang trọng."
+   ],
+   "bai_tap": "Viết một bài phát biểu chào mừng 8 đến 10 câu bằng tiếng Nga cho một đoàn khách Nga đến thăm công ty bạn. Dùng ít nhất 6 câu mẫu ở các đoạn trên. Đọc to và thu âm.",
+   "tu_vung": [
+    {
+     "tu": "уважа́емый",
+     "nghia": "kính thưa",
+     "vd": "Уважа́емые колле́ги!"
+    },
+    {
+     "tu": "приве́тствовать",
+     "nghia": "chào mừng",
+     "vd": "Позво́льте вас приве́тствовать."
+    },
+    {
+     "tu": "позво́льте",
+     "nghia": "cho phép",
+     "vd": "Позво́льте поблагодари́ть."
+    },
+    {
+     "tu": "благода́рность",
+     "nghia": "lòng biết ơn",
+     "vd": "Выража́ю благода́рность."
+    },
+    {
+     "tu": "при́знателен",
+     "nghia": "biết ơn",
+     "vd": "Мы при́знательны."
+    },
+    {
+     "tu": "честь",
+     "nghia": "vinh dự",
+     "vd": "Э́то для нас больша́я честь."
+    },
+    {
+     "tu": "приём",
+     "nghia": "sự đón tiếp",
+     "vd": "тёплый приём"
+    },
+    {
+     "tu": "бока́л",
+     "nghia": "ly (rượu)",
+     "vd": "подня́ть бока́л"
+    },
+    {
+     "tu": "дру́жба",
+     "nghia": "tình hữu nghị",
+     "vd": "дру́жба ме́жду стра́нами"
+    },
+    {
+     "tu": "успе́х",
+     "nghia": "thành công",
+     "vd": "Жела́ю успе́ха!"
+    },
+    {
+     "tu": "благополу́чие",
+     "nghia": "hạnh phúc, sự thịnh vượng",
+     "vd": "здоро́вье и благополу́чие"
+    },
+    {
+     "tu": "внима́ние",
+     "nghia": "sự chú ý",
+     "vd": "Спаси́бо за внима́ние."
+    }
+   ]
+  },
+  {
+   "so": 47,
+   "ten": "Bài 47: Văn hóa giao tiếp Nga – Việt cho người phiên dịch",
+   "doan": [
+    "Người phiên dịch là cầu nối văn hóa, không chỉ ngôn ngữ. Cô nêu một số khác biệt thường gặp. Người Nga thường nói thẳng, ít vòng vo; tiếng Việt hay nói mềm và gián tiếp. Khi dịch từ Nga sang Việt, cần làm mềm nhưng không đổi ý; từ Việt sang Nga, cần rõ ý hơn nhưng không thô. Ví dụ người Nga nói \"Нет, э́то не подхо́дит.\" (Không, cái này không phù hợp.) Dịch sang Việt có thể là \"Chúng tôi thấy phương án này chưa phù hợp\".",
+    "Nghi thức bữa ăn và chào hỏi. Người Nga bắt tay khi gặp, thường nhìn vào mắt, đàn ông bắt tay trước, phụ nữ có thể chủ động đưa tay hoặc không. Tặng hoa thường chọn số lẻ (ví dụ 3, 5, 7), số chẵn dành cho đám tang. Vào nhà người Nga thường cởi giày, chủ nhà hay đưa dép. Khi được mời uống trà hoặc ăn, nên nhận ít nhất một chút, từ chối hoàn toàn dễ gây hiểu lầm. Cô nhắc: các điều này hay được hỏi trong bài đàm phán thực tế. Các câu cần thuộc ở bàn ăn: \"Угоща́йтесь, пожа́луйста.\" (Mời quý vị dùng.) \"Прия́тного аппети́та!\" (Chúc ngon miệng.) \"Спаси́бо, я сыт.\" (Cảm ơn, tôi no rồi.) \"Мо́жно ещё немно́го?\" (Cho tôi thêm một chút được không?)",
+    "Danh xưng và cách gọi. Tiếng Việt có nhiều đại từ phân biệt tuổi và vị thế (anh, chị, ông, bà, cô, chú), tiếng Nga chỉ có \"ты\" và \"вы\". Khi dịch, người dịch cần chọn cách xưng hô phù hợp sang tiếng Việt, không để thân mật quá hay xa cách quá. Quy tắc dễ nhớ: với đối tác chính thức dùng \"ông, bà\" hoặc \"quý vị\". Với người trẻ hoặc bạn bè dùng \"anh, chị\". Khi không chắc thì hỏi lại hoặc dùng \"quý vị\". Câu Nga để hỏi cách gọi: \"Как к вам обраща́ться?\" (Tôi nên gọi bạn thế nào?) \"Дава́йте перейдём на «ты»?\" (Ta chuyển sang xưng \"ты\" nhé?) \"Мо́жно про́сто Ива́н.\" (Cứ gọi tôi là Ivan.)",
+    "Điều nên và không nên khi làm việc với đối tác Nga. Nên: đúng giờ, chuẩn bị tài liệu viết kỹ, trả lời rõ ràng, tôn trọng thời gian phát biểu. Không nên: nói về chính trị nhạy cảm, đùa về lịch sử, so sánh với nước khác một cách tiêu cực, hứa mà không chắc làm được. Người phiên dịch cần cảnh báo trước nếu khách Việt chuẩn bị nói một câu có thể bị hiểu sai. Cô khuyên: trước khi dịch, ghi lại những nhạy cảm đã biết về khách của bạn. Lưu ý: các điều ở bài này là thông lệ chung, không phải quy tắc tuyệt đối với mọi người."
+   ],
+   "bai_tap": "Viết một trang tư vấn ngắn cho một phái đoàn Việt Nam sắp gặp đối tác Nga lần đầu: 5 điều nên làm, 5 điều không nên làm, 3 câu dịch mẫu để làm mềm lời nói. Đọc cho cô nghe.",
+   "tu_vung": [
+    {
+     "tu": "подходи́ть",
+     "nghia": "phù hợp",
+     "vd": "Э́то не подхо́дит."
+    },
+    {
+     "tu": "гру́бый",
+     "nghia": "thô, cộc",
+     "vd": "Гру́бое сло́во."
+    },
+    {
+     "tu": "вежли́вый",
+     "nghia": "lịch sự",
+     "vd": "Вежли́вый челове́к."
+    },
+    {
+     "tu": "стесня́ться",
+     "nghia": "ngại, xấu hổ",
+     "vd": "Не стесня́йтесь."
+    },
+    {
+     "tu": "пря́мо",
+     "nghia": "thẳng (cách nói)",
+     "vd": "Он говори́т пря́мо."
+    },
+    {
+     "tu": "вокру́г да о́коло",
+     "nghia": "vòng vo",
+     "vd": "Не ходи́те вокру́г да о́коло."
+    },
+    {
+     "tu": "обы́чай",
+     "nghia": "phong tục",
+     "vd": "Ру́сские обы́чаи."
+    },
+    {
+     "tu": "тради́ция",
+     "nghia": "truyền thống",
+     "vd": "Тради́ция гостеприи́мства."
+    },
+    {
+     "tu": "гостеприи́мство",
+     "nghia": "lòng hiếu khách",
+     "vd": "Ру́сское гостеприи́мство."
+    },
+    {
+     "tu": "пра́здник",
+     "nghia": "ngày lễ",
+     "vd": "Госуда́рственный пра́здник."
+    },
+    {
+     "tu": "рукопожа́тие",
+     "nghia": "cái bắt tay",
+     "vd": "Кре́пкое рукопожа́тие."
+    },
+    {
+     "tu": "пода́рок",
+     "nghia": "quà",
+     "vd": "Я привёз пода́рок."
+    }
+   ]
+  },
+  {
+   "so": 48,
+   "ten": "Bài 48: Ôn tập B2 và bài thi thử ТРКИ-2",
+   "doan": [
+    "Bài cuối khoá B2. Kỳ thi tương ứng là ТРКИ-2 (второ́й сертификацио́нный у́ровень, B2), cũng gồm 5 phần: từ vựng và ngữ pháp, đọc, nghe, viết, nói. Đây là mức cần có để học đại học bằng tiếng Nga ở nhiều ngành, và là cổng vào chương trình phiên dịch. Cô khuyên ôn lần lượt bài 37 đến 47, mỗi bài một ngày, rồi làm bài thi thử.",
+    "Bài kiểm tra ngữ pháp (6 câu). Một: \"Челове́к, ___ (рабо́тать) в на́шей компа́нии, живёт в Москве́.\" (điền phân từ). Hai: \"___ (прочита́ть) письмо́, он позвони́л.\" (điền trạng động từ). Ba: \"Догово́р ___ (подписа́ть) вчера́.\" (điền dạng ngắn bị động). Bốn: \"В соотве́тствии с ___ (зако́н).\" (điền đúng cách). Năm: \"Ожида́ется, ___ перегово́ры бу́дут продо́лжены.\" (điền từ nối). Sáu: \"Благодаря́ ___ (вы) мы успе́ли.\" (điền đúng cách). Đáp án: \"рабо́тающий\", \"прочита́в\", \"подпи́сан\", \"зако́ном\", \"что\", \"вам\". Cô nhắc: \"благодаря́\" đi với cách 3, \"в соотве́тствии с\" đi với cách 5.",
+    "Bài viết và bài đọc. Viết bài luận 200 chữ: \"Ну́жны ли иностра́нные языки́ в совреме́нном ми́ре?\" Cấu trúc: mở đầu nêu quan điểm, hai lập luận có ví dụ, lời kết. Dùng ít nhất 5 từ nối diễn ngôn ở bài 43 và 2 phân từ hoặc trạng động từ. Đọc một bài báo 300 chữ và trả lời 8 câu hỏi. Cô khuyên thời gian: 40 phút đọc, 45 phút viết.",
+    "Bài nói. 3 chủ đề bốc thăm, mỗi chủ đề 3 phút. Một: \"Расскажи́те о пробле́мах, с кото́рыми вы сталки́вались при изуче́нии ру́сского языка́.\" Hai: \"Опиши́те ва́шу рабо́ту и ва́ши пла́ны.\" Ba: \"Как вы отно́ситесь к тому́, что молодёжь всё бо́льше обща́ется онла́йн?\" Gợi ý cấu trúc: mở đầu, hai lý do, ví dụ, kết luận. Chúc mừng các em đã hoàn thành khoá B2 và sẵn sàng bước vào giai đoạn phiên dịch!"
+   ],
+   "bai_tap": "Làm đủ: (1) làm 6 câu ngữ pháp ở Đoạn 2, (2) viết bài luận 200 chữ ở Đoạn 3, (3) thu âm bài nói 3 phút cho một trong 3 chủ đề, (4) nghe lại, ghi 5 lỗi và ôn tiếp. Nếu muốn, đăng ký thi ТРКИ-2.",
+   "tu_vung": [
+    {
+     "tu": "ТРКИ-2",
+     "nghia": "chứng chỉ tiếng Nga B2",
+     "vd": "Я гото́влюсь к ТРКИ-2."
+    },
+    {
+     "tu": "сталки́ваться",
+     "nghia": "gặp phải, đối mặt",
+     "vd": "Я столкну́лся с пробле́мой."
+    },
+    {
+     "tu": "относи́ться",
+     "nghia": "có thái độ, đối xử",
+     "vd": "Как вы отно́ситесь к э́тому?"
+    },
+    {
+     "tu": "молодёжь",
+     "nghia": "giới trẻ",
+     "vd": "Совреме́нная молодёжь."
+    },
+    {
+     "tu": "обща́ться",
+     "nghia": "giao tiếp",
+     "vd": "Мы обща́емся онла́йн."
+    },
+    {
+     "tu": "совреме́нный",
+     "nghia": "hiện đại",
+     "vd": "Совреме́нный мир."
+    },
+    {
+     "tu": "ну́жно ли",
+     "nghia": "có cần không",
+     "vd": "Ну́жно ли учи́ть языки́?"
+    },
+    {
+     "tu": "аргуме́нт",
+     "nghia": "lập luận",
+     "vd": "Э́то хоро́ший аргуме́нт."
+    },
+    {
+     "tu": "приме́р",
+     "nghia": "ví dụ",
+     "vd": "Приведи́те приме́р."
+    },
+    {
+     "tu": "вы́вод",
+     "nghia": "kết luận",
+     "vd": "Сде́лайте вы́вод."
+    },
+    {
+     "tu": "оши́бка",
+     "nghia": "lỗi sai",
+     "vd": "Я сде́лал оши́бку."
+    },
+    {
+     "tu": "гото́виться",
+     "nghia": "chuẩn bị",
+     "vd": "Я гото́влюсь к экза́мену."
+    }
+   ]
+  }
+ ],
+ "nguon_mo": [
+  "Nội dung bài: do cô giáo của tòa nhà soạn, bản nháp chờ giáo viên tiếng Nga duyệt.",
+  "Âm thanh hiện dùng giọng đọc có sẵn của máy; sẽ thay bằng giọng người thật (Lingua Libre CC BY-SA, giáo viên thu)."
+ ]
+}

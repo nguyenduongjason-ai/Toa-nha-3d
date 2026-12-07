@@ -1,0 +1,2870 @@
+{
+ "khoa": {
+  "tieu_de": "Tiếng Anh giao tiếp cho người đi làm",
+  "Dành cho": "người lớn mới bắt đầu hoặc học lâu đã quên (trình độ A1 lên A2, rồi B1 ở bài 13-24)",
+  "Mục tiêu": "sau 12 bài đầu, tự giới thiệu, mua bán, gọi điện, viết email ngắn, tiếp khách và giới thiệu doanh nghiệp trong 1 phút",
+  "Cách học": "mỗi bài 15-20 phút: đọc 4 đoạn cùng cô, đọc to câu mẫu, làm bài tập nhỏ dưới 10 phút. Mỗi tuần 2-3 bài, khoảng 1 tháng xong khoá.",
+  "Trạng thái": "BẢN NHÁP, chờ chủ dự án duyệt",
+  "phan": [
+   {
+    "ten": "Phần 1: Nền tảng",
+    "bai": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "ten": "Phần 2: Giao tiếp công việc",
+    "bai": [
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "ten": "Phần 3: Nói tự tin hơn",
+    "bai": [
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "ten": "Phần 4: Họp, đàm phán, thuyết trình (B1)",
+    "bai": [
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "ten": "Phần 5: Đời sống và công việc (B1)",
+    "bai": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   {
+    "ten": "Phần 6: Nói như người bản xứ hơn (B1)",
+    "bai": [
+     21,
+     22,
+     23,
+     24
+    ]
+   }
+  ]
+ },
+ "bai": [
+  {
+   "so": 1,
+   "ten": "Bài 1: Chào hỏi và giới thiệu bản thân",
+   "doan": [
+    "Chào cả lớp! Hôm nay cô dạy câu đầu tiên ai cũng cần: chào và giới thiệu mình. Các bạn đọc theo cô nhé: \"Hello, my name is Lan.\" (Xin chào, tôi tên là Lan.) \"Nice to meet you.\" (Rất vui được gặp bạn.) Người kia đáp lại: \"Nice to meet you too.\" (Tôi cũng rất vui được gặp bạn.)",
+    "Tiếp theo là nói mình làm nghề gì: \"I am a teacher.\" (Tôi là giáo viên.) \"I run a small business.\" (Tôi kinh doanh nhỏ.) \"I sell office supplies.\" (Tôi bán văn phòng phẩm.) Cô lưu ý: trước nghề nghiệp phải có \"a\" hoặc \"an\": \"a teacher\", \"an engineer\". Chữ \"an\" dùng khi từ sau bắt đầu bằng âm a, e, i, o, u.",
+    "Muốn hỏi lại người kia thì dùng: \"What's your name?\" (Bạn tên gì?) \"What do you do?\" (Bạn làm nghề gì?) \"Where are you from?\" (Bạn từ đâu đến?) Câu trả lời: \"I'm from Vietnam. I live in Ho Chi Minh City.\" Các bạn nhớ: \"I'm\" là cách nói nhanh của \"I am\", người bản xứ gần như luôn nói \"I'm\".",
+    "Bây giờ ghép thành một đoạn 4 câu, đọc to theo cô: \"Hello, I'm Minh. I'm from Vietnam. I run a small shop in Ho Chi Minh City. Nice to meet you!\" Đọc chậm, rõ từng chữ cuối: \"Minh\", \"shop\", \"City\". Nói chậm mà rõ tốt hơn nói nhanh mà người nghe không hiểu."
+   ],
+   "bai_tap": "Viết đoạn giới thiệu 4 câu của chính bạn theo mẫu ở Đoạn 4 (thay tên, nghề, nơi ở). Đọc to 3 lần, lần cuối thu âm bằng điện thoại và nghe lại.",
+   "tu_vung": [
+    {
+     "tu": "name",
+     "nghia": "tên",
+     "vd": "My name is Lan.",
+     "hang": 206,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "meet",
+     "nghia": "gặp",
+     "vd": "Nice to meet you.",
+     "hang": 135,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "from",
+     "nghia": "từ, đến từ",
+     "vd": "I am from Hanoi.",
+     "hang": 26,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "work",
+     "nghia": "làm việc",
+     "vd": "I work at a bank.",
+     "hang": 67,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "live",
+     "nghia": "sống",
+     "vd": "I live in Da Nang.",
+     "hang": 153,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "company",
+     "nghia": "công ty",
+     "vd": "Our company is small.",
+     "hang": 107,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "job",
+     "nghia": "công việc",
+     "vd": "I like my job.",
+     "hang": 231,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "friend",
+     "nghia": "bạn",
+     "vd": "This is my friend, Nam.",
+     "hang": 208,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "family",
+     "nghia": "gia đình",
+     "vd": "I have a big family.",
+     "hang": 172,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "call",
+     "nghia": "gọi",
+     "vd": "Please call me Lan.",
+     "hang": 105,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "nice",
+     "nghia": "dễ chịu, tốt",
+     "vd": "It is nice to see you again.",
+     "hang": 506,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "new",
+     "nghia": "mới",
+     "vd": "I am new here.",
+     "hang": 79,
+     "nhom": "500 từ đầu"
+    }
+   ],
+   "nghe": {
+    "bai": 1,
+    "ten_voa": "Lesson 2: Hello, I'm Anna!",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html",
+    "mp3": "voa/bai-01.mp3",
+    "goi_y": "Nghe Anna gặp hàng xóm mới. Để ý câu hỏi \"Where are you from?\" và câu chào tạm biệt \"Nice to meet you!\".",
+    "loi": [
+     "Jonathan: Hey, Pete! Who’s your friend?",
+     "Pete: She is Anna. She is new to D.C.",
+     "Jonathan: Where are you from?",
+     "Anna: I am from a small town.",
+     "Jonathan: Well, welcome to D.C.",
+     "Anna: Thank you.",
+     "Jonathan: I am Jonathan. I am in apartment B4.",
+     "Anna: I am in apartment C2. Marsha is my roommate.",
+     "Jonathan: I know Marsha. She is nice.",
+     "Pete: And I am in Apartment D7. I have to go now.",
+     "Anna: Oh!",
+     "Pete: Remember to call Marsha at work. Tell her you’re here.",
+     "Anna: Right, thanks, Pete. Nice to meet you!",
+     "Jonathan: You too, Bye.",
+     "Anna: Apartment C2, here I come!"
+    ]
+   }
+  },
+  {
+   "so": 2,
+   "ten": "Bài 2: Số, giá tiền, ngày và giờ",
+   "doan": [
+    "Hôm nay cô dạy số, vì nói sai số là mất tiền thật. Cặp dễ nhầm nhất: \"thirteen\" (13) nhấn ở cuối: thir-TEEN; \"thirty\" (30) nhấn ở đầu: THIR-ty. Tương tự \"fourteen/forty\", \"fifteen/fifty\". Đọc theo cô năm lần mỗi cặp, nghe rõ chỗ nhấn.",
+    "Số lớn: \"a hundred\" (100), \"a thousand\" (1.000), \"a million\" (1.000.000). 250.000 đồng đọc là \"two hundred and fifty thousand dong\". Cô lưu ý: tiếng Anh dùng dấu phẩy ngăn hàng nghìn (250,000) và dấu chấm cho số lẻ (2.5), ngược với tiếng Việt.",
+    "Giờ: \"What time is it?\" (Mấy giờ rồi?) \"It's nine o'clock.\" (9 giờ.) \"It's nine thirty.\" hoặc \"It's half past nine.\" (9 rưỡi.) \"a.m.\" là buổi sáng, \"p.m.\" là chiều tối: \"3 p.m.\" là 3 giờ chiều.",
+    "Ngày tháng: January, February, March, April, May, June, July, August, September, October, November, December. Ngày dùng số thứ tự: first, second, third, fourth, fifth. \"My birthday is on May 5th.\" đọc là \"May fifth\". Dùng \"on\" trước ngày: \"on Monday\", \"on March 3rd\"; dùng \"at\" trước giờ: \"at 3 p.m.\"."
+   ],
+   "bai_tap": "Đọc to bằng tiếng Anh: số điện thoại của bạn (từng số một), ngày sinh của bạn, giờ bạn bắt đầu làm việc, và giá của 3 món đồ trong nhà.",
+   "tu_vung": [
+    {
+     "tu": "price",
+     "nghia": "giá",
+     "vd": "What is the price?",
+     "hang": 296,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "cost",
+     "nghia": "có giá, tốn",
+     "vd": "It costs fifty thousand dong.",
+     "hang": 252,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "pay",
+     "nghia": "trả tiền",
+     "vd": "Can I pay by card?",
+     "hang": 220,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "money",
+     "nghia": "tiền",
+     "vd": "I don't have much money.",
+     "hang": 201,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "hour",
+     "nghia": "giờ đồng hồ",
+     "vd": "The meeting is one hour.",
+     "hang": 247,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "minute",
+     "nghia": "phút",
+     "vd": "Wait a minute, please.",
+     "hang": 366,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "week",
+     "nghia": "tuần",
+     "vd": "I work five days a week.",
+     "hang": 157,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "month",
+     "nghia": "tháng",
+     "vd": "My birthday is next month.",
+     "hang": 209,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "date",
+     "nghia": "ngày tháng",
+     "vd": "What is the date today?",
+     "hang": 483,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "half",
+     "nghia": "một nửa, rưỡi",
+     "vd": "It's half past seven.",
+     "hang": 365,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "today",
+     "nghia": "hôm nay",
+     "vd": "Today is Monday.",
+     "hang": 246,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "tomorrow",
+     "nghia": "ngày mai",
+     "vd": "See you tomorrow.",
+     "hang": 726,
+     "nhom": "1000 từ đầu"
+    }
+   ],
+   "nghe": {
+    "bai": 2,
+    "ten_voa": "Lesson 17: Are You Free on Friday?",
+    "url": "https://learningenglish.voanews.com/a/are-you-free-on-friday-lets-learn-english/3355785.html",
+    "mp3": "voa/bai-02.mp3",
+    "goi_y": "Anna hẹn bạn đi xem phim nhưng cả hai đều bận. Nghe các thứ trong tuần và giờ hẹn họ nói.",
+    "loi": [
+     "Anna: This city is very interesting, I really like my job, and I have some good friends! Speaking of friends … I see one now! Marsha! Hi!",
+     "Marsha: Hi, Anna. What’s going on?",
+     "Anna: Not much. How about you?",
+     "Marsha: Busy as usual. Hey, do you wanna see a movie with me?",
+     "Anna: Sure! I never have time to see a movie. When?",
+     "Marsha: Are you busy this Thursday at 6pm?",
+     "Anna: Let’s see …. I’m busy. I am going to tap dance with my friends Thursday night.",
+     "Marsha: Tap dancing? That sounds fun!",
+     "Anna: I’m still learning. But it is fun!",
+     "Anna: Are you busy on Friday night?",
+     "Marsha: Yes. Friday nights are when I visit my parents.",
+     "Anna: What do you and your family do together?",
+     "Marsha: We always eat dinner together and sometimes we play board games.",
+     "Anna: Playing board games is fun, too! The word game Scrabble is my favorite.",
+     "Marsha: I like Connect Four!",
+     "Anna: I’m not busy Monday night. Are you?",
+     "Marsha: I am busy on Monday night. I’m going to jog in the park with my friend. Do you jog?",
+     "Anna: Oh! I always jog. Well, sometimes I jog. Okay, I never jog. But I will try because it is good for you.",
+     "Marsha: I always feel great after I jog.",
+     "Marsha: How about on Wednesday night?",
+     "Anna: Wednesday night I am not busy. Oh, no, wait. This Wednesday night I will be busy.",
+     "Marsha: What are you doing?",
+     "Anna: I’m going to teach children how to play the ukulele.",
+     "Anna: Now, children, play “C.” Good. I like your “C.”",
+     "Marsha: The world does need more ukulele players.",
+     "Anna: Marsha, it looks like we’ll never have time to see a movie.",
+     "Anna: Wait a minute. Are you busy now?",
+     "Marsha: It’s Saturday afternoon. This is always when I do my errands.",
+     "Anna: Okay, but the new Star Wars movie is gonna start in 30 minutes.",
+     "Marsha: I’ll do my errands on Sunday. Let’s go!",
+     "Anna: Most days of the week, people are really busy. But it’s important to find time to be with your friends!",
+     "Anna: Until next time!"
+    ]
+   }
+  },
+  {
+   "so": 3,
+   "ten": "Bài 3: Phát âm âm cuối cho người Việt",
+   "doan": [
+    "Hôm nay cô chữa lỗi người Việt hay gặp nhất: nuốt âm cuối. Tiếng Việt ít khi bật hơi ở cuối chữ, nên ta hay nói \"bus\" thành \"bu\", \"five\" thành \"fai\". Người nước ngoài nghe sẽ không hiểu. Nguyên tắc của cô: chữ nào kết thúc bằng phụ âm thì phải nghe được phụ âm đó.",
+    "Âm \"s\" cuối: đặt lưỡi sau răng, thổi hơi ra như tiếng xì nhẹ. Đọc theo cô: \"bus\", \"price\", \"yes\", \"books\". Âm \"s\" rất quan trọng vì nó báo số nhiều: \"one book\" (một quyển) khác \"two books\" (hai quyển). Bỏ \"s\" là người nghe hiểu sai số lượng.",
+    "Âm \"t\" và \"d\" cuối: chạm đầu lưỡi lên chân răng trên rồi bật nhẹ. Đọc theo cô: \"eight\", \"eat\", \"need\", \"good\". Âm \"ed\" ở thì quá khứ: \"worked\" đọc là /wɜːkt/, \"played\" đọc là /pleɪd/, \"wanted\" đọc là /ˈwɒntɪd/. Chỉ đọc thêm \"ɪd\" khi từ gốc kết thúc bằng t hoặc d.",
+    "Luyện câu, đọc chậm, nhấn rõ âm cuối: \"I need two books.\" \"She worked last night.\" \"Could you send me the price list?\" Đọc 3 lần: lần 1 thật chậm, lần 2 bình thường, lần 3 nhanh hơn một chút mà vẫn giữ âm cuối."
+   ],
+   "bai_tap": "Thu âm bạn đọc 3 câu ở Đoạn 4. Nghe lại và đánh dấu âm cuối nào bạn bị mất. Ngày mai đọc lại đúng những từ đó 10 lần.",
+   "tu_vung": [
+    {
+     "tu": "sound",
+     "nghia": "âm, âm thanh",
+     "vd": "This sound is hard for me.",
+     "hang": 390,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "word",
+     "nghia": "từ",
+     "vd": "Say the word again.",
+     "hang": 217,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "end",
+     "nghia": "phần cuối",
+     "vd": "Don't forget the end of the word.",
+     "hang": 152,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "clear",
+     "nghia": "rõ ràng",
+     "vd": "Please speak clearly.",
+     "hang": 369,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "listen",
+     "nghia": "nghe",
+     "vd": "Listen and repeat.",
+     "hang": 573,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "repeat",
+     "nghia": "lặp lại",
+     "vd": "Can you repeat that?",
+     "hang": 1253,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "slow",
+     "nghia": "chậm",
+     "vd": "Speak slowly, please.",
+     "hang": 1118,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "practice",
+     "nghia": "luyện tập",
+     "vd": "I practice every day.",
+     "hang": 484,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "voice",
+     "nghia": "giọng nói",
+     "vd": "She has a nice voice.",
+     "hang": 607,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "speak",
+     "nghia": "nói",
+     "vd": "Do you speak English?",
+     "hang": 284,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "mouth",
+     "nghia": "miệng",
+     "vd": "Open your mouth a little.",
+     "hang": 1439,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "mistake",
+     "nghia": "lỗi",
+     "vd": "It's okay to make mistakes.",
+     "hang": 1152,
+     "nhom": "2000 từ đầu"
+    }
+   ],
+   "nghe": {
+    "bai": 3,
+    "ten_voa": "Lesson 16: Where Are You From?",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-16-where-are-you-from/3355849.html",
+    "mp3": "voa/bai-03.mp3",
+    "goi_y": "Anna phỏng vấn khách du lịch. Nghe kỹ âm cuối của tên nước và tên ngôn ngữ, rồi nhại lại.",
+    "loi": [
+     "Anna: Hello! Washington, D.C. has many tourists! People from different countries come here. Today, my job is to interview tourists. I have to learn why they come here. This is very exciting! Excuse me. I’m Anna Matteo from The News. Do you have time for an interview?",
+     "Sabrina: Sure, I have time.",
+     "Anna: What is your name?",
+     "Sabrina: My name is Sabrina.",
+     "Anna: What country are you from?",
+     "Sabrina: I’m from Bangladesh.",
+     "Anna: So, you are Bangladeshi.",
+     "Sabrina: That’s right! My nationality is Bangladeshi.",
+     "Anna: Do you like Washington, D.C.?",
+     "Sabrina: Yes! The city is very beautiful!",
+     "Anna: What do you like to do in Washington D.C.?",
+     "Sabrina: I like history. So, I like walking around and looking at all the monuments and memorials. They make history come alive!",
+     "Anna: Washington has many monuments and memorial s. The Washington Monument is behind us! Which is your favorite?",
+     "Sabrina: I really like Lincoln Memorial. It is very beautiful. And it feels like Abraham Lincoln is still alive.",
+     "Anna: Awesome. Thank you for your time, Sabrina!",
+     "Sabrina: You’re welcome.",
+     "Anna: Let’s find another tourist.",
+     "Anna: Oh! Excuse me. I am Anna Matteo from The News. Do you have time for a couple of questions?",
+     "Louis: Sure!",
+     "Anna: Are you from Washington, D.C.?",
+     "Louis: No, I’m not.",
+     "Anna: What is your name and where are you from?",
+     "Louis: My name is Louis. And I’m from China.",
+     "Anna: What languages do you speak?",
+     "Louis: I speak Chinese and English.",
+     "Anna: What do you like about Washington DC?",
+     "Louis: I like the museums. I really like the art museums.",
+     "Anna: Many of the museums are free.",
+     "Louis: I like that too!",
+     "Anna: Awesome! Thanks for your time, Louis.",
+     "Louis: You’re very welcome. Bye!",
+     "Anna: Now, let’s find another tourist!",
+     "Anna: Hello! I am Anna Matteo from The News. Do you have time to answer a couple of questions?",
+     "Mehrnoush: Sure!",
+     "Anna: What is your name and where’re you from?",
+     "Mehrnoush: My name is Mehrnoush. I am from Iran. I’m Iranian.",
+     "Anna: What language do they speak in Iran? Is it Persian?",
+     "Mehrnoush: They speak Farsi.",
+     "Anna: What do you like to do in Washington DC?",
+     "Mehrnoush: Well, I like learning about government and politics.",
+     "Anna: Washington has many politicians!",
+     "Mehrnoush: It does! I want to see the U.S. Capitol.",
+     "Anna: Look, you are very near.",
+     "Mehrnoush: I am!",
+     "Anna: Have fun!",
+     "Mehrnoush: Thanks!",
+     "Anna: There you have it. Tourists from all over the world come to Washington, D.C. They all like doing and seeing different things in the city. This is Anna Matteo reporting for The News. Until next time!",
+     "Anna: Is that okay? Awesome! Now, I want to do my favorite thing in the city … ride the carousel!"
+    ]
+   }
+  },
+  {
+   "so": 4,
+   "ten": "Bài 4: Nói về công việc hằng ngày",
+   "doan": [
+    "Để nói việc lặp lại mỗi ngày, ta dùng thì hiện tại đơn. Đọc theo cô: \"I get up at 6 a.m.\" (Tôi dậy lúc 6 giờ.) \"I go to work at 8.\" (Tôi đi làm lúc 8 giờ.) \"I check emails every morning.\" (Sáng nào tôi cũng xem email.) Với I, you, we, they: động từ giữ nguyên.",
+    "Với he, she, it thì động từ thêm \"s\" hoặc \"es\": \"She works in an office.\" \"He goes to work by motorbike.\" \"My shop opens at 7.\" Đây là lỗi người Việt quên nhiều nhất, cô gọi nó là \"chữ s của anh ấy, chị ấy\".",
+    "Câu phủ định và câu hỏi: \"I don't work on Sunday.\" (Chủ nhật tôi không làm.) \"She doesn't drink coffee.\" Hỏi: \"Do you work on Saturday?\" Trả lời: \"Yes, I do.\" hoặc \"No, I don't.\" \"What time does your shop open?\" Cô nhắc: sau \"does\" và \"doesn't\", động từ không thêm \"s\" nữa.",
+    "Từ chỉ mức độ thường xuyên: always (luôn luôn), usually (thường), sometimes (đôi khi), never (không bao giờ), đặt trước động từ. Đọc đoạn mẫu theo cô: \"I usually get up at six. I have breakfast with my family. Then I go to my shop. I always check orders first.\""
+   ],
+   "bai_tap": "Viết 5 câu về một ngày của bạn, ít nhất 2 câu có always, usually, sometimes hoặc never, và 1 câu về người thân bắt đầu bằng \"He\" hoặc \"She\" (nhớ chữ s).",
+   "tu_vung": [
+    {
+     "tu": "always",
+     "nghia": "luôn luôn",
+     "vd": "I always drink tea in the morning.",
+     "hang": 183,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "usually",
+     "nghia": "thường",
+     "vd": "I usually get up at six.",
+     "hang": 555,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "sometimes",
+     "nghia": "đôi khi",
+     "vd": "I sometimes work on Saturday.",
+     "hang": 444,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "never",
+     "nghia": "không bao giờ",
+     "vd": "She never drinks coffee.",
+     "hang": 162,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "often",
+     "nghia": "hay, thường xuyên",
+     "vd": "We often eat out on Friday.",
+     "hang": 288,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "every",
+     "nghia": "mỗi, mọi",
+     "vd": "I check emails every morning.",
+     "hang": 180,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "morning",
+     "nghia": "buổi sáng",
+     "vd": "I go to work in the morning.",
+     "hang": 434,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "evening",
+     "nghia": "buổi tối",
+     "vd": "We watch TV in the evening.",
+     "hang": 679,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "start",
+     "nghia": "bắt đầu",
+     "vd": "Work starts at eight.",
+     "hang": 136,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "finish",
+     "nghia": "xong, kết thúc",
+     "vd": "I finish work at five.",
+     "hang": 609,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "check",
+     "nghia": "kiểm tra",
+     "vd": "I check orders first.",
+     "hang": 580,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "office",
+     "nghia": "văn phòng",
+     "vd": "My office is on the third floor.",
+     "hang": 343,
+     "nhom": "500 từ đầu"
+    }
+   ],
+   "nghe": {
+    "bai": 4,
+    "ten_voa": "Lesson 18: She Always Does That",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-18-she-always-does-that/3357748.html",
+    "mp3": "voa/bai-04.mp3",
+    "goi_y": "Nghe các câu có always, usually, never và chữ \"s\" ở động từ sau he, she.",
+    "loi": [
+     "Anna: Hello, from Washington, D.C.! Today at work I am reading the news for the first time. I am really nervous. But my boss, Ms. Weaver, is here to help me.",
+     "Caty: Now, Anna, remember. When we read the news we are always reading facts. We never show our feelings.",
+     "Anna: Sure thing, Ms. Weaver.",
+     "Caty: Great. Are you ready?",
+     "Anna: Yes.",
+     "Caty: Okay, let’s try the first story!",
+     "Anna: Hello, and welcome to The News.",
+     "Anna: A new book is very popular with children and families. This is it.",
+     "Anna: It is about a lost duckling. The duck's mother cannot find him.",
+     "Caty: Stop! Anna, when you say the words “duck” and “duckling” you look really sad.",
+     "Anna: I do?",
+     "Caty: Yes. Sad is a feeling.",
+     "Anna: Sad is not a fact. Sorry. Let me try again.",
+     "Caty: Okay, she’s trying again! And go.",
+     "Anna: Hello, and welcome to The News. A new book is very popular with children and families. This is it.",
+     "Anna: It is about a lost duckling. The duck ’s mother can not find ‘im. But a family gives him a home.",
+     "Caty: Stop! Anna, you are doing it again.",
+     "Anna: This story is very sad.",
+     "Caty: I have an idea. Let’s read the second story. She’s reading the second story. And … go!",
+     "Anna: Hello, and welcome to The News. In Indiana, a grandmother is the first 80-year-old woman to win The Race Car 500.",
+     "Anna: That is awesome!",
+     "Caty: Stop! Stop! Anna, please -- no feelings.",
+     "Anna: Right. But it is awesome that an 80-year-old grandmother wins a car race.",
+     "Caty: Just the facts, Anna.",
+     "Anna: Right.",
+     "Anna: Hello, and welcome to The News. In Indiana, a grandmother is the first 80-year-old woman to win The Race Car 500.",
+     "Anna: She rarely talks to reporters. But when she does, she often says, “Nothing can stop me now!”",
+     "Anna: I am very happy for her!",
+     "Caty: Stop, stop, stop!! Anna, you cannot say you are happy.",
+     "Anna: But I am happy.",
+     "Caty: But you can’t say it.",
+     "Anna: Why?",
+     "Caty: This is the News. Happy and sad are feelings. You can’t have them in The News.",
+     "Anna: Okay. I got it.",
+     "Caty: Okay. Let’s try the third story. She’s reading the third story!",
+     "Anna: Hello and welcome to The News. City politicians in Big Town are using city money to have a big party on a cruise ship. They are taking the money for the party from the children’s library.",
+     "Anna: What?! That makes me very angry.",
+     "Caty: No, no, no! Anna, you cannot say you are angry! This is The News!!!",
+     "Anna: What can I do, Ms. Weaver? Take out my feelings and put them here … on the news desk?",
+     "Caty: Yes. Yes. That’s right! Now you’ve got it!",
+     "Caty: Let’s repeat the first story.",
+     "Anna: This is going to be a very long day.",
+     "Anna: Until next time!"
+    ]
+   }
+  },
+  {
+   "so": 5,
+   "ten": "Bài 5: Tiếng Anh khi mua bán và báo giá",
+   "doan": [
+    "Hôm nay cô dạy 6 từ dùng hằng ngày trong buôn bán. Các bạn đọc theo cô: \"price\" (giá), \"quotation\" (bảng báo giá), \"order\" (đơn hàng), \"invoice\" (hóa đơn), \"delivery\" (giao hàng), \"discount\" (giảm giá). Cô khuyên học cả cụm: \"place an order\" (đặt hàng), \"give a discount\" (giảm giá cho khách).",
+    "Khi khách hỏi giá, họ sẽ nói: \"How much is this?\" (Cái này bao nhiêu?) hoặc \"Can you send me a quotation?\" (Bạn gửi tôi báo giá được không?) Bạn đáp: \"It's 50,000 dong.\" (Giá 50.000 đồng.) \"Sure, I'll send it today.\" (Được ạ, hôm nay tôi gửi.) Chữ \"I'll\" là \"I will\", nghĩa là \"tôi sẽ\".",
+    "Khi khách mặc cả: \"Can you give me a discount?\" (Bạn giảm giá được không?) Bạn có thể đáp: \"If you buy ten, I can give you 10% off.\" (Nếu anh/chị mua mười cái, tôi giảm 10%.) Hoặc lịch sự từ chối: \"Sorry, this is our best price.\" (Xin lỗi, đây là giá tốt nhất của chúng tôi.) Nhớ thêm \"please\" và \"thank you\" vào cuối câu, người nước ngoài rất coi trọng hai từ này.",
+    "Cả lớp đọc đoạn hội thoại này theo cặp. Khách: \"Hi, how much is this notebook?\" Người bán: \"It's 25,000 dong.\" Khách: \"I'd like twenty, please.\" Người bán: \"Great! When do you need delivery?\" Khách: \"By Friday, please.\" Người bán: \"No problem. Thank you!\" Chữ \"I'd like\" (tôi muốn) lịch sự hơn \"I want\"."
+   ],
+   "bai_tap": "Chọn 3 món hàng bạn bán hoặc hay mua. Với mỗi món, viết một câu hỏi giá và một câu trả lời giá bằng tiếng Anh theo mẫu ở Đoạn 2. Đọc to cả 6 câu.",
+   "tu_vung": [
+    {
+     "tu": "buy",
+     "nghia": "mua",
+     "vd": "I want to buy ten boxes.",
+     "hang": 242,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "sell",
+     "nghia": "bán",
+     "vd": "We sell office supplies.",
+     "hang": 418,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "order",
+     "nghia": "đơn hàng, đặt hàng",
+     "vd": "I'd like to place an order.",
+     "hang": 215,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "customer",
+     "nghia": "khách hàng",
+     "vd": "Our customers are very happy.",
+     "hang": 487,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "product",
+     "nghia": "sản phẩm",
+     "vd": "This product is very popular.",
+     "hang": 304,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "quality",
+     "nghia": "chất lượng",
+     "vd": "The quality is very good.",
+     "hang": 517,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "discount",
+     "nghia": "giảm giá",
+     "vd": "Can you give me a discount?",
+     "hang": 1660,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "deliver",
+     "nghia": "giao hàng",
+     "vd": "We deliver in two days.",
+     "hang": 1064,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "offer",
+     "nghia": "đề nghị, chào giá",
+     "vd": "This is our best offer.",
+     "hang": 237,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "total",
+     "nghia": "tổng cộng",
+     "vd": "The total is two million dong.",
+     "hang": 569,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "cheap",
+     "nghia": "rẻ",
+     "vd": "This one is cheap.",
+     "hang": 1095,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "expensive",
+     "nghia": "đắt",
+     "vd": "That is too expensive.",
+     "hang": 1061,
+     "nhom": "2000 từ đầu"
+    }
+   ],
+   "nghe": {
+    "bai": 5,
+    "ten_voa": "Lesson 23: What Do You Want?",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-23-what-do-you-want/3413753.html",
+    "mp3": "voa/bai-05.mp3",
+    "goi_y": "Anna và sếp gọi món ở các xe đồ ăn. Nghe cách hỏi và gọi món: \"What do you want?\", \"I want...\".",
+    "loi": [
+     "Anna: Washington, D.C. has great food from all over the world.",
+     "Anna: Today I’m having lunch with my boss. Ms. Weaver says we’re going on a trip around the world. But she knows I only have an hour for lunch! Silly woman.",
+     "Jonathan: Hi, Anna!",
+     "Anna: Hi Jonathan! Hey, we are meeting Ms. Weaver for lunch at noon, aren’t we?",
+     "Jonathan: Yes.",
+     "Anna: What time is it now?",
+     "Jonathan: 11:50.",
+     "Anna: 11:50! We have to go!",
+     "Anna: So, where is this world food restaurant?",
+     "Caty: We’re not eating at a restaurant.",
+     "Anna: Where are we eating?",
+     "Caty: We are eating at... food trucks!",
+     "Anna: Food trucks … awesome! What’s a food truck?",
+     "Caty: These are food trucks!",
+     "Anna: Wow!",
+     "Jonathan: Whoa!",
+     "Caty: Okay, Jonathan, you will buy the first dish. Here is $10. Surprise us!",
+     "Jonathan: Okay, I’ll be back in 15 minutes.",
+     "Anna: What country do I want to visit?",
+     "Caty: Anna, you pick the second country. Here is $10.",
+     "Anna: I want chicken.",
+     "Caty: The food truck, over there, has great chicken.",
+     "Anna: Awesome!",
+     "Caty: After you buy your food, meet me here.",
+     "Jonathan: Excuse me, I’ll have the shrimp.",
+     "Jonathan: Oh, you’re out of shrimp. Okay, I’ll have the beef then.",
+     "Anna: Hello. I want the chicken dish. Truck worker: We're out of chicken.",
+     "Anna: You're out of chicken.",
+     "Worker: Yep.",
+     "Anna: I’ll try another food truck. Thanks!",
+     "Worker: You're welcome.",
+     "Jonathan: Okay, here is your change. The dish is $7. So, here is 1, 2, 3 dollars back from your 10.",
+     "Caty: Great.",
+     "Jonathan: Where’s Anna? Is she dancing by that food truck?",
+     "Caty: Yes. Yes, she is.",
+     "Anna: Ms. Weaver, here is your change. The dish costs $5. So - $5 back.",
+     "Caty: Thanks, Anna. But where is the food?",
+     "Anna: I’m eating it. The Peruvian chicken is delicious! Try some! (Caty and Jonathan shake their heads “no”)",
+     "Caty: Well, we still have $8! What do you want now?",
+     "Anna: We can buy dessert!",
+     "Caty: I’ll buy dessert.",
+     "Anna: In Washington, D.C., you can travel around the world … with food trucks! And it does not cost a lot.",
+     "Anna: Until next time!"
+    ]
+   }
+  },
+  {
+   "so": 6,
+   "ten": "Bài 6: Gọi điện và hẹn gặp bằng tiếng Anh",
+   "doan": [
+    "Hôm nay mình học nói chuyện điện thoại, việc nhiều bạn ngại nhất vì không nhìn được mặt người kia. Mở đầu cuộc gọi: \"Hello, this is Minh from An Phat company.\" (Xin chào, tôi là Minh ở công ty An Phát.) Cô lưu ý: trên điện thoại nói \"this is Minh\", không nói \"I am Minh\".",
+    "Khi muốn gặp ai: \"Can I speak to Mr. John, please?\" (Cho tôi nói chuyện với ông John được không?) Nếu người đó vắng, bạn sẽ nghe: \"He's not here right now. Can I take a message?\" (Ông ấy không có ở đây. Tôi nhắn lại giúp được không?) Bạn đáp: \"Yes, please ask him to call me back.\" (Vâng, nhờ ông ấy gọi lại cho tôi.)",
+    "Hẹn gặp: \"Are you free on Monday?\" (Thứ Hai anh/chị rảnh không?) \"How about 10 a.m.?\" (10 giờ sáng được không?) \"Let's meet at your office.\" (Mình gặp ở văn phòng anh/chị nhé.) Các thứ trong tuần: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Dùng \"on\" trước thứ: \"on Monday\"; dùng \"at\" trước giờ: \"at 10 a.m.\".",
+    "Nghe không kịp thì đừng giả vờ hiểu. Ba câu cứu nguy cô dặn thuộc lòng: \"Sorry, could you say that again?\" (Xin lỗi, anh/chị nói lại được không?) \"Could you speak more slowly, please?\" (Anh/chị nói chậm hơn được không?) \"Could you spell that, please?\" (Anh/chị đánh vần giúp được không?) Người nước ngoài rất sẵn lòng nhắc lại khi bạn hỏi lịch sự."
+   ],
+   "bai_tap": "Tự đóng hai vai, viết một cuộc gọi 6 câu: chào, xin gặp một người, hẹn một ngày và giờ, cảm ơn. Đọc to như đang gọi thật, nhớ dùng ít nhất một câu cứu nguy ở Đoạn 4.",
+   "tu_vung": [
+    {
+     "tu": "phone",
+     "nghia": "điện thoại",
+     "vd": "Can I have your phone number?",
+     "hang": 479,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "message",
+     "nghia": "tin nhắn, lời nhắn",
+     "vd": "Can I leave a message?",
+     "hang": 863,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "available",
+     "nghia": "rảnh, có mặt",
+     "vd": "Are you available on Monday?",
+     "hang": 459,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "busy",
+     "nghia": "bận",
+     "vd": "Sorry, I'm busy now.",
+     "hang": 1233,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "meeting",
+     "nghia": "cuộc họp",
+     "vd": "Let's have a meeting on Friday.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "free",
+     "nghia": "rảnh",
+     "vd": "Are you free tomorrow afternoon?",
+     "hang": 395,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "back",
+     "nghia": "lại (gọi lại)",
+     "vd": "I will call you back.",
+     "hang": 94,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "moment",
+     "nghia": "một lát",
+     "vd": "Just a moment, please.",
+     "hang": 397,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "number",
+     "nghia": "số",
+     "vd": "My number is 0903 123 456.",
+     "hang": 127,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "arrange",
+     "nghia": "sắp xếp",
+     "vd": "Let's arrange a time to meet.",
+     "hang": 1266,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "confirm",
+     "nghia": "xác nhận",
+     "vd": "I'm calling to confirm our meeting.",
+     "hang": 1206,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "speak",
+     "nghia": "nói chuyện",
+     "vd": "May I speak to Mr. Nam?",
+     "hang": 284,
+     "nhom": "500 từ đầu"
+    }
+   ],
+   "nghe": {
+    "bai": 6,
+    "ten_voa": "Lesson 3: I'm Here!",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-3-i-am-here/3126527.html",
+    "mp3": "voa/bai-06.mp3",
+    "goi_y": "Anna gọi điện thoại để hẹn ăn tối. Nghe cách mở đầu và kết thúc một cuộc gọi.",
+    "loi": [
+     "Anna: I am in my new apartment! Great! I live with Marsha. We’re roommates. I want to cook dinner. Oh! Hmmm. Is there a supermarket near here? Marsha knows. Marsha's work number is 555-8986.",
+     "Man: Hello.",
+     "Anna: Hello. Is this Marsha? It is Anna.",
+     "Man: I am sorry. You have the wrong number.",
+     "Anna: Oh. Is this 555-8986?",
+     "Man: No. This is 555-8689.",
+     "Anna: Oh. Excuse me!",
+     "Man: Okay. 'Bye.",
+     "Anna: One more time. 555-8986. Please be Marsha.",
+     "Marsha: Hello. This is Marsha.",
+     "Anna: Yes, Marsha. I want to cook dinner.",
+     "Marsha: Excuse me? Anna? Is that you?",
+     "Anna: Oh, yes. I am here!",
+     "Marsha: Good. You are there.",
+     "Anna: I want to find a supermarket.",
+     "Marsha: Oh, okay. The supermarket is at 1500 Irving Street. It is near the apartment.",
+     "Anna: Great! Goodbye!",
+     "Marsha: Goodbye, Anna. (Later)",
+     "Anna: There is a big supermarket on our street. And Marsha says I am a good cook! Until next time! Bye!"
+    ]
+   }
+  },
+  {
+   "so": 7,
+   "ten": "Bài 7: Viết email công việc ngắn",
+   "doan": [
+    "Email công việc tiếng Anh có 4 phần: lời chào, lý do viết, nội dung, lời kết. Lời chào: \"Dear Mr. Smith,\" (trang trọng) hoặc \"Hi Anna,\" (thân mật). Không biết tên người nhận thì viết \"Dear Sir or Madam,\".",
+    "Câu mở đầu hay dùng: \"Thank you for your email.\" (Cảm ơn email của anh/chị.) \"I am writing to ask about your prices.\" (Tôi viết thư để hỏi giá.) \"As we discussed on the phone, ...\" (Như chúng ta đã trao đổi qua điện thoại, ...)",
+    "Câu đề nghị và kết thư: \"Could you please send me the catalogue?\" (Anh/chị gửi giúp tôi danh mục sản phẩm được không?) \"Please find attached our quotation.\" (Gửi kèm bảng báo giá.) \"I look forward to hearing from you.\" (Mong sớm nhận được phản hồi.) Cuối thư: \"Best regards,\" rồi xuống dòng ghi tên.",
+    "Cả lớp đọc email mẫu cùng cô: \"Dear Ms. Lee, Thank you for your email. Please find attached our quotation for 200 notebooks. The price includes delivery. I look forward to hearing from you. Best regards, Minh.\" Email ngắn, rõ, lịch sự là đủ, không cần câu dài."
+   ],
+   "bai_tap": "Viết một email 4 đến 5 câu trả lời một khách hỏi giá, dùng ít nhất 3 câu mẫu trong bài.",
+   "tu_vung": [
+    {
+     "tu": "email",
+     "nghia": "thư điện tử",
+     "vd": "I will send you an email.",
+     "hang": 1169,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "send",
+     "nghia": "gửi",
+     "vd": "Please send me the price list.",
+     "hang": 323,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "attach",
+     "nghia": "đính kèm",
+     "vd": "I attach the file.",
+     "hang": 1742,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "receive",
+     "nghia": "nhận",
+     "vd": "Did you receive my email?",
+     "hang": 396,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "reply",
+     "nghia": "trả lời",
+     "vd": "Thank you for your quick reply.",
+     "hang": 1108,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "information",
+     "nghia": "thông tin",
+     "vd": "Here is the information you need.",
+     "hang": 213,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "question",
+     "nghia": "câu hỏi",
+     "vd": "Please let me know if you have any questions.",
+     "hang": 181,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "soon",
+     "nghia": "sớm",
+     "vd": "I hope to hear from you soon.",
+     "hang": 325,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "regard",
+     "nghia": "lời chúc (Best regards)",
+     "vd": "Best regards, Lan.",
+     "hang": 511,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "request",
+     "nghia": "yêu cầu",
+     "vd": "We received your request.",
+     "hang": 1011,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "please",
+     "nghia": "làm ơn, vui lòng",
+     "vd": "Please check the file.",
+     "hang": 471,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "thank",
+     "nghia": "cảm ơn",
+     "vd": "Thank you for your time.",
+     "hang": 244,
+     "nhom": "500 từ đầu"
+    }
+   ],
+   "nghe": {
+    "bai": 7,
+    "ten_voa": "Lesson 21: Can You Come to the Party?",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-21-can-you-come-to-the-party/3406732.html",
+    "mp3": "voa/bai-07.mp3",
+    "goi_y": "Marsha mời Anna dự tiệc. Nghe cách mời và cách từ chối lịch sự, rồi dùng lại khi viết email.",
+    "loi": [
+     "Anna: Hi there! Washington, D.C. has some great coffee shops. My favorite is this one -- Busboys & Poets.",
+     "Anna: Actually it’s more than a coffee shop. It’s also a bookstore, a restaurant and a theater!",
+     "Anna: Marsha and I love coming here.",
+     "Marsha: Hey, Anna, my friend is having a party on Saturday. Can you come with me?",
+     "Anna: Sorry, I can’t come with you. I have to get my driver’s license.",
+     "Marsha: Will you be busy all day?",
+     "Anna: I don’t know. First, I have to take a test on the computer. Then I have to take a test in the car.",
+     "Marsha: But you have to take the test during the day, don't you?",
+     "Anna: Yes.",
+     "Marsha: The party is at night.",
+     "Anna: Oh. Then I can come with you to the party on Saturday night.",
+     "Marsha: Great! I have to help my friend with the party. Can you help me?",
+     "Anna: Sure. That sounds like fun.",
+     "Marsha: Everyone has to bring something or do something. You can bring food, or you can perform.",
+     "Anna: Really, I can perform?",
+     "Marsha: You can! Can you?",
+     "Anna: Yes! I can recite poetry. (Anna is in a club reciting a poem) - A poem - Light dark Light dark Darkness",
+     "Dark",
+     "Marsha: In this country, nobody recites poetry at parties. Um … can you do anything else?",
+     "Anna: Hmm, yes. I can do a card trick. (Anna is doing a card trick) Your card is the 10 of diamonds! No? Pick a card. Any card. Here, just pick this one. Great!",
+     "Marsha: Anna, maybe you can just bring food.",
+     "Anna: No, I can’t cook. And I really want to perform. You know, there is one thing I can do. (Anna plays a song on the ukulele and sings) Trouble in mind. I’m blue... But I won't be blue always The sun's gonna shine in my back door some day.*",
+     "Marsha: That’s it! You can sing at the party. Now, I have to go shopping for food.",
+     "Anna: Can I help? I’m not busy right now.",
+     "Marsha: Sure, let’s go!",
+     "Anna: We have to go. I have to help Marsha shop. And I have to practice my song! Trouble in mind. I’m blue...",
+     "Anna: Until next time!"
+    ]
+   }
+  },
+  {
+   "so": 8,
+   "ten": "Bài 8: Mời khách đi ăn và tiếp khách",
+   "doan": [
+    "Mời ai đó: \"Would you like to have lunch with us?\" (Anh/chị có muốn ăn trưa cùng chúng tôi không?) Nhận lời: \"I'd love to.\" (Rất sẵn lòng.) Từ chối lịch sự: \"Thank you, but I'm busy today. Maybe next time.\" (Cảm ơn, nhưng hôm nay tôi bận. Để lần sau nhé.)",
+    "Ở nhà hàng: \"A table for four, please.\" (Cho một bàn bốn người.) \"Can I see the menu?\" (Cho tôi xem thực đơn.) \"What do you recommend?\" (Anh/chị gợi ý món gì?) \"I'll have the fish, please.\" (Tôi gọi món cá.)",
+    "Giới thiệu món Việt: \"This is pho, a noodle soup with beef.\" \"It's a little spicy.\" (Hơi cay một chút.) \"Would you like to try?\" (Anh/chị thử không?) Trước khi gọi món, hỏi khách: \"Do you eat spicy food?\" và \"Are you allergic to anything?\" (Anh/chị có dị ứng gì không?)",
+    "Thanh toán: \"Can we have the bill, please?\" \"It's my treat.\" (Để tôi mời.) Chuyện nhỏ an toàn khi ăn: \"Is this your first time in Vietnam?\" \"How do you like the food?\" Cô dặn: mới quen thì tránh hỏi tuổi, tiền lương, cân nặng."
+   ],
+   "bai_tap": "Đóng vai tiếp một khách nước ngoài: viết 6 câu từ lúc mời đi ăn đến lúc thanh toán, rồi đọc to như đang ngồi ở bàn ăn.",
+   "tu_vung": [
+    {
+     "tu": "invite",
+     "nghia": "mời",
+     "vd": "I'd like to invite you to dinner.",
+     "hang": 1028,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "restaurant",
+     "nghia": "nhà hàng",
+     "vd": "This restaurant is very famous.",
+     "hang": 919,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "food",
+     "nghia": "đồ ăn",
+     "vd": "Vietnamese food is very good.",
+     "hang": 367,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "dish",
+     "nghia": "món ăn",
+     "vd": "Try this dish, it's pho.",
+     "hang": 1882,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "drink",
+     "nghia": "đồ uống, uống",
+     "vd": "What would you like to drink?",
+     "hang": 655,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "menu",
+     "nghia": "thực đơn",
+     "vd": "Here is the menu.",
+     "hang": 2597,
+     "nhom": "2800 từ NGSL"
+    },
+    {
+     "tu": "hungry",
+     "nghia": "đói",
+     "vd": "Are you hungry?",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "delicious",
+     "nghia": "ngon",
+     "vd": "This is delicious!",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "enjoy",
+     "nghia": "thưởng thức",
+     "vd": "Enjoy your meal!",
+     "hang": 504,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "share",
+     "nghia": "chia sẻ, ăn chung",
+     "vd": "Let's share these dishes.",
+     "hang": 353,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "bill",
+     "nghia": "hóa đơn",
+     "vd": "Can we have the bill, please?",
+     "hang": 888,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "favourite",
+     "nghia": "yêu thích nhất",
+     "vd": "What is your favourite food?",
+     "hang": 1000,
+     "nhom": "1000 từ đầu"
+    }
+   ],
+   "nghe": {
+    "bai": 8,
+    "ten_voa": "Lesson 35: Let’s Make Dinner!",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-35-lets-make-dinner/3571922.html",
+    "mp3": "voa/bai-08.mp3",
+    "goi_y": "Anna và Marsha chuẩn bị bữa tối mời khách. Nghe tên món ăn và cách mời khách dùng bữa.",
+    "loi": [
+     "Anna: Hi there! Washington, D.C. has many fun places to eat. But, sometimes it's more fun to cook. In fact, tonight Marsha and I are cooking for friends. Well, she is cooking. I am doing the shopping. (phone rings) It’s Marsha. Hi, Marsha.",
+     "Marsha: Hi, Anna. Do you have the shopping list?",
+     "Anna: Yes, I told you: I have the shopping list. Can you hear it?",
+     "Marsha: Okay, good. I hear the list. Anna, please buy all the ingredients on the list.",
+     "Anna: Yes, Marsha, I will.",
+     "Marsha: And do not spend too much time shopping.",
+     "Anna: No, Marsha, I won’t. See you later.",
+     "Anna: Sometimes, Marsha worries too much. I love shopping! And, I did not spend too much money. Oh, no! But I did spend too much time! I have to return home now!",
+     "Marsha: Anna, what took you so long? Our guests will be here soon!",
+     "Anna: Don’t worry, Marsha. I bought everything on the list.",
+     "Marsha: Let me see. You bought a bunch of bananas, a box of pancake mix, a bag of coffee … Anna, this is all wrong!",
+     "Anna: What do you mean wrong? I bought a jar of peanut butter and a loaf of bread … no, wait … two loaves of bread.",
+     "Marsha: Anna, these are the wrong ingredients!",
+     "Anna: These ingredients are all on the list! I took this list from the counter.",
+     "Marsha: Anna, this is the shopping list for breakfast. I said, take the shopping list - on the refrigerator - for dinner!",
+     "Anna: Marsha, there was no shopping list - on the refrigerator - for dinner!",
+     "Marsha: Oh no! It’s on the floor!! Anna/Marsha: Ahh!!! Ahh!!!",
+     "Marsha: What are we going to do?",
+     "Anna: When do our guests arrive?",
+     "Marsha: They arrive in 30 minutes!",
+     "Anna: I can fix this. Do you trust me?",
+     "Marsha: Do I have to?",
+     "Anna: Yes. (The story continues next week)"
+    ]
+   }
+  },
+  {
+   "so": 9,
+   "ten": "Bài 9: Kể lại việc đã xảy ra",
+   "doan": [
+    "Việc đã xong trong quá khứ dùng thì quá khứ đơn. Động từ thường thêm \"-ed\": work thành worked, call thành called, deliver thành delivered. \"Yesterday I called three customers.\" (Hôm qua tôi gọi ba khách hàng.) Nhớ đọc rõ âm cuối như Bài 3.",
+    "Có những động từ không theo quy tắc, phải học thuộc. Mười từ hay dùng nhất, đọc theo cô: go thành went, have thành had, make thành made, buy thành bought, sell thành sold, meet thành met, see thành saw, get thành got, send thành sent, pay thành paid. \"Last week we sold 500 notebooks.\"",
+    "Phủ định và câu hỏi dùng \"did\": \"I didn't go to work yesterday.\" \"Did you send the invoice?\" Trả lời: \"Yes, I did.\" Cô nhắc: sau \"did\" và \"didn't\" động từ trở về nguyên mẫu. Nói \"Did you send\", không nói \"Did you sent\".",
+    "Từ chỉ thời gian quá khứ: yesterday (hôm qua), last week (tuần trước), last month (tháng trước), two days ago (hai ngày trước). Đọc đoạn mẫu: \"Last month was busy. We got a big order from a school. My team worked late, but we delivered on time. The customer was very happy.\""
+   ],
+   "bai_tap": "Kể bằng 5 câu những gì bạn làm hôm qua, dùng ít nhất 3 động từ bất quy tắc trong danh sách ở Đoạn 2.",
+   "tu_vung": [
+    {
+     "tu": "yesterday",
+     "nghia": "hôm qua",
+     "vd": "Yesterday I visited a customer.",
+     "hang": 703,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "last",
+     "nghia": "trước (last week)",
+     "vd": "Last week I went to Hue.",
+     "hang": 101,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "ago",
+     "nghia": "cách đây",
+     "vd": "I started my shop two years ago.",
+     "hang": 372,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "happen",
+     "nghia": "xảy ra",
+     "vd": "What happened?",
+     "hang": 236,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "visit",
+     "nghia": "thăm",
+     "vd": "We visited the factory.",
+     "hang": 333,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "before",
+     "nghia": "trước đó",
+     "vd": "I worked in a bank before.",
+     "hang": 106,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "after",
+     "nghia": "sau đó",
+     "vd": "After lunch, we had a meeting.",
+     "hang": 84,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "then",
+     "nghia": "rồi, sau đó",
+     "vd": "Then we went home.",
+     "hang": 71,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "story",
+     "nghia": "câu chuyện",
+     "vd": "Let me tell you a story.",
+     "hang": 306,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "remember",
+     "nghia": "nhớ",
+     "vd": "I remember that day.",
+     "hang": 351,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "during",
+     "nghia": "trong suốt",
+     "vd": "During the trip, it rained.",
+     "hang": 182,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "finally",
+     "nghia": "cuối cùng",
+     "vd": "Finally, we signed the contract.",
+     "hang": 499,
+     "nhom": "500 từ đầu"
+    }
+   ],
+   "nghe": {
+    "bai": 9,
+    "ten_voa": "Lesson 24: Yesterday Was Amazing!",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-24-yesterday-was-amazing/3439164.html",
+    "mp3": "voa/bai-09.mp3",
+    "goi_y": "Anna kể về lễ hội hôm qua. Nghe các động từ ở thì quá khứ (was, saw, learned...).",
+    "loi": [
+     "Anna: Yesterday was the most amazing day. I want to tell my friend back home about it. So, I am writing her a letter!",
+     "Anna: Dear Penelope, Life in Washington, D.C. is interesting. I see something new every day -- like yesterday. Yesterday started like a usual work day.",
+     "Anna: I said, \"Yesterday started like a usual work day.\" Anna's voice: I was at work. And I wanted a break. So, I walked and walked … and walked. Then, I saw something! It was a festival -- a big festival!",
+     "Anna: It is the Smithsonian Folklife Festival. Anna's voice: Yes. It was the Smithsonian Folklife Festival. Every year the festival shows different cultures. This year one of the cultures was the Basque culture. There was dancing and food and games!”",
+     "Anna: I am dancing a traditional Basque dance. Anna's voice: At the festival, I danced a traditional Basque dance!",
+     "Anna: They are cooking traditional Basque food. Anna's voice: They cooked a lot of traditional Basque food.",
+     "Anna: They are playing a game. It’s a kind of handball. What do they call it? They call it pilota! Anna's voice: They played a game with their hands and a small ball. It’s a kind of handball. But this game is called pilota.",
+     "Anna: This is beautiful! This is traditional Basque art.",
+     "Anna: They are making a traditional Basque ship. This festival is a lot of fun! Anna's voice: The whole day was a lot of fun!",
+     "Anna: Who said that? I want to write my friends and tell them about my day!",
+     "Anna: … So, I wanted to tell you about my day! Please, my friend, come visit Washington, D.C. soon. There is a lot to do! Until next time … Anna."
+    ]
+   }
+  },
+  {
+   "so": 10,
+   "ten": "Bài 10: Nói về kế hoạch và mục tiêu",
+   "doan": [
+    "Kế hoạch đã định sẵn thì dùng \"be going to\". Đọc theo cô: \"I'm going to open a new shop next year.\" (Năm sau tôi sẽ mở thêm cửa hàng.) \"We are going to visit the factory on Friday.\" (Thứ Sáu chúng tôi sẽ đi thăm nhà máy.)",
+    "Quyết định ngay lúc nói hoặc lời hứa thì dùng \"will\": \"I'll call you back.\" (Tôi sẽ gọi lại.) \"I'll send it tomorrow.\" \"Don't worry, I'll help you.\" Phủ định là \"won't\", nghĩa là \"will not\": \"It won't take long.\" (Sẽ không lâu đâu.)",
+    "Lịch hẹn đã chốt giờ thì dùng \"am/is/are + động từ -ing\": \"I'm meeting a customer at 3 p.m.\" Hỏi kế hoạch người khác: \"What are you doing this weekend?\" (Cuối tuần anh/chị làm gì?) \"What are your plans for next year?\"",
+    "Nói mục tiêu: \"My goal is to ...\" (Mục tiêu của tôi là ...), \"I want to ...\", \"I hope to ...\". Đọc đoạn mẫu: \"Next year, I'm going to grow my business. My goal is to have fifty regular customers. I will practise English every day.\""
+   ],
+   "bai_tap": "Viết 3 mục tiêu của bạn cho năm tới, mỗi câu dùng một cách: \"I'm going to\", \"I will\", \"My goal is to\". Đọc to cả 3 câu.",
+   "tu_vung": [
+    {
+     "tu": "plan",
+     "nghia": "kế hoạch",
+     "vd": "What are your plans for next year?",
+     "hang": 232,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "goal",
+     "nghia": "mục tiêu",
+     "vd": "My goal is to speak English well.",
+     "hang": 856,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "future",
+     "nghia": "tương lai",
+     "vd": "In the future, we will open a new shop.",
+     "hang": 370,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "next",
+     "nghia": "tới, sau",
+     "vd": "Next month I am going to Singapore.",
+     "hang": 151,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "hope",
+     "nghia": "hy vọng",
+     "vd": "I hope to see you soon.",
+     "hang": 250,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "decide",
+     "nghia": "quyết định",
+     "vd": "I decided to learn English.",
+     "hang": 359,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "grow",
+     "nghia": "phát triển",
+     "vd": "Our business will grow.",
+     "hang": 335,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "improve",
+     "nghia": "cải thiện",
+     "vd": "I want to improve my English.",
+     "hang": 508,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "increase",
+     "nghia": "tăng",
+     "vd": "We will increase sales by 20 percent.",
+     "hang": 230,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "team",
+     "nghia": "đội, nhóm",
+     "vd": "Our team is small but strong.",
+     "hang": 407,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "year",
+     "nghia": "năm",
+     "vd": "This year we are going to hire two people.",
+     "hang": 58,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "will",
+     "nghia": "sẽ",
+     "vd": "I will call you tomorrow.",
+     "hang": 28,
+     "nhom": "500 từ đầu"
+    }
+   ],
+   "nghe": {
+    "bai": 10,
+    "ten_voa": "Lesson 22: Next Summer...",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-22/3397314.html",
+    "mp3": "voa/bai-10.mp3",
+    "goi_y": "Anna lên kế hoạch cho chương trình mới. Nghe cách nói về kế hoạch và ý tưởng.",
+    "loi": [
+     "Anna: Washington, D.C. has four seasons: winter, spring, summer and autumn or fall. My favorite season is summer because of summer vacation! Hey, that will be a great subject for my new work assignment -- the children’s show. I can teach what families in the U.S. do during summer vacation.Today, I’m planning the show with Amelia. This is the first time we are working together. I hope we can work well together. Hi, Amelia!",
+     "Amelia: Hi, Anna! So, what are we going to talk about on the first show?",
+     "Anna: I want to talk about summer vacation.",
+     "Amelia: That will be fun! Are you going on vacation this summer?",
+     "Anna: No. This summer I am too busy.",
+     "Amelia: That’s too bad.",
+     "Anna: It’s okay. I can go on vacation next summer. This show will be a lot of fun too!",
+     "Amelia: So, Anna, what’s the plan for the show?",
+     "Anna: First, we’re going to introduce the subject. Then we can show pictures and video.",
+     "Amelia: We can show tons of video!",
+     "Anna: Right! We can interview children and have guests, too.",
+     "Amelia: Kids can ask us questions.",
+     "Anna: Great idea! Finally, we can read the questions and tell them where to learn more.",
+     "Amelia: Okay, let’s try it!",
+     "Anna: Let’s do it!",
+     "Anna: Hi there! And welcome to … Amelia, we don’t have a name for the show.",
+     "Amelia: We’ll think of a name later. For now, we'll call it “The Show.”",
+     "Anna: Great. Hi there! And welcome to “The Show.”",
+     "Anna: Today we are going to take you on a summer vacation! You will see popular things to do on vacation!",
+     "Anna: One is camping. When you go camping, you cook, sleep and play outdoors!",
+     "Amelia: When I go camping, Anna, I like to go hiking and fishing.",
+     "Anna: Me, too. Those are fun things to do when you go camping!",
+     "Anna: These people are hiking.",
+     "Amelia: Okay, let’s talk about the next vacation.",
+     "Anna: Another popular summer vacation is going to an amusement park. At an amusement park, you go on rides and eat lots of fun food!",
+     "Amelia: I love cotton candy …! Anna &",
+     "Amelia: and rollercoasters!",
+     "Amelia: This show is going to be a lot of fun.",
+     "Anna: I know!",
+     "Anna: This is riding a rollercoaster!",
+     "Amelia: Whoooo! What is the last vacation?",
+     "Anna: One of the most popular vacations is … going to the beach! Anna &",
+     "Amelia: I love the beach!",
+     "Anna: When I see that blue ocean, I want to leave Washington, D.C. immediately and go to the beach!",
+     "Anna: Maybe next summer.",
+     "Amelia: But right now, it’s time to work!",
+     "Anna: Right. Until next time..."
+    ]
+   }
+  },
+  {
+   "so": 11,
+   "ten": "Bài 11: Xin lỗi và xử lý khi khách phàn nàn",
+   "doan": [
+    "Khách phàn nàn thường nói: \"The delivery is late.\" (Hàng giao trễ.) \"There's a problem with my order.\" (Đơn hàng của tôi có vấn đề.) \"This is not what I ordered.\" (Đây không phải món tôi đặt.) Việc đầu tiên là lắng nghe và nói: \"I'm sorry to hear that.\" (Tôi rất tiếc khi nghe vậy.)",
+    "Xin lỗi đúng mức: \"I'm sorry.\" (bình thường), \"I'm very sorry for the delay.\" (Rất xin lỗi vì sự chậm trễ.), \"I apologize for the mistake.\" (trang trọng, dùng trong email). Rồi hỏi thêm: \"Could you tell me what happened?\" (Anh/chị kể giúp tôi chuyện gì xảy ra?)",
+    "Đưa ra cách giải quyết: \"Let me check.\" (Để tôi kiểm tra.) \"We will replace it today.\" (Hôm nay chúng tôi sẽ đổi hàng.) \"We can give you a refund.\" (Chúng tôi có thể hoàn tiền.) Cuối cùng hỏi: \"Would that be OK?\" (Như vậy được không ạ?) Cô dặn: đừng hứa điều mình không làm được.",
+    "Đọc hội thoại mẫu theo cặp. Khách: \"My order is late.\" Bạn: \"I'm very sorry. Let me check.\" Bạn: \"It will arrive tomorrow morning, and the next delivery is free.\" Khách: \"OK, thank you.\" Khi chính bạn cần phàn nàn, nói nhẹ nhàng: \"Excuse me, I think there's a mistake on the bill.\""
+   ],
+   "bai_tap": "Nhớ lại một lần khách phàn nàn thật với bạn. Viết lại bằng tiếng Anh 4 câu theo thứ tự: lắng nghe, xin lỗi, kiểm tra, đưa cách giải quyết.",
+   "tu_vung": [
+    {
+     "tu": "sorry",
+     "nghia": "xin lỗi",
+     "vd": "I'm so sorry about that.",
+     "hang": 765,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "problem",
+     "nghia": "vấn đề",
+     "vd": "What is the problem?",
+     "hang": 120,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "mistake",
+     "nghia": "sai sót",
+     "vd": "It was our mistake.",
+     "hang": 1152,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "wrong",
+     "nghia": "sai",
+     "vd": "You sent the wrong size.",
+     "hang": 575,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "fix",
+     "nghia": "sửa",
+     "vd": "We will fix it today.",
+     "hang": 973,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "replace",
+     "nghia": "thay thế, đổi",
+     "vd": "We will replace it for free.",
+     "hang": 994,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "wait",
+     "nghia": "chờ",
+     "vd": "Sorry to keep you waiting.",
+     "hang": 403,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "understand",
+     "nghia": "hiểu",
+     "vd": "I understand how you feel.",
+     "hang": 243,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "help",
+     "nghia": "giúp",
+     "vd": "How can I help you?",
+     "hang": 133,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "solve",
+     "nghia": "giải quyết",
+     "vd": "Let me solve this for you.",
+     "hang": 1221,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "apologize",
+     "nghia": "xin lỗi (trang trọng)",
+     "vd": "We apologize for the delay.",
+     "hang": 2301,
+     "nhom": "2800 từ NGSL"
+    },
+    {
+     "tu": "refund",
+     "nghia": "hoàn tiền",
+     "vd": "We can give you a full refund.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    }
+   ],
+   "nghe": {
+    "bai": 11,
+    "ten_voa": "Lesson 47: How Can I help?",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-47-how-can-i-help/3737352.html",
+    "mp3": "voa/bai-11.mp3",
+    "goi_y": "Anna hỏi bạn \"How can I help?\". Nghe cách đề nghị giúp đỡ, câu rất hay dùng khi khách phàn nàn.",
+    "loi": [
+     "Anna: Hi, Pete. What are you doing?",
+     "Pete: Oh! Hi, Anna. Right now, I am fixing my car.",
+     "Anna: How’s it going?",
+     "Pete: It’s going … not so good.",
+     "Anna: How can I help? I was planning to visit some friends. But if you need help, I can help. I like helping.",
+     "Pete: Anna, I can fix it myself. But thanks.",
+     "Anna: Pete, I think I found your problem. These are spark plugs. (holds them up)",
+     "Anna: They start the engine.",
+     "Pete: I know that, Anna. But there were too many spark plugs … in there. So I took out the extra ones.",
+     "Anna: There are no extras, Pete. You need all of them. Pete, can you fix a car yourself?",
+     "Pete: Well, Anna, last night I was watching the online video course, “You CAN Fix a Car Yourself!”",
+     "Dan: Yes, you CAN fix your car yourself!",
+     "Pete: And I watched the first 10 lessons. So, I think I know what I’m doing.",
+     "Anna: How many lessons are there?",
+     "Pete: Four hundred and fifty.",
+     "Anna: 450! That'll take too long! If I fix your car, I'll have it running in 10 to 15 minutes.",
+     "Anna: Where’re your tools?",
+     "Pete: I have this. (puts a useless tool in her hand). And this. (hands her another useless tool)",
+     "Anna: Great. Um, I’ll get my tools. I’ll be back in a flash!",
+     "Pete: But, Anna, I don’t need your... (She goes and quickly comes back with tools.)",
+     "Pete: … help.",
+     "Anna: Pete, when I was a teenager, I was fixing cars -- myself. I learned from a master.",
+     "Anna: You can trust me.",
+     "Pete: Okay.",
+     "Anna: Great! But we need teamwork. You sit in the car. When I say “go,” you start the engine.",
+     "Anna: Okay, go!",
+     "Anna: Stop!",
+     "Anna: Okay, go! Huh.",
+     "Pete: It's not starting! It’s not starting!",
+     "Anna: What’s wrong?",
+     "Pete: This car is stupid … stupid, stupid!",
+     "Anna: Pete, kicking the tires will not help.",
+     "Pete: Well, you did not help, Anna. You did not help!!",
+     "Anna: Pete, Pete! Pull yourself together, man. Give me the keys. I must feel the key in the ignition and turn it myself.",
+     "Master: Use the key, Anna. Turn the key, Anna. What are you forgetting, Anna?",
+     "Anna: Pete. Pete.",
+     "Pete: What?",
+     "Anna: You are out of gas.",
+     "Pete: I can’t be out of gas. (looks at gauge) I’m out of gas. Sorry, Anna. I’ll go get some.",
+     "Anna: Pete. You relax. Clean your face. You can watch the rest of your online video course. It’ll be faster if I go … in a flash. Until next time …",
+     "Dan (in the online video course): “Lesson 11. Always make sure you have a full tank of gas!”"
+    ]
+   }
+  },
+  {
+   "so": 12,
+   "ten": "Bài 12: Giới thiệu doanh nghiệp trong 1 phút và ôn tập",
+   "doan": [
+    "Bài cuối ghép mọi thứ thành một phút nói. Khung 5 câu của cô: (1) Bạn là ai: \"I'm ... from ...\". (2) Làm gì: \"We sell ...\" hoặc \"We make ...\". (3) Điểm khác biệt: \"Our products are ...\". (4) Con số: \"We have served ... customers since ...\". (5) Lời mời: \"We'd love to work with you.\"",
+    "Từ hữu ích: \"high quality\" (chất lượng cao), \"reasonable price\" (giá hợp lý), \"fast delivery\" (giao nhanh), \"customer\" (khách hàng), \"partner\" (đối tác). Nói kinh nghiệm: \"We have ten years of experience.\" (Chúng tôi có mười năm kinh nghiệm.)",
+    "Đọc bài mẫu theo cô, chậm và mỉm cười: \"Hello, I'm Lan from Sao Mai Stationery. We sell office supplies to schools and companies in Ho Chi Minh City. Our products are high quality at a reasonable price, and we deliver within 24 hours. We have served more than 300 customers since 2018. We'd love to work with you.\"",
+    "Tự kiểm cả khoá: bạn đã chào hỏi (Bài 1), đọc số và giá (Bài 2), giữ âm cuối (Bài 3), kể việc hằng ngày (Bài 4), mua bán (Bài 5), gọi điện (Bài 6), viết email (Bài 7), tiếp khách (Bài 8), kể chuyện đã qua (Bài 9), nói kế hoạch (Bài 10), xử lý phàn nàn (Bài 11). Phần nào chưa tự tin thì quay lại bài đó. Học ngoại ngữ là ôn đi ôn lại, không phải học một lần."
+   ],
+   "bai_tap": "Viết bài giới thiệu 1 phút của chính bạn theo khung 5 câu, quay video bằng điện thoại, xem lại và tự chấm 3 điểm: âm cuối, tốc độ, nụ cười.",
+   "tu_vung": [
+    {
+     "tu": "business",
+     "nghia": "kinh doanh, doanh nghiệp",
+     "vd": "We are a family business.",
+     "hang": 211,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "service",
+     "nghia": "dịch vụ",
+     "vd": "We provide fast service.",
+     "hang": 223,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "market",
+     "nghia": "thị trường",
+     "vd": "We sell to the local market.",
+     "hang": 219,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "customer",
+     "nghia": "khách hàng",
+     "vd": "We have over 500 customers.",
+     "hang": 487,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "experience",
+     "nghia": "kinh nghiệm",
+     "vd": "We have ten years of experience.",
+     "hang": 264,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "quality",
+     "nghia": "chất lượng",
+     "vd": "Quality is our first priority.",
+     "hang": 517,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "staff",
+     "nghia": "nhân viên",
+     "vd": "We have twenty staff.",
+     "hang": 431,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "provide",
+     "nghia": "cung cấp",
+     "vd": "We provide windows and doors.",
+     "hang": 205,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "include",
+     "nghia": "bao gồm",
+     "vd": "The price includes delivery.",
+     "hang": 163,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "partner",
+     "nghia": "đối tác",
+     "vd": "We are looking for partners.",
+     "hang": 1136,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "office",
+     "nghia": "văn phòng",
+     "vd": "Our office is in District 7.",
+     "hang": 343,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "success",
+     "nghia": "thành công",
+     "vd": "Your success is our success.",
+     "hang": 725,
+     "nhom": "1000 từ đầu"
+    }
+   ],
+   "nghe": {
+    "bai": 12,
+    "ten_voa": "Lesson 19: When Do I Start?",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-19-when-do-you-start/3357760.html",
+    "mp3": "voa/bai-12.mp3",
+    "goi_y": "Anna gọi cho sếp báo đi muộn và nhận việc mới. Nghe cách nói chuyện công việc với cấp trên.",
+    "loi": [
+     "Anna: Hi there! Summer in Washington, D.C. is hot and sunny. I always ride the Metro to work. Riding the Metro is cool and fast. But today it’s closed. So, I am walking to work. (On the phone) Ms. Weaver, I am late this morning. The Metro is closed. So, I am walking to work.",
+     "Caty: That’s too bad. It’s really hot today.",
+     "Anna: Yes it is.",
+     "Caty: When you arrive, please come to my office. I have important news to tell you.",
+     "Anna: Of course. Good-bye. My boss has news for me. The question is: Is it good news or bad news? (At work)",
+     "Anna: Hello, Ms. Weaver.",
+     "Caty: Anna, I have good news and I have bad news. Which do you want to hear first?",
+     "Anna: The good news. No … okay, the bad news.",
+     "Caty: The bad news is you are not good at reading the news.",
+     "Anna: Oh. I am very sorry to hear that.",
+     "Caty: So, starting next month you will not read the news.",
+     "Anna: Next month is July. You are firing me in July.",
+     "Caty: No. I am not firing you in July … or in August or in September. That is the good news.",
+     "Anna: Okay. You are not firing me. I am not reading the news. What will I be doing?",
+     "Caty: Well, you are good at asking questions. You are good at talking to people. You are good at showing your feelings. And you are great at being silly.",
+     "Anna: Thank you, Ms. Weaver. But what does all that mean?",
+     "Caty: I have a new assignment for you! Your skills are perfect for a new show … a children’s show.",
+     "Anna: A children’s show... That is awesome! When do I start?",
+     "Caty: You start next month. Start thinking of ideas for the show.",
+     "Anna: I have tons of ideas! I can show children what it’s like in outer space...",
+     "Caty: Great …",
+     "Anna: … or in the deep, dark ocean …",
+     "Caty: Those are great ideas, Anna. Please go think of more … at your desk.",
+     "Anna: Yes. What other things can I show them? Mt. Everest! Everyone has different skills. You have skills. I have skills. The important thing is to know what you are good at. Until next time!"
+    ]
+   }
+  },
+  {
+   "so": 13,
+   "ten": "Bài 13: Họp và phát biểu ý kiến",
+   "doan": [
+    "Hôm nay cô dạy cách nói trong cuộc họp. Mở đầu: \"Let's get started.\" (Chúng ta bắt đầu nhé.) Nêu mục đích: \"The purpose of this meeting is to discuss next month's plan.\" (Mục đích buổi họp là bàn kế hoạch tháng sau.) Cô khuyên học thuộc cả câu, đừng dịch từng chữ.",
+    "Khi muốn phát biểu: \"Can I say something?\" (Tôi nói một chút được không?) Khi đồng ý: \"I agree with you.\" (Tôi đồng ý với bạn.) Khi không đồng ý nhẹ nhàng: \"I see your point, but I think we should wait.\" (Tôi hiểu ý bạn, nhưng tôi nghĩ ta nên chờ.) Người nước ngoài thích kiểu từ chối nhẹ này hơn là nói thẳng \"No\".",
+    "Khi chưa nghe rõ: \"Sorry, could you repeat that?\" (Xin lỗi, bạn nhắc lại được không?) Khi muốn xác nhận: \"So, you mean we need two more people?\" (Vậy ý bạn là ta cần thêm hai người?) Cuối họp: \"Let's summarize.\" (Ta tóm tắt nhé.) \"Who will do what, and by when?\" (Ai làm gì, và khi nào xong?)",
+    "Cả lớp đọc đoạn họp ngắn này. A: \"Let's start. We have three topics today.\" B: \"Can I add one more?\" A: \"Of course. What is it?\" B: \"The delivery is late again.\" A: \"I see. Let's talk about it first.\" Chú ý chữ \"Of course\" nghĩa là \"tất nhiên\", dùng khi đồng ý rất lịch sự."
+   ],
+   "bai_tap": "Viết 5 câu bạn muốn nói trong một buổi họp thật của mình: 1 câu mở đầu, 1 câu xin phát biểu, 1 câu đồng ý, 1 câu nhẹ nhàng không đồng ý, 1 câu tóm tắt. Đọc to cả 5 câu.",
+   "tu_vung": [
+    {
+     "tu": "meeting",
+     "nghia": "cuộc họp",
+     "vd": "We have a meeting at nine.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "agree",
+     "nghia": "đồng ý",
+     "vd": "I agree with your idea.",
+     "hang": 420,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "discuss",
+     "nghia": "bàn bạc",
+     "vd": "Let's discuss the budget.",
+     "hang": 605,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "idea",
+     "nghia": "ý kiến",
+     "vd": "That is a good idea.",
+     "hang": 251,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "plan",
+     "nghia": "kế hoạch",
+     "vd": "We need a clear plan.",
+     "hang": 232,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "problem",
+     "nghia": "vấn đề",
+     "vd": "We have a small problem.",
+     "hang": 120,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "suggest",
+     "nghia": "đề xuất",
+     "vd": "I suggest a new price.",
+     "hang": 329,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "opinion",
+     "nghia": "ý kiến, quan điểm",
+     "vd": "What is your opinion?",
+     "hang": 656,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "decide",
+     "nghia": "quyết định",
+     "vd": "We must decide today.",
+     "hang": 359,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "summary",
+     "nghia": "bản tóm tắt",
+     "vd": "Please send me a summary.",
+     "hang": 2318,
+     "nhom": "2800 từ NGSL"
+    },
+    {
+     "tu": "deadline",
+     "nghia": "hạn chót",
+     "vd": "The deadline is Friday.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "result",
+     "nghia": "kết quả",
+     "vd": "The result is very good.",
+     "hang": 233,
+     "nhom": "500 từ đầu"
+    }
+   ]
+  },
+  {
+   "so": 14,
+   "ten": "Bài 14: Đàm phán và thương lượng",
+   "doan": [
+    "Đàm phán là nói để hai bên cùng có lợi. Cô dạy 5 cụm cần thuộc: \"our offer\" (đề nghị của chúng tôi), \"your budget\" (ngân sách của bạn), \"a fair price\" (giá hợp lý), \"terms\" (điều khoản), \"a deal\" (thỏa thuận). Nhớ: \"make a deal\" là chốt thỏa thuận.",
+    "Mở đầu bằng điều hai bên có thể đồng ý: \"We want a long-term partnership.\" (Chúng tôi muốn hợp tác lâu dài.) Rồi mới nêu điều kiện: \"We can offer a lower price if you order more.\" (Chúng tôi giảm giá nếu bạn đặt nhiều hơn.) Cấu trúc \"if + việc bạn làm, + việc tôi làm\" là công thức vàng của đàm phán.",
+    "Khi chưa thể đồng ý: \"I need to check with my manager.\" (Tôi cần hỏi lại quản lý.) \"Let me think about it.\" (Để tôi suy nghĩ thêm.) Khi muốn nhượng bộ có điều kiện: \"I can do that, but only if we sign today.\" (Tôi làm được, nhưng chỉ nếu hôm nay ta ký.) Khi chốt: \"We have a deal.\" (Chúng ta đã thỏa thuận.)",
+    "Cả lớp đọc theo cặp. A: \"Your price is a little high.\" B: \"I understand. What is your budget?\" A: \"About ten percent lower.\" B: \"If you order fifty units, I can do that.\" A: \"Fifty is too many. Let's say forty.\" B: \"Okay, forty. We have a deal.\" Chữ \"a little\" nghĩa là \"hơi\", làm lời nói nhẹ đi."
+   ],
+   "bai_tap": "Nghĩ về một lần bạn thương lượng giá thật. Viết lại bằng tiếng Anh 4 câu: bạn muốn gì, bên kia muốn gì, bạn nhượng bộ gì, hai bên chốt thế nào. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "offer",
+     "nghia": "chào giá, đề nghị",
+     "vd": "This is our final offer.",
+     "hang": 237,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "price",
+     "nghia": "giá",
+     "vd": "The price is fair.",
+     "hang": 296,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "budget",
+     "nghia": "ngân sách",
+     "vd": "My budget is limited.",
+     "hang": 1016,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "contract",
+     "nghia": "hợp đồng",
+     "vd": "We will sign the contract.",
+     "hang": 714,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "agreement",
+     "nghia": "thỏa thuận",
+     "vd": "We reached an agreement.",
+     "hang": 785,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "condition",
+     "nghia": "điều kiện",
+     "vd": "What are your conditions?",
+     "hang": 445,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "reduce",
+     "nghia": "giảm",
+     "vd": "Can you reduce the price?",
+     "hang": 584,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "increase",
+     "nghia": "tăng",
+     "vd": "Prices will increase next month.",
+     "hang": 230,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "accept",
+     "nghia": "chấp nhận",
+     "vd": "We accept your offer.",
+     "hang": 561,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "refuse",
+     "nghia": "từ chối",
+     "vd": "He refused the offer.",
+     "hang": 1209,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "benefit",
+     "nghia": "lợi ích",
+     "vd": "Both sides get a benefit.",
+     "hang": 543,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "sign",
+     "nghia": "ký",
+     "vd": "Please sign here.",
+     "hang": 500,
+     "nhom": "500 từ đầu"
+    }
+   ]
+  },
+  {
+   "so": 15,
+   "ten": "Bài 15: Thuyết trình ngắn",
+   "doan": [
+    "Một bài thuyết trình ngắn có 3 phần: mở, thân, kết. Cô dạy câu mở: \"Good morning, everyone. My name is Lan, and today I'll talk about our new product.\" (Chào mọi người. Tôi là Lan, hôm nay tôi nói về sản phẩm mới.) Câu này dùng được cho hầu hết mọi buổi.",
+    "Thân bài cần câu nối để người nghe không lạc: \"First, ... Second, ... Finally, ...\" (Thứ nhất... Thứ hai... Cuối cùng...) Khi chuyển ý: \"Now let's move on to the price.\" (Giờ ta sang phần giá.) Khi nhấn mạnh: \"The most important point is quality.\" (Điểm quan trọng nhất là chất lượng.)",
+    "Dùng số liệu cho thuyết phục: \"Sales grew by 20 percent last year.\" (Doanh số năm ngoái tăng 20 phần trăm.) \"We have more than 500 customers.\" (Chúng tôi có hơn 500 khách.) Kết bài: \"To sum up, our product is simple, strong, and affordable.\" (Tóm lại, sản phẩm của chúng tôi đơn giản, bền và giá phải chăng.) Rồi: \"Thank you. Any questions?\" (Cảm ơn. Có câu hỏi nào không?)",
+    "Cả lớp đọc bài mẫu 30 giây: \"Hello, everyone. Today I'll show you our new notebook. First, it is light. Second, the paper is thick. Finally, the price is low. To sum up, it is good for students. Thank you.\" Đọc chậm, dừng một nhịp sau mỗi dấu chấm. Dừng đúng chỗ là bí quyết nói tự tin."
+   ],
+   "bai_tap": "Viết bài giới thiệu 30 giây về một món bạn bán hoặc một việc bạn làm theo mẫu Đoạn 4: mở, ba ý \"First, Second, Finally\", kết. Đọc to ba lần, lần sau nhanh và trôi hơn lần trước.",
+   "tu_vung": [
+    {
+     "tu": "present",
+     "nghia": "trình bày",
+     "vd": "I will present our plan.",
+     "hang": 275,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "topic",
+     "nghia": "chủ đề",
+     "vd": "Today's topic is quality.",
+     "hang": 1296,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "slide",
+     "nghia": "trang trình chiếu",
+     "vd": "Look at the next slide.",
+     "hang": 1897,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "example",
+     "nghia": "ví dụ",
+     "vd": "Let me give an example.",
+     "hang": 235,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "important",
+     "nghia": "quan trọng",
+     "vd": "Price is very important.",
+     "hang": 190,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "main",
+     "nghia": "chính",
+     "vd": "The main point is simple.",
+     "hang": 453,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "explain",
+     "nghia": "giải thích",
+     "vd": "I will explain why.",
+     "hang": 489,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "show",
+     "nghia": "cho xem",
+     "vd": "Let me show you the chart.",
+     "hang": 110,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "increase",
+     "nghia": "tăng",
+     "vd": "Sales increased this year.",
+     "hang": 230,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "question",
+     "nghia": "câu hỏi",
+     "vd": "Do you have any questions?",
+     "hang": 181,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "audience",
+     "nghia": "khán giả",
+     "vd": "The audience was very quiet.",
+     "hang": 1166,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "conclusion",
+     "nghia": "kết luận",
+     "vd": "My conclusion is clear.",
+     "hang": 931,
+     "nhom": "1000 từ đầu"
+    }
+   ]
+  },
+  {
+   "so": 16,
+   "ten": "Bài 16: Đi sân bay, khách sạn, du lịch",
+   "doan": [
+    "Cô dạy các câu ở sân bay. Quầy làm thủ tục: \"I'd like to check in, please.\" (Tôi muốn làm thủ tục.) Nhân viên hỏi: \"Do you have any luggage to check?\" (Bạn có hành lý ký gửi không?) Bạn đáp: \"Yes, one suitcase.\" (Có, một va li.) Các từ cần nhớ: \"passport\" (hộ chiếu), \"boarding pass\" (thẻ lên máy bay), \"gate\" (cửa ra máy bay).",
+    "Khi lạc hoặc cần hỏi đường: \"Excuse me, where is gate twelve?\" (Xin lỗi, cửa số 12 ở đâu?) \"Is this the way to the exit?\" (Đây có phải đường ra không?) Khi chuyến bay trễ: \"What time will the flight leave?\" (Mấy giờ chuyến bay đi?)",
+    "Ở khách sạn: \"I have a reservation under the name Nguyen.\" (Tôi có đặt phòng tên Nguyễn.) \"What time is breakfast?\" (Mấy giờ ăn sáng?) \"Could I have a late check-out?\" (Cho tôi trả phòng muộn được không?) Nếu có vấn đề: \"The air conditioner doesn't work.\" (Máy lạnh không chạy.)",
+    "Cả lớp đọc hội thoại. Lễ tân: \"Good evening. How can I help you?\" Khách: \"Hi, I have a reservation for two nights.\" Lễ tân: \"May I see your passport, please?\" Khách: \"Here you are.\" Lễ tân: \"Thank you. Your room is on the fifth floor.\" Cụm \"Here you are\" nghĩa là \"của bạn đây\" khi đưa đồ cho người khác."
+   ],
+   "bai_tap": "Tưởng tượng bạn đi nước ngoài. Viết 6 câu: 2 câu ở sân bay, 2 câu ở khách sạn, 2 câu hỏi đường. Đọc to và đóng vai hai người.",
+   "tu_vung": [
+    {
+     "tu": "airport",
+     "nghia": "sân bay",
+     "vd": "I am at the airport.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "ticket",
+     "nghia": "vé",
+     "vd": "I have a ticket.",
+     "hang": 1249,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "flight",
+     "nghia": "chuyến bay",
+     "vd": "My flight is at ten.",
+     "hang": 1219,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "luggage",
+     "nghia": "hành lý",
+     "vd": "Where is my luggage?",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "reservation",
+     "nghia": "đặt chỗ",
+     "vd": "I have a reservation.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "room",
+     "nghia": "phòng",
+     "vd": "I'd like a quiet room.",
+     "hang": 254,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "floor",
+     "nghia": "tầng",
+     "vd": "My room is on the third floor.",
+     "hang": 751,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "map",
+     "nghia": "bản đồ",
+     "vd": "Do you have a map?",
+     "hang": 1212,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "taxi",
+     "nghia": "xe taxi",
+     "vd": "Please call a taxi.",
+     "hang": 1148,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "trip",
+     "nghia": "chuyến đi",
+     "vd": "It was a great trip.",
+     "hang": 825,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "leave",
+     "nghia": "rời đi",
+     "vd": "We leave at six.",
+     "hang": 126,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "arrive",
+     "nghia": "đến nơi",
+     "vd": "We arrive at noon.",
+     "hang": 588,
+     "nhom": "1000 từ đầu"
+    }
+   ]
+  },
+  {
+   "so": 17,
+   "ten": "Bài 17: Sức khỏe và đi khám bệnh",
+   "doan": [
+    "Cô dạy cách nói khi không khỏe. \"I don't feel well.\" (Tôi thấy không khỏe.) \"I have a headache / a cough / a fever.\" (Tôi đau đầu / bị ho / bị sốt.) \"My back hurts.\" (Lưng tôi đau.) Chú ý: đau ở bộ phận nào thì nói \"my ... hurts\".",
+    "Ở phòng khám, bác sĩ hỏi: \"How long have you had this?\" (Bạn bị bao lâu rồi?) Bạn đáp: \"Since yesterday.\" (Từ hôm qua.) hoặc \"For three days.\" (Đã ba ngày.) Bác sĩ hỏi: \"Are you allergic to anything?\" (Bạn có dị ứng gì không?) Bạn đáp: \"No, I'm not.\" hoặc \"Yes, I'm allergic to seafood.\" (Có, tôi dị ứng hải sản.)",
+    "Lời dặn của bác sĩ: \"Take this medicine twice a day, after meals.\" (Uống thuốc này hai lần một ngày, sau bữa ăn.) \"Drink a lot of water and get some rest.\" (Uống nhiều nước và nghỉ ngơi.) Bạn nên hỏi lại cho chắc: \"How many tablets each time?\" (Mỗi lần mấy viên?)",
+    "Cả lớp đọc theo cặp. Bác sĩ: \"What seems to be the problem?\" Bệnh nhân: \"I have a sore throat and a fever.\" Bác sĩ: \"Since when?\" Bệnh nhân: \"Since Monday.\" Bác sĩ: \"Take this medicine and rest.\" Chữ \"What seems to be the problem?\" là câu bác sĩ nào cũng hỏi đầu tiên. Lưu ý: đây là bài học ngôn ngữ, không thay lời bác sĩ."
+   ],
+   "bai_tap": "Viết 5 câu mô tả một lần bạn bị ốm: đau chỗ nào, bao lâu, dị ứng gì không, bác sĩ dặn gì. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "doctor",
+     "nghia": "bác sĩ",
+     "vd": "I need to see a doctor.",
+     "hang": 763,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "medicine",
+     "nghia": "thuốc",
+     "vd": "Take this medicine twice a day.",
+     "hang": 1761,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "pain",
+     "nghia": "cơn đau",
+     "vd": "I have a pain in my back.",
+     "hang": 1150,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "fever",
+     "nghia": "sốt",
+     "vd": "He has a high fever.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "cough",
+     "nghia": "ho",
+     "vd": "I have a bad cough.",
+     "hang": 2774,
+     "nhom": "2800 từ NGSL"
+    },
+    {
+     "tu": "rest",
+     "nghia": "nghỉ ngơi",
+     "vd": "You need to rest.",
+     "hang": 528,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "healthy",
+     "nghia": "khỏe mạnh",
+     "vd": "I want to stay healthy.",
+     "hang": 1362,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "sick",
+     "nghia": "ốm",
+     "vd": "My son is sick today.",
+     "hang": 1716,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "hurt",
+     "nghia": "đau, làm đau",
+     "vd": "My leg hurts.",
+     "hang": 1421,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "hospital",
+     "nghia": "bệnh viện",
+     "vd": "The hospital is near here.",
+     "hang": 782,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "breathe",
+     "nghia": "thở",
+     "vd": "Breathe slowly, please.",
+     "hang": 1914,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "sleep",
+     "nghia": "ngủ",
+     "vd": "I can't sleep well.",
+     "hang": 827,
+     "nhom": "1000 từ đầu"
+    }
+   ]
+  },
+  {
+   "so": 18,
+   "ten": "Bài 18: Mạng xã hội và công nghệ",
+   "doan": [
+    "Cô dạy từ về công nghệ mà ngày nào cũng gặp: \"post\" (đăng bài), \"share\" (chia sẻ), \"follow\" (theo dõi), \"like\" (thích), \"comment\" (bình luận), \"link\" (đường dẫn), \"password\" (mật khẩu). Ví dụ: \"I post a photo every day.\" (Mỗi ngày tôi đăng một bức ảnh.)",
+    "Cách nhờ người khác giúp: \"Could you help me connect to the Wi-Fi?\" (Bạn giúp tôi nối Wi-Fi được không?) \"My phone is out of battery.\" (Điện thoại tôi hết pin.) \"The app doesn't open.\" (Ứng dụng không mở được.) \"Did you update the software?\" (Bạn đã cập nhật phần mềm chưa?)",
+    "Khi nhắn tin hoặc viết bài: \"Check out our new page!\" (Xem trang mới của chúng tôi nhé!) \"Send me a message.\" (Nhắn tin cho tôi.) \"Please share this with your friends.\" (Hãy chia sẻ cho bạn bè.) Chú ý bảo mật: \"Never share your password.\" (Đừng bao giờ đưa mật khẩu cho ai.)",
+    "Cả lớp đọc hội thoại. A: \"I can't log in to my account.\" B: \"Did you forget your password?\" A: \"Maybe. I don't remember it.\" B: \"Click 'Forgot password' and check your email.\" A: \"It worked. Thank you!\" Cụm \"log in\" là đăng nhập, \"log out\" là đăng xuất."
+   ],
+   "bai_tap": "Viết một bài đăng ngắn 3 câu bằng tiếng Anh giới thiệu việc bạn đang làm hoặc món bạn bán, có từ \"check out\" và \"share\". Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "phone",
+     "nghia": "điện thoại",
+     "vd": "My phone is new.",
+     "hang": 479,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "internet",
+     "nghia": "mạng",
+     "vd": "The internet is slow.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "message",
+     "nghia": "tin nhắn",
+     "vd": "I got your message.",
+     "hang": 863,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "photo",
+     "nghia": "ảnh",
+     "vd": "Send me the photo.",
+     "hang": 1208,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "video",
+     "nghia": "video",
+     "vd": "We made a short video.",
+     "hang": 1065,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "share",
+     "nghia": "chia sẻ",
+     "vd": "Please share this post.",
+     "hang": 353,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "post",
+     "nghia": "đăng bài",
+     "vd": "I post every morning.",
+     "hang": 928,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "follow",
+     "nghia": "theo dõi",
+     "vd": "Follow our page.",
+     "hang": 188,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "online",
+     "nghia": "trực tuyến",
+     "vd": "We sell online.",
+     "hang": 1794,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "account",
+     "nghia": "tài khoản",
+     "vd": "Open a new account.",
+     "hang": 436,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "password",
+     "nghia": "mật khẩu",
+     "vd": "Never share your password.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "update",
+     "nghia": "cập nhật",
+     "vd": "Please update the app.",
+     "hang": 1933,
+     "nhom": "2000 từ đầu"
+    }
+   ]
+  },
+  {
+   "so": 19,
+   "ten": "Bài 19: Xin việc và phỏng vấn",
+   "doan": [
+    "Cô dạy cách giới thiệu bản thân khi phỏng vấn. Câu mở thường gặp: \"Tell me about yourself.\" (Hãy nói về bản thân bạn.) Bạn đáp: \"I have five years of experience in sales. I'm good at talking with customers.\" (Tôi có năm năm kinh nghiệm bán hàng. Tôi giỏi nói chuyện với khách.)",
+    "Nói điểm mạnh: \"I'm hard-working and I learn quickly.\" (Tôi chăm chỉ và học nhanh.) Nói điểm yếu một cách khéo: \"Sometimes I work too long, but I'm learning to balance my time.\" (Đôi khi tôi làm quá lâu, nhưng tôi đang học cách cân bằng thời gian.) Người phỏng vấn thích sự trung thực kèm cố gắng cải thiện.",
+    "Giải thích vì sao chọn công ty: \"I'd like to work here because your company grows fast.\" (Tôi muốn làm ở đây vì công ty phát triển nhanh.) Câu hỏi bạn nên hỏi lại: \"What does a typical day look like?\" (Một ngày làm việc điển hình ra sao?) Kết thúc: \"Thank you for your time.\" (Cảm ơn anh/chị đã dành thời gian.)",
+    "Cả lớp đọc theo cặp. A: \"Why do you want this job?\" B: \"I enjoy working with people and I want to learn more.\" A: \"What are your strengths?\" B: \"I'm careful and I always finish my work on time.\" A: \"Thank you. We will contact you soon.\" B: \"Thank you for the opportunity.\" Chữ \"opportunity\" nghĩa là \"cơ hội\"."
+   ],
+   "bai_tap": "Viết 4 câu trả lời cho 4 câu hỏi: nói về bản thân, điểm mạnh, vì sao chọn công việc này, câu bạn muốn hỏi lại. Đọc to như đang phỏng vấn thật.",
+   "tu_vung": [
+    {
+     "tu": "job",
+     "nghia": "công việc",
+     "vd": "I'm looking for a job.",
+     "hang": 231,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "experience",
+     "nghia": "kinh nghiệm",
+     "vd": "I have ten years of experience.",
+     "hang": 264,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "skill",
+     "nghia": "kỹ năng",
+     "vd": "Communication is a key skill.",
+     "hang": 685,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "strength",
+     "nghia": "điểm mạnh",
+     "vd": "My strength is patience.",
+     "hang": 1263,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "weakness",
+     "nghia": "điểm yếu",
+     "vd": "My weakness is shyness.",
+     "hang": 2457,
+     "nhom": "2800 từ NGSL"
+    },
+    {
+     "tu": "interview",
+     "nghia": "phỏng vấn",
+     "vd": "I have an interview tomorrow.",
+     "hang": 784,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "salary",
+     "nghia": "lương",
+     "vd": "What is the salary?",
+     "hang": 1816,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "team",
+     "nghia": "đội nhóm",
+     "vd": "I like working in a team.",
+     "hang": 407,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "manager",
+     "nghia": "quản lý",
+     "vd": "The manager is friendly.",
+     "hang": 661,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "apply",
+     "nghia": "ứng tuyển",
+     "vd": "I want to apply for this job.",
+     "hang": 611,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "learn",
+     "nghia": "học",
+     "vd": "I learn new things fast.",
+     "hang": 261,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "opportunity",
+     "nghia": "cơ hội",
+     "vd": "Thank you for the opportunity.",
+     "hang": 520,
+     "nhom": "1000 từ đầu"
+    }
+   ]
+  },
+  {
+   "so": 20,
+   "ten": "Bài 20: Trò chuyện xã giao và thời tiết",
+   "doan": [
+    "Người nước ngoài rất hay nói chuyện xã giao trước khi vào việc. Cô dạy mở chuyện bằng thời tiết: \"It's a beautiful day, isn't it?\" (Hôm nay đẹp trời nhỉ?) \"It's really hot today.\" (Hôm nay nóng thật.) \"I heard it will rain tomorrow.\" (Nghe nói mai mưa.) Đây là chủ đề an toàn và ai cũng trả lời được.",
+    "Hỏi thăm: \"How was your weekend?\" (Cuối tuần của bạn thế nào?) \"Did you do anything special?\" (Bạn có làm gì đặc biệt không?) Trả lời: \"It was great, I visited my family.\" (Rất tuyệt, tôi về thăm gia đình.) Đừng chỉ trả lời một chữ, hãy thêm một câu để cuộc nói chuyện đi tiếp.",
+    "Cách kéo dài câu chuyện: \"Really? Tell me more.\" (Thật à? Kể thêm đi.) \"That sounds interesting.\" (Nghe thú vị đấy.) \"Me too.\" (Tôi cũng vậy.) Những chủ đề nên tránh với người mới quen: tiền lương, tuổi, chính trị, tôn giáo. Hãy nói về công việc, sở thích, món ăn, du lịch.",
+    "Cả lớp đọc hội thoại. A: \"Hi, how are you?\" B: \"I'm good, thanks. It's really hot today, isn't it?\" A: \"Yes, it is. Do you like this weather?\" B: \"Not really. I prefer cool weather.\" A: \"Me too. Do you want some cold tea?\" B: \"That sounds great, thank you.\" Chú ý \"isn't it?\" ở cuối câu là cách hỏi lại để người kia dễ đáp."
+   ],
+   "bai_tap": "Chuẩn bị 4 câu để mở chuyện với một người nước ngoài mới quen: 1 về thời tiết, 1 về cuối tuần, 1 về sở thích, 1 về món ăn. Đọc to và tự trả lời từng câu.",
+   "tu_vung": [
+    {
+     "tu": "weather",
+     "nghia": "thời tiết",
+     "vd": "The weather is nice.",
+     "hang": 1068,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "hot",
+     "nghia": "nóng",
+     "vd": "It's hot in summer.",
+     "hang": 885,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "cold",
+     "nghia": "lạnh",
+     "vd": "It's cold in winter.",
+     "hang": 867,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "rain",
+     "nghia": "mưa",
+     "vd": "It will rain tomorrow.",
+     "hang": 1232,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "sunny",
+     "nghia": "có nắng",
+     "vd": "Today is sunny.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "weekend",
+     "nghia": "cuối tuần",
+     "vd": "How was your weekend?",
+     "hang": 934,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "hobby",
+     "nghia": "sở thích",
+     "vd": "My hobby is cooking.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "favorite",
+     "nghia": "yêu thích",
+     "vd": "What's your favorite food?",
+     "hang": 1000,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "travel",
+     "nghia": "đi du lịch",
+     "vd": "I love to travel.",
+     "hang": 503,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "family",
+     "nghia": "gia đình",
+     "vd": "My family lives in Hanoi.",
+     "hang": 172,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "friend",
+     "nghia": "bạn bè",
+     "vd": "He is my best friend.",
+     "hang": 208,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "enjoy",
+     "nghia": "thích thú",
+     "vd": "I enjoy music.",
+     "hang": 504,
+     "nhom": "1000 từ đầu"
+    }
+   ]
+  },
+  {
+   "so": 21,
+   "ten": "Bài 21: Tiền bạc, ngân hàng, thanh toán",
+   "doan": [
+    "Cô dạy các từ về tiền bạc: \"bank account\" (tài khoản ngân hàng), \"cash\" (tiền mặt), \"credit card\" (thẻ tín dụng), \"transfer\" (chuyển khoản), \"receipt\" (biên lai), \"tax\" (thuế). Ví dụ: \"Can I pay by card?\" (Tôi trả bằng thẻ được không?)",
+    "Khi thanh toán với khách nước ngoài: \"We accept cash and bank transfer.\" (Chúng tôi nhận tiền mặt và chuyển khoản.) \"Here is our bank account number.\" (Đây là số tài khoản của chúng tôi.) \"Please send the payment by Friday.\" (Vui lòng thanh toán trước thứ Sáu.) \"Would you like a receipt?\" (Bạn có cần biên lai không?)",
+    "Khi nhắc nợ lịch sự: \"This is a friendly reminder that the invoice is still unpaid.\" (Xin nhắc nhẹ là hóa đơn vẫn chưa được thanh toán.) Khi có sai sót: \"I think there is a mistake in the total.\" (Tôi nghĩ tổng tiền có sai sót.) Chữ \"friendly reminder\" làm lời nhắc nợ dịu đi rất nhiều.",
+    "Cả lớp đọc hội thoại. Khách: \"How can I pay?\" Bạn: \"You can pay by bank transfer.\" Khách: \"Do you give a receipt?\" Bạn: \"Yes, I'll send it by email.\" Khách: \"I've just sent the money.\" Bạn: \"Thank you. I'll check it now.\" Chữ \"I've just sent\" nghĩa là \"tôi vừa gửi xong\"."
+   ],
+   "bai_tap": "Viết 5 câu về cách bạn thu tiền: hình thức thanh toán, hạn thanh toán, gửi hóa đơn, nhắc nợ nhẹ, cảm ơn khi nhận tiền. Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "pay",
+     "nghia": "trả tiền",
+     "vd": "I will pay today.",
+     "hang": 220,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "money",
+     "nghia": "tiền",
+     "vd": "I need more money.",
+     "hang": 201,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "cash",
+     "nghia": "tiền mặt",
+     "vd": "We accept cash.",
+     "hang": 1339,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "card",
+     "nghia": "thẻ",
+     "vd": "Can I pay by card?",
+     "hang": 781,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "bank",
+     "nghia": "ngân hàng",
+     "vd": "The bank is closed.",
+     "hang": 627,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "transfer",
+     "nghia": "chuyển khoản",
+     "vd": "Please transfer the money.",
+     "hang": 1110,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "receipt",
+     "nghia": "biên lai",
+     "vd": "Keep the receipt.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "tax",
+     "nghia": "thuế",
+     "vd": "The price includes tax.",
+     "hang": 787,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "cost",
+     "nghia": "chi phí",
+     "vd": "The cost is high.",
+     "hang": 252,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "save",
+     "nghia": "tiết kiệm",
+     "vd": "I want to save money.",
+     "hang": 566,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "spend",
+     "nghia": "tiêu",
+     "vd": "Don't spend too much.",
+     "hang": 258,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "bill",
+     "nghia": "hóa đơn, tiền",
+     "vd": "Can I have the bill?",
+     "hang": 888,
+     "nhom": "1000 từ đầu"
+    }
+   ]
+  },
+  {
+   "so": 22,
+   "ten": "Bài 22: Nhà hàng, món ăn Việt, khẩu vị",
+   "doan": [
+    "Cô dạy gọi món. \"Can I see the menu, please?\" (Cho tôi xem thực đơn.) \"I'd like the chicken soup.\" (Tôi muốn súp gà.) \"What do you recommend?\" (Bạn gợi ý món nào?) Chữ \"recommend\" là \"gợi ý, giới thiệu\", rất hữu ích khi đi với khách.",
+    "Nói về khẩu vị: \"I don't eat spicy food.\" (Tôi không ăn cay.) \"I'm allergic to peanuts.\" (Tôi dị ứng đậu phộng.) \"Could you make it less sweet?\" (Làm bớt ngọt được không?) Khi no: \"I'm full, thank you.\" (Tôi no rồi, cảm ơn.)",
+    "Giới thiệu món Việt cho khách nước ngoài: \"Pho is a Vietnamese noodle soup with beef or chicken.\" (Phở là món nước có bánh phở và thịt bò hoặc gà.) \"Banh mi is a sandwich with meat, vegetables, and sauce.\" (Bánh mì là bánh kẹp thịt, rau và nước sốt.) \"It's a little spicy, but delicious.\" (Hơi cay nhưng ngon.)",
+    "Cả lớp đọc hội thoại. Phục vụ: \"Are you ready to order?\" Khách: \"Yes, I'll have the fried rice.\" Phục vụ: \"Anything to drink?\" Khách: \"A glass of iced tea, please.\" Phục vụ: \"Sure. Would you like dessert?\" Khách: \"No, thanks. Just the bill, please.\" Chữ \"Just the bill\" nghĩa là \"chỉ cần tính tiền\"."
+   ],
+   "bai_tap": "Giới thiệu bằng tiếng Anh 3 món ăn quê bạn cho một người nước ngoài: món gì, nguyên liệu chính, vị thế nào. Viết 3 câu rồi đọc to.",
+   "tu_vung": [
+    {
+     "tu": "menu",
+     "nghia": "thực đơn",
+     "vd": "May I see the menu?",
+     "hang": 2597,
+     "nhom": "2800 từ NGSL"
+    },
+    {
+     "tu": "order",
+     "nghia": "gọi món",
+     "vd": "Are you ready to order?",
+     "hang": 215,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "spicy",
+     "nghia": "cay",
+     "vd": "This soup is spicy.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "sweet",
+     "nghia": "ngọt",
+     "vd": "It's too sweet.",
+     "hang": 1781,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "fresh",
+     "nghia": "tươi",
+     "vd": "The fish is fresh.",
+     "hang": 1309,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "delicious",
+     "nghia": "ngon",
+     "vd": "The food is delicious.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "recommend",
+     "nghia": "gợi ý",
+     "vd": "What do you recommend?",
+     "hang": 1007,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "drink",
+     "nghia": "đồ uống",
+     "vd": "I'd like a cold drink.",
+     "hang": 655,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "breakfast",
+     "nghia": "bữa sáng",
+     "vd": "I have breakfast at seven.",
+     "hang": 1819,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "dinner",
+     "nghia": "bữa tối",
+     "vd": "Dinner is at eight.",
+     "hang": 1117,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "rice",
+     "nghia": "cơm, gạo",
+     "vd": "I eat rice every day.",
+     "hang": 2695,
+     "nhom": "2800 từ NGSL"
+    },
+    {
+     "tu": "vegetable",
+     "nghia": "rau",
+     "vd": "I like fresh vegetables.",
+     "hang": 2216,
+     "nhom": "2800 từ NGSL"
+    }
+   ]
+  },
+  {
+   "so": 23,
+   "ten": "Bài 23: Góp ý, phản hồi và nhờ giúp đỡ",
+   "doan": [
+    "Cô dạy cách góp ý lịch sự theo công thức \"khen trước, đề nghị sau\". \"I like your design. Maybe we could make the logo bigger.\" (Tôi thích thiết kế của bạn. Có lẽ ta làm logo to hơn.) Dùng \"maybe\" và \"could\" làm lời nói mềm, không bị cảm giác ra lệnh.",
+    "Khi nhờ giúp: \"Could you do me a favor?\" (Bạn giúp tôi một việc được không?) \"Would you mind checking this file?\" (Bạn có phiền xem tệp này không?) Trả lời nhận lời: \"Sure, no problem.\" Từ chối nhẹ: \"I'd love to, but I'm busy today.\" (Tôi muốn lắm nhưng hôm nay tôi bận.)",
+    "Khi nhận góp ý: \"Thanks for your feedback.\" (Cảm ơn góp ý của bạn.) \"That's a good point. I'll fix it.\" (Ý hay đấy. Tôi sẽ sửa.) Khi cần làm rõ: \"Could you give me an example?\" (Bạn cho tôi ví dụ được không?) Nhận góp ý tử tế cũng là kỹ năng giao tiếp.",
+    "Cả lớp đọc theo cặp. A: \"Could you look at my report?\" B: \"Sure. It's clear, but the last page is a bit long.\" A: \"Thanks. Should I shorten it?\" B: \"Yes, maybe half a page.\" A: \"Good idea. I'll do it today.\" Cụm \"a bit\" nghĩa là \"hơi\", nhẹ hơn \"too\" (quá)."
+   ],
+   "bai_tap": "Nghĩ về một việc đồng nghiệp hoặc bạn làm chưa tốt. Viết 3 câu góp ý theo công thức khen trước, đề nghị sau, dùng \"maybe\" hoặc \"could\". Đọc to.",
+   "tu_vung": [
+    {
+     "tu": "help",
+     "nghia": "giúp đỡ",
+     "vd": "Can you help me?",
+     "hang": 133,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "feedback",
+     "nghia": "phản hồi",
+     "vd": "Thanks for the feedback.",
+     "hang": null,
+     "nhom": "ngoài NGSL"
+    },
+    {
+     "tu": "improve",
+     "nghia": "cải thiện",
+     "vd": "We can improve the design.",
+     "hang": 508,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "change",
+     "nghia": "thay đổi",
+     "vd": "Please change the date.",
+     "hang": 113,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "check",
+     "nghia": "kiểm tra",
+     "vd": "Please check the file.",
+     "hang": 580,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "fix",
+     "nghia": "sửa",
+     "vd": "I will fix it today.",
+     "hang": 973,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "mistake",
+     "nghia": "lỗi",
+     "vd": "I made a mistake.",
+     "hang": 1152,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "clear",
+     "nghia": "rõ ràng",
+     "vd": "Your report is clear.",
+     "hang": 369,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "favor",
+     "nghia": "việc nhờ vả",
+     "vd": "Could you do me a favor?",
+     "hang": 1134,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "busy",
+     "nghia": "bận",
+     "vd": "I'm busy today.",
+     "hang": 1233,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "mind",
+     "nghia": "phiền",
+     "vd": "Would you mind waiting?",
+     "hang": 341,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "thank",
+     "nghia": "cảm ơn",
+     "vd": "I want to thank you.",
+     "hang": 244,
+     "nhom": "500 từ đầu"
+    }
+   ]
+  },
+  {
+   "so": 24,
+   "ten": "Bài 24: Ôn tập và tự giới thiệu 3 phút",
+   "doan": [
+    "Bài cuối cô cùng các bạn ôn tập. Một bài tự giới thiệu 3 phút có 5 phần: bạn là ai, công việc bạn làm, điều bạn làm tốt, kế hoạch sắp tới, lời kết. Mẫu mở đầu: \"Hello, my name is Minh. I run a small shop that sells office supplies in Ho Chi Minh City.\" (Xin chào, tôi là Minh. Tôi có một cửa hàng nhỏ bán văn phòng phẩm ở TP. Hồ Chí Minh.)",
+    "Phần giữa: \"I have been doing this for five years. My customers are schools and small companies. I'm proud of our fast delivery and fair prices.\" (Tôi làm việc này năm năm. Khách của tôi là trường học và công ty nhỏ. Tôi tự hào vì giao nhanh và giá hợp lý.) Chú ý \"I have been doing\" nghĩa là \"tôi đã và đang làm\" bao lâu rồi.",
+    "Phần kế hoạch và lời kết: \"Next year, I'm going to open a second shop and sell online. I'd love to work with partners from other countries. Thank you for listening.\" (Năm sau, tôi sẽ mở cửa hàng thứ hai và bán online. Tôi mong hợp tác với đối tác nước ngoài. Cảm ơn đã lắng nghe.)",
+    "Bài kiểm tra nhỏ của cô, trả lời bằng tiếng Anh. Một: Bạn làm nghề gì? Hai: Bạn muốn nói điều gì khi khách mặc cả? Ba: Bạn nói gì khi chưa nghe rõ trong cuộc họp? Bốn: Bạn nhắc nợ nhẹ nhàng thế nào? Năm: Bạn mở chuyện với người mới quen ra sao? Trả lời được cả năm câu là bạn đã vững trình độ B1 cơ bản."
+   ],
+   "bai_tap": "Viết và đọc to bài tự giới thiệu 3 phút theo 5 phần ở đoạn 1-3. Đọc ba lần, lần cuối không nhìn giấy. Thu âm lại bằng điện thoại và nghe lại xem chỗ nào còn vấp.",
+   "tu_vung": [
+    {
+     "tu": "introduce",
+     "nghia": "giới thiệu",
+     "vd": "Let me introduce myself.",
+     "hang": 772,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "experience",
+     "nghia": "kinh nghiệm",
+     "vd": "I have a lot of experience.",
+     "hang": 264,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "customer",
+     "nghia": "khách hàng",
+     "vd": "Our customers are happy.",
+     "hang": 487,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "service",
+     "nghia": "dịch vụ",
+     "vd": "We offer good service.",
+     "hang": 223,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "proud",
+     "nghia": "tự hào",
+     "vd": "I'm proud of my team.",
+     "hang": 1890,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "goal",
+     "nghia": "mục tiêu",
+     "vd": "My goal is simple.",
+     "hang": 856,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "future",
+     "nghia": "tương lai",
+     "vd": "I think about the future.",
+     "hang": 370,
+     "nhom": "500 từ đầu"
+    },
+    {
+     "tu": "success",
+     "nghia": "thành công",
+     "vd": "Success takes time.",
+     "hang": 725,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "improve",
+     "nghia": "cải thiện",
+     "vd": "I want to improve my English.",
+     "hang": 508,
+     "nhom": "1000 từ đầu"
+    },
+    {
+     "tu": "partner",
+     "nghia": "đối tác",
+     "vd": "We look for partners.",
+     "hang": 1136,
+     "nhom": "2000 từ đầu"
+    },
+    {
+     "tu": "confident",
+     "nghia": "tự tin",
+     "vd": "I feel more confident now.",
+     "hang": 2218,
+     "nhom": "2800 từ NGSL"
+    },
+    {
+     "tu": "review",
+     "nghia": "ôn lại",
+     "vd": "Let's review the lessons.",
+     "hang": 730,
+     "nhom": "1000 từ đầu"
+    }
+   ]
+  }
+ ],
+ "nguon_mo": [
+  "Từ vựng: thứ hạng phổ biến theo New General Service List 1.2 (Browne, Culligan & Phillips), CC BY-SA 4.0, newgeneralservicelist.com",
+  "Bài nghe: VOA Learning English, Let's Learn English - Level 1, phạm vi công cộng, learningenglish.voanews.com"
+ ]
+}

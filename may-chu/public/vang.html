@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Người vắng học</title>
+<style>
+body{margin:0;background:#f6f1e7;color:#2a2118;font-family:'Times New Roman',Times,serif;font-size:18px}
+main{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:24px;margin:6px 0 4px}p.nho{color:#6d5f4f;font-size:15px;margin:4px 0 12px}
+input,select,button{font:inherit;min-height:44px;padding:6px 12px;border-radius:10px;border:1px solid #cdbf9f;background:#fffdf8;color:inherit}
+button{background:#2a3f5c;color:#fff;border:0;cursor:pointer;font-weight:bold}
+button.phu{background:#ffd36b;color:#2b1d08}
+.hang{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.the{background:#fffdf8;border:1px solid #e2d6c0;border-radius:12px;padding:10px 14px;margin:0 0 10px}
+.the b{font-size:20px}.the .vang{float:right;font-weight:bold;color:#8a3a14}
+.the small{display:block;color:#6d5f4f;font-size:15px}
+.the .tn{margin-top:6px;width:100%;box-sizing:border-box;font-size:16px;min-height:60px}
+#loi{color:#a02a12;font-weight:bold}
+</style></head><body><main>
+<h1>Người vắng học</h1>
+<p class="nho">Trang riêng của chủ hệ thống. Cần khóa quản trị (QUAN_TRI_KEY). Khóa chỉ giữ trong tab này, đóng tab là mất.</p>
+<div class="hang">
+  <input id="khoa" type="password" placeholder="Khóa quản trị" autocomplete="off" style="flex:1;min-width:200px">
+  <label>Vắng quá <select id="ngay"><option>3</option><option selected>5</option><option>7</option><option>14</option><option>30</option></select> ngày</label>
+  <button id="xem">Xem danh sách</button>
+</div>
+<p id="loi"></p><p id="tong" class="nho"></p>
+<div id="ds"></div>
+<script>
+"use strict";
+(function () {
+  const $ = (i) => document.getElementById(i);
+  const TEN = { anh: "Tiếng Anh", duc: "Tiếng Đức", nga: "Tiếng Nga", trung: "Tiếng Trung", "phat-am": "Phát âm", "noi-tam": "Nội tâm", "suc-khoe": "Sức khỏe", khac: "Khác" };
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  try { $("khoa").value = sessionStorage.getItem("qt") || ""; } catch (e) { /* không có kho tạm */ }
+  function loiNhan(m) { $("loi").textContent = m || ""; }
+  function tin(m) {
+    const l = TEN[m.lop_cuoi] || "lớp học";
+    return "Chào bạn, mình thấy " + m.vang_ngay + " ngày nay bạn chưa vào học. Bạn đang dở " + l + (m.bai_cuoi ? " (" + m.bai_cuoi + ")" : "") + ". Mỗi ngày chỉ cần 10 phút thôi, bạn vào học tiếp nhé!";
+  }
+  async function xem() {
+    loiNhan(""); $("ds").innerHTML = ""; $("tong").textContent = "";
+    const khoa = $("khoa").value.trim();
+    if (!khoa) { loiNhan("Hãy nhập khóa quản trị."); return; }
+    try { sessionStorage.setItem("qt", khoa); } catch (e) { /* bỏ qua */ }
+    let r;
+    try { r = await fetch("/api/quan-tri/vang?ngay=" + $("ngay").value, { headers: { "X-Quan-Tri": khoa }, cache: "no-store" }); } catch (e) { loiNhan("Không nối được máy chủ."); return; }
+    if (r.status === 501) { loiNhan("Chưa bật: chủ hệ thống cần đặt khóa QUAN_TRI_KEY (xem DatQuanTri.bat)."); return; }
+    if (r.status === 401) { loiNhan("Sai khóa quản trị."); return; }
+    const j = await r.json().catch(() => null);
+    if (!j || !j.ok) { loiNhan("Lỗi từ máy chủ."); return; }
+    $("tong").textContent = "Đã ghi nhận " + j.tong + " người từng vào lớp. Vắng quá " + j.ngay + " ngày: " + j.vang.length + " người.";
+    $("ds").innerHTML = j.vang.map((m, i) =>
+      '<div class="the"><span class="vang">' + m.vang_ngay + ' ngày</span><b>' + esc(m.code) + '</b>' +
+      '<small>Lớp cuối: ' + esc(TEN[m.lop_cuoi] || "-") + (m.bai_cuoi ? " · " + esc(m.bai_cuoi) : "") + '</small>' +
+      '<textarea class="tn" id="t' + i + '" readonly>' + esc(tin(m)) + '</textarea>' +
+      '<div class="hang"><button class="phu" data-i="' + i + '">Chép lời nhắc</button></div></div>').join("") || '<p class="nho">Không ai vắng quá ' + j.ngay + " ngày. Tốt quá!</p>";
+    $("ds").querySelectorAll("button[data-i]").forEach((b) => { b.onclick = () => { const t = $("t" + b.dataset.i); t.select(); try { navigator.clipboard.writeText(t.value); } catch (e) { document.execCommand("copy"); } b.textContent = "Đã chép ✓"; }; });
+  }
+  $("xem").onclick = xem;
+  $("khoa").addEventListener("keydown", (e) => { if (e.key === "Enter") xem(); });
+})();
+</script>
+</main></body></html>

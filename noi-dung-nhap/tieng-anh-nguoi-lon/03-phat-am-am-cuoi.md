@@ -19,6 +19,20 @@ Luyện câu, đọc chậm, nhấn rõ âm cuối: "I need two books." "She wor
 ## Bài tập nhỏ
 Thu âm bạn đọc 3 câu ở Đoạn 4. Nghe lại và đánh dấu âm cuối nào bạn bị mất. Ngày mai đọc lại đúng những từ đó 10 lần.
 
+## Từ vựng cốt lõi
+- sound | âm, âm thanh | This sound is hard for me.
+- word | từ | Say the word again.
+- end | phần cuối | Don't forget the end of the word.
+- clear | rõ ràng | Please speak clearly.
+- listen | nghe | Listen and repeat.
+- repeat | lặp lại | Can you repeat that?
+- slow | chậm | Speak slowly, please.
+- practice | luyện tập | I practice every day.
+- voice | giọng nói | She has a nice voice.
+- speak | nói | Do you speak English?
+- mouth | miệng | Open your mouth a little.
+- mistake | lỗi | It's okay to make mistakes.
+
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js
   "ta-3": {

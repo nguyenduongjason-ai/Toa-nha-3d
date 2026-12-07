@@ -22,3 +22,10 @@
 **Cấm:** không thêm thư viện ngoài mà chưa hỏi (hiện chỉ dùng `three.min.js` cục bộ).
 
 **2026-11-08 (thử trên iPhone thật):** (1) Hai máy không thấy nhau: mọi người xuất hiện đúng một điểm (0, ROOM-5) nên chồng lên nhau, và vị trí chỉ gửi khi đã đi. Sửa: canh.js cho xuất hiện lệch ngẫu nhiên ±3 m quanh cửa thang (né vật cản), index.html gửi vị trí ngay khi nhận `welcome`. (2) Giao diện điện thoại rối: thêm khối `@media (max-width:640px)` (thanh trên một dòng, ẩn mô tả tầng, chat và bảng cố vấn né cột chọn tầng, rút chữ nút "Tòa Amway"/"Khu đô thị", "Cấp N · X điểm"). Đã thử 2 Chrome thật ở máy (thấy nhau đúng chỗ) và chụp cỡ iPhone. CHƯA deploy.
+
+**2026-11-13 (máy yếu + vào cửa, CHƯA deploy, chưa thử máy thật):**
+- `chat-luong.js` (MỚI, nạp trước canh.js): 3 mức hình Nhẹ/Vừa/Đẹp. Tự đoán theo máy (RAM, số nhân, tiết kiệm dữ liệu), máy giật thì `CL.ha()` tự hạ một bậc và nhớ ở `toanha_cl_auto`; người dùng chọn tay trong khung "Chất lượng hình" của hồ sơ (`toanha_cl`). `?q=low` ép Nhẹ. Mức Nhẹ vẽ 30 khung/giây.
+- `index.html`: màn hình chờ `#boot` (hàm `B(%,chữ)`, ẩn ở khung hình thứ 3); tạm dừng vẽ cảnh khi mở bài học/thang máy/hộp chào; hộp "Hôm nay bạn muốn làm gì?" (`#muonDlg`) sau hộp chào; mũi tên chỉ đường `chiDuong()` (`save.cd`: 0 cố vấn, 1 thang máy, 2 xong); điện thoại gom 5 liên kết vào nút "Đi tới nơi khác".
+- PWA: `manifest.webmanifest`, `sw.js` (chỉ đăng ký trên https; thư viện nặng lấy từ máy, trang và mã hỏi mạng trước; đổi `CACHE` khi thay three.min.js), `icon-192.png`, `icon-512.png`.
+- CHƯA làm: chế độ 2D nhẹ; cho phóng to chữ (đang `touch-action:none` + `user-scalable=no`, cần làm nút cỡ chữ riêng).
+- Nhân vật GLB (2 MB/thân) mặc định đang TẮT (`?nv=1`), nên không ảnh hưởng tải trang hiện tại. Hậu kỳ nặng đã tự tắt trên cảm ứng.

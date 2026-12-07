@@ -36,3 +36,9 @@ canh.js: `M()` nhận `nm`/`rm` (vân nổi/độ nhám), `sofa(...,vl)`, `world
 Muốn áp cho tầng khác: gọi `SanhDep.lam(S)` cuối nhánh tầng đó (cửa sổ tây bị bỏ ở health/beauty/relation thì tia nắng sai chỗ, cần sửa `tiaNang`).
 
 **Cấm:** đừng viết lại cả canh.js; sửa theo nhánh tầng.
+
+## Ngồi ghế (2026-11-13, XONG trên máy, CHƯA deploy, user chưa tự thử)
+- Lại gần sofa (sảnh, sắc đẹp, quan hệ), ghế hội trường (194 chỗ) hoặc đệm thiền (tầng Nội tâm, vườn, sức khỏe): hiện gợi ý, bấm E hoặc chạm gợi ý để ngồi; bấm E, chạm gợi ý hoặc đi tiếp để đứng dậy (ra phía trước, vướng thì thử sau/bên).
+- Mã: `seats[]` + `addSeat` rải trong `canh.js` (sofa(), cushion(), ghế hội trường); `ngoi*` ở `index.html` (mục "ngồi ghế"); tư thế: `animatePerson` (nhân vật khối), cờ `mv=-1` trong shader `chibi-nv.js`, động tác "Sit" trong `nhan-vat-glb.js` (GLB chưa xem thử). Cờ `userData.ngoi`.
+- Người khác thấy bạn ngồi KHÔNG qua máy chủ: bạn đứng im đúng tâm chỗ ngồi (sai số 0,03) thì máy họ tự vẽ là đang ngồi. Không đổi giao thức.
+- Chỗ đã có người ngồi thì không gợi ý cho người khác. Chụp thử: sofa sảnh + hội trường đạt; đứng dậy ra chỗ trống ở 3 ghế thử. Chưa thử điện thoại thật (chạm gợi ý), chưa thử nhiều người cùng ngồi.

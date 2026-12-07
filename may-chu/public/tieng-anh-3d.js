@@ -106,9 +106,12 @@ window.Lop3D = (function () {
   const clock = new THREE.Clock();
   let chay = true;
   document.addEventListener("visibilitychange", () => { chay = !document.hidden; if (chay) { clock.getDelta(); loop(); } });
-  function loop() {
+  let tr = 0;   // giới hạn ~30 khung/giây: người học chỉ cần cô/người dẫn cử động nhẹ, không cần 60
+  function loop(now) {
     if (!chay) return;
     requestAnimationFrame(loop);
+    if (now - tr < 30) return;
+    tr = now || 0;
     const t = clock.elapsedTime, dt = clock.getDelta();
     if (co) {
       co.rotation.y = 0.2 + Math.sin(t * 0.6) * 0.08;

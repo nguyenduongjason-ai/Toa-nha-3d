@@ -64,3 +64,6 @@
 - **Nối câu cô + tên bé:** đo thấy mỗi mp3 edge-tts có ~0.27 s lặng đầu và ~0.97 s lặng cuối -> chờ hơn 1 giây trước khi máy đọc tên. `tools/cat-lang-giong.py` cắt còn 0.04 s / 0.08 s (tự chạy trong TaoGiongTiengAnh.bat, ghi `am/.da-cat-lang`). Dấu nghỉ "-" trong trang tăng 350 -> 550 ms (giờ là nhịp nghỉ thật duy nhất). Giọng máy (speechSynthesis) được "mở khóa" ở lần chạm đầu (iPhone), tốc độ 0.95.
 - Các công cụ âm thanh chạy theo thứ tự: lam-to-giong -> can-bang-giong -> cat-lang-giong (cả 583 file đã qua đủ 3 bước). Khi chạy tay ngoài .bat cần `PYTHONUTF8=1` (không thì lỗi in chữ Việt).
 - Kiểm: npm test 53, e2e máy tính + điện thoại ĐẠT (có phần mở quà). CHƯA deploy.
+
+## Góc truyện (2026-11-15, CHƯA deploy)
+Nút "📚 Góc truyện" cạnh Góc TV: 36 truyện tranh song ngữ Anh–Việt cấp 1–2 từ Global Digital Library (chỉ truyện CC BY / CC BY-SA ở cả hai bản). Đọc từng trang: hình to, chữ Anh + chữ Việt (nút Ẩn/Hiện tiếng Việt), "🔊 Cô đọc" dùng giọng có sẵn của máy (khóa `txen:`/`txvi:` trong chuCuaKhoa), trang bìa + trang cuối ghi tác giả/giấy phép, "Đọc xong" lưu localStorage `truyen_da_doc`. Dữ liệu `public/tieng-anh/truyen/` (truyen.json + 15 MB webp), tải lại bằng `python -I tools/tai-truyen-gdl.py [số]`. Kiểm bằng `test/nguon-mo-e2e.mjs`. Chưa thử với bé, chưa nghe giọng; máy không có giọng Việt thì chỉ đọc phần tiếng Anh.
