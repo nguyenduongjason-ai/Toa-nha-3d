@@ -472,7 +472,10 @@ var KDT = (function () {
     KDT.roundabout = { x: rb[0], z: rb[1] };
 
     // ---- Tòa nhà Amway (hệ thống 7Well), file kdt-amway.js; không dùng rnd nên không đổi bố cục nhà ----
-    if (KDT.buildAmway) KDT.buildAmway({ T: T, world: world, L: L, lay: lay, canvasTex: canvasTex, flatRect: flatRect, obb: obb, kout: kout, mkPaving: mkPaving, glowMats: KDT.glowMats, mats: mats });
+    // 2026-12-08: ẩn Tòa nhà Amway theo yêu cầu của chủ dự án. Muốn hiện lại thì đổi AN_AMWAY thành false.
+    const AN_AMWAY = true;
+    if (!AN_AMWAY && KDT.buildAmway) KDT.buildAmway({ T: T, world: world, L: L, lay: lay, canvasTex: canvasTex, flatRect: flatRect, obb: obb, kout: kout, mkPaving: mkPaving, glowMats: KDT.glowMats, mats: mats });
+    else { const f = [-0.78, 0.62], l = Math.hypot(f[0], f[1]); f[0] /= l; f[1] /= l; const th = Math.atan2(f[0], f[1]); kout(185, -128, th, 22, 17); kout(185 + f[0] * 25, -128 + f[1] * 25, th, 25, 17); }   // giữ trống lô đất cũ, không đổi bố cục phần còn lại
     // ---- Sở thú của bé (kdt-so-thu.js): phía nam đường vòng, ngoài vùng nhà phố, không dùng rnd ----
     if (KDT.buildHouse) KDT.buildHouse({ T: T, world: world, canvasTex: canvasTex });      // nội thất nhà phố (không dùng rnd)
     if (KDT.buildZoo) KDT.buildZoo({ T: T, world: world, L: L, lay: lay, canvasTex: canvasTex, obb: obb, kout: kout, mats: mats });

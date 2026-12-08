@@ -128,7 +128,7 @@
   }
 
   // ---------- tham quan tự động ----------
-  const tour = { on: false, i: 0, t: 0, ids: ["toan-canh", "ho-boi", "cau-lac-bo", "thap", "so-thu", "amway", "cho", "duong-chay", "ho-giua", "nha-pho", "toan-canh"] };
+  const tour = { on: false, i: 0, t: 0, ids: ["toan-canh", "ho-boi", "cau-lac-bo", "thap", "so-thu", "cho", "duong-chay", "ho-giua", "nha-pho", "toan-canh"] };   // 2026-12-08: bỏ điểm dừng Tòa nhà Amway (đang ẩn)
   function startTour() { if (mode !== "orbit") return; tour.on = true; tour.i = 0; tour.t = 0; $("btnTour").classList.add("on"); $("btnTour").textContent = "Dừng tham quan"; tourGo(); }
   function tourGo() { const id = tour.ids[tour.i]; const keep = tour.on; selectZone(id); tour.on = keep; $("btnTour").classList.add("on"); $("btnTour").textContent = "Dừng tham quan"; }
   function cancelTour() { if (!tour.on) return; tour.on = false; $("btnTour").classList.remove("on"); $("btnTour").textContent = "Tham quan tự động"; }
@@ -494,7 +494,7 @@
 
   // ---------- địa điểm, địa chỉ, dẫn đường ----------
   const fold = (s) => String(s).toLowerCase().replace(/đ/g, "d").normalize("NFD").replace(/[̀-ͯ]/g, "");
-  const GROUPS = [["Học tập", ["thap"]], ["Gia đình và trẻ em", ["so-thu"]], ["Kinh doanh Amway · hệ thống 7Well", ["amway"]], ["Mua sắm", ["cho"]], ["Thể thao và sức khỏe", ["ho-boi", "duong-chay"]], ["Sinh hoạt chung", ["cau-lac-bo"]], ["Cảnh quan", ["ho-giua"]], ["Nhà ở", ["nha-pho"]]];
+  const GROUPS = [["Học tập", ["thap"]], ["Gia đình và trẻ em", ["so-thu"]], ["Mua sắm", ["cho"]], ["Thể thao và sức khỏe", ["ho-boi", "duong-chay"]], ["Sinh hoạt chung", ["cau-lac-bo"]], ["Cảnh quan", ["ho-giua"]], ["Nhà ở", ["nha-pho"]]];
   const nav = { on: false, x: 0, z: 0, name: "", beam: null, mat: null, arrived: false };
   const addrTags = []; let addrNear = [], addrN = 0;
   function makeBeam() {
