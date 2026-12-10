@@ -32,3 +32,16 @@ Viết 5 câu bạn muốn nói trong một buổi họp thật của mình: 1 c
 - summary | bản tóm tắt | Please send me a summary.
 - deadline | hạn chót | The deadline is Friday.
 - result | kết quả | The result is very good.
+- purpose | mục đích | What is the purpose of today's meeting?
+- mean | có ý | Do you mean we should wait?
+- add | bổ sung | Could I add something here?
+- point | ý kiến | You made a good point earlier.
+- note | ghi chép | I'll take notes during the meeting.
+- vote | bỏ phiếu | Can we vote on this proposal?
+- option | phương án | Let's look at the other options.
+- decision | quyết định | We need a decision by Friday.
+- agenda | chương trình họp | What's first on the agenda today?
+- raise | nêu ra | Could I raise one more issue?
+- mention | đề cập | Did anyone mention the new deadline?
+- action | hành động | What action should we take next?
+- record | ghi lại | Please record the decision in the minutes.

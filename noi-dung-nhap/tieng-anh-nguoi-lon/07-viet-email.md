@@ -32,6 +32,19 @@ Viết một email 4 đến 5 câu trả lời một khách hỏi giá, dùng í
 - request | yêu cầu | We received your request.
 - please | làm ơn, vui lòng | Please check the file.
 - thank | cảm ơn | Thank you for your time.
+- dear | kính gửi | Write Dear Ms. Lee at the top.
+- subject | tiêu đề thư | Please put the order number in the subject.
+- file | tệp | The file is attached to this email.
+- write | viết | I am writing about your order.
+- address | địa chỉ | Could you confirm your email address?
+- copy | bản sao | Please send me a copy too.
+- forward | chuyển tiếp | Can you forward the email to Lan?
+- greeting | lời chào | Start your email with a greeting.
+- formal | trang trọng | Use a formal greeting in this email.
+- document | tài liệu | Please read the attached document.
+- detail | thông tin chi tiết | The details are in the email below.
+- catalogue | danh mục sản phẩm | Could you send us your latest catalogue?
+- below | bên dưới | Please see the information below.
 
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js

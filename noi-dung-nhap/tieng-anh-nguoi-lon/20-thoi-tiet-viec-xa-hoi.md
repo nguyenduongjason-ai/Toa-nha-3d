@@ -32,3 +32,16 @@ Chuẩn bị 4 câu để mở chuyện với một người nước ngoài mớ
 - family | gia đình | My family lives in Hanoi.
 - friend | bạn bè | He is my best friend.
 - enjoy | thích thú | I enjoy music.
+- cloud | mây | There isn't a cloud in the sky.
+- warm | ấm | It's still warm for this time of year.
+- cool | mát | The weather was cool this morning.
+- wind | gió | The wind is getting stronger now.
+- storm | cơn bão | Did you hear the storm last night?
+- beautiful | đẹp | It was a beautiful day for a walk.
+- season | mùa | What's your favourite season here?
+- outdoors | ngoài trời | Do you like spending time outdoors?
+- forecast | dự báo | The forecast says it'll rain this afternoon.
+- prefer | thích hơn | I prefer walking when it's cool.
+- really | thật à | Really? Did you go there last weekend?
+- interesting | thú vị | That sounds really interesting to me.
+- special | đặc biệt | Did you do anything special on Sunday?

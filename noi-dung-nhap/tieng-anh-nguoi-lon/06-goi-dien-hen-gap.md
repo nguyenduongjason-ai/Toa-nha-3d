@@ -32,6 +32,19 @@ Tự đóng hai vai, viết một cuộc gọi 6 câu: chào, xin gặp một ng
 - arrange | sắp xếp | Let's arrange a time to meet.
 - confirm | xác nhận | I'm calling to confirm our meeting.
 - speak | nói chuyện | May I speak to Mr. Nam?
+- ring | reo | I heard the phone ring.
+- hold | giữ máy | Could you hold for a moment?
+- spell | đánh vần | Could you spell your name?
+- say | nói | Could you say that again?
+- again | lại | Please try again after lunch.
+- hear | nghe thấy | I can hear you now.
+- line | đường dây | Please stay on the line.
+- appointment | cuộc hẹn | I have an appointment at ten.
+- schedule | xếp lịch | Can we schedule a call for Monday?
+- cancel | hủy | I need to cancel our appointment.
+- later | sau | Can I call you later?
+- convenient | thuận tiện | Is Monday afternoon convenient for you?
+- afternoon | buổi chiều | Are you free this afternoon?
 
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js

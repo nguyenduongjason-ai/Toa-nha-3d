@@ -32,6 +32,19 @@ Chọn 3 món hàng bạn bán hoặc hay mua. Với mỗi món, viết một c�
 - total | tổng cộng | The total is two million dong.
 - cheap | rẻ | This one is cheap.
 - expensive | đắt | That is too expensive.
+- quotation | bảng báo giá | Can you send me a quotation?
+- invoice | hóa đơn | The invoice shows the total cost.
+- stock | hàng có sẵn | Do you have any in stock?
+- piece | chiếc | Each piece costs five dollars.
+- unit | đơn vị hàng | We sell these by the unit.
+- quantity | số lượng | What quantity do you need?
+- size | cỡ | What size would you like?
+- color | màu sắc | What color do you want?
+- package | gói hàng | The package contains ten notebooks.
+- purchase | mua | You can purchase these online.
+- dollar | đô la | It costs five dollars each.
+- sale | đợt giảm giá | The sale ends on Friday.
+- exact | chính xác | What is the exact price?
 
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js

@@ -68,7 +68,7 @@ test("cookie: đọc lại được; sửa tên/phiên-bản/hạn hoặc đổi
   assert.equal(await docPhienTk(env, "tk=" + c, now + 31 * 86400e3), null);
   assert.equal(await docPhienTk({ PHIEN_KEY: "z".repeat(32) }, "tk=" + c, now), null);
   assert.equal(await docPhien(env, "diem=" + c, now), null);   // dán cookie tk vào chỗ cookie hệ điểm: không nhận
-  assert.equal(await docPhien(env, "tk=" + c, now), "TK-ABCDEFGHJK");
+  assert.equal(await docPhien(env, "tk=" + c, now), null);   // chữ ký đúng nhưng không hỏi được tài khoản (không có thật): không nhận
 });
 
 test("chưa cấu hình thì tắt hẳn", async () => {
@@ -138,8 +138,19 @@ test("khóa sau 10 lần sai: mật khẩu đúng cũng phải đợi", async ()
   let cuoi;
   for (let i = 0; i < 10; i++) cuoi = await X.goi("dang-nhap", { ten_dn: "anh.ba", mat_khau: "thu so " + i });
   assert.equal(cuoi.status, 429);
+  assert.equal((await X.goi("dang-nhap", { ten_dn: "anh.ba", mat_khau: "dung roi day 1" })).status, 429, "IP dò sai phải đợi");
+  // Chủ thật ở IP khác vẫn vào được: người lạ không khóa được tài khoản của người khác.
   const Y = trinhDuyet(env, "7.7.7.7");
-  assert.equal((await Y.goi("dang-nhap", { ten_dn: "anh.ba", mat_khau: "dung roi day 1" })).status, 429);
+  assert.equal((await Y.goi("dang-nhap", { ten_dn: "anh.ba", mat_khau: "dung roi day 1" })).ok, true);
+});
+
+test("dò phân tán từ nhiều IP: 100 lần sai thì khóa cả tài khoản", async () => {
+  const env = moiTruong();
+  await trinhDuyet(env).goi("dang-ky", { ten_dn: "chi.tu", mat_khau: "dung roi day 2" });
+  let cuoi;
+  for (let i = 0; i < 100; i++) cuoi = await trinhDuyet(env, "10.0." + Math.floor(i / 9) + "." + i).goi("dang-nhap", { ten_dn: "chi.tu", mat_khau: "sai " + i });
+  assert.equal(cuoi.status, 429);
+  assert.equal((await trinhDuyet(env, "9.9.9.9").goi("dang-nhap", { ten_dn: "chi.tu", mat_khau: "dung roi day 2" })).status, 429);
 });
 
 test("mỗi IP tạo tối đa 5 tài khoản mỗi giờ", async () => {
@@ -174,8 +185,52 @@ test("chủ hệ thống đặt lại mật khẩu; người dùng xóa được
   const vao = await A.goi("dang-nhap", { ten_dn: "chu.tu", mat_khau: r.mk_tam });
   assert.equal(vao.ok, true);
   assert.equal(vao.can_doi, true, "buộc đổi mật khẩu tạm");
+  assert.equal((await A.goi("luu", { ban_luu: { xp: 1 } })).status, 403, "mật khẩu tạm: máy chủ chặn mọi việc trừ đổi mật khẩu");
+  assert.equal((await A.goi("xoa", { mat_khau: r.mk_tam })).status, 403);
+  assert.equal((await A.goi("doi-mat-khau", { mat_khau: r.mk_tam, mat_khau_moi: "mat khau moi 22" })).ok, true);
   assert.equal((await A.goi("xoa", { mat_khau: "sai" })).status, 401);
-  assert.equal((await A.goi("xoa", { mat_khau: r.mk_tam })).ok, true);
+  assert.equal((await A.goi("xoa", { mat_khau: "mat khau moi 22" })).ok, true);
   assert.equal((await A.goi("toi")).dang_nhap, false);
-  assert.equal((await A.goi("dang-ky", { ten_dn: "chu.tu", mat_khau: "lam lai tu dau 1" })).ok, true, "tên được dùng lại sau khi xóa");
+  assert.equal((await A.goi("dang-ky", { ten_dn: "chu.tu", mat_khau: "lam lai tu dau 1" })).status, 409, "tên của tài khoản đã xóa không cấp lại");
+});
+
+test("đổi mật khẩu / đăng xuất mọi máy: cookie cũ hết dùng ở sổ ghi và Phòng kết nối; xóa tài khoản xóa dữ liệu ở các sổ khác", async () => {
+  const goiDen = [];
+  const ghi = (ten) => ({ idFromName: (n) => n, get: (n) => ({ fetch: async (u, init) => { goiDen.push([ten, n, JSON.parse(init.body)]); return new Response('{"ok":true}'); } }) });
+  const env = moiTruong({ SU_KIEN: ghi("so"), DANH_BA: ghi("danh_ba"), BANG_TIN: ghi("bang_tin") });
+  const A = trinhDuyet(env);
+  const dk = await A.goi("dang-ky", { ten_dn: "lan.hoa", mat_khau: "mat khau dai 77" });
+  const cu = A.cookie();
+  assert.equal(await docPhien(env, cu), dk.id);
+  assert.ok((await A.goi("doi-mat-khau", { mat_khau: "mat khau dai 77", mat_khau_moi: "mat khau dai 88" })).ok);
+  assert.equal(await docPhien(env, cu), null, "máy cũ (cookie trước khi đổi mật khẩu) bị đẩy ra");
+  assert.equal(await docPhien(env, A.cookie()), dk.id);
+  assert.ok((await A.goi("xoa", { mat_khau: "mat khau dai 88" })).ok);
+  assert.deepEqual(goiDen.map(([t, n, b]) => [t, n, b.op]), [["so", "u:" + dk.id, "xoa"], ["danh_ba", "chung", "xoa"], ["bang_tin", "chung", "xoa_nguoi"]]);
+  assert.equal(goiDen[1][2].code, dk.id);
+  assert.equal(goiDen[2][2].ma, dk.id);
+});
+
+test("xóa tài khoản: sổ nào lỗi thì chưa xóa (bấm lại được); mật khẩu tạm không dùng được ở sổ khác", async () => {
+  let hong = true;
+  const so = { idFromName: (n) => n, get: () => ({ fetch: async () => new Response(JSON.stringify(hong ? { ok: false, loi: "ban" } : { ok: true })) }) };
+  const env = moiTruong({ SU_KIEN: so });
+  const A = trinhDuyet(env);
+  const dk = await A.goi("dang-ky", { ten_dn: "minh.tu", mat_khau: "mat khau dai 55" });
+  const r1 = await A.goi("xoa", { mat_khau: "mat khau dai 55" });
+  assert.equal(r1.status, 503);
+  assert.equal((await A.goi("toi")).dang_nhap, true, "tài khoản còn nguyên");
+  hong = false;
+  assert.equal((await A.goi("xoa", { mat_khau: "mat khau dai 55" })).ok, true);
+  assert.equal((await A.goi("toi")).dang_nhap, false);
+
+  const B = trinhDuyet(env);
+  await B.goi("dang-ky", { ten_dn: "tam.thoi", mat_khau: "mat khau dai 66" });
+  const url = new URL("https://toa.test/api/quan-tri/tai-khoan");
+  const tam = await (await xuLyQuanTriTaiKhoan(new Request(url, { method: "POST", headers: { "X-Quan-Tri": "q".repeat(20) }, body: JSON.stringify({ op: "dat_lai", ten_dn: "tam.thoi" }) }), env)).json();
+  const vao = await B.goi("dang-nhap", { ten_dn: "tam.thoi", mat_khau: tam.mk_tam });
+  assert.equal(await docPhien(env, B.cookie()), null, "mật khẩu tạm: sổ ghi, Phòng kết nối chưa nhận");
+  await B.goi("doi-mat-khau", { mat_khau: tam.mk_tam, mat_khau_moi: "mat khau dai 67" });
+  assert.equal(await docPhien(env, B.cookie()), vao.id);
+  assert.ok(dk.id);
 });

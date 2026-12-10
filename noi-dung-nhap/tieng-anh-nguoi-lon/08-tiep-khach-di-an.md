@@ -32,6 +32,19 @@ Thanh toán: "Can we have the bill, please?" "It's my treat." (Để tôi mời.
 - share | chia sẻ, ăn chung | Let's share these dishes.
 - bill | hóa đơn | Can we have the bill, please?
 - favourite | yêu thích nhất | What is your favourite food?
+- guest | khách mời | We have two guests for lunch.
+- host | chủ nhà | Our host ordered lunch for everyone.
+- table | bàn | Could we have a table for four?
+- seat | chỗ ngồi | Please take a seat by the window.
+- join | tham gia cùng | Would you like to join us?
+- try | thử | Would you like to try some soup?
+- water | nước | Could we have some water?
+- glass | ly | May I have a glass of water?
+- treat | mời, trả tiền | Let me treat you to lunch.
+- welcome | chào đón | We are happy to welcome you.
+- serve | phục vụ | They serve lunch until two.
+- choose | chọn | You can choose any dish.
+- lovely | rất dễ chịu | We had a lovely lunch together.
 
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js

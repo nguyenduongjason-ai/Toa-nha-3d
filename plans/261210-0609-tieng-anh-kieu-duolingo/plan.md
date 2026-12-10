@@ -51,6 +51,7 @@ Mỗi giai đoạn xong là dùng được ngay, không phải chờ giai đoạ
 - AI soạn nghĩa và câu ví dụ; một AI khác hãng soát chéo; chạy lại `xay-tieng-anh-nguoi-lon.py`.
 - Tiêu chí đạt: mỗi bài đủ 25 từ, không trùng từ giữa các bài trừ khi cố ý ôn; bước Từ vựng trên trang vẫn chạy; phép thử nguồn mở đạt.
 - Giao: agy soạn (việc dài, nhiều tệp), Codex soát chéo, Claude kiểm và chạy lại công cụ.
+- Tiến độ 2026-12-10: XONG. Codex thêm 13 từ mỗi bài thẳng vào 24 tệp .md (không qua `tools/them-tu-vung-ngsl.py`, công cụ đó chỉ có bài 1-12 và sẽ ghi đè về 12 từ nếu chạy lại). 600 dòng, 553 từ khác nhau (42 từ lặp có sẵn từ trước, phần lớn ở bài 24 ôn tập), 37 từ mới ngoài NGSL. Claude (khác hãng) soát chéo 312 dòng mới: 3 lỗi, đã sửa (`plans/reports/261210-1145-soat-cheo-25-tu-moi-bai.md`).
 
 ### Giai đoạn 2: Màn làm bài kiểu Duolingo
 - Thêm một tệp dùng chung `public/luyen-tap.js` (máy chơi câu hỏi), để sau này lớp bé và các lớp khác dùng lại.
@@ -85,6 +86,7 @@ Mỗi giai đoạn xong là dùng được ngay, không phải chờ giai đoạ
 - Trên trang: thêm mục "Kho từ" cạnh con đường bài học, hiện số từ đã thuộc trên 2.000.
 - Tiêu chí đạt: đủ 1.000 từ đợt 1 có nghĩa và câu ví dụ đã soát; luyện tập Kho từ dùng chung `luyen-tap.js`; phép thử lịch ôn đạt.
 - Giao: agy soạn nghĩa theo đợt, Codex soát chéo, Claude ghép vào và kiểm.
+- Tiến độ 2026-12-10: XONG. Nguồn `noi-dung-nhap/tieng-anh-nguoi-lon/kho-tu-dot-1.tsv` (thứ hạng 1-1000) và `kho-tu-dot-2.tsv` (1001-2000), Codex điền nghĩa và câu ví dụ cho 1.726 từ; Claude soát chéo (đợt 1: 4 lỗi, đã sửa; đợt 2: 0 lỗi, Claude tự xem thêm 40 dòng ngẫu nhiên đều đúng; báo cáo `plans/reports/261210-1150-*` và `261210-1200-*`). Dựng bằng `tools/xay-kho-tu.py` (chạy SAU `xay-tieng-anh-nguoi-lon.py`) ra `public/tieng-anh-nguoi-lon/kho-tu.json`: 1.468 từ (bỏ 258 từ đã có trong khóa), 74 nhóm 20 từ. Luật ở `public/kho-tu.js` (Claude viết, 6 phép thử `test/kho-tu.test.js`): mỗi ngày 5/10/15 từ mới, từ mới 2 câu, từ ôn 1 câu, ôn tối đa 20 từ/lượt, lịch 1-3-7-14-30 ngày, "đã thuộc" khi mức nhớ ≥ 3, lịch ôn Kho từ tách khỏi lịch ôn câu bài học. Giao diện do Codex làm (khối "📚 Kho từ" trên con đường, màn "Từ mới hôm nay"). Tổng vốn từ của khóa: 553 từ cốt lõi + khoảng 200 từ trong bài + 1.468 từ Kho từ, khoảng 2.200 từ.
 
 ### Giai đoạn 5: Lưu theo tài khoản, bảng xếp hạng
 - Gắn `tai-khoan.js` vào trang người lớn (việc đã ghi trong hang-muc/06). Tiến độ, chuỗi, lịch ôn lưu lên máy chủ, gộp kiểu "lấy số lớn hơn" như lớp bé để học trên 2 máy không mất.

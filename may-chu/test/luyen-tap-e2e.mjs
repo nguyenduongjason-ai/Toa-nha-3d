@@ -151,6 +151,55 @@ try {
   const mobile = process.env.DT === "1";
   await send("Emulation.setDeviceMetricsOverride", { width: mobile ? 390 : 1100,
     height: mobile ? 844 : 800, deviceScaleFactor: mobile ? 2 : 1, mobile });
+  const lichBaiHoc = { "1-1-mau": { m: 2, h: "2099-01-01", t: 1 } };
+  await chay((on) => localStorage.setItem("tanl_tien_do", JSON.stringify({ on })), lichBaiHoc);
+  await moDuong("vong-1-1");
+  await cho(() => ev("document.querySelector('#khoTuThuoc')?.textContent.includes(' / ')"));
+  await bam('[data-moi="5"]');
+  assert.match(await ev("document.querySelector('#khoTuHomNay').textContent"), /còn 5 từ mới/);
+  await bam("#khoTu");
+  await cho(() => ev("document.querySelector('#khoTuMoi')?.textContent === 'Từ mới hôm nay'"));
+  assert.equal(await ev("document.querySelectorAll('.kho-tu-tu').length"), 5);
+  assert.match(await ev("document.querySelector('.kho-tu .nguon').textContent"), /New General Service List|NGSL/i);
+  const khoVuaManHinh = () => ev(`document.documentElement.scrollWidth <= innerWidth &&
+    [...document.querySelectorAll('.kho-tu button')].every(b => b.offsetHeight >= 44)`);
+  assert.equal(await khoVuaManHinh(), true);
+  await chup("kho-tu-tu-moi");
+  await bam("#batDauKho");
+  let soCauKho = 0;
+  for (let q = await cho(hienTai); q; q = await hienTai()) {
+    assert.ok(++soCauKho <= 11);
+    if (q.loai === "ghep_cap") {
+      for (const [en, vi] of q.cap) {
+        await bam(".lt-cap > :first-child button", en);
+        await bam(".lt-cap > :last-child button", vi);
+      }
+    } else {
+      await bam(".lt-lua", q.dung);
+      await bam(".lt-duoi .chinh", "Kiểm tra");
+    }
+    assert.equal(await ev("document.querySelector('.lt-duoi strong').textContent"), "Đúng rồi!", q.id);
+    await bam(".lt-duoi .chinh", "Tiếp tục");
+  }
+  await bam(".lt-duoi .chinh", "Về con đường");
+  const kiemKhoTu = async () => {
+    await cho(() => ev("document.querySelector('#khoTuThuoc')?.textContent.includes(' / ')"));
+    assert.match(await ev("document.querySelector('#khoTuThuoc').textContent"), /^Đã thuộc 0 \/ \d+ từ$/);
+    assert.equal(await ev("document.querySelector('#khoTuSoLieu .nho').textContent"), "Đã học 5 từ");
+    assert.match(await ev("document.querySelector('#khoTuHomNay').textContent"), /còn 0 từ mới · 0 từ cần ôn/);
+    assert.equal(await ev("document.querySelector('[data-moi=\"5\"]').getAttribute('aria-pressed')"), "true");
+    assert.deepEqual(await ev("JSON.parse(localStorage.getItem('tanl_tien_do')).on"), lichBaiHoc);
+    assert.equal(await ev("Number(document.querySelector('#diemHomNay').textContent)"), soCauKho + 5);
+    assert.equal(await khoVuaManHinh(), true);
+  };
+  await kiemKhoTu();
+  await chay(() => document.querySelector(".kho-tu").scrollIntoView({ block: "center" }));
+  await chup("kho-tu-con-duong");
+  await moDuong("vong-1-1");
+  await kiemKhoTu();
+  await bam("#khoTu");
+  await cho(() => ev("document.querySelector('#khoTuThongBao')?.textContent === 'Hôm nay đã học xong Kho từ. Mai quay lại nhé!'"));
+  await ev("localStorage.removeItem('tanl_tien_do')");
   const dieuHuong = await send("Page.navigate", { url: url + "?bai=1&luyen=1" });
   assert.ok(!dieuHuong.errorText, dieuHuong.errorText);
   const dau = await cho(hienTai);
@@ -226,11 +275,13 @@ try {
   assert.equal(cacLoai.size, 8);
   assert.equal(ds.length, tong + 1);
   assert.equal(await ev("document.querySelector('.lt h1').textContent"), "Xong phần!");
-  assert.match(await ev("document.querySelector('.lt-ket-qua').textContent"), new RegExp(`^${tong - 1}/${tong} câu đúng`));
+  // Câu nói theo được bỏ qua (không có micro) nên không tính đúng; câu sai ở lần đầu được làm lại đúng.
+  const soNoi = tong - maOn.size;
+  assert.match(await ev("document.querySelector('.lt-ket-qua').textContent"), new RegExp(`^${tong - soNoi}/${tong} câu đúng`));
   await chup("03-xong-phan");
   await bam(".lt-duoi .chinh", "Tiếp tục bài học");
   const td = await ev("JSON.parse(localStorage.getItem('tanl_tien_do')).luyen['1-1']");
-  assert.deepEqual({ tot: td.tot, tong: td.tong, lan: td.lan }, { tot: tong - 1, tong, lan: 1 });
+  assert.deepEqual({ tot: td.tot, tong: td.tong, lan: td.lan }, { tot: tong - soNoi, tong, lan: 1 });
   assert.deepEqual(await ev("JSON.parse(localStorage.getItem('tanl_bao_loi'))"), [dau.id]);
   assert.match(await ev("document.getElementById('luyen').textContent"), /Luyện tập phần 1.*✓/);
   await bam("#sau");

@@ -32,6 +32,19 @@ Ngày tháng: January, February, March, April, May, June, July, August, Septembe
 - half | một nửa, rưỡi | It's half past seven.
 - today | hôm nay | Today is Monday.
 - tomorrow | ngày mai | See you tomorrow.
+- count | đếm | Can you count to ten?
+- amount | số tiền | Please write the amount here.
+- more | nhiều hơn | This book costs more than that one.
+- first | thứ nhất | Today is my first day here.
+- second | thứ hai | My birthday is on May second.
+- day | ngày | What day is your birthday?
+- birthday | ngày sinh nhật | When is your birthday this year?
+- calendar | lịch | The date is on the calendar.
+- quarter | mười lăm phút | It is a quarter past six.
+- early | sớm | The store opens early on Mondays.
+- night | ban đêm | The train leaves at night.
+- past | qua | It is ten past nine.
+- zero | số không | My phone number starts with zero.
 
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js

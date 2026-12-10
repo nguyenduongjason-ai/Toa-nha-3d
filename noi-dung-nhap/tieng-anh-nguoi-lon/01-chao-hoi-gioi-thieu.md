@@ -32,6 +32,19 @@ Viết đoạn giới thiệu 4 câu của chính bạn theo mẫu ở Đoạn 4
 - call | gọi | Please call me Lan.
 - nice | dễ chịu, tốt | It is nice to see you again.
 - new | mới | I am new here.
+- hello | xin chào | Hello, my name is Lan.
+- teacher | giáo viên | My sister is a teacher.
+- engineer | kỹ sư | Nam is an engineer here.
+- student | học sinh | I am a new student.
+- city | thành phố | I live in this city.
+- country | đất nước | What country are you from?
+- shop | cửa hàng | I have a small shop.
+- owner | chủ | I am the shop owner.
+- small | nhỏ | I run a small business.
+- run | điều hành | I run a shop with Lan.
+- person | người | Are you the person from Hanoi?
+- where | ở đâu | Where do you live now?
+- who | ai | Who is your English teacher?
 
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js

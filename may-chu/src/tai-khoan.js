@@ -5,10 +5,12 @@
 // (nhân vật, điểm kinh nghiệm, tầng đã đến, bài đã học). KHÔNG giữ email, số điện thoại, địa chỉ IP.
 // Quên mật khẩu: dùng mã khôi phục (hiện MỘT lần lúc tạo tài khoản) hoặc nhờ chủ hệ thống đặt lại (/api/quan-tri/tai-khoan).
 // Phiên: cookie "tk" ký HMAC. Đổi mật khẩu / "đăng xuất mọi máy" = tăng phiên-bản trong tài khoản, mọi cookie cũ hết dùng
-// ở các thao tác tài khoản. (Sổ ghi học tập và Phòng kết nối chỉ kiểm chữ ký + hạn, không hỏi phiên-bản, để khỏi tốn thêm một lượt gọi.)
+// ở mọi nơi: thao tác tài khoản, sổ ghi học tập, Phòng kết nối, sổ người mời, bảng xếp hạng đều hỏi lại phiên-bản (phienTkSong / tenTk).
+// Xóa tài khoản: xóa hẳn dữ liệu (sổ ghi, tin và lời quan tâm ở Phòng kết nối, bảng xếp hạng) và giữ dấu "đã xóa" để tên đăng nhập
+// không bị người khác đăng ký lại rồi thừa hưởng sổ người mời cũ (soát bảo mật 2026-12-10).
 // Xu/chợ vẫn ở hệ điểm (src/diem.js), đăng nhập riêng ở "ô xu". Tài khoản tòa nhà KHÔNG đụng tới xu.
-import { ghiSai, conKhoa } from "./gioi-han.js";
-import { kiemNguoiMoi, ghiKhiDangKy, danhDauXoa } from "./cay-moi.js";   // sổ ai mời ai (chỉ ghi nhận, không xu)
+import { ghiSai, conKhoa, CUA_SO_SAI_MS } from "./gioi-han.js";
+import { kiemNguoiMoi, ghiKhiDangKy, danhDauXoa, tenDaXoaTrongCay } from "./cay-moi.js";   // sổ ai mời ai (chỉ ghi nhận, không xu)
 import { xoaKhoiBang, doiTenTrenBang } from "./xep-hang.js";   // bảng xếp hạng tuần lớp tiếng Anh (không xu)
 
 const enc = new TextEncoder();
@@ -17,6 +19,8 @@ export const LAP = 100_000;                 // số vòng PBKDF2 (mức tối đ
 export const PHIEN_GIAY = 30 * 86400;       // đăng nhập giữ 30 ngày (người dùng điện thoại ngại gõ lại)
 export const BAN_LUU_TOI_DA = 12000;        // số ký tự tối đa của bản lưu tiến độ
 export const DK_MOI_GIO = 5;                // số tài khoản tối đa mỗi địa chỉ IP mỗi giờ
+export const SAI_TK_TOI_DA = 100;           // mọi IP cộng lại: số lần sai mỗi tài khoản trong cửa sổ thì khóa (chống dò phân tán)
+const MUOI_GIA = "00".repeat(16);           // băm giả khi tên chưa có, để thời gian trả lời không lộ tên nào đã có
 const TEN_COOKIE = "tk";
 const CHU = "ABCDEFGHJKMNPQRSTVWXYZ23456789"; // bỏ I, L, O, U, 0, 1 cho khỏi nhầm khi chép tay
 const MAT_KHAU_YEU = new Set(["12345678", "123456789", "1234567890", "87654321", "password", "matkhau1", "matkhau123", "abcd1234", "qwerty123", "iloveyou", "11111111", "88888888", "00000000", "66666666", "12341234", "a1234567"]);
@@ -131,20 +135,39 @@ export class TaiKhoan {
     const tk = await st.get("tk");
     const hopLe = () => tk && tk.id === d.id && tk.ver === d.ver;
     const xemDuoc = () => ({ ok: true, id: tk.id, ten_dn: tk.ten_dn, ten: tk.ten, ver: tk.ver, can_doi: !!tk.can_doi, tao: tk.tao, ban_luu: tk.ban_luu || null, ban_luu_sua: tk.ban_luu_sua || 0 });
-    // Kiểm mật khẩu có khóa chống dò (10 lần sai trong 10 phút → khóa 15 phút, dùng chung hàm với gioi-han.js).
+    // Kiểm mật khẩu có khóa chống dò, dùng chung hàm với gioi-han.js:
+    //   theo cặp (tài khoản, IP): 10 lần sai trong 10 phút → khóa 15 phút cho riêng IP đó, nên người lạ không khóa được chủ thật;
+    //   theo tài khoản (mọi IP cộng lại): 100 lần sai → khóa 15 phút (dò từ rất nhiều IP).
+    // IP chỉ giữ dạng băm ngắn (d.ipk), tự bỏ khi hết hạn.
+    const ipk = typeof d.ipk === "string" && /^[0-9a-f]{16}$/.test(d.ipk) ? d.ipk : "-";
+    const docSai = async () => {
+      const theoIp = (await st.get("sai_ip")) || {};
+      for (const [k, s] of Object.entries(theoIp)) if (!conKhoa(s, now) && now - s.t > CUA_SO_SAI_MS) delete theoIp[k];
+      return { theoIp, khoa: Math.max(conKhoa(theoIp[ipk], now), conKhoa(await st.get("sai"), now)) };
+    };
     const thuMk = async (mk, truong = "bam", muoi = "muoi") => {
-      const k = conKhoa(await st.get("sai"), now);
-      if (k > 0) return { ok: false, loi: "khoa", con: k };
-      if (tk && tk[truong] && dungNhau(await bam(mk, tk[muoi], tk.lap || LAP), tk[truong])) { await st.delete("sai"); return { ok: true }; }
-      const s = ghiSai(await st.get("sai"), now);
-      await st.put("sai", s);
-      return conKhoa(s, now) > 0 ? { ok: false, loi: "khoa", con: conKhoa(s, now) } : { ok: false, loi: "sai" };
+      if ((await docSai()).khoa > 0) return { ok: false, loi: "khoa", con: (await docSai()).khoa };
+      const dung = !!(tk && tk[truong] && dungNhau(await bam(mk, tk[muoi], tk.lap || LAP), tk[truong]));
+      // Lúc băm (vài chục mili giây) yêu cầu khác có thể đã ghi bộ đếm: đọc lại bản mới nhất rồi mới sửa, không ghi đè.
+      const { theoIp, khoa } = await docSai();
+      if (khoa > 0) return { ok: false, loi: "khoa", con: khoa };
+      if (dung) {
+        delete theoIp[ipk];
+        await st.put("sai_ip", theoIp);
+        return { ok: true };
+      }
+      theoIp[ipk] = ghiSai(theoIp[ipk], now);
+      const chung = ghiSai(await st.get("sai"), now, SAI_TK_TOI_DA);
+      await st.put("sai_ip", theoIp);
+      await st.put("sai", chung);
+      const con = Math.max(conKhoa(theoIp[ipk], now), conKhoa(chung, now));
+      return con > 0 ? { ok: false, loi: "khoa", con } : { ok: false, loi: "sai" };
     };
     const datMk = async (mk) => { tk.muoi = muoiMoi(); tk.lap = LAP; tk.bam = await bam(mk, tk.muoi); };
     const datKp = async () => { const m = taoMa(12); tk.kp_muoi = muoiMoi(); tk.kp_bam = await bam(m, tk.kp_muoi); return m; };
 
     if (d.op === "tao") {
-      if (tk) return tl({ ok: false, loi: "da_co" });
+      if (tk || (await st.get("da_xoa"))) return tl({ ok: false, loi: "da_co" });   // tên của tài khoản đã xóa không cấp lại
       const tkm = { v: 1, id: "TK-" + taoMa(10), ten_dn: d.ten_dn, ten: d.ten, ver: 1, tao: now, sua: now, can_doi: false, ban_luu: d.ban_luu || null, ban_luu_sua: d.ban_luu ? now : 0 };
       tkm.muoi = muoiMoi(); tkm.lap = LAP; tkm.bam = await bam(d.mk, tkm.muoi);
       const m = taoMa(12); tkm.kp_muoi = muoiMoi(); tkm.kp_bam = await bam(m, tkm.kp_muoi);
@@ -152,13 +175,13 @@ export class TaiKhoan {
       return tl({ ok: true, id: tkm.id, ten_dn: tkm.ten_dn, ten: tkm.ten, ver: tkm.ver, ban_luu: tkm.ban_luu, ban_luu_sua: tkm.ban_luu_sua, ma_kp: hienMaKp(m) });
     }
     if (d.op === "vao") {
-      if (!tk) return tl({ ok: false, loi: "sai" });   // tên chưa có: không ghi gì, khỏi đẻ đối tượng rác
+      if (!tk) { await bam(d.mk, MUOI_GIA); return tl({ ok: false, loi: "sai" }); }   // tên chưa có: không ghi gì, khỏi đẻ đối tượng rác
       const r = await thuMk(d.mk);
       if (!r.ok) return tl(r);
       return tl(xemDuoc());
     }
     if (d.op === "khoi_phuc") {
-      if (!tk) return tl({ ok: false, loi: "sai" });
+      if (!tk) { await bam(String(d.ma_kp), MUOI_GIA); return tl({ ok: false, loi: "sai" }); }
       const r = await thuMk(chuanMaKp(d.ma_kp), "kp_bam", "kp_muoi");
       if (!r.ok) return tl(r);
       await datMk(d.mk);
@@ -174,11 +197,15 @@ export class TaiKhoan {
       tk.ver++; tk.can_doi = true; tk.sua = now;
       await st.put("tk", tk);
       await st.delete("sai");
+      await st.delete("sai_ip");
       return tl({ ok: true, ten_dn: tk.ten_dn, mk_tam: tam });
     }
     // Các thao tác dưới đây cần phiên hợp lệ (đúng id và phiên-bản).
     if (!hopLe()) return tl({ ok: false, loi: "phien" });
     if (d.op === "xem") return tl(xemDuoc());
+    if (d.op === "kiem") return tl({ ok: true, ten: tk.ten, can_doi: !!tk.can_doi });   // xác minh gọn cho các sổ khác
+    // Đang dùng mật khẩu tạm của chủ hệ thống: phải đổi mật khẩu trước khi làm việc khác.
+    if (tk.can_doi && d.op !== "doi_mk" && d.op !== "ra_het") return tl({ ok: false, loi: "can_doi" });
     if (d.op === "luu") {
       if (d.ban_luu !== undefined) { tk.ban_luu = d.ban_luu; tk.ban_luu_sua = now; }
       if (d.ten) tk.ten = d.ten;
@@ -209,7 +236,9 @@ export class TaiKhoan {
     if (d.op === "xoa") {
       const r = await thuMk(d.mk);
       if (!r.ok) return tl(r);
+      if (d.thu) return tl({ ok: true });   // chỉ kiểm mật khẩu: worker dọn dữ liệu ở các sổ khác xong mới xóa thật
       await st.deleteAll();
+      await st.put("da_xoa", now);
       return tl({ ok: true });
     }
     return tl({ ok: false, loi: "viec" });
@@ -242,11 +271,43 @@ async function goiTk(env, tenDn, body) {
   try { return await (await tkDo(env, tenDn).fetch("https://tk/", { method: "POST", body: JSON.stringify(body) })).json(); }
   catch { return { ok: false, loi: "may_chu" }; }
 }
-// Xác minh phiên còn hiệu lực và lấy tên hiển thị (cho bảng xếp hạng): {ok, ten} | {ok:false, ban:true nếu máy chủ bận}.
+// Xác minh phiên còn hiệu lực và lấy tên hiển thị: {ok, ten} | {ok:false, ban:true nếu máy chủ bận}.
+// Phiên đang dùng mật khẩu tạm (can_doi) cũng KHÔNG hợp lệ ở các sổ khác cho tới khi đổi mật khẩu.
 export async function tenTk(env, phien) {
-  const r = await goiTk(env, phien.ten_dn, { op: "xem", id: phien.id, ver: phien.ver });
-  if (r.ok) return { ok: true, ten: r.ten || "" };
-  return { ok: false, ban: r.loi === "may_chu" };
+  const r = await goiTk(env, phien.ten_dn, { op: "kiem", id: phien.id, ver: phien.ver });
+  if (r.ok && !r.can_doi) return { ok: true, ten: r.ten || "" };
+  return { ok: false, ban: r.loi === "may_chu", can_doi: !!r.can_doi };
+}
+// Đọc cookie VÀ hỏi tài khoản phiên còn hiệu lực không (đổi mật khẩu, đăng xuất mọi máy, xóa tài khoản thì hết).
+// Máy chủ tài khoản bận cũng coi như chưa đăng nhập (an toàn hơn là tin cookie cũ).
+// Trả { phien } (null nếu không hợp lệ) và ban = true nếu máy chủ tài khoản bận (nơi gọi trả 503 để trình duyệt thử lại).
+export async function phienTkSong(env, cookieHeader) {
+  const p = await docPhienTk(env, cookieHeader);
+  if (!p) return { phien: null, ban: false };
+  const r = await tenTk(env, p);
+  return { phien: r.ok ? p : null, ban: !!r.ban };
+}
+const bamIp = async (ip) => ip ? hex(await crypto.subtle.digest("SHA-256", enc.encode("tk-ip|" + ip))).slice(0, 16) : "";
+
+// Xóa dữ liệu của tài khoản ở các sổ khác (gọi TRƯỚC khi xóa tài khoản). Trả true khi mọi sổ đều xác nhận.
+// Mỗi sổ đặt dấu chặn theo mã tài khoản, nên lượt ghi đến muộn không tạo lại dữ liệu; gọi lại nhiều lần vẫn an toàn.
+async function xoaDuLieuKhac(env, tenDn, id) {
+  const goi = async (ten, ns, tenDo, body) => {
+    if (!ns) return true;
+    try {
+      const r = await (await ns.get(ns.idFromName(tenDo)).fetch("https://x/", { method: "POST", body: JSON.stringify(body) })).json();
+      if (!r.ok) console.error("xoa tai khoan: " + ten + " tra loi", r.loi);
+      return !!r.ok;
+    } catch (e) { console.error("xoa tai khoan: " + ten + " loi", String(e)); return false; }
+  };
+  const kq = [
+    await goi("so ghi", env.SU_KIEN, "u:" + id, { op: "xoa" }),
+    await goi("danh ba", env.DANH_BA, "chung", { op: "xoa", code: id }),
+    await goi("bang tin", env.BANG_TIN, "chung", { op: "xoa_nguoi", ma: id }),
+    await danhDauXoa(env, tenDn),
+    await xoaKhoiBang(env, id),
+  ];
+  return kq.every(Boolean);
 }
 
 export async function xuLyTaiKhoan(request, env, url) {
@@ -261,6 +322,7 @@ export async function xuLyTaiKhoan(request, env, url) {
   } else if (request.method !== "GET") return tra({ ok: false }, 405);
   const https = url.protocol === "https:";
   const ip = request.headers.get("CF-Connecting-IP") || "";
+  const ipk = await bamIp(ip);
   const phien = await docPhienTk(env, request.headers.get("Cookie"));
   const xoaCookie = { "set-cookie": cookieTk("", 0, https) };
   const datCookie = async (r) => ({ "set-cookie": cookieTk(await kyPhienTk(env, r), PHIEN_GIAY, https) });
@@ -290,10 +352,12 @@ export async function xuLyTaiKhoan(request, env, url) {
     const banLuu = b.ban_luu === undefined ? null : kiemBanLuu(b.ban_luu);
     if (b.ban_luu !== undefined && !banLuu) return tra({ ok: false, loi: "Dữ liệu tiến độ không hợp lệ." }, 400);
     // Người mời (tùy chọn): tên đăng nhập của người đã mời, ví dụ lấy từ đường link ?moi=... — chỉ GHI NHẬN, xem src/cay-moi.js.
+    // Đếm lượt tạo theo IP TRƯỚC khi tra người mời, để không ai dùng ô người mời dò tên đăng nhập miễn phí.
+    if (!(await hoiGioi(env, ip, "dk")).ok) return tra({ ok: false, loi: "Máy này vừa tạo nhiều tài khoản. Hãy đợi khoảng một giờ." }, 429);
     const nguoiMoi = b.nguoi_moi ? String(b.nguoi_moi).slice(0, 40) : "";
     const lnm = await kiemNguoiMoi(env, nguoiMoi, tenDn);
     if (lnm) return tra({ ok: false, loi: lnm }, 400);
-    if (!(await hoiGioi(env, ip, "dk")).ok) return tra({ ok: false, loi: "Máy này vừa tạo nhiều tài khoản. Hãy đợi khoảng một giờ." }, 429);
+    if (await tenDaXoaTrongCay(env, tenDn)) return loi({ loi: "da_co" });   // tên của tài khoản đã xóa trước bản có dấu da_xoa
     const r = await goiTk(env, tenDn, { op: "tao", ten_dn: tenDn, ten, mk: String(b.mat_khau), ban_luu: banLuu });
     if (!r.ok) return loi(r);
     await ghiKhiDangKy(env, tenDn, ten, nguoiMoi);   // sổ lỗi cũng không chặn đăng ký; người dùng tự khai lại được
@@ -304,11 +368,11 @@ export async function xuLyTaiKhoan(request, env, url) {
     if ((await hoiGioi(env, ip, "dn_khoa")).khoa > 0) return loi({ loi: "khoa" });
     let r;
     if (!tenDn) r = { ok: false, loi: "sai" };
-    else if (duong === "dang-nhap") r = await goiTk(env, tenDn, { op: "vao", mk: String(b.mat_khau ?? "").slice(0, 200) });
+    else if (duong === "dang-nhap") r = await goiTk(env, tenDn, { op: "vao", ipk, mk: String(b.mat_khau ?? "").slice(0, 200) });
     else {
       const lm = loiMatKhau(b.mat_khau, tenDn);
       if (lm) return tra({ ok: false, loi: lm }, 400);
-      r = await goiTk(env, tenDn, { op: "khoi_phuc", ma_kp: b.ma_kp, mk: String(b.mat_khau) });
+      r = await goiTk(env, tenDn, { op: "khoi_phuc", ipk, ma_kp: b.ma_kp, mk: String(b.mat_khau) });
     }
     if (!r.ok) {
       if (r.loi === "sai") await hoiGioi(env, ip, "dn_sai");
@@ -322,7 +386,7 @@ export async function xuLyTaiKhoan(request, env, url) {
   }
   // Các đường dưới cần đã đăng nhập.
   if (!phien) return loi({ loi: "phien" });
-  const ai = { id: phien.id, ver: phien.ver };
+  const ai = { id: phien.id, ver: phien.ver, ipk };
   if (duong === "luu") {
     const body = { op: "luu", ...ai };
     if (b.ban_luu !== undefined) {
@@ -346,13 +410,20 @@ export async function xuLyTaiKhoan(request, env, url) {
     return r.ok ? tra(r) : loi(r.loi === "sai" ? { loi: "sai_cu" } : r);
   }
   if (duong === "xoa") {
-    const r = await goiTk(env, phien.ten_dn, { op: "xoa", ...ai, mk: String(b.mat_khau ?? "").slice(0, 200) });
-    if (r.ok) { await danhDauXoa(env, phien.ten_dn); await xoaKhoiBang(env, phien.id); }   // sổ ai mời ai: giữ chỗ, bỏ tên; bảng xếp hạng: bỏ hẳn
+    // 1) kiểm mật khẩu, 2) dọn các sổ khác (sổ ai mời ai: giữ chỗ, bỏ tên; bảng xếp hạng, sổ ghi, Phòng kết nối: bỏ hẳn),
+    // 3) chỉ khi dọn xong hết mới xóa tài khoản — sổ nào lỗi thì tài khoản còn nguyên để người dùng bấm xóa lại.
+    const mk = String(b.mat_khau ?? "").slice(0, 200);
+    const thu = await goiTk(env, phien.ten_dn, { op: "xoa", thu: true, ...ai, mk });
+    if (!thu.ok) return loi(thu.loi === "sai" ? { loi: "sai_cu" } : thu);
+    if (!(await xoaDuLieuKhac(env, phien.ten_dn, phien.id))) return tra({ ok: false, loi: "Chưa xóa xong dữ liệu ở mọi nơi. Hãy thử lại sau ít phút.", ma: "may_chu" }, 503);
+    const r = await goiTk(env, phien.ten_dn, { op: "xoa", ...ai, mk });
     return r.ok ? tra({ ok: true }, 200, xoaCookie) : loi(r.loi === "sai" ? { loi: "sai_cu" } : r);
   }
   return tra({ ok: false }, 404);
 }
 CHU_LOI.sai_kp = "Tên đăng nhập hoặc mã khôi phục không đúng.";
+CHU_LOI.can_doi = "Bạn đang dùng mật khẩu tạm. Hãy đổi mật khẩu trước.";
+SO_LOI.can_doi = 403;
 CHU_LOI.sai_cu = "Mật khẩu hiện tại không đúng.";
 SO_LOI.sai_kp = 401; SO_LOI.sai_cu = 401;
 

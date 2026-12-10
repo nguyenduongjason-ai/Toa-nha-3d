@@ -186,3 +186,19 @@ test("ghi sự kiện vào lớp → danh bạ được đánh dấu; chỉ gử
   const m = kd.m.get("m:TV009");
   assert.equal(m.lop_cuoi, "duc"); assert.equal(m.bai_cuoi, "l2");
 });
+
+test("xóa tài khoản: sổ ghi và danh bạ xóa dữ liệu, lượt ghi đến muộn bị chặn", async () => {
+  const k = kho(); k.storage.deleteAll = async () => k.m.clear(); k.storage.delete = async (x) => k.m.delete(x);
+  const t = Date.UTC(2026, 10, 15, 1);
+  const o = new SoGhi(k, {}, () => t);
+  assert.equal((await goi(o, { op: "ghi", ds: [ev({ bai: "b1" })] })).nhan, 1);
+  assert.ok((await goi(o, { op: "xoa" })).ok);
+  assert.equal([...k.m.keys()].filter((x) => x !== "da_xoa").length, 0);
+  assert.equal((await goi(o, { op: "ghi", ds: [ev({ bai: "b2" })] })).loi, "xoa");
+  const k2 = kho(); k2.storage.delete = async (x) => k2.m.delete(x);
+  const db = new DanhBa(k2, {}, () => t);
+  assert.ok((await goi(db, { op: "dau", code: "TK-CCCCCCCCCC", lop: "nga" })).ok);
+  assert.ok((await goi(db, { op: "xoa", code: "TK-CCCCCCCCCC" })).ok);
+  assert.equal(k2.m.has("m:TK-CCCCCCCCCC"), false);
+  assert.equal((await goi(db, { op: "dau", code: "TK-CCCCCCCCCC", lop: "nga" })).loi, "xoa");
+});

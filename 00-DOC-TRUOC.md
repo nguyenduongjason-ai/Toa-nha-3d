@@ -26,7 +26,7 @@ Muốn biết file nào nằm ở đâu: xem `BAN-DO.md` (bản đồ thư mục
 | hang-muc/03-nhan-vat.md | Nhân vật: 17 vai người Việt (MakeHuman, có em bé, thiếu niên, lớn tuổi) + TỦ ĐỒ tự chọn đồ (2026-11-09, CHƯA deploy); CHIBI trong tòa nhà + dấu hiệu thầy cô bằng mã MA_GV (2026-11-11, CHƯA deploy) |
 | hang-muc/04-giao-dien.md | Giao diện, điều khiển, mạng phía trình duyệt (index.html) |
 | hang-muc/05-noi-dung-hoc.md | Bài học các tầng (bai-hoc.js) |
-| hang-muc/06-dang-nhap-bao-cao.md | Đăng nhập, lưu điểm, báo cáo/chặn người; TÀI KHOẢN TÒA NHÀ tự đăng ký (src/tai-khoan.js + public/tai-khoan.js) XONG + test 2026-11-20, CHƯA deploy |
+| hang-muc/06-dang-nhap-bao-cao.md | Đăng nhập, lưu điểm, báo cáo/chặn người; TÀI KHOẢN TÒA NHÀ tự đăng ký (src/tai-khoan.js + public/tai-khoan.js) XONG 2026-11-20, ĐÃ lên web cùng bản 2026-12-08; bản sửa bảo mật 2026-12-10 chưa lên |
 | hang-muc/07-cho-xu.md | Chợ, xu nội bộ, thanh toán; cầu nối bài học → xu + chợ 3D tầng 8; ĐÃ BẬT THẬT 2026-11-07, hệ điểm ở he-diem-noi-bo.euroviaalu.workers.dev (cùng tài khoản) |
 | hang-muc/08-video-buoi-giang.md | Video buổi giảng trực tiếp |
 | hang-muc/09-noi-chuyen-giong-noi.md | Nói chuyện với cố vấn bằng micro (co-van.js, tuong-tac.js); XONG bản kịch bản + cố vấn AI Claude (chưa có khóa) 2026-11-06, CHƯA deploy; user chạy DatKhoaAI.bat rồi DuaLenWeb.bat |

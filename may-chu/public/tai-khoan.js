@@ -40,6 +40,7 @@
     try {
       const r = await fetch("/api/tk/luu", { method: "POST", keepalive: !!keepalive, headers: { "content-type": "application/json" }, body: JSON.stringify(b) });
       if (r.status === 401) { st.tk = null; bao(); }
+      else if (!r.ok) st.cho = st.cho || b;   // mật khẩu tạm (403) hoặc máy chủ bận: giữ bản lưu, gửi lại sau
     } catch (e) { st.cho = st.cho || b; }   // mất mạng: giữ lại để lần sau gửi
   }
   addEventListener("pagehide", () => guiLuu(true));
@@ -187,7 +188,7 @@
         if (v("tkMoi") !== v("tkMoi2")) return loi("Hai lần nhập mật khẩu mới chưa giống nhau.");
         const j = await api("doi-mat-khau", { mat_khau: v("tkMk"), mat_khau_moi: v("tkMoi") });
         if (!j.ok) return loi(j.loi || "Không đổi được.");
-        datTk(j); bao(); ve("Xong", [el("p", { text: "Đã đổi mật khẩu. Các máy khác đang đăng nhập tài khoản này sẽ phải đăng nhập lại." }), nut("Đóng", dong, "", true)]);
+        datTk(j); bao(); guiLuu(); ve("Xong", [el("p", { text: "Đã đổi mật khẩu. Các máy khác đang đăng nhập tài khoản này sẽ phải đăng nhập lại." }), nut("Đóng", dong, "", true)]);
       }); }, "", true),
       nut("Tạo mã khôi phục mới", function () { lam(this, async () => {
         if (!v("tkMk")) return loi("Nhập mật khẩu hiện tại ở ô trên trước.");

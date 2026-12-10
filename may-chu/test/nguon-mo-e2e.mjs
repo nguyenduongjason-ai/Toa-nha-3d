@@ -40,8 +40,8 @@ async function main() {
   await ev("TANL.moBai(1,3)"); await sleep(200);
   ok((await ev("document.getElementById('sau').textContent")).includes("từ vựng"), "người lớn: đoạn 4 dẫn sang Từ vựng");
   await bam("#sau"); await sleep(200);
-  ok((await ev("document.querySelectorAll('.tvd').length")) === 12, "người lớn: bước Từ vựng có 12 từ");
-  ok((await ev("document.querySelectorAll('.tvd .en').length")) === 24, "người lớn: mỗi từ có nút nghe từ + câu ví dụ");
+  ok((await ev("document.querySelectorAll('.tvd').length")) === 25, "người lớn: bước Từ vựng có 25 từ");
+  ok((await ev("document.querySelectorAll('.tvd .en').length")) === 50, "người lớn: mỗi từ có nút nghe từ + câu ví dụ");
   ok(/hạng \d+/.test(await ev("document.body.innerText")), "người lớn: có hạng NGSL");
   await chup("01-tu-vung");
   await bam("#sau"); await sleep(200);

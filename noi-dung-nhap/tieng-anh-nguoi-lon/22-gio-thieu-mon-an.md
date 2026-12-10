@@ -32,3 +32,16 @@ Giới thiệu bằng tiếng Anh 3 món ăn quê bạn cho một người nư�
 - dinner | bữa tối | Dinner is at eight.
 - rice | cơm, gạo | I eat rice every day.
 - vegetable | rau | I like fresh vegetables.
+- bowl | bát | I'd like a bowl of noodle soup.
+- chicken | thịt gà | I'd like the chicken with rice, please.
+- meat | thịt | Is there any meat in this dish?
+- bread | bánh mì | The bread comes with a spicy sauce.
+- sauce | nước sốt | Can I have the sauce on the side?
+- contain | chứa | Does this dish contain any milk?
+- taste | có vị | The sauce tastes a little sweet.
+- fry | chiên | We fry the rice with fresh vegetables.
+- dessert | món tráng miệng | What would you like for dessert?
+- full | no | I'm full, but the soup was lovely.
+- salt | muối | Could you use less salt, please?
+- egg | trứng | Would you like an egg with that?
+- sugar | đường | Could you add less sugar, please?

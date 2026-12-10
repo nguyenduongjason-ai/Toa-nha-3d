@@ -32,6 +32,19 @@ Viết 3 mục tiêu của bạn cho năm tới, mỗi câu dùng một cách: "
 - team | đội, nhóm | Our team is small but strong.
 - year | năm | This year we are going to hire two people.
 - will | sẽ | I will call you tomorrow.
+- expect | dự kiến | We expect to open in June.
+- aim | nhắm tới | We aim to reach more customers.
+- prepare | chuẩn bị | I'm preparing for next week's meeting.
+- project | dự án | Our project starts in May.
+- target | chỉ tiêu | Our target is fifty orders a week.
+- reach | đạt | We hope to reach our sales target.
+- promise | hứa | I promise to call you tomorrow.
+- possible | có thể thực hiện | Is it possible to open in June?
+- intend | dự định | We intend to open another shop.
+- continue | tiếp tục | I'll continue learning English next year.
+- develop | phát triển | We plan to develop a new product.
+- expand | mở rộng | We hope to expand into new markets.
+- step | bước | The next step is to set a date.
 
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js

@@ -32,3 +32,16 @@ Nghĩ về một lần bạn thương lượng giá thật. Viết lại bằng 
 - refuse | từ chối | He refused the offer.
 - benefit | lợi ích | Both sides get a benefit.
 - sign | ký | Please sign here.
+- term | điều khoản | We should review the payment terms.
+- deal | thỏa thuận | We finally reached a deal.
+- fair | công bằng | Is this deal fair to both sides?
+- lower | hạ | Could you lower the price a little?
+- maximum | tối đa | What's the maximum you can pay?
+- percent | phần trăm | Could you take ten percent off?
+- limit | giới hạn | This figure is above our limit.
+- figure | con số | Could we agree on a lower figure?
+- proposal | đề xuất | We'll consider your proposal this afternoon.
+- negotiate | thương lượng | Can we negotiate a better rate?
+- counteroffer | đề nghị đối lại | We made a counteroffer that they accepted.
+- compromise | thỏa hiệp | We can compromise on the delivery date.
+- worth | đáng giá | Is the extra service worth the cost?

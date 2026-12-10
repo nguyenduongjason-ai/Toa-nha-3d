@@ -6,7 +6,7 @@
 // "Nhịp" (heartbeat đo thời lượng) chỉ cộng vào bản tóm tắt, KHÔNG lưu từng nhịp, để khối lượng không phình.
 // Chỉ ghi cho người đã đăng nhập (cookie phiên của hệ điểm). Chưa đăng nhập thì máy chủ trả dang_nhap:false và trình duyệt thôi gửi.
 // Dữ liệu chỉ là những gì phục vụ việc học: không vị trí, không IP, không nội dung chat/giọng nói.
-import { docPhien, coDanhTinh } from "./diem.js";
+import { docPhienKq, coDanhTinh } from "./diem.js";
 
 export const PHIEN_BAN = 1;
 export const LOP = ["anh", "duc", "nga", "trung", "phat-am", "noi-tam", "suc-khoe", "khac"];
@@ -111,6 +111,8 @@ export class SoGhi {
     try { d = await request.json(); } catch { return json({ ok: false, loi: "du_lieu" }); }
     const st = this.ctx.storage, now = this.now();
     if (d.op === "xem") return json({ ok: true, tom_tat: nhinTomTat((await st.get("tom_tat")) || tomTatMoi(), now) });
+    if (d.op === "xoa") { await st.deleteAll(); await st.put("da_xoa", now); return json({ ok: true }); }   // tài khoản bị xóa: dấu chặn lượt ghi đến muộn
+    if (await st.get("da_xoa")) return json({ ok: false, loi: "xoa" });
     if (d.op !== "ghi" || !Array.isArray(d.ds)) return json({ ok: false, loi: "viec" });
     let ts = (await st.get("tom_tat")) || tomTatMoi();
     let idem = (await st.get("idem")) || [];
@@ -157,7 +159,8 @@ export async function xuLySuKien(request, env, url) {
     try { host = origin ? new URL(origin).host : url.host; } catch { /* để trống */ }
     if (host !== url.host) return tra({ ok: false, loi: "nguon" }, 403);
   }
-  const code = await docPhien(env, request.headers.get("Cookie"));
+  const { code, ban } = await docPhienKq(env, request.headers.get("Cookie"));   // đã hỏi lại phiên-bản tài khoản
+  if (ban) return tra({ ok: false, loi: "may_chu" }, 503);   // máy chủ tài khoản bận: trình duyệt cứ gửi tiếp lần sau
   if (!code) return tra({ ok: true, dang_nhap: false });   // 200 chứ không 401: trình duyệt chỉ cần biết để thôi gửi
   const doi = env.SU_KIEN.get(env.SU_KIEN.idFromName("u:" + code));
   let body = { op: "xem" };
@@ -200,11 +203,18 @@ export class DanhBa {
     const st = this.ctx.storage, now = this.now();
     if (d.op === "dau") {
       if (!/^[A-Z0-9_-]{1,32}$/.test(String(d.code)) || !LOP.includes(d.lop)) return json({ ok: false, loi: "du_lieu" });
+      if (await st.get("x:" + d.code)) return json({ ok: false, loi: "xoa" });
       const k = "m:" + d.code;
       const m = (await st.get(k)) || { code: d.code, lop: {} };
       m.gan = now; m.lop_cuoi = d.lop; m.bai_cuoi = typeof d.bai === "string" ? d.bai.slice(0, 40) : "";
       m.lop[d.lop] = now;
       await st.put(k, m);
+      return json({ ok: true });
+    }
+    if (d.op === "xoa") {   // tài khoản bị xóa
+      if (!/^[A-Z0-9_-]{1,32}$/.test(String(d.code))) return json({ ok: false, loi: "du_lieu" });
+      await st.delete("m:" + d.code);
+      await st.put("x:" + d.code, now);   // dấu chặn lượt "dau" đến muộn
       return json({ ok: true });
     }
     if (d.op === "vang") {

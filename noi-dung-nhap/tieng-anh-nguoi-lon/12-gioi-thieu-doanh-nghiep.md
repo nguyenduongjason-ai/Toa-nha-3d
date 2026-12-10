@@ -32,6 +32,19 @@ Viết bài giới thiệu 1 phút của chính bạn theo khung 5 câu, quay vi
 - partner | đối tác | We are looking for partners.
 - office | văn phòng | Our office is in District 7.
 - success | thành công | Your success is our success.
+- supply | cung cấp | We supply notebooks to local schools.
+- local | địa phương | We work with local businesses.
+- since | từ khi | We have worked together since 2020.
+- reasonable | hợp lý | Our prices are reasonable for small schools.
+- base | đặt trụ sở | We're based in Ho Chi Minh City.
+- specialize | chuyên về | We specialize in office furniture.
+- manufacture | sản xuất | We manufacture notebooks for local schools.
+- industry | ngành | We work in the printing industry.
+- branch | chi nhánh | We have a branch in Da Nang.
+- operate | hoạt động | We operate in three cities.
+- brand | thương hiệu | Our brand is popular with local schools.
+- range | dòng sản phẩm | We sell a range of school supplies.
+- reliable | đáng tin cậy | We offer reliable delivery to local schools.
 
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js

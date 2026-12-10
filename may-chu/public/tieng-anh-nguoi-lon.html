@@ -72,6 +72,11 @@ textarea{width:100%;min-height:130px;border:1px solid var(--vien);border-radius:
 .duong-tien-do progress{display:block;width:100%;height:8px;accent-color:var(--xanh)}
 .duong-tien-do .hang{gap:4px;margin:8px 0}
 .duong-tien-do .hang .nut{padding:4px 10px;font-size:15px}
+.kho-tu{background:var(--giay);border:1px solid var(--vien);border-radius:12px;padding:12px;margin:12px 0;overflow-wrap:anywhere}
+.kho-tu progress{display:block;width:100%;height:8px;accent-color:var(--xanh)}
+.kho-tu h2,.kho-tu h3{margin:0}
+.kho-tu-tu{border-top:1px solid var(--vien);padding:12px 0}
+.kho-tu-tu p{margin:6px 0}
 .duong-xep-hang table{width:100%;border-collapse:collapse;text-align:left;font-size:16px}
 .duong-xep-hang th,.duong-xep-hang td{padding:4px 6px;border-bottom:1px solid var(--vien);overflow-wrap:anywhere}
 .duong-xep-hang th:first-child,.duong-xep-hang td:first-child,.duong-xep-hang th:last-child,.duong-xep-hang td:last-child{width:1%;white-space:nowrap;text-align:right}
@@ -117,6 +122,7 @@ body:has(.lt) #thanh{visibility:hidden}
 <script src="luyen-tap.js"></script>
 <script src="duong-hoc.js"></script>
 <script src="chuoi-ngay.js"></script>
+<script src="kho-tu.js"></script>
 <script src="tai-khoan.js"></script>
 <script>
 "use strict";
@@ -126,6 +132,7 @@ body:has(.lt) #thanh{visibility:hidden}
   const m = $("m");
   let D = null, td = { xong: {}, viet: {}, gan: 0, luyen: {}, kiem: {} }, toc = 0.8;
   let baoDiem = "", luotTaiHang = 0;
+  let K = null, dangTaiKho = null;
   try { td = Object.assign(td, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) { /* không lưu được: vẫn học */ }
   // Gộp với bản đang lưu trước khi ghi, để hai tab cùng mở không xóa tiến độ của nhau.
   const luu = () => {
@@ -142,6 +149,7 @@ body:has(.lt) #thanh{visibility:hidden}
       td = Object.assign({}, cu, td, { xong: Object.assign({}, cu.xong, td.xong), viet: Object.assign({}, cu.viet, td.viet),
         luyen: gopDiem("luyen"), kiem: gopDiem("kiem"), mo_phan: Math.max(cu.mo_phan || 0, td.mo_phan || 0) });
       Object.assign(td, ChuoiNgay.gop(cu, td));
+      td.kho = KhoTu.gop(cu.kho, td.kho);
       localStorage.setItem(KEY, JSON.stringify(td));
       return true;
     } catch (e) { return false; }
@@ -218,6 +226,113 @@ body:has(.lt) #thanh{visibility:hidden}
         '<span class="nho">Chưa có câu cần ôn hôm nay</span>') + '</section>';
   }
 
+  function taiKhoTu() {
+    if (K) return Promise.resolve(K);
+    return dangTaiKho ??= fetch("tieng-anh-nguoi-lon/kho-tu.json")
+      .then((r) => {
+        if (!r.ok) throw new Error();
+        return r.json();
+      })
+      .then((j) => {
+        if (!Array.isArray(j?.nhom)) throw new Error();
+        return K = j;
+      })
+      .catch(() => null)
+      .finally(() => { dangTaiKho = null; });
+  }
+
+  function veSoKhoTu() {
+    const thuoc = KhoTu.soDaThuoc(td), on = KhoTu.soCanOn(td);
+    const ds = KhoTu.dsTu(K);
+    const conMoi = Math.max(0, KhoTu.moiNgay(td) - KhoTu.moiHomNay(td));
+    const moi = K ? Math.min(conMoi, ds.filter((x) => !Object.hasOwn(td.kho?.tu || {}, x.tu)).length) : conMoi;
+    return '<p id="khoTuThuoc">Đã thuộc ' + thuoc + (K ? ' / ' + ds.length : '') + ' từ</p>' +
+      '<progress aria-label="Số từ đã thuộc"' + ' max="' + Math.max(1, ds.length, thuoc) + '" value="' + thuoc + '"' + '></progress>' +
+      '<p class="nho">Đã học ' + KhoTu.soDaHoc(td) + ' từ</p>' +
+      '<p id="khoTuHomNay">Hôm nay: còn ' + moi + ' từ mới · ' + on + ' từ cần ôn</p>';
+  }
+
+  function veKhoTu() {
+    const muc = KhoTu.moiNgay(td);
+    return '<section class="kho-tu" aria-labelledby="khoTuTieuDe"><h2 id="khoTuTieuDe">📚 Kho từ</h2>' +
+      '<div id="khoTuSoLieu">' + veSoKhoTu() + '</div>' +
+      '<div class="hang" role="group" aria-label="Số từ mới mỗi ngày">' +
+      KhoTu.MOI_NGAY.map((so) => '<button class="nut' + (so === muc ? ' chinh' : '') +
+        '" data-moi="' + so + '" aria-pressed="' + (so === muc) + '">' + so + ' từ/ngày</button>').join('') +
+      '</div><button class="nut chinh" id="khoTu">Học Kho từ hôm nay</button>' +
+      '<p id="khoTuThongBao" role="status"></p></section>';
+  }
+
+  function ganKhoTu() {
+    const soLieu = $("khoTuSoLieu"), thongBao = $("khoTuThongBao"), nut = $("khoTu");
+    const chonMuc = [...m.querySelectorAll("[data-moi]")];
+    chonMuc.forEach((b) => {
+      b.onclick = () => {
+        const so = +b.dataset.moi;
+        KhoTu.datMoiNgay(td, so);
+        luu();
+        soLieu.innerHTML = veSoKhoTu();
+        thongBao.textContent = "";
+        chonMuc.forEach((x) => {
+          const chon = +x.dataset.moi === so;
+          x.classList.toggle("chinh", chon);
+          x.setAttribute("aria-pressed", chon);
+        });
+      };
+    });
+    const nap = async () => {
+      const kho = await taiKhoTu();
+      if (!soLieu.isConnected) return null;
+      if (kho) soLieu.innerHTML = veSoKhoTu();
+      thongBao.textContent = kho ? "" : "Chưa tải được Kho từ";
+      return kho;
+    };
+    nut.onclick = async () => {
+      nut.disabled = true;
+      const kho = await nap();
+      nut.disabled = false;
+      if (kho) hocKhoTu(thongBao);
+    };
+    if (!K) nap();
+  }
+
+  function hocKhoTu(thongBao) {
+    const { moi, cau } = KhoTu.phien(K, td);
+    if (!cau.length) {
+      thongBao.textContent = "Hôm nay đã học xong Kho từ. Mai quay lại nhé!";
+      return;
+    }
+    const ve = () => {
+      trangChinh();
+      $("khoTu").focus();
+    };
+    const batDau = () => {
+      dung();
+      window.LuyenTap.mo({
+        goc: m, cauHoi: cau, tieuDe: "Kho từ hôm nay", maPhan: "kho-tu", nhanXong: "Về con đường", baoLoi,
+        noi: (cau, cham) => { dung(); return noi(cau, null, cham ? 0.6 : toc); },
+        luuKetQua: (kq) => luuDiem(kq, cau, KhoTu.capNhat),
+        thoat: ve, xong: ve
+      });
+    };
+    if (!moi.length) { batDau(); return; }
+    dung();
+    m.innerHTML = '<section class="kho-tu" aria-labelledby="khoTuMoi"><h1 id="khoTuMoi" tabindex="-1">Từ mới hôm nay</h1>' +
+      '<div class="hang"><button class="nut chinh" id="batDauKho">Bắt đầu luyện</button>' +
+      '<button class="nut" id="veKho">Về con đường</button></div>' +
+      moi.map((x) => '<article class="kho-tu-tu"><h3 lang="en">' + esc(x.tu) + '</h3><p>' + esc(x.nghia) +
+        '</p><p lang="en">' + esc(x.vd || "") + '</p><p>' + esc(x.vd_vi || "") + '</p><div class="hang">' +
+        '<button class="nut en" data-doc="' + esc(x.tu) + '">Đọc từ</button>' +
+        (x.vd ? '<button class="nut en" data-doc="' + esc(x.vd) + '">Đọc câu</button>' : '') +
+        '</div></article>').join("") +
+      '<p class="nguon">' + (K.nguon_mo || []).map(esc).join("<br>") + '</p></section>';
+    m.querySelectorAll("[data-doc]").forEach((b) => { b.onclick = () => { dung(); noi(b.dataset.doc, b); }; });
+    $("batDauKho").onclick = batDau;
+    $("veKho").onclick = ve;
+    window.scrollTo(0, 0);
+    $("khoTuMoi").focus({ preventScroll: true });
+  }
+
   async function taiXepHang() {
     const goc = $("xepHangTuan");
     if (!goc) return;
@@ -256,7 +371,7 @@ body:has(.lt) #thanh{visibility:hidden}
       '<p class="ttin">Mục tiêu: ' + esc(k["Mục tiêu"] || "") + "</p>" +
       (thongBao ? '<p class="duong-ket-qua" id="duongKetQua" role="status" tabindex="-1">' + esc(thongBao) + "</p>" : "") +
       (baoDiem ? '<p class="duong-ket-qua" id="duongDiem" role="status" tabindex="-1">' + esc(baoDiem) + "</p>" : "") +
-      veTienDo() + '<details class="duong-xep-hang" open><summary>🏆 Bảng xếp hạng tuần này</summary>' +
+      veTienDo() + veKhoTu() + '<details class="duong-xep-hang" open><summary>🏆 Bảng xếp hạng tuần này</summary>' +
       '<div id="xepHangTuan" class="ttin">Đang tải bảng xếp hạng…</div>' +
       '<p class="nho">Điểm tuần tính từ thứ Hai, do máy chủ tính từ các lượt làm bài. Chỉ để vui, không đổi ra xu.</p></details>';
     baoDiem = "";
@@ -302,6 +417,7 @@ body:has(.lt) #thanh{visibility:hidden}
       };
     });
     if ($("onTap")) $("onTap").onclick = onTap;
+    ganKhoTu();
     taiXepHang();
     const moVong = (v) => {
       if (!v.mo) {
@@ -409,12 +525,16 @@ body:has(.lt) #thanh{visibility:hidden}
       return true;
     } catch { return false; }   // màn luyện tập sẽ báo "Chưa lưu được"
   }
-  function luuDiem(kq, cauHoi) {
+  function luuDiem(kq, cauHoi, capNhatOn = ChuoiNgay.capNhatOn) {
     // Lấy điểm tab khác vừa ghi trước khi cộng, để hai tab cùng học không làm mất một lượt.
-    try { Object.assign(td, ChuoiNgay.gop(JSON.parse(localStorage.getItem(KEY) || "{}"), td)); } catch (e) { /* vẫn cộng trên bản đang mở */ }
+    try {
+      const cu = JSON.parse(localStorage.getItem(KEY) || "{}");
+      Object.assign(td, ChuoiNgay.gop(cu, td));
+      td.kho = KhoTu.gop(cu.kho, td.kho);
+    } catch (e) { /* vẫn cộng trên bản đang mở */ }
     const daDat = ChuoiNgay.chuoi(td).homNayDat;
     const diem = ChuoiNgay.congDiem(td, kq);
-    ChuoiNgay.capNhatOn(td, cauHoi, kq.sai);
+    capNhatOn(td, cauHoi, kq.sai);
     luu();
     const chuoi = ChuoiNgay.chuoi(td);
     baoDiem = "+" + diem + " điểm hôm nay" +

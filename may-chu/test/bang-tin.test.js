@@ -241,3 +241,25 @@ test("cửa quản trị: không khóa → 501; sai khóa → 401; đúng khóa 
   assert.equal(ds.tin.length, 1); assert.equal(ds.tin[0].tt, "an");
   assert.equal((await goiQt(env, "k".repeat(20), "POST", { id, viec: "go" })).status, 200);
 });
+
+test("BangTin: xóa tài khoản thì bỏ tin của người đó và xóa lời nhắn, cách liên hệ người đó để lại ở tin khác", async () => {
+  const { o } = doi();
+  const cua = (await goi(o, { op: "dang", ma: "TK-AAAAAAAAAA", ...tin() })).id;
+  const khac = (await goi(o, { op: "dang", ma: "TV009", ...tin({ tieu_de: "Cần người dạy đàn" }) })).id;
+  assert.ok((await goi(o, { op: "quan_tam", ma: "TK-AAAAAAAAAA", id: khac, loi_nhan: "Mình dạy được nhé", ten: "An", lien_he: "Zalo An 0909" })).ok);
+  assert.ok((await goi(o, { op: "xoa_nguoi", ma: "TK-AAAAAAAAAA" })).ok);
+  const x = await goi(o, { op: "xem", ma: "TV009", toi: true });
+  assert.equal(x.tin.length, 1);
+  assert.equal(x.tin[0].id, khac);
+  assert.ok(!JSON.stringify(x).includes("Zalo An"));
+  assert.equal(x.tin[0].quan_tam[0].ten, "Thành viên đã rời");
+  assert.equal((await goi(o, { op: "xem" })).tin.some((t) => t.id === cua), false);
+});
+
+test("BangTin: sau khi xóa tài khoản, lượt đăng / quan tâm đến muộn bị chặn", async () => {
+  const { o } = doi();
+  const khac = (await goi(o, { op: "dang", ma: "TV009", ...tin() })).id;
+  assert.ok((await goi(o, { op: "xoa_nguoi", ma: "TK-BBBBBBBBBB" })).ok);
+  assert.equal((await goi(o, { op: "dang", ma: "TK-BBBBBBBBBB", ...tin() })).loi, "can_dang_nhap");
+  assert.equal((await goi(o, { op: "quan_tam", ma: "TK-BBBBBBBBBB", id: khac, loi_nhan: "Mình làm được nhé" })).loi, "can_dang_nhap");
+});

@@ -1,7 +1,7 @@
 // Cầu nối tới hệ điểm nội bộ (he-diem-noi-bo, tài khoản Cloudflare khác nên gọi qua mạng bằng khóa dịch vụ).
 // Tòa nhà KHÔNG lưu mật khẩu hay số dư: chỉ giữ một cookie ký (mã thành viên + hạn) sau khi hệ điểm xác nhận mật khẩu.
 // Phạm vi hiện tại: đăng nhập, xem số dư, gửi hoàn thành bài học (admin duyệt ở hệ điểm mới được cộng xu).
-import { docPhienTk, tkBat } from "./tai-khoan.js";
+import { phienTkSong, tkBat } from "./tai-khoan.js";
 const enc = new TextEncoder();
 const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
 const PHIEN_GIAY = 7 * 86400;
@@ -54,11 +54,16 @@ export async function docPhienDay(env, cookieHeader, now = Date.now()) {
 
 // Danh tính người dùng cho sổ ghi học tập, Phòng kết nối...: ưu tiên TÀI KHOẢN TÒA NHÀ (cookie "tk", mã dạng TK-XXXXXXXXXX),
 // không có thì dùng mã thành viên hệ điểm (cookie "diem"). Hai loại mã không trùng nhau vì mã tòa nhà luôn bắt đầu bằng "TK-".
+// Tài khoản tòa nhà: hỏi lại phiên-bản, nên đổi mật khẩu / đăng xuất mọi máy / xóa tài khoản là cookie cũ hết dùng ở đây.
 export async function docPhien(env, cookieHeader, now = Date.now()) {
-  const t = await docPhienTk(env, cookieHeader, now);
-  if (t) return t.id;
+  return (await docPhienKq(env, cookieHeader, now)).code;
+}
+// Như docPhien nhưng báo thêm ban = true khi máy chủ tài khoản bận (nơi gọi trả 503 để trình duyệt thử lại, không coi là khách).
+export async function docPhienKq(env, cookieHeader, now = Date.now()) {
+  const t = await phienTkSong(env, cookieHeader);
+  if (t.phien) return { code: t.phien.id, ban: false };
   const p = await docPhienDay(env, cookieHeader, now);
-  return p ? p.code : null;
+  return { code: p ? p.code : null, ban: !p && t.ban };
 }
 
 // Có ít nhất một cách nhận ra người dùng (tài khoản tòa nhà hoặc hệ điểm) thì các tính năng cần đăng nhập mới bật.

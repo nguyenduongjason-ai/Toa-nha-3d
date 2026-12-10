@@ -32,3 +32,16 @@ Nghĩ về một việc đồng nghiệp hoặc bạn làm chưa tốt. Viết 3
 - busy | bận | I'm busy today.
 - mind | phiền | Would you mind waiting?
 - thank | cảm ơn | I want to thank you.
+- advice | lời khuyên | Could you give me some advice on this?
+- suggestion | lời góp ý | Thanks for your suggestion about the cover.
+- reaction | phản ứng | What was your reaction to the draft?
+- design | thiết kế | I like your design for the cover.
+- maybe | có lẽ | Maybe we could make the title bigger.
+- shorten | rút ngắn | Could you shorten the last paragraph?
+- length | độ dài | I'm happy with the length of this email.
+- edit | chỉnh sửa | Could you edit the final paragraph?
+- clarify | làm rõ | Could you clarify what you meant?
+- appreciate | biết ơn | I appreciate your help with this draft.
+- support | hỗ trợ | We could use some support with the presentation.
+- specific | cụ thể | Could you give me more specific feedback?
+- useful | hữu ích | Your examples were especially useful.

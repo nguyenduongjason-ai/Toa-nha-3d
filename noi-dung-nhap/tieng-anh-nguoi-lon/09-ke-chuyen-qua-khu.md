@@ -32,6 +32,19 @@ Kể bằng 5 câu những gì bạn làm hôm qua, dùng ít nhất 3 động t
 - remember | nhớ | I remember that day.
 - during | trong suốt | During the trip, it rained.
 - finally | cuối cùng | Finally, we signed the contract.
+- go | đi | We went to the market yesterday.
+- have | có | I had a busy day yesterday.
+- make | làm | We made sandwiches for the trip.
+- see | nhìn thấy | I saw Lan at the station.
+- get | nhận được | We got an email from Minh.
+- take | đưa đi | I took Lan to the airport.
+- come | đến | Hoa came to my shop yesterday.
+- find | tìm thấy | Nam found his keys under the table.
+- lose | làm mất | I lost my ticket on the bus.
+- tell | kể | She told me a funny story.
+- bring | mang đến | Lan brought some fruit to work.
+- give | đưa cho | He gave me the wrong address.
+- return | quay lại | We returned home late that night.
 
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js

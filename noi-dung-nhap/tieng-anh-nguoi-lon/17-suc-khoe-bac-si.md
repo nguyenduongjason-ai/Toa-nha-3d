@@ -32,3 +32,16 @@ Viết 5 câu mô tả một lần bạn bị ốm: đau chỗ nào, bao lâu, d
 - hospital | bệnh viện | The hospital is near here.
 - breathe | thở | Breathe slowly, please.
 - sleep | ngủ | I can't sleep well.
+- headache | đau đầu | I've had a headache since Monday.
+- throat | họng | My throat hurts when I swallow.
+- symptom | triệu chứng | When did your symptoms first appear?
+- health | sức khỏe | The doctor asked about my general health.
+- allergic | bị dị ứng | I'm allergic to some kinds of medicine.
+- tablet | viên thuốc | How many tablets should I take?
+- twice | hai lần | I take these tablets twice a day.
+- meal | bữa ăn | Should I take this after a meal?
+- temperature | thân nhiệt | The nurse took my temperature.
+- nurse | y tá | The nurse asked about my symptoms.
+- patient | bệnh nhân | The doctor spoke to the next patient.
+- chest | ngực | Does your chest hurt when you cough?
+- feel | cảm thấy | I feel better after some rest.

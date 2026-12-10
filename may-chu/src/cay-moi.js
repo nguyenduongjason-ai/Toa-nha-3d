@@ -13,7 +13,7 @@
 // thì cả nhánh dưới họ tự đúng tầng, không phải cập nhật hàng loạt.
 // Khi một tài khoản bị xóa: giữ chỗ của họ trong cây (đánh dấu xoa, bỏ tên hiển thị) để chuỗi ai mời ai không bị đứt.
 // Quy mô: một đối tượng chịu được vài chục nghìn người thoải mái; lên hàng triệu thì tách theo nhánh (xem docs/10).
-import { chuanTenDn, chuanTen, docPhienTk, dungNhau } from "./tai-khoan.js";
+import { chuanTenDn, chuanTen, phienTkSong, dungNhau } from "./tai-khoan.js";
 
 export const DUYET_TOI_DA = 5000;     // số người tối đa đi qua khi đếm tuyến dưới trong một lần xem (quá thì báo "còn nữa")
 export const CON_HIEN_TOI_DA = 500;   // số người được mời trực tiếp hiện ra trong một lần xem
@@ -156,6 +156,7 @@ export class CayMoi {
       return tl({ ok: true });
     }
 
+    if (d.op === "xoa_chua") return tl({ ok: true, xoa: !!(await lay(t))?.xoa });
     if (d.op === "xoa") {    // tài khoản bị xóa: giữ chỗ trong cây, bỏ tên
       const n = await lay(t);
       if (n && !n.xoa) { n.xoa = true; n.ten = ""; n.xoa_luc = now; await st.put(nKey(t), n); }
@@ -230,7 +231,14 @@ export async function ghiKhiDangKy(env, tenDn, ten, nguoiMoi) {
   return goiCay(env, { op: "them", ten_dn: tenDn, ten, cha: nguoiMoi ? chuanTenDn(nguoiMoi) : null });
 }
 export async function danhDauXoa(env, tenDn) {
-  if (cayBat(env)) await goiCay(env, { op: "xoa", ten_dn: tenDn });
+  if (!cayBat(env)) return true;
+  return !!(await goiCay(env, { op: "xoa", ten_dn: tenDn })).ok;
+}
+// Tên này từng thuộc một tài khoản đã xóa (nút trong sổ còn dấu xoa)? Sổ lỗi thì coi như không (không chặn đăng ký).
+export async function tenDaXoaTrongCay(env, tenDn) {
+  if (!cayBat(env)) return false;
+  const r = await goiCay(env, { op: "xoa_chua", ten_dn: tenDn });
+  return !!(r.ok && r.xoa);
 }
 
 const TIEU_DE = { "content-type": "application/json", "cache-control": "no-store" };
@@ -248,7 +256,8 @@ const loi = (r) => tra({ ok: false, loi: CHU_LOI[r.loi] || "Có lỗi, hãy th�
 // POST /api/cay-moi/nhan {nguoi_moi} → tự khai người mời (một lần, khi chưa có)
 export async function xuLyCayMoi(request, env, url) {
   if (!cayBat(env)) return tra({ ok: false, loi: "chua_bat" }, 501);
-  const phien = await docPhienTk(env, request.headers.get("Cookie"));
+  const { phien, ban } = await phienTkSong(env, request.headers.get("Cookie"));   // hỏi lại phiên-bản và mã tài khoản
+  if (ban) return loi({ loi: "may_chu" });
   if (!phien) return tra({ ok: false, loi: "Hãy đăng nhập trước.", ma: "phien" }, 401);
   const duong = url.pathname.slice("/api/cay-moi/".length);
   if (duong === "toi" && request.method === "GET") {

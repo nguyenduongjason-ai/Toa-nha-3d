@@ -1,0 +1,774 @@
+# Kho từ NGSL 1.2 (Browne, Culligan & Phillips, CC BY-SA 4.0), đợt 1: thứ hạng 1-1000.
+# Cột: hang<TAB>tu<TAB>nghia (tiếng Việt, ngắn, nghĩa chính)<TAB>vi_du_en (câu ngắn ≤ 10 chữ, mức A2)<TAB>vi_du_vi (dịch câu ví dụ)
+1	the	(mạo từ xác định)	Please close the door.	Vui lòng đóng cửa.
+2	be	là	I want to be a teacher.	Tôi muốn làm giáo viên.
+3	and	và	We sell tea and coffee.	Chúng tôi bán trà và cà phê.
+4	of	của	I like the color of your bag.	Tôi thích màu túi của bạn.
+5	to	đến	I walk to work daily.	Tôi đi bộ đến chỗ làm mỗi ngày.
+6	a	(mạo từ bất định)	I need a pen.	Tôi cần một cây bút.
+7	in	trong	My keys are in the drawer.	Chìa khóa của tôi ở trong ngăn kéo.
+8	have	có	We have two spare chairs.	Chúng tôi có hai ghế dự phòng.
+9	it	nó	It fits in my bag.	Nó vừa với túi của tôi.
+10	you	bạn	You can sit here.	Bạn có thể ngồi đây.
+11	he	anh ấy	He works near the market.	Anh ấy làm việc gần chợ.
+12	for	cho	I made lunch for you.	Tôi đã làm bữa trưa cho bạn.
+13	they	họ	They eat lunch downstairs.	Họ ăn trưa ở tầng dưới.
+14	not	không	The shop is not open yet.	Cửa hàng vẫn chưa mở.
+15	that	đó	That bag is mine.	Cái túi đó là của tôi.
+16	we	chúng tôi	We open at seven.	Chúng tôi mở cửa lúc bảy giờ.
+17	on	trên	Your phone is on the desk.	Điện thoại của bạn ở trên bàn.
+18	with	với	I share an office with Lan.	Tôi dùng chung văn phòng với Lan.
+19	this	này	This chair is free.	Ghế này còn trống.
+20	i	tôi	I live near my office.	Tôi sống gần văn phòng.
+21	do	làm	I do my laundry on Sundays.	Tôi giặt đồ vào Chủ nhật.
+22	as	với vai trò	Lan works as a receptionist.	Lan làm lễ tân.
+23	at	lúc	The meeting starts at nine.	Cuộc họp bắt đầu lúc chín giờ.
+24	she	cô ấy	She takes the bus to work.	Cô ấy đi xe buýt đi làm.
+25	but	nhưng	It's small but very bright.	Nó nhỏ nhưng rất sáng.
+27	by	bằng	I go to work by bus.	Tôi đi làm bằng xe buýt.
+29	or	hoặc	You can pay by card or cash.	Bạn có thể thanh toán bằng thẻ hoặc tiền mặt.
+30	say	nói	Please say your name slowly.	Vui lòng nói chậm tên của bạn.
+31	go	đi	I go home at six.	Tôi về nhà lúc sáu giờ.
+32	so	nên	It rained, so we stayed inside.	Trời mưa nên chúng tôi ở trong nhà.
+33	all	tất cả	All the desks are clean.	Tất cả bàn làm việc đều sạch.
+34	if	nếu	Call me if you need help.	Gọi cho tôi nếu bạn cần giúp.
+35	one	một	I have one ticket left.	Tôi còn một vé.
+36	would	(đề nghị lịch sự)	I would be happy to help.	Tôi rất sẵn lòng giúp.
+37	about	về	Let's talk about the new schedule.	Hãy nói về lịch mới.
+38	can	có thể	I can help you tomorrow.	Tôi có thể giúp bạn ngày mai.
+39	which	nào	Choose which seat you want.	Hãy chọn ghế bạn muốn ngồi.
+40	there	ở đó	I left my bag there.	Tôi để túi ở đó.
+41	know	biết	I know a good noodle shop.	Tôi biết một quán phở ngon.
+42	more	thêm	We need more paper today.	Hôm nay chúng tôi cần thêm giấy.
+43	get	nhận	I get emails from customers every day.	Tôi nhận email từ khách hàng mỗi ngày.
+44	who	người mà	I know someone who can help.	Tôi biết một người có thể giúp.
+45	like	thích	I like iced coffee.	Tôi thích cà phê đá.
+46	when	khi	Call me when you arrive.	Gọi cho tôi khi bạn đến nơi.
+47	think	nghĩ	I think the shop is open.	Tôi nghĩ cửa hàng đang mở.
+48	make	làm	I make breakfast every morning.	Tôi làm bữa sáng mỗi ngày.
+49	time	thời gian	We have time for lunch.	Chúng tôi có thời gian ăn trưa.
+50	see	nhìn thấy	I can see the river from here.	Tôi có thể nhìn thấy con sông từ đây.
+51	what	gì	Tell me what you need.	Hãy cho tôi biết bạn cần gì.
+52	up	lên	Please carry this box up the stairs.	Vui lòng mang thùng này lên cầu thang.
+53	some	một ít	I bought some rice this morning.	Sáng nay tôi mua một ít gạo.
+54	other	khác	Please use the other door.	Vui lòng đi cửa còn lại.
+55	out	ra ngoài	I'm going out for lunch.	Tôi sẽ ra ngoài ăn trưa.
+56	good	tốt	This is a good place to work.	Đây là một nơi làm việc tốt.
+57	people	mọi người	People often eat lunch here.	Mọi người thường ăn trưa ở đây.
+59	take	mang	Please take your umbrella with you.	Nhớ mang ô theo nhé.
+60	no	không có	There is no milk left.	Hết sữa rồi.
+65	come	đến	Please come to my desk.	Mời bạn đến bàn làm việc của tôi.
+68	use	dùng	You can use my pen.	Bạn có thể dùng bút của tôi.
+72	also	cũng	Lan also works on Saturdays.	Lan cũng làm việc vào thứ Bảy.
+73	into	vào	She put the receipt into her bag.	Cô ấy bỏ hóa đơn vào túi.
+82	over	qua	We walked over the bridge.	Chúng tôi đi bộ qua cầu.
+87	thing	thứ	I forgot one thing at home.	Tôi quên một thứ ở nhà.
+96	even	ngay cả	Even Lan forgot the meeting.	Ngay cả Lan cũng quên cuộc họp.
+97	may	có thể	The delivery may arrive late.	Đơn hàng có thể đến muộn.
+100	such	như vậy	I've never seen such a long line.	Tôi chưa từng thấy hàng người dài như vậy.
+102	child	trẻ em	Each child gets a bowl of soup.	Mỗi em được một bát súp.
+108	through	xuyên qua	We walked through the park.	Chúng tôi đi bộ xuyên qua công viên.
+109	down	xuống	He walked down the stairs.	Anh ấy đi xuống cầu thang.
+110	show	cho xem	Please show me your ticket.	Vui lòng cho tôi xem vé.
+111	life	cuộc sống	Life is quiet in this town.	Cuộc sống ở thị trấn này rất yên bình.
+112	man	đàn ông	That man sells fruit near my office.	Người đàn ông đó bán trái cây gần văn phòng tôi.
+113	change	đổi	Let's change the meeting time.	Chúng ta đổi giờ họp nhé.
+116	between	ở giữa	The bank is between two cafés.	Ngân hàng nằm giữa hai quán cà phê.
+122	same	cùng một	We ordered the same dish.	Chúng tôi gọi cùng một món.
+126	leave	rời đi	I usually leave work at five.	Tôi thường rời chỗ làm lúc năm giờ.
+128	both	cả hai	Both printers are working now.	Cả hai máy in đều chạy rồi.
+129	own	riêng	Lan has her own desk.	Lan có bàn làm việc riêng.
+130	part	phần	I read the first part yesterday.	Hôm qua tôi đọc phần đầu.
+139	put	đặt	Please put your bag under the chair.	Vui lòng đặt túi dưới ghế.
+140	another	thêm một	We need another chair in here.	Chúng ta cần thêm một ghế ở đây.
+141	become	trở thành	Minh wants to become a driver.	Minh muốn trở thành tài xế.
+144	old	cũ	My old phone still works.	Điện thoại cũ của tôi vẫn dùng được.
+149	different	khác nhau	We work in different buildings.	Chúng tôi làm việc ở hai tòa nhà khác nhau.
+155	while	trong khi	I'll make tea while you wait.	Tôi sẽ pha trà trong lúc bạn đợi.
+156	world	thế giới	This coffee is sold around the world.	Loại cà phê này được bán khắp thế giới.
+159	might	có thể	I might work from home tomorrow.	Ngày mai tôi có thể làm việc ở nhà.
+160	must	phải	Visitors must sign in here.	Khách phải đăng ký tại đây.
+161	home	nhà	I'll be home before dinner.	Tôi sẽ về nhà trước bữa tối.
+165	house	ngôi nhà	Their house is near the station.	Nhà họ ở gần nhà ga.
+167	group	nhóm	Our group meets every Friday.	Nhóm chúng tôi họp vào mỗi thứ Sáu.
+168	case	trường hợp	We made an exception in this case.	Chúng tôi đã phá lệ trong trường hợp này.
+169	woman	phụ nữ	The woman at the desk is Lan.	Người phụ nữ ngồi ở bàn là Lan.
+170	around	quanh	We walked around the lake.	Chúng tôi đi bộ quanh hồ.
+176	kind	loại	I like this kind of tea.	Tôi thích loại trà này.
+177	keep	giữ	Please keep the receipt.	Vui lòng giữ lại hóa đơn.
+179	system	hệ thống	Our booking system is slow today.	Hôm nay hệ thống đặt chỗ chạy chậm.
+183	always	luôn	I always lock the back door.	Tôi luôn khóa cửa sau.
+185	set	đặt	I set my alarm for six.	Tôi đặt báo thức lúc sáu giờ.
+187	study	học	I study English after work.	Tôi học tiếng Anh sau giờ làm.
+188	follow	làm theo	Please follow the instructions on screen.	Vui lòng làm theo hướng dẫn trên màn hình.
+189	begin	bắt đầu	Classes begin again next week.	Các lớp bắt đầu lại vào tuần tới.
+190	important	quan trọng	This meeting is important to us.	Cuộc họp này quan trọng với chúng tôi.
+194	turn	rẽ	Turn left at the lights.	Rẽ trái ở chỗ đèn giao thông.
+195	few	vài	I'll be back in a few minutes.	Tôi sẽ quay lại sau vài phút.
+196	bring	mang đến	Please bring your laptop to the meeting.	Vui lòng mang máy tính xách tay đến cuộc họp.
+197	early	sớm	I got to work early today.	Hôm nay tôi đến chỗ làm sớm.
+198	hand	bàn tay	She held the cup in one hand.	Cô ấy cầm cốc bằng một tay.
+199	state	nêu	Please state your reason for leaving.	Vui lòng nêu lý do bạn rời đi.
+202	fact	sự thật	That's a fact everyone here knows.	Đó là sự thật mà ai ở đây cũng biết.
+203	however	tuy nhiên	However, we can deliver it tomorrow.	Tuy nhiên, chúng tôi có thể giao hàng ngày mai.
+204	area	khu vực	This area gets busy at lunchtime.	Khu vực này đông vào giờ ăn trưa.
+206	name	tên	Please write your name here.	Vui lòng ghi tên bạn vào đây.
+207	read	đọc	I read the news before work.	Tôi đọc tin tức trước giờ làm.
+210	large	lớn	We need a large table for lunch.	Chúng tôi cần một bàn lớn để ăn trưa.
+211	business	cơ sở kinh doanh	My sister runs a small business.	Chị tôi điều hành một cơ sở kinh doanh nhỏ.
+212	without	không có	I drink my coffee without sugar.	Tôi uống cà phê không đường.
+216	government	chính phủ	The government opened a new hospital.	Chính phủ đã mở một bệnh viện mới.
+218	issue	vấn đề	There's an issue with the printer.	Máy in đang gặp vấn đề.
+221	build	xây	They plan to build a new school.	Họ dự định xây một trường mới.
+222	hold	cầm	Please hold my bag for a minute.	Vui lòng cầm túi giúp tôi một lát.
+224	against	tựa vào	His bike is leaning against the wall.	Xe đạp của anh ấy dựng tựa vào tường.
+225	believe	tin	I believe Lan is right.	Tôi tin Lan nói đúng.
+227	though	mặc dù	Though it rained, we walked home.	Dù trời mưa, chúng tôi vẫn đi bộ về nhà.
+232	plan	kế hoạch	Our plan is to leave at six.	Kế hoạch của chúng tôi là đi lúc sáu giờ.
+233	result	kết quả	The exam result came this morning.	Kết quả bài thi có sáng nay.
+234	away	cách xa	The bus stop is five minutes away.	Trạm xe buýt cách đây năm phút.
+235	example	ví dụ	This is an example of a good email.	Đây là ví dụ về một email viết tốt.
+238	young	trẻ	Lan has two young children.	Lan có hai con nhỏ.
+239	close	đóng	Please close the window before you leave.	Vui lòng đóng cửa sổ trước khi đi.
+240	program	chương trình	This program helps me edit photos.	Chương trình này giúp tôi chỉnh sửa ảnh.
+241	lead	dẫn dắt	Lan will lead our team next year.	Lan sẽ dẫn dắt nhóm chúng tôi năm tới.
+242	buy	mua	I buy fruit at the market.	Tôi mua trái cây ở chợ.
+245	far	xa	My office is far from home.	Văn phòng tôi cách xa nhà.
+249	face	khuôn mặt	I wash my face before breakfast.	Tôi rửa mặt trước khi ăn sáng.
+251	idea	ý tưởng	Lan shared an idea at the meeting.	Lan chia sẻ một ý tưởng trong cuộc họp.
+254	room	phòng	The meeting room is upstairs.	Phòng họp ở tầng trên.
+255	until	đến khi	Please wait here until Lan arrives.	Vui lòng đợi ở đây đến khi Lan tới.
+256	reason	lý do	Please tell me the reason for the delay.	Vui lòng cho tôi biết lý do chậm trễ.
+257	form	mẫu đơn	Please sign the form at the bottom.	Vui lòng ký ở cuối mẫu đơn.
+258	spend	tiêu	I spend very little money on lunch.	Tôi tốn rất ít tiền cho bữa trưa.
+259	head	đầu	She wore a scarf over her head.	Cô ấy quàng khăn che đầu.
+260	car	ô tô	Our car is outside the office.	Ô tô của chúng tôi đỗ bên ngoài văn phòng.
+261	learn	học	We learn new words every day.	Chúng tôi học từ mới mỗi ngày.
+262	level	mức	The water level is low today.	Hôm nay mực nước thấp.
+263	person	người	Only one person came to class.	Chỉ có một người đến lớp.
+265	once	một lần	We meet once a month.	Chúng tôi gặp nhau mỗi tháng một lần.
+266	member	thành viên	Each member gets a key.	Mỗi thành viên nhận một chìa khóa.
+267	enough	đủ	We have enough food for everyone.	Chúng tôi có đủ thức ăn cho mọi người.
+268	bad	tệ	Traffic is bad this morning.	Sáng nay giao thông rất tệ.
+269	city	thành phố	I work in the city center.	Tôi làm việc ở trung tâm thành phố.
+271	able	có thể	I was able to fix the printer.	Tôi đã sửa được máy in.
+272	support	hỗ trợ	We support new staff during their first week.	Chúng tôi hỗ trợ nhân viên mới trong tuần đầu.
+273	whether	liệu	I don't know whether Lan can come.	Tôi chưa biết liệu Lan có đến được không.
+274	line	hàng	There was a long line outside the bank.	Có một hàng dài người đợi bên ngoài ngân hàng.
+275	present	có mặt	All team members were present this morning.	Sáng nay mọi thành viên trong nhóm đều có mặt.
+276	side	bên	The shop is on the left side.	Cửa hàng nằm bên trái.
+277	quite	khá	The office is quite warm today.	Hôm nay văn phòng khá ấm.
+278	although	mặc dù	Although we were tired, we finished the work.	Dù mệt, chúng tôi vẫn làm xong việc.
+281	least	ít nhất	We need at least three more chairs.	Chúng ta cần thêm ít nhất ba chiếc ghế.
+282	age	tuổi	Please write your age on the form.	Vui lòng ghi tuổi trên mẫu đơn.
+286	process	quy trình	The hiring process takes two weeks.	Quy trình tuyển dụng mất hai tuần.
+287	public	công cộng	There is a public park nearby.	Có một công viên công cộng gần đây.
+289	train	tàu hỏa	The train leaves at eight.	Tàu khởi hành lúc tám giờ.
+290	possible	có thể	It's possible to pay online.	Có thể thanh toán trực tuyến.
+291	actually	thật ra	I actually work on Saturdays.	Thật ra tôi có đi làm vào thứ Bảy.
+292	rather	thích hơn	I'd rather take the bus today.	Hôm nay tôi thích đi xe buýt hơn.
+293	view	quang cảnh	Our office has a view of the river.	Từ văn phòng chúng tôi có thể nhìn ra sông.
+294	together	cùng nhau	We have lunch together on Fridays.	Chúng tôi ăn trưa cùng nhau vào thứ Sáu.
+295	consider	cân nhắc	We should consider taking the bus.	Chúng ta nên cân nhắc đi xe buýt.
+296	price	giá	The price includes lunch and tea.	Giá đã gồm bữa trưa và trà.
+297	parent	cha hoặc mẹ	A parent must sign this form.	Cha hoặc mẹ phải ký vào mẫu đơn này.
+298	hard	khó	This question is hard to answer.	Câu hỏi này khó trả lời.
+299	party	bữa tiệc	We're having a party after work.	Chúng tôi sẽ tổ chức tiệc sau giờ làm.
+300	local	địa phương	We buy vegetables at the local market.	Chúng tôi mua rau ở chợ địa phương.
+301	control	kiểm soát	We need to control our costs.	Chúng tôi cần kiểm soát chi phí.
+302	already	đã	Lan already knows the new schedule.	Lan đã biết lịch mới rồi.
+303	concern	mối lo	Cost is our main concern.	Chi phí là mối lo chính của chúng tôi.
+305	lose	làm mất	I often lose my keys.	Tôi thường làm mất chìa khóa.
+307	almost	gần như	The bus was almost empty.	Xe buýt gần như trống.
+308	continue	tiếp tục	We can continue the meeting after lunch.	Chúng tôi có thể họp tiếp sau bữa trưa.
+309	stand	đứng	Please stand behind the yellow line.	Vui lòng đứng sau vạch vàng.
+310	whole	toàn bộ	I read the whole report yesterday.	Hôm qua tôi đọc hết bản báo cáo.
+311	yet	chưa	The shop isn't open yet.	Cửa hàng vẫn chưa mở.
+312	rate	mức giá	The rate includes breakfast and parking.	Mức giá đã bao gồm bữa sáng và chỗ đỗ xe.
+313	care	quan tâm	We care about our customers.	Chúng tôi quan tâm đến khách hàng.
+314	expect	dự kiến	We expect the delivery before lunch.	Chúng tôi dự kiến nhận hàng trước bữa trưa.
+315	effect	ảnh hưởng	The new schedule had little effect on sales.	Lịch mới ít ảnh hưởng đến doanh số.
+316	sort	loại	This sort of tea sells well here.	Loại trà này bán chạy ở đây.
+317	ever	đã từng	Have you ever been to Hue?	Bạn đã từng đến Huế chưa?
+319	cause	gây ra	Heavy rain can cause delays.	Mưa lớn có thể gây chậm trễ.
+320	fall	rơi	The cups may fall off the shelf.	Mấy cái cốc có thể rơi khỏi kệ.
+324	allow	cho phép	We allow staff to work from home.	Chúng tôi cho phép nhân viên làm việc tại nhà.
+326	watch	xem	We watch the news after dinner.	Chúng tôi xem tin tức sau bữa tối.
+327	base	đế	The lamp has a heavy base.	Cái đèn có phần đế nặng.
+328	probably	có lẽ	Lunch will probably be ready soon.	Có lẽ bữa trưa sắp xong rồi.
+329	suggest	đề nghị	I suggest taking a short break.	Tôi đề nghị nghỉ một lát.
+331	power	điện	The office lost power this morning.	Văn phòng bị mất điện sáng nay.
+332	test	bài kiểm tra	We have an English test on Monday.	Chúng tôi có bài kiểm tra tiếng Anh vào thứ Hai.
+334	center	trung tâm	Our office is near the city center.	Văn phòng chúng tôi ở gần trung tâm thành phố.
+336	nothing	không có gì	There's nothing in the fridge.	Trong tủ lạnh chẳng có gì.
+337	return	trả lại	Please return the key tomorrow.	Vui lòng trả lại chìa khóa vào ngày mai.
+338	mother	mẹ	My mother sells fruit nearby.	Mẹ tôi bán trái cây gần đây.
+339	walk	đi bộ	We walk home after work.	Chúng tôi đi bộ về nhà sau giờ làm.
+340	matter	quan trọng	Your ideas matter to us.	Ý tưởng của bạn rất quan trọng với chúng tôi.
+341	mind	phiền	I don't mind waiting here.	Tôi đợi ở đây cũng được.
+342	value	giá trị	This watch has little value.	Chiếc đồng hồ này có giá trị thấp.
+344	record	ghi lại	Please record the meeting time.	Vui lòng ghi lại giờ họp.
+345	stay	ở lại	I'll stay here until five.	Tôi sẽ ở lại đây đến năm giờ.
+346	force	ép buộc	Nobody can force you to stay.	Không ai có thể ép bạn ở lại.
+347	stop	dừng	The bus will stop here.	Xe buýt sẽ dừng ở đây.
+348	several	vài	I called her several times.	Tôi đã gọi cho cô ấy vài lần.
+350	develop	phát triển	We develop apps for small shops.	Chúng tôi phát triển ứng dụng cho các cửa hàng nhỏ.
+354	real	thật	This bag is made of real leather.	Túi này làm bằng da thật.
+355	answer	câu trả lời	I don't know the answer.	Tôi không biết câu trả lời.
+356	sit	ngồi	You can sit by the window.	Bạn có thể ngồi cạnh cửa sổ.
+357	figure	con số	Please check this figure again.	Vui lòng kiểm tra lại con số này.
+358	letter	lá thư	I got a letter from my bank.	Tôi nhận được thư từ ngân hàng.
+360	language	ngôn ngữ	Vietnamese is our main language at home.	Tiếng Việt là ngôn ngữ chính trong nhà tôi.
+361	subject	môn học	English is my favorite subject.	Tiếng Anh là môn học tôi thích nhất.
+362	class	lớp học	My class starts at seven.	Lớp tôi bắt đầu lúc bảy giờ.
+363	development	sự phát triển	The new road helped local development.	Con đường mới giúp địa phương phát triển.
+364	town	thị trấn	My parents live in a small town.	Bố mẹ tôi sống ở một thị trấn nhỏ.
+368	break	giờ nghỉ	Let's take a short break.	Chúng ta nghỉ một lát nhé.
+371	either	một trong hai	You can use either door.	Bạn có thể đi qua cửa nào trong hai cửa cũng được.
+373	per	mỗi	The room costs 500,000 dong per night.	Phòng có giá 500.000 đồng mỗi đêm.
+374	remain	vẫn còn	Two seats remain free after lunch.	Sau bữa trưa vẫn còn hai chỗ trống.
+375	top	đỉnh	We reached the top before noon.	Chúng tôi lên tới đỉnh trước buổi trưa.
+376	among	trong số	Lan was among the first to arrive.	Lan là một trong những người đến đầu tiên.
+377	win	thắng	We hope to win the game.	Chúng tôi hy vọng sẽ thắng trận.
+378	color	màu	I love the color of your shirt.	Tôi thích màu áo của bạn lắm.
+379	involve	bao gồm	The job will involve answering calls.	Công việc sẽ bao gồm việc trả lời điện thoại.
+380	reach	đến nơi	We should reach the office by nine.	Chúng ta nên đến văn phòng trước hoặc đúng chín giờ.
+381	social	xã hội	Many shops sell through social media.	Nhiều cửa hàng bán hàng qua mạng xã hội.
+382	period	giai đoạn	Sales fell during this period.	Doanh số giảm trong giai đoạn này.
+383	across	băng qua	We walked across the street.	Chúng tôi đi bộ qua đường.
+384	note	lời nhắn	I left a note on your desk.	Tôi để lại lời nhắn trên bàn bạn.
+385	history	lịch sử	I read about the town's history.	Tôi đọc về lịch sử của thị trấn.
+386	create	tạo	Please create a folder for these files.	Vui lòng tạo thư mục cho các tệp này.
+387	drive	lái xe	I drive to work on Mondays.	Tôi lái xe đi làm vào thứ Hai.
+388	along	dọc theo	We walked along the river.	Chúng tôi đi bộ dọc theo bờ sông.
+389	type	loại	We sell this type of rice.	Chúng tôi bán loại gạo này.
+390	sound	âm thanh	I heard a strange sound outside.	Tôi nghe thấy âm thanh lạ bên ngoài.
+391	eye	mắt	My left eye hurts today.	Hôm nay mắt trái của tôi bị đau.
+392	music	âm nhạc	We listen to music after dinner.	Chúng tôi nghe nhạc sau bữa tối.
+393	game	trò chơi	Let's play a game after lunch.	Ăn trưa xong mình chơi một trò nhé.
+394	political	chính trị	They discussed political news over lunch.	Họ bàn về tin chính trị trong bữa trưa.
+399	policy	chính sách	Please read our new return policy.	Vui lòng đọc chính sách trả hàng mới của chúng tôi.
+400	further	thêm	Call us for further information.	Hãy gọi cho chúng tôi để biết thêm thông tin.
+401	body	cơ thể	Sleep helps your body recover.	Giấc ngủ giúp cơ thể bạn phục hồi.
+402	require	yêu cầu	Some jobs require a driving license.	Một số công việc yêu cầu bằng lái xe.
+404	general	chung	This page gives a general idea.	Trang này cho bạn hình dung chung.
+405	appear	xuất hiện	The menu will appear on your screen.	Thực đơn sẽ xuất hiện trên màn hình của bạn.
+406	toward	về phía	We walked toward the station.	Chúng tôi đi bộ về phía nhà ga.
+408	easy	dễ	This printer is easy to use.	Máy in này dễ dùng.
+409	individual	cá nhân	We sell individual tickets online.	Chúng tôi bán vé cá nhân qua mạng.
+411	black	đen	I bought a black jacket.	Tôi mua một chiếc áo khoác đen.
+412	sense	giác quan	Her sense of smell is very good.	Khứu giác của cô ấy rất nhạy.
+413	perhaps	có lẽ	Perhaps we should leave now.	Có lẽ chúng ta nên đi ngay.
+415	rule	quy định	We have a rule about parking.	Chúng tôi có quy định về việc đỗ xe.
+417	produce	sản xuất	They produce coffee in this area.	Họ sản xuất cà phê ở khu vực này.
+419	short	ngắn	We had a short meeting today.	Hôm nay chúng tôi họp một lúc ngắn.
+420	agree	đồng ý	I agree with your plan.	Tôi đồng ý với kế hoạch của bạn.
+421	law	luật	The law requires drivers to stop here.	Luật yêu cầu tài xế dừng xe tại đây.
+422	everything	mọi thứ	Everything is ready for lunch.	Mọi thứ đã sẵn sàng cho bữa trưa.
+423	research	nghiên cứu	Our research took three months.	Nghiên cứu của chúng tôi kéo dài ba tháng.
+424	cover	che	Please cover the food with a lid.	Vui lòng đậy thức ăn bằng nắp.
+426	position	vị trí	Lan applied for a position at the bank.	Lan ứng tuyển vào một vị trí ở ngân hàng.
+427	near	gần	The pharmacy is near my house.	Nhà thuốc ở gần nhà tôi.
+428	human	con người	The human body needs water every day.	Cơ thể con người cần nước mỗi ngày.
+429	computer	máy tính	My computer is very slow today.	Hôm nay máy tính của tôi chạy rất chậm.
+430	situation	tình huống	We talked about the situation yesterday.	Hôm qua chúng tôi bàn về tình hình đó.
+432	activity	hoạt động	Walking is my favorite activity.	Đi bộ là hoạt động tôi thích nhất.
+433	film	bộ phim	We watched a film at home.	Chúng tôi xem một bộ phim ở nhà.
+435	war	chiến tranh	My grandfather remembers the war.	Ông tôi vẫn nhớ cuộc chiến tranh.
+436	account	tài khoản	I opened a bank account yesterday.	Hôm qua tôi mở một tài khoản ngân hàng.
+438	major	lớn	The printer has a major problem.	Máy in gặp sự cố lớn.
+439	someone	ai đó	Someone left a bag here.	Ai đó để quên túi ở đây.
+440	above	phía trên	The clock is above the door.	Đồng hồ ở phía trên cửa.
+442	event	sự kiện	The event starts at eight.	Sự kiện bắt đầu lúc tám giờ.
+445	condition	tình trạng	The bike is in good condition.	Chiếc xe đạp vẫn còn tốt.
+446	carry	mang	I can carry both bags.	Tôi có thể xách cả hai túi.
+447	choose	chọn	Please choose a seat near the front.	Vui lòng chọn một chỗ ngồi gần phía trước.
+448	father	bố	My father works at a bank.	Bố tôi làm việc ở ngân hàng.
+449	decision	quyết định	We will make a decision tomorrow.	Chúng tôi sẽ đưa ra quyết định vào ngày mai.
+451	certain	chắc chắn	I'm certain I locked the door.	Tôi chắc chắn mình đã khóa cửa.
+453	main	chính	Please use the main entrance.	Vui lòng sử dụng lối vào chính.
+454	die	chết	These plants die without enough water.	Những cây này sẽ chết nếu thiếu nước.
+455	bear	chịu đựng	I can't bear the noise outside.	Tôi không chịu nổi tiếng ồn bên ngoài.
+456	cut	cắt	Please cut the cake in half.	Vui lòng cắt đôi chiếc bánh.
+457	describe	miêu tả	Please describe the bag you lost.	Bạn hãy miêu tả chiếc túi bị mất.
+458	himself	tự mình	Nam fixed the bike himself.	Nam tự sửa xe đạp.
+460	especially	đặc biệt	I like fruit, especially mangoes.	Tôi thích trái cây, đặc biệt là xoài.
+462	rise	tăng	Food prices often rise before Tet.	Giá thực phẩm thường tăng trước Tết.
+463	girl	bé gái	The girl is waiting for her mother.	Bé gái đang đợi mẹ.
+465	community	cộng đồng	The local community helped clean the park.	Cộng đồng địa phương đã giúp dọn dẹp công viên.
+466	else	khác	Someone else has my key.	Một người khác đang giữ chìa khóa của tôi.
+467	particular	cụ thể	I'm looking for a particular file.	Tôi đang tìm một tệp cụ thể.
+468	role	vai trò	Lan has an important role on our team.	Lan có vai trò quan trọng trong nhóm chúng tôi.
+469	join	tham gia	You can join our English class.	Bạn có thể tham gia lớp tiếng Anh của chúng tôi.
+470	difficult	khó	This form is difficult to understand.	Mẫu đơn này khó hiểu.
+472	detail	chi tiết	I missed one detail in your email.	Tôi bỏ sót một chi tiết trong email của bạn.
+473	difference	sự khác biệt	I can see the difference now.	Giờ tôi thấy sự khác biệt rồi.
+474	action	hành động	We need to take action today.	Chúng ta cần hành động ngay hôm nay.
+475	health	sức khỏe	Walking is good for your health.	Đi bộ tốt cho sức khỏe.
+477	step	bước	The first step is to sign in.	Bước đầu tiên là đăng nhập.
+478	true	đúng	I hope the news is true.	Tôi hy vọng tin đó là thật.
+479	phone	điện thoại	My phone is on the table.	Điện thoại của tôi ở trên bàn.
+480	themselves	tự họ	They painted the room themselves.	Họ tự sơn căn phòng.
+481	draw	vẽ	Please draw a line under your name.	Vui lòng kẻ một đường dưới tên bạn.
+482	white	trắng	I wore a white shirt today.	Hôm nay tôi mặc áo sơ mi trắng.
+485	model	mẫu	This phone is our cheapest model.	Đây là mẫu điện thoại rẻ nhất của chúng tôi.
+486	raise	tăng	The shop will raise prices next week.	Tuần sau cửa hàng sẽ tăng giá.
+488	front	phía trước	I'll wait in front of the bank.	Tôi sẽ đợi ở trước ngân hàng.
+489	explain	giải thích	Please explain how this machine works.	Vui lòng giải thích cách máy này hoạt động.
+490	door	cửa	Please leave the door open.	Vui lòng để cửa mở.
+491	outside	bên ngoài	Your driver is waiting outside.	Tài xế của bạn đang đợi bên ngoài.
+492	behind	phía sau	The parking area is behind the office.	Bãi đỗ xe ở phía sau văn phòng.
+493	economic	kinh tế	The town faces serious economic problems.	Thị trấn đang gặp khó khăn lớn về kinh tế.
+494	site	địa điểm	This is the site of our new office.	Đây là địa điểm đặt văn phòng mới của chúng tôi.
+495	approach	cách tiếp cận	We need a different approach.	Chúng ta cần một cách tiếp cận khác.
+497	land	đất	My uncle bought some land nearby.	Chú tôi mua một mảnh đất gần đây.
+498	charge	tính phí	We charge extra for delivery.	Chúng tôi tính thêm phí giao hàng.
+500	sign	ký	Please sign at the bottom.	Vui lòng ký ở cuối trang.
+501	claim	khẳng định	They claim the food is fresh.	Họ khẳng định đồ ăn còn tươi.
+502	relationship	mối quan hệ	We have a good relationship with our neighbors.	Chúng tôi có quan hệ tốt với hàng xóm.
+503	travel	đi lại	I travel by train for work.	Tôi đi tàu khi đi công tác.
+505	death	cái chết	His death was a shock to everyone.	Cái chết của anh ấy khiến mọi người bàng hoàng.
+507	amount	lượng	Add a small amount of salt.	Thêm một ít muối.
+509	picture	bức ảnh	I took a picture of the receipt.	Tôi chụp ảnh hóa đơn.
+510	boy	bé trai	The boy is playing in the yard.	Bé trai đang chơi ngoài sân.
+512	organization	tổ chức	She works for a local organization.	Cô ấy làm việc cho một tổ chức địa phương.
+514	couple	cặp đôi	The couple lives next door.	Cặp đôi đó sống ngay bên cạnh.
+515	act	hành động	We must act before prices rise.	Chúng ta phải hành động trước khi giá tăng.
+516	range	nhiều loại	This shop sells a range of teas.	Cửa hàng này bán nhiều loại trà.
+518	project	dự án	Our project starts next Monday.	Dự án của chúng tôi bắt đầu vào thứ Hai tới.
+519	round	tròn	We sat at a round table.	Chúng tôi ngồi ở một chiếc bàn tròn.
+520	opportunity	cơ hội	This is a good opportunity to learn.	Đây là một cơ hội tốt để học hỏi.
+521	road	con đường	The road is busy this morning.	Sáng nay đường đông xe.
+522	accord	theo (according to)	According to the sign, we close at nine.	Theo biển báo, chúng tôi đóng cửa lúc chín giờ.
+524	wish	chúc	I wish you a happy New Year.	Tôi chúc bạn một năm mới vui vẻ.
+525	therefore	vì vậy	The train was late, and we therefore missed lunch.	Tàu đến muộn nên chúng tôi lỡ bữa trưa.
+526	wear	mặc	I wear a uniform at work.	Tôi mặc đồng phục khi đi làm.
+527	fund	quỹ	We started a fund to help local families.	Chúng tôi lập quỹ để giúp các gia đình ở địa phương.
+528	rest	nghỉ ngơi	You can rest after lunch.	Bạn có thể nghỉ ngơi sau bữa trưa.
+529	kid	đứa trẻ	A kid left this toy here.	Một đứa trẻ để quên đồ chơi này ở đây.
+530	industry	ngành	Lan works in the travel industry.	Lan làm trong ngành du lịch.
+531	education	giáo dục	Education is important to my family.	Gia đình tôi coi trọng việc học.
+532	measure	đo	Please measure the width of the desk.	Vui lòng đo chiều rộng của bàn.
+533	kill	giết chết	Too much heat can kill these plants.	Nóng quá có thể làm chết những cây này.
+535	likely	có khả năng	The meeting is likely to end early.	Cuộc họp có khả năng kết thúc sớm.
+536	certainly	chắc chắn	I'll certainly call you tomorrow.	Ngày mai tôi chắc chắn sẽ gọi cho bạn.
+537	national	quốc gia	Tet is a national holiday in Vietnam.	Tết là ngày lễ toàn quốc ở Việt Nam.
+538	itself	tự nó	The door closes by itself.	Cửa tự đóng.
+539	teach	dạy	I teach English after work.	Tôi dạy tiếng Anh sau giờ làm.
+540	field	cánh đồng	We walked past a rice field.	Chúng tôi đi bộ qua một cánh đồng lúa.
+541	security	an ninh	The building has security cameras.	Tòa nhà có camera an ninh.
+543	benefit	lợi ích	Free lunch is a benefit for staff.	Bữa trưa miễn phí là một quyền lợi của nhân viên.
+544	trade	buôn bán	They trade in fresh fruit.	Họ buôn bán trái cây tươi.
+545	risk	rủi ro	There is a risk of flooding here.	Ở đây có nguy cơ ngập lụt.
+546	news	tin tức	I check the news every morning.	Tôi xem tin tức mỗi sáng.
+547	standard	tiêu chuẩn	Our rooms meet the required safety standard.	Các phòng của chúng tôi đạt tiêu chuẩn an toàn bắt buộc.
+548	vote	bỏ phiếu	We will vote on the new schedule.	Chúng tôi sẽ bỏ phiếu về lịch mới.
+550	focus	tập trung	I can't focus with all this noise.	Ồn thế này thì tôi không thể tập trung.
+551	stage	sân khấu	The band is already on stage.	Ban nhạc đã lên sân khấu rồi.
+552	space	chỗ trống	There is space for one more chair.	Có đủ chỗ để kê thêm một ghế.
+553	instead	thay vào đó	The bus was full, so we walked instead.	Xe buýt hết chỗ nên chúng tôi chuyển sang đi bộ.
+554	realize	nhận ra	I didn't realize it was so late.	Tôi không nhận ra đã muộn đến thế.
+556	data	dữ liệu	Please save the data before you close it.	Vui lòng lưu dữ liệu trước khi đóng.
+557	single	một	We share a single desk.	Chúng tôi dùng chung một chiếc bàn.
+558	address	địa chỉ	Please send me your new address.	Vui lòng gửi cho tôi địa chỉ mới của bạn.
+559	performance	hiệu suất	The update improved my computer's performance.	Bản cập nhật giúp máy tính của tôi chạy tốt hơn.
+560	chance	cơ hội	This is my chance to practice English.	Đây là cơ hội để tôi luyện tiếng Anh.
+561	accept	chấp nhận	We accept cash and cards.	Chúng tôi chấp nhận tiền mặt và thẻ.
+562	society	xã hội	Schools play an important role in society.	Trường học có vai trò quan trọng trong xã hội.
+563	technology	công nghệ	This technology saves us time.	Công nghệ này giúp chúng tôi tiết kiệm thời gian.
+564	mention	nhắc đến	She didn't mention the new price.	Cô ấy không nhắc đến mức giá mới.
+565	choice	lựa chọn	Taking the bus was a good choice.	Đi xe buýt là một lựa chọn hợp lý.
+566	save	tiết kiệm	I save money by cooking at home.	Tôi tiết kiệm tiền bằng cách nấu ăn ở nhà.
+567	common	phổ biến	This is a common mistake.	Đây là một lỗi phổ biến.
+568	culture	văn hóa	I enjoy learning about Vietnamese culture.	Tôi thích tìm hiểu về văn hóa Việt Nam.
+570	demand	nhu cầu	Demand for cold drinks rises in summer.	Nhu cầu đồ uống lạnh tăng vào mùa hè.
+571	material	vật liệu	We need a stronger material for this shelf.	Chúng tôi cần vật liệu chắc hơn cho chiếc kệ này.
+572	limit	giới hạn	The speed limit is 40 kilometers per hour.	Tốc độ giới hạn là 40 ki-lô-mét một giờ.
+574	due	đến hạn	The rent is due on Friday.	Tiền thuê đến hạn vào thứ Sáu.
+576	foot	bàn chân	My right foot hurts after work.	Sau giờ làm, bàn chân phải của tôi bị đau.
+577	effort	nỗ lực	Learning a language takes effort.	Học một ngôn ngữ cần có nỗ lực.
+578	attention	sự chú ý	Please pay attention to the screen.	Vui lòng chú ý lên màn hình.
+579	upon	ngay khi	Please pay upon delivery.	Vui lòng thanh toán khi nhận hàng.
+581	complete	hoàn thành	Please complete this form before lunch.	Vui lòng điền xong mẫu đơn trước bữa trưa.
+582	lie	nằm	I like to lie down after lunch.	Tôi thích nằm nghỉ sau bữa trưa.
+583	pick	chọn	Please pick a color you like.	Hãy chọn một màu bạn thích.
+584	reduce	giảm	We can reduce costs by sharing a car.	Chúng ta có thể giảm chi phí bằng cách đi chung ô tô.
+585	personal	cá nhân	Keep your personal files on your own computer.	Hãy lưu tệp cá nhân trên máy tính riêng của bạn.
+586	ground	mặt đất	My keys fell on the ground.	Chìa khóa của tôi rơi xuống đất.
+587	animal	động vật	The dog is a friendly animal.	Chó là loài động vật thân thiện.
+588	arrive	đến	Please arrive before nine.	Vui lòng đến trước chín giờ.
+589	patient	bệnh nhân	The doctor is with a patient.	Bác sĩ đang khám cho một bệnh nhân.
+590	current	hiện tại	I like my current job.	Tôi thích công việc hiện tại.
+591	century	thế kỷ	This market opened over a century ago.	Chợ này mở cửa cách đây hơn một thế kỷ.
+592	evidence	bằng chứng	The receipt is evidence of payment.	Hóa đơn là bằng chứng đã thanh toán.
+593	exist	tồn tại	These shops still exist in Hanoi.	Những cửa hàng này vẫn còn ở Hà Nội.
+594	similar	tương tự	Our bags look very similar.	Túi của chúng tôi trông rất giống nhau.
+595	fight	đánh nhau	The two dogs often fight over food.	Hai con chó thường đánh nhau để giành thức ăn.
+596	leader	trưởng nhóm	Lan is our team leader.	Lan là trưởng nhóm của chúng tôi.
+597	fine	ổn	The printer works fine now.	Máy in chạy ổn rồi.
+598	street	đường phố	I live on a quiet street.	Tôi sống trên một con phố yên tĩnh.
+599	former	trước đây	I met my former boss yesterday.	Hôm qua tôi gặp lại sếp cũ.
+601	particularly	đặc biệt	The market is particularly busy before Tet.	Chợ đặc biệt đông vào dịp cận Tết.
+602	wife	vợ	My wife works near here.	Vợ tôi làm việc gần đây.
+603	sport	môn thể thao	Football is a popular sport here.	Bóng đá là môn thể thao phổ biến ở đây.
+604	prepare	chuẩn bị	I prepare lunch before work.	Tôi chuẩn bị bữa trưa trước giờ làm.
+605	discuss	thảo luận	Let's discuss the plan tomorrow.	Ngày mai mình bàn về kế hoạch nhé.
+606	response	phản hồi	We got a quick response from Lan.	Lan phản hồi rất nhanh.
+608	piece	miếng	I ate a piece of cake.	Tôi ăn một miếng bánh.
+610	suppose	cho là	I suppose we can wait here.	Tôi nghĩ chúng ta có thể đợi ở đây.
+611	apply	ứng tuyển	I want to apply for this job.	Tôi muốn ứng tuyển công việc này.
+612	president	chủ tịch	She is the president of our club.	Cô ấy là chủ tịch câu lạc bộ chúng tôi.
+613	fire	lửa	We sat by the fire.	Chúng tôi ngồi bên đống lửa.
+614	compare	so sánh	I always compare prices before buying.	Tôi luôn so sánh giá trước khi mua.
+615	court	tòa án	The case went to court last month.	Vụ việc được đưa ra tòa tháng trước.
+616	police	cảnh sát	The police closed the road this morning.	Sáng nay cảnh sát đã chặn đường.
+617	store	cửa hàng	The store opens at eight.	Cửa hàng mở cửa lúc tám giờ.
+618	poor	nghèo	They help poor families buy school books.	Họ giúp các gia đình nghèo mua sách cho con đi học.
+619	knowledge	kiến thức	This job requires some knowledge of computers.	Công việc này đòi hỏi một chút kiến thức về máy tính.
+620	laugh	cười	His jokes always make me laugh.	Những câu đùa của anh ấy luôn khiến tôi cười.
+621	arm	cánh tay	My arm hurts after carrying those boxes.	Tôi đau cánh tay sau khi khiêng mấy thùng đó.
+622	heart	trái tim	My heart was beating fast.	Tim tôi đập nhanh.
+623	source	nguồn	Milk is a good source of calcium.	Sữa là nguồn cung cấp canxi tốt.
+624	employee	nhân viên	Each employee gets a lunch break.	Mỗi nhân viên đều có giờ nghỉ trưa.
+625	manage	quản lý	I manage a small team.	Tôi quản lý một nhóm nhỏ.
+626	simply	chỉ cần	To start, simply press this button.	Để bắt đầu, bạn chỉ cần nhấn nút này.
+627	bank	ngân hàng	The bank closes at four.	Ngân hàng đóng cửa lúc bốn giờ.
+628	firm	công ty	She works for a small law firm.	Cô ấy làm việc cho một công ty luật nhỏ.
+629	cell	ô	Enter the price in this cell.	Hãy nhập giá vào ô này.
+630	article	bài viết	I read an article about local food.	Tôi đọc một bài viết về món ăn địa phương.
+632	attack	tấn công	Dogs may attack when they feel afraid.	Chó có thể tấn công khi sợ hãi.
+633	foreign	nước ngoài	The hotel welcomes many foreign guests.	Khách sạn đón nhiều khách nước ngoài.
+634	surprise	sự bất ngờ	The office party was a nice surprise.	Bữa tiệc ở văn phòng là một bất ngờ thú vị.
+635	feature	tính năng	This app has a useful search feature.	Ứng dụng này có tính năng tìm kiếm hữu ích.
+636	factor	yếu tố	Price is an important factor for us.	Giá cả là yếu tố quan trọng với chúng tôi.
+637	pretty	khá	It's pretty quiet here on Sundays.	Ở đây khá yên tĩnh vào Chủ nhật.
+638	recently	gần đây	I recently moved closer to work.	Gần đây tôi chuyển nhà đến gần chỗ làm hơn.
+639	affect	ảnh hưởng	The rain may affect our delivery times.	Mưa có thể ảnh hưởng đến thời gian giao hàng.
+640	drop	làm rơi	Be careful not to drop the glass.	Cẩn thận kẻo làm rơi cái ly.
+641	recent	gần đây	We discussed the recent changes yesterday.	Hôm qua chúng tôi bàn về những thay đổi gần đây.
+642	relate	liên quan	These questions relate to your last job.	Những câu hỏi này liên quan đến công việc trước đây của bạn.
+643	official	chính thức	We posted the official schedule yesterday.	Hôm qua chúng tôi đã đăng lịch chính thức.
+644	financial	tài chính	The shop is having financial problems.	Cửa hàng đang gặp khó khăn về tài chính.
+645	miss	bỏ lỡ	I don't want to miss the bus.	Tôi không muốn lỡ xe buýt.
+646	art	nghệ thuật	We saw local art at the museum.	Chúng tôi xem các tác phẩm nghệ thuật địa phương tại bảo tàng.
+647	campaign	chiến dịch	Our campaign starts next month.	Chiến dịch của chúng tôi bắt đầu vào tháng tới.
+648	private	riêng tư	We need a private place to talk.	Chúng ta cần một chỗ riêng để nói chuyện.
+649	pause	tạm dừng	Please pause the video here.	Vui lòng tạm dừng video ở đây.
+654	summer	mùa hè	We often visit Da Nang in summer.	Chúng tôi thường đến Đà Nẵng vào mùa hè.
+656	opinion	ý kiến	I'd like your opinion on this design.	Tôi muốn nghe ý kiến của bạn về thiết kế này.
+657	park	công viên	We eat lunch in the park.	Chúng tôi ăn trưa trong công viên.
+658	represent	đại diện	Lan will represent our team.	Lan sẽ đại diện cho nhóm chúng tôi.
+659	key	chìa khóa	I left my key at home.	Tôi để quên chìa khóa ở nhà.
+660	inside	bên trong	The receipt is inside the box.	Hóa đơn nằm trong hộp.
+661	manager	quản lý	The manager is on a call.	Quản lý đang nghe điện thoại.
+662	international	quốc tế	This airport has several international flights.	Sân bay này có vài chuyến bay quốc tế.
+663	contain	chứa	These biscuits contain milk.	Loại bánh quy này có chứa sữa.
+664	notice	để ý	I didn't notice the time.	Tôi không để ý giờ giấc.
+665	wonder	tự hỏi	I wonder why the bus is late.	Tôi tự hỏi vì sao xe buýt đến muộn.
+666	nature	thiên nhiên	We spend time in nature on weekends.	Chúng tôi dành thời gian hòa mình vào thiên nhiên vào cuối tuần.
+667	structure	cấu trúc	The report has a simple structure.	Bản báo cáo có cấu trúc đơn giản.
+668	section	phần	Please read the last section.	Vui lòng đọc phần cuối.
+669	myself	tự tôi	I made this cake myself.	Tôi tự làm chiếc bánh này.
+670	exactly	chính xác	The meeting lasted exactly one hour.	Cuộc họp kéo dài đúng một giờ.
+671	plant	cây	I keep a plant on my desk.	Tôi để một chậu cây trên bàn làm việc.
+672	paint	sơn	We will paint the door blue.	Chúng tôi sẽ sơn cửa màu xanh dương.
+673	worker	người lao động	Each worker gets a free lunch.	Mỗi người lao động được một bữa trưa miễn phí.
+674	press	nhấn	Please press the green button.	Vui lòng nhấn nút màu xanh lá.
+675	whatever	bất cứ thứ gì	You can order whatever you like.	Bạn có thể gọi bất cứ món gì mình thích.
+676	necessary	cần thiết	A password is necessary to open this file.	Bạn cần có mật khẩu để mở tệp này.
+677	region	vùng	This region grows a lot of rice.	Vùng này trồng nhiều lúa.
+678	growth	tăng trưởng	We saw strong sales growth last month.	Tháng trước, doanh số của chúng tôi tăng mạnh.
+680	influence	ảnh hưởng	Prices influence what people buy.	Giá cả ảnh hưởng đến việc mọi người mua gì.
+681	respect	tôn trọng	We respect your right to say no.	Chúng tôi tôn trọng quyền từ chối của bạn.
+682	various	nhiều loại	The shop sells various kinds of tea.	Cửa hàng bán nhiều loại trà.
+683	catch	bắt kịp	I need to catch the last bus.	Tôi cần bắt chuyến xe buýt cuối cùng.
+684	thus	do đó	The road was closed, thus causing delays.	Đường bị chặn, do đó việc đi lại bị chậm trễ.
+685	skill	kỹ năng	Listening is an important skill at work.	Lắng nghe là một kỹ năng quan trọng trong công việc.
+686	attempt	lần thử	I passed the test on my second attempt.	Tôi đỗ bài kiểm tra ở lần thử thứ hai.
+687	son	con trai	My son starts school next week.	Con trai tôi bắt đầu đi học vào tuần tới.
+689	medium	cỡ vừa	I'll have a medium iced coffee.	Cho tôi một ly cà phê đá cỡ vừa.
+690	average	trung bình	The average wait is ten minutes.	Thời gian chờ trung bình là mười phút.
+691	stock	hàng trong kho	We have three fans in stock.	Chúng tôi còn ba chiếc quạt trong kho.
+692	management	ban quản lý	The management approved our new schedule.	Ban quản lý đã duyệt lịch mới của chúng tôi.
+693	character	nhân vật	Lan plays the main character in the play.	Lan đóng vai nhân vật chính trong vở kịch.
+694	bed	giường	I left my jacket on the bed.	Tôi để áo khoác trên giường.
+695	hit	đập vào	Be careful not to hit your head.	Cẩn thận kẻo đập đầu.
+696	establish	thành lập	We plan to establish a reading club.	Chúng tôi dự định thành lập câu lạc bộ đọc sách.
+697	indeed	quả thật	The soup was indeed very good.	Món súp quả thật rất ngon.
+698	final	cuối cùng	Please send me the final report.	Vui lòng gửi cho tôi báo cáo cuối cùng.
+699	economy	nền kinh tế	Tourism helps the local economy.	Du lịch giúp ích cho nền kinh tế địa phương.
+700	fit	vừa	These shoes fit me well.	Đôi giày này rất vừa chân tôi.
+701	guy	anh chàng	The guy at the counter helped me.	Anh chàng ở quầy đã giúp tôi.
+702	function	chức năng	This button has only one function.	Nút này chỉ có một chức năng.
+703	yesterday	hôm qua	I worked from home yesterday.	Hôm qua tôi làm việc ở nhà.
+704	image	hình ảnh	Please add an image here.	Vui lòng thêm hình ảnh vào đây.
+705	size	kích cỡ	This shirt is the wrong size.	Áo này sai cỡ rồi.
+706	behavior	cách cư xử	We discussed his behavior at work.	Chúng tôi bàn về cách cư xử của anh ấy ở chỗ làm.
+707	addition	sự bổ sung	The new printer is a welcome addition.	Chiếc máy in mới là một bổ sung hữu ích.
+708	determine	xác định	This test will determine your level.	Bài kiểm tra này sẽ xác định trình độ của bạn.
+709	station	nhà ga	I'll meet you at the station.	Tôi sẽ gặp bạn ở nhà ga.
+710	population	dân số	The town's population is growing.	Dân số thị trấn đang tăng.
+711	fail	thất bại	The plan could fail without your help.	Kế hoạch có thể thất bại nếu thiếu bạn giúp.
+712	environment	môi trường	Bikes are better for the environment.	Đi xe đạp tốt hơn cho môi trường.
+713	production	sản xuất	Production starts again next week.	Tuần sau hoạt động sản xuất sẽ bắt đầu lại.
+714	contract	hợp đồng	Please read the contract before signing.	Vui lòng đọc hợp đồng trước khi ký.
+715	player	cầu thủ	Our best player is injured.	Cầu thủ giỏi nhất của chúng tôi bị chấn thương.
+717	enter	vào	Please knock before you enter the room.	Vui lòng gõ cửa trước khi vào phòng.
+718	occur	xảy ra	Power cuts often occur during storms.	Trời mưa bão thường xảy ra mất điện.
+719	alone	một mình	I ate lunch alone today.	Hôm nay tôi ăn trưa một mình.
+720	significant	đáng kể	We saw a significant drop in sales.	Chúng tôi thấy doanh số giảm đáng kể.
+721	drug	thuốc	The pharmacy does not sell this drug.	Nhà thuốc này không bán loại thuốc đó.
+722	wall	tường	The map is on the wall.	Bản đồ treo trên tường.
+723	series	loạt	We planned a series of short meetings.	Chúng tôi lên kế hoạch cho một loạt cuộc họp ngắn.
+724	direct	trực tiếp	There is a direct bus to the airport.	Có xe buýt chạy thẳng đến sân bay.
+727	director	giám đốc	Our director approved the plan.	Giám đốc của chúng tôi đã duyệt kế hoạch.
+728	clearly	rõ ràng	Please speak clearly on the phone.	Vui lòng nói rõ khi gọi điện.
+729	lack	thiếu	We lack space for another desk.	Chúng tôi thiếu chỗ để kê thêm một chiếc bàn.
+730	review	xem lại	Let's review the report after lunch.	Sau bữa trưa mình xem lại báo cáo nhé.
+731	depend	phụ thuộc	The price will depend on the size.	Giá sẽ tùy vào kích cỡ.
+732	race	cuộc đua	The race starts at seven.	Cuộc đua bắt đầu lúc bảy giờ.
+733	recognize	nhận ra	I didn't recognize him at first.	Ban đầu tôi không nhận ra anh ấy.
+734	window	cửa sổ	Please open the window a little.	Vui lòng mở hé cửa sổ.
+736	department	phòng ban	Our department has six people.	Phòng chúng tôi có sáu người.
+737	gain	có thêm	You can gain experience in this job.	Bạn có thể tích lũy kinh nghiệm qua công việc này.
+738	tree	cây	We sat under a large tree.	Chúng tôi ngồi dưới một cây lớn.
+739	college	trường cao đẳng	My sister teaches at a local college.	Chị tôi dạy ở một trường cao đẳng địa phương.
+740	argue	tranh cãi	They often argue about money.	Họ thường tranh cãi về tiền bạc.
+742	holiday	ngày lễ	The office is closed for the holiday.	Văn phòng đóng cửa nghỉ lễ.
+743	mark	đánh dấu	Please mark the date on your calendar.	Vui lòng đánh dấu ngày đó trên lịch.
+744	church	nhà thờ	The church is next to the market.	Nhà thờ nằm cạnh chợ.
+745	machine	máy	This machine makes fresh coffee.	Máy này pha cà phê tươi.
+746	achieve	đạt được	We can achieve our goal this month.	Chúng ta có thể đạt mục tiêu trong tháng này.
+747	item	món hàng	This item is on sale today.	Hôm nay món hàng này được giảm giá.
+748	prove	chứng minh	This receipt can prove you paid.	Hóa đơn này có thể chứng minh bạn đã thanh toán.
+749	cent	xu	The price went up by one cent.	Giá đã tăng một xu.
+750	season	mùa	The rainy season starts in May.	Mùa mưa bắt đầu vào tháng Năm.
+751	floor	sàn nhà	The floor is still wet.	Sàn nhà vẫn còn ướt.
+752	stuff	đồ đạc	Please move your stuff off my desk.	Vui lòng dọn đồ của bạn khỏi bàn tôi.
+753	wide	rộng	The new road is very wide.	Con đường mới rất rộng.
+754	anyone	bất kỳ ai	Anyone can join this class.	Ai cũng có thể tham gia lớp này.
+755	method	phương pháp	This method saves us time.	Phương pháp này giúp chúng tôi tiết kiệm thời gian.
+756	analysis	sự phân tích	Her analysis showed why sales fell.	Phân tích của cô ấy cho thấy vì sao doanh số giảm.
+757	election	cuộc bầu cử	The election takes place on Sunday.	Cuộc bầu cử diễn ra vào Chủ nhật.
+758	military	quân đội	He spent two years in the military.	Anh ấy phục vụ trong quân đội hai năm.
+759	hotel	khách sạn	Our hotel is near the beach.	Khách sạn của chúng tôi ở gần bãi biển.
+760	club	câu lạc bộ	We started a book club at work.	Chúng tôi lập câu lạc bộ đọc sách ở chỗ làm.
+761	below	bên dưới	Please read the note below.	Vui lòng đọc ghi chú bên dưới.
+762	movie	bộ phim	We watched a movie after dinner.	Chúng tôi xem phim sau bữa tối.
+763	doctor	bác sĩ	I need to see a doctor.	Tôi cần đi khám bác sĩ.
+764	discussion	cuộc thảo luận	We had a short discussion after lunch.	Sau bữa trưa chúng tôi thảo luận một lúc.
+765	sorry	xin lỗi	I'm sorry I missed your call.	Tôi xin lỗi vì đã lỡ cuộc gọi của bạn.
+766	challenge	thử thách	Finding a cheap room was a challenge.	Tìm phòng giá rẻ là một thử thách.
+767	nation	quốc gia	The whole nation watched the final.	Cả nước theo dõi trận chung kết.
+768	nearly	gần	My phone is nearly out of power.	Điện thoại của tôi gần hết pin.
+769	statement	tuyên bố	The company released a statement this morning.	Sáng nay công ty đã đưa ra một tuyên bố.
+771	despite	mặc dù	We went out despite the rain.	Dù trời mưa, chúng tôi vẫn ra ngoài.
+772	introduce	giới thiệu	Let me introduce our new manager.	Để tôi giới thiệu quản lý mới của chúng ta.
+773	advantage	lợi thế	Living near work is a big advantage.	Sống gần chỗ làm là một lợi thế lớn.
+775	marry	kết hôn	Nam plans to marry Lan next year.	Nam dự định kết hôn với Lan vào năm tới.
+776	strike	đình công	The drivers are on strike today.	Hôm nay các tài xế đình công.
+777	mile	dặm	The hotel is a mile from here.	Khách sạn cách đây một dặm.
+778	seek	tìm kiếm	We seek advice from our manager.	Chúng tôi tìm lời khuyên từ quản lý.
+779	ability	khả năng	Lan has the ability to lead our team.	Lan có khả năng dẫn dắt nhóm chúng tôi.
+781	card	thẻ	You can pay by card here.	Bạn có thể thanh toán bằng thẻ ở đây.
+782	hospital	bệnh viện	My sister works at the hospital.	Chị tôi làm việc ở bệnh viện.
+784	interview	buổi phỏng vấn	My job interview is on Monday.	Tôi có buổi phỏng vấn xin việc vào thứ Hai.
+785	agreement	thỏa thuận	We signed the agreement yesterday.	Hôm qua chúng tôi đã ký thỏa thuận.
+786	release	phát hành	We will release the new app tomorrow.	Ngày mai chúng tôi sẽ phát hành ứng dụng mới.
+787	tax	thuế	The price includes tax and delivery.	Giá đã gồm thuế và phí giao hàng.
+788	solution	giải pháp	We found a simple solution.	Chúng tôi đã tìm được một giải pháp đơn giản.
+789	capital	thủ đô	Hanoi is the capital of Vietnam.	Hà Nội là thủ đô của Việt Nam.
+790	popular	được ưa chuộng	This dish is popular with students.	Món này được học sinh, sinh viên ưa chuộng.
+791	specific	cụ thể	Please give me a specific example.	Vui lòng cho tôi một ví dụ cụ thể.
+793	fear	nỗi sợ	I have a fear of flying.	Tôi sợ đi máy bay.
+794	aim	mục tiêu	Our aim is to finish by Friday.	Mục tiêu của chúng tôi là hoàn thành chậm nhất vào thứ Sáu.
+795	television	ti vi	We watch television after dinner.	Chúng tôi xem ti vi sau bữa tối.
+796	serious	nghiêm trọng	The printer has a serious problem.	Máy in gặp sự cố nghiêm trọng.
+797	target	chỉ tiêu	We met our sales target this month.	Tháng này chúng tôi đạt chỉ tiêu doanh số.
+798	degree	bằng cấp	She has a degree in English.	Cô ấy có bằng đại học ngành tiếng Anh.
+799	pull	kéo	Please pull the door toward you.	Vui lòng kéo cửa về phía bạn.
+800	red	đỏ	I bought a red umbrella.	Tôi mua một chiếc ô đỏ.
+801	husband	chồng	My husband cooks dinner on Fridays.	Chồng tôi nấu bữa tối vào thứ Sáu.
+802	access	quyền truy cập	I need access to that folder.	Tôi cần quyền truy cập thư mục đó.
+803	movement	chuyển động	The light turns on when it detects movement.	Đèn bật khi phát hiện chuyển động.
+805	identify	xác định	We need to identify the problem first.	Trước hết chúng ta cần xác định vấn đề.
+806	loss	khoản lỗ	The shop made a loss last month.	Tháng trước cửa hàng bị lỗ.
+807	shall	(chỉ nghĩa vụ)	The tenant shall pay rent monthly.	Người thuê phải trả tiền thuê hằng tháng.
+808	modern	hiện đại	We work in a modern building.	Chúng tôi làm việc trong một tòa nhà hiện đại.
+809	pressure	áp lực	Lan works well under pressure.	Lan làm việc tốt khi có áp lực.
+811	treatment	điều trị	The treatment took two weeks.	Quá trình điều trị kéo dài hai tuần.
+812	conference	hội nghị	Lan spoke at a conference in Hanoi.	Lan phát biểu tại một hội nghị ở Hà Nội.
+815	village	làng	My grandparents live in a small village.	Ông bà tôi sống ở một ngôi làng nhỏ.
+816	worth	đáng	This book is worth reading.	Cuốn sách này đáng đọc.
+817	natural	tự nhiên	We use natural light in this room.	Chúng tôi tận dụng ánh sáng tự nhiên trong phòng này.
+818	express	bày tỏ	I'd like to express my thanks.	Tôi muốn bày tỏ lời cảm ơn.
+819	indicate	cho biết	This sign will indicate where to park.	Biển này sẽ chỉ chỗ đỗ xe.
+820	attend	tham dự	I can't attend the meeting today.	Hôm nay tôi không thể dự họp.
+821	brother	anh trai	My older brother lives in Hue.	Anh trai tôi sống ở Huế.
+822	investment	khoản đầu tư	The new machine was a good investment.	Chiếc máy mới là một khoản đầu tư tốt.
+823	score	tỷ số	The final score was two to one.	Tỷ số chung cuộc là hai một.
+824	organize	tổ chức	We can organize lunch for the team.	Chúng tôi có thể tổ chức bữa trưa cho cả nhóm.
+825	trip	chuyến đi	My work trip starts tomorrow.	Chuyến công tác của tôi bắt đầu vào ngày mai.
+826	beyond	qua khỏi	The market is just beyond the bridge.	Chợ nằm ngay bên kia cầu.
+827	sleep	ngủ	I usually sleep for seven hours.	Tôi thường ngủ bảy tiếng.
+829	promise	hứa	I promise to call you tonight.	Tôi hứa sẽ gọi cho bạn tối nay.
+830	potential	tiềm năng	This small shop has great potential.	Cửa hàng nhỏ này có nhiều tiềm năng.
+831	energy	năng lượng	This fridge uses less energy.	Tủ lạnh này dùng ít năng lượng hơn.
+832	trouble	khó khăn	I had trouble opening the file.	Tôi gặp khó khăn khi mở tệp.
+833	relation	mối liên hệ	There is a clear relation between cost and quality.	Có mối liên hệ rõ ràng giữa chi phí và chất lượng.
+834	touch	chạm	Please don't touch the wet paint.	Vui lòng đừng chạm vào lớp sơn còn ướt.
+836	middle	giữa	Put the bowl in the middle.	Hãy đặt cái bát ở giữa.
+837	bar	quán bar	There's a small bar near the hotel.	Có một quán bar nhỏ gần khách sạn.
+838	suffer	bị	I often suffer from back pain.	Tôi thường bị đau lưng.
+839	strategy	chiến lược	We need a new sales strategy.	Chúng tôi cần một chiến lược bán hàng mới.
+840	deep	sâu	The river is deep here.	Sông đoạn này sâu.
+841	except	ngoại trừ	We're open every day except Sunday.	Chúng tôi mở cửa hằng ngày trừ Chủ nhật.
+842	clean	lau dọn	I clean my desk every Friday.	Tôi lau dọn bàn làm việc mỗi thứ Sáu.
+843	tend	thường	Buses tend to be late here.	Xe buýt ở đây thường đến muộn.
+844	advance	tiến lên	The line began to advance slowly.	Hàng người bắt đầu tiến lên từ từ.
+845	fill	đổ đầy	Please fill the bottle with water.	Vui lòng đổ đầy nước vào chai.
+846	star	ngôi sao	I saw a bright star last night.	Tối qua tôi thấy một ngôi sao sáng.
+847	network	mạng	The office network is down again.	Mạng văn phòng lại bị lỗi.
+848	generally	thường	The shop is generally quiet in the morning.	Cửa hàng thường vắng khách vào buổi sáng.
+849	operation	hoạt động	Our delivery operation runs every day.	Bộ phận giao hàng của chúng tôi hoạt động hằng ngày.
+850	match	trận đấu	We watched the match at home.	Chúng tôi xem trận đấu ở nhà.
+851	avoid	tránh	I leave early to avoid traffic.	Tôi đi sớm để tránh kẹt xe.
+852	seat	chỗ ngồi	I saved you a seat.	Tôi giữ chỗ cho bạn.
+853	throw	ném	Don't throw the ball indoors.	Đừng ném bóng trong nhà.
+854	task	nhiệm vụ	Your first task is to check the orders.	Nhiệm vụ đầu tiên của bạn là kiểm tra đơn hàng.
+855	normal	bình thường	Traffic is back to normal now.	Giao thông đã trở lại bình thường.
+857	associate	liên tưởng	I associate this song with Tet.	Bài hát này làm tôi nghĩ đến Tết.
+858	blue	xanh dương	She wore a blue shirt.	Cô ấy mặc áo sơ mi xanh dương.
+859	positive	tích cực	We got positive feedback from customers.	Chúng tôi nhận được phản hồi tích cực từ khách hàng.
+860	option	lựa chọn	The bus is the cheapest option.	Xe buýt là lựa chọn rẻ nhất.
+861	box	cái hộp	The cups are in this box.	Các cái cốc nằm trong hộp này.
+862	huge	rất lớn	A huge truck blocked the road.	Một chiếc xe tải rất lớn đã chắn đường.
+864	instance	ví dụ	For instance, you could call Lan.	Ví dụ, bạn có thể gọi cho Lan.
+865	style	phong cách	I like the style of this chair.	Tôi thích kiểu dáng của chiếc ghế này.
+866	refer	chuyển đến	I can refer you to another doctor.	Tôi có thể giới thiệu bạn đến bác sĩ khác.
+867	cold	lạnh	The coffee is cold now.	Cà phê nguội rồi.
+868	push	đẩy	Please push the door to open it.	Vui lòng đẩy cửa để mở.
+869	quarter	một phần tư	I ate a quarter of the cake.	Tôi ăn một phần tư chiếc bánh.
+870	assume	cho rằng	I assume the shop is still open.	Tôi cho rằng cửa hàng vẫn mở.
+871	baby	em bé	The baby is asleep upstairs.	Em bé đang ngủ trên tầng.
+872	successful	thành công	The event was very successful.	Sự kiện rất thành công.
+873	sing	hát	We sing together at family parties.	Chúng tôi hát cùng nhau trong các buổi tiệc gia đình.
+874	doubt	nghi ngờ	I doubt the bus will come soon.	Tôi e là còn lâu xe buýt mới đến.
+875	competition	cuộc thi	Lan won a cooking competition.	Lan thắng một cuộc thi nấu ăn.
+876	theory	lý thuyết	We learned the theory before practicing.	Chúng tôi học lý thuyết trước khi thực hành.
+877	propose	đề xuất	I propose a shorter meeting.	Tôi đề xuất họp ngắn hơn.
+878	reference	sự tham khảo	Keep this guide for future reference.	Hãy giữ hướng dẫn này để tham khảo sau.
+879	argument	cuộc cãi vã	They had an argument about parking.	Họ cãi nhau về chỗ đỗ xe.
+880	adult	người lớn	Each child needs an adult with them.	Mỗi trẻ cần có một người lớn đi cùng.
+881	fly	đi máy bay	We fly to Da Nang tomorrow.	Ngày mai chúng tôi bay đến Đà Nẵng.
+882	document	tài liệu	Please print this document for me.	Vui lòng in giúp tôi tài liệu này.
+883	pattern	họa tiết	I like the pattern on your shirt.	Tôi thích họa tiết trên áo bạn.
+884	application	đơn đăng ký	Please send your application by Friday.	Vui lòng gửi đơn đăng ký chậm nhất vào thứ Sáu.
+885	hot	nóng	The soup is still hot.	Canh vẫn còn nóng.
+886	obviously	rõ ràng	Lan was obviously tired after work.	Rõ ràng Lan rất mệt sau giờ làm.
+887	unclear	không rõ	The instructions are unclear to me.	Tôi thấy hướng dẫn này không rõ.
+889	search	tìm kiếm	You can search for the file by name.	Bạn có thể tìm tệp theo tên.
+890	separate	riêng biệt	We keep the keys in separate drawers.	Chúng tôi để chìa khóa ở các ngăn kéo riêng.
+891	central	trung tâm	Our office is in a central location.	Văn phòng chúng tôi nằm ở vị trí trung tâm.
+892	career	sự nghiệp	She started her career as a teacher.	Cô ấy khởi đầu sự nghiệp với nghề giáo.
+893	anyway	dù sao	It was raining, but we went anyway.	Trời đang mưa, nhưng chúng tôi vẫn đi.
+894	speech	bài phát biểu	Lan gave a short speech.	Lan có một bài phát biểu ngắn.
+895	dog	con chó	Our dog sleeps by the door.	Chó nhà tôi ngủ cạnh cửa.
+896	officer	cảnh sát	A police officer helped us cross.	Một cảnh sát giúp chúng tôi qua đường.
+897	throughout	suốt	It rained throughout the night.	Trời mưa suốt đêm.
+898	oil	dầu	Heat the oil in a pan.	Đun nóng dầu trong chảo.
+899	dress	váy	She wore a red dress.	Cô ấy mặc một chiếc váy đỏ.
+900	profit	lợi nhuận	The shop made a profit last month.	Tháng trước cửa hàng có lãi.
+901	guess	đoán	I can guess your favorite dish.	Tôi có thể đoán món bạn thích nhất.
+902	fun	vui	We had fun at the party.	Chúng tôi đã có một bữa tiệc vui vẻ.
+903	protect	bảo vệ	These gloves protect your hands.	Đôi găng tay này bảo vệ tay bạn.
+904	resource	nguồn tài liệu	This website is a useful resource for teachers.	Trang web này là nguồn tài liệu hữu ích cho giáo viên.
+905	science	khoa học	My daughter enjoys science at school.	Con gái tôi thích học môn khoa học ở trường.
+906	disease	bệnh	This disease can affect young children.	Bệnh này có thể ảnh hưởng đến trẻ nhỏ.
+908	damage	hư hại	The rain caused damage to the roof.	Mưa làm hỏng mái nhà.
+909	basis	cơ sở	These prices are the basis for our budget.	Các mức giá này là cơ sở để chúng tôi lập ngân sách.
+910	author	tác giả	The author lives in Hanoi.	Tác giả sống ở Hà Nội.
+911	basic	cơ bản	I know some basic English.	Tôi biết một chút tiếng Anh cơ bản.
+912	encourage	khuyến khích	We encourage staff to take regular breaks.	Chúng tôi khuyến khích nhân viên nghỉ giải lao đều đặn.
+913	hair	tóc	I wash my hair every morning.	Tôi gội đầu mỗi sáng.
+914	male	đực	We have two male cats.	Chúng tôi nuôi hai con mèo đực.
+915	operate	vận hành	I can operate this machine.	Tôi có thể vận hành chiếc máy này.
+916	reflect	phản ánh	These numbers reflect last month's sales.	Những con số này phản ánh doanh số tháng trước.
+917	exercise	tập thể dục	I exercise before going to work.	Tôi tập thể dục trước khi đi làm.
+918	useful	hữu ích	This app is useful for learning English.	Ứng dụng này hữu ích cho việc học tiếng Anh.
+920	income	thu nhập	My income went up last year.	Năm ngoái thu nhập của tôi tăng.
+921	property	tài sản	Please respect other people's property.	Vui lòng tôn trọng tài sản của người khác.
+922	previous	trước đó	I still talk to my previous manager.	Tôi vẫn nói chuyện với quản lý cũ.
+923	dark	tối	The street gets dark after six.	Con phố trở nên tối sau sáu giờ.
+924	imagine	tưởng tượng	I can imagine living near the sea.	Tôi có thể tưởng tượng cảnh sống gần biển.
+926	earn	kiếm	I earn extra money on weekends.	Tôi kiếm thêm tiền vào cuối tuần.
+927	daughter	con gái	My daughter starts school next week.	Con gái tôi bắt đầu đi học vào tuần tới.
+928	post	đăng	Please post the schedule online.	Vui lòng đăng lịch lên mạng.
+929	newspaper	tờ báo	I read the newspaper over breakfast.	Tôi đọc báo trong lúc ăn sáng.
+930	define	định nghĩa	Please define this word for me.	Vui lòng giải thích nghĩa của từ này giúp tôi.
+931	conclusion	kết luận	We reached the same conclusion.	Chúng tôi đi đến cùng một kết luận.
+932	clock	đồng hồ	The clock in our office is slow.	Đồng hồ trong văn phòng chúng tôi chạy chậm.
+933	everybody	mọi người	Everybody enjoyed the lunch today.	Hôm nay ai cũng thích bữa trưa.
+934	weekend	cuối tuần	We visit our parents every weekend.	Chúng tôi thăm bố mẹ vào mỗi cuối tuần.
+935	perform	biểu diễn	The band will perform after dinner.	Ban nhạc sẽ biểu diễn sau bữa tối.
+936	professional	chuyên nghiệp	Lan always looks professional at work.	Lan luôn trông chuyên nghiệp ở chỗ làm.
+937	mine	của tôi	The blue helmet is mine.	Mũ bảo hiểm màu xanh là của tôi.
+938	debate	tranh luận	We had a debate about working from home.	Chúng tôi tranh luận về việc làm tại nhà.
+939	memory	kỷ niệm	I have a happy memory of that trip.	Tôi có một kỷ niệm vui về chuyến đi đó.
+940	green	xanh lá	I bought a green shirt.	Tôi mua một chiếc áo màu xanh lá.
+941	song	bài hát	I love this song about Hanoi.	Tôi rất thích bài hát này về Hà Nội.
+942	object	đồ vật	Please put that object on the desk.	Vui lòng đặt đồ vật đó lên bàn.
+943	maintain	bảo trì	We maintain our bikes regularly.	Chúng tôi bảo dưỡng xe đạp thường xuyên.
+945	ring	nhẫn	Lan wears a silver ring.	Lan đeo một chiếc nhẫn bạc.
+946	discover	khám phá	We often discover new cafés on weekends.	Chúng tôi thường khám phá các quán cà phê mới vào cuối tuần.
+947	dead	chết	The plant on my desk is dead.	Cây trên bàn tôi chết rồi.
+948	afternoon	buổi chiều	I will call you this afternoon.	Tôi sẽ gọi cho bạn chiều nay.
+950	extend	gia hạn	I want to extend my contract.	Tôi muốn gia hạn hợp đồng.
+951	possibility	khả năng	There's a possibility of rain this afternoon.	Chiều nay có khả năng trời mưa.
+952	direction	hướng	The bus went in the wrong direction.	Xe buýt đi sai hướng.
+953	facility	cơ sở	The factory has a new storage facility.	Nhà máy có kho chứa mới.
+954	variety	nhiều loại	The market sells a variety of fruit.	Chợ bán nhiều loại trái cây.
+955	daily	hằng ngày	I check our daily sales report.	Tôi kiểm tra báo cáo doanh số hằng ngày.
+956	clothes	quần áo	My clothes are still wet.	Quần áo của tôi vẫn còn ướt.
+957	screen	màn hình	My phone screen is cracked.	Màn hình điện thoại của tôi bị nứt.
+958	track	theo dõi	You can track your order online.	Bạn có thể theo dõi đơn hàng trên mạng.
+959	dance	nhảy	We like to dance at parties.	Chúng tôi thích nhảy trong các buổi tiệc.
+960	completely	hoàn toàn	The room was completely empty.	Căn phòng hoàn toàn trống.
+961	female	cái	We have one female cat.	Chúng tôi nuôi một con mèo cái.
+962	responsibility	trách nhiệm	Your main responsibility is to answer calls.	Trách nhiệm chính của bạn là trả lời điện thoại.
+963	original	gốc	Please bring the original document.	Vui lòng mang theo bản gốc của tài liệu.
+964	sister	chị gái	My older sister works in Hanoi.	Chị gái tôi làm việc ở Hà Nội.
+965	rock	tảng đá	We sat on a large rock.	Chúng tôi ngồi trên một tảng đá lớn.
+966	dream	ước mơ	Her dream is to open a café.	Ước mơ của cô ấy là mở một quán cà phê.
+967	nor	cũng không	Neither Lan nor Nam can come today.	Hôm nay cả Lan lẫn Nam đều không đến được.
+968	university	trường đại học	My daughter studies at a university in Hanoi.	Con gái tôi học tại một trường đại học ở Hà Nội.
+969	easily	dễ dàng	You can easily find the file by name.	Bạn có thể dễ dàng tìm tệp theo tên.
+970	agency	đại lý	We booked through a travel agency.	Chúng tôi đặt chỗ qua một đại lý du lịch.
+971	dollar	đô la	This pen costs one dollar.	Cây bút này giá một đô la.
+972	garden	khu vườn	We grow vegetables in our garden.	Chúng tôi trồng rau trong vườn nhà.
+974	ahead	phía trước	There's a bus stop just ahead.	Có một trạm xe buýt ngay phía trước.
+975	cross	băng qua	Let's cross the street here.	Mình qua đường ở chỗ này nhé.
+976	yeah	ừ	Yeah, I can help you tomorrow.	Ừ, mai tôi giúp bạn được.
+977	candidate	ứng viên	The first candidate arrived early.	Ứng viên đầu tiên đến sớm.
+978	weight	cân nặng	Please write your weight in kilograms.	Vui lòng ghi cân nặng theo ki-lô-gam.
+979	legal	hợp pháp	It's legal to park here after six.	Sau sáu giờ, bạn được phép đỗ xe ở đây.
+980	proposal	đề xuất	We discussed Lan's proposal this morning.	Sáng nay chúng tôi bàn về đề xuất của Lan.
+981	version	phiên bản	Please send the latest version.	Vui lòng gửi phiên bản mới nhất.
+982	conversation	cuộc trò chuyện	I had a short conversation with Lan.	Tôi trò chuyện với Lan một lát.
+983	somebody	ai đó	Somebody left the window open.	Ai đó để cửa sổ mở.
+984	pound	pa-o	This bag weighs about a pound.	Túi này nặng khoảng một pa-o.
+985	magazine	tạp chí	I read a magazine on the train.	Tôi đọc tạp chí trên tàu.
+986	shape	hình dạng	I like the shape of this bowl.	Tôi thích hình dáng của cái bát này.
+987	sea	biển	We live near the sea.	Chúng tôi sống gần biển.
+988	immediately	ngay lập tức	Please call me immediately if anything changes.	Vui lòng gọi ngay cho tôi nếu có thay đổi.
+989	welcome	chào đón	We welcome new staff on Mondays.	Chúng tôi đón nhân viên mới vào thứ Hai.
+990	smile	mỉm cười	Your message made me smile.	Tin nhắn của bạn làm tôi mỉm cười.
+991	communication	giao tiếp	Good communication helps our team work together.	Giao tiếp tốt giúp nhóm chúng tôi phối hợp với nhau.
+992	agent	nhân viên đại lý	Our travel agent booked the tickets.	Nhân viên đại lý du lịch đã đặt vé cho chúng tôi.
+993	traditional	truyền thống	We sell traditional cakes before Tet.	Chúng tôi bán bánh truyền thống trước Tết.
+995	judge	đánh giá	It's hard to judge the quality from photos.	Rất khó đánh giá chất lượng qua ảnh.
+996	herself	tự cô ấy	Lan painted the room herself.	Lan tự sơn căn phòng.
+997	suddenly	đột nhiên	The lights suddenly went out.	Đèn đột nhiên tắt.
+998	generation	thế hệ	The younger generation often shops online.	Thế hệ trẻ thường mua sắm qua mạng.
+999	estimate	ước tính	We estimate the work will take two days.	Chúng tôi ước tính công việc sẽ mất hai ngày.
+1000	favorite	yêu thích nhất	This is my favorite lunch spot.	Đây là chỗ ăn trưa tôi thích nhất.

@@ -32,3 +32,16 @@ Viết một bài đăng ngắn 3 câu bằng tiếng Anh giới thiệu việc 
 - account | tài khoản | Open a new account.
 - password | mật khẩu | Never share your password.
 - update | cập nhật | Please update the app.
+- comment | bình luận | You can comment on the new photo.
+- link | đường dẫn | Can you send me the link?
+- connect | kết nối | I can't connect to the internet.
+- battery | pin | My phone battery is almost dead.
+- software | phần mềm | The software needs an update.
+- screen | màn hình | Tap the button at the bottom of the screen.
+- click | nhấp chuột | Click the link to see the photo.
+- download | tải xuống | You can download the app for free.
+- button | nút | Press this button to upload a photo.
+- website | trang web | Their website has a link to the video.
+- log in | đăng nhập | Use your email address to log in.
+- device | thiết bị | This app works on most devices.
+- network | mạng | Which network should I connect to?

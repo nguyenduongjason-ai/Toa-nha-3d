@@ -132,7 +132,12 @@ test("không có chữ xu/điểm nào trong mô-đun: cây chỉ ghi nhận, kh
 function moiTruong() {
   const k = kho();
   const o = new CayMoi(k, {});
-  const env = { TK_KEY: "k".repeat(32), QUAN_TRI_KEY: "q".repeat(20), CAY_MOI: { idFromName: () => "cay", get: () => ({ fetch: (u, init) => o.fetch(new Request(u, init)) }) } };
+  // Tài khoản giả: chỉ phiên của mã TK-ABCDEFGHJK, phiên-bản 1 là còn hiệu lực (xuLyCayMoi hỏi lại tài khoản).
+  const TAI_KHOAN = { idFromName: (n) => n, get: () => ({ fetch: async (u, init) => {
+    const d = JSON.parse(init.body);
+    return new Response(JSON.stringify(d.id === "TK-ABCDEFGHJK" && d.ver === 1 ? { ok: true, ten: "x" } : { ok: false, loi: "phien" }));
+  } }) };
+  const env = { TK_KEY: "k".repeat(32), QUAN_TRI_KEY: "q".repeat(20), TAI_KHOAN, CAY_MOI: { idFromName: () => "cay", get: () => ({ fetch: (u, init) => o.fetch(new Request(u, init)) }) } };
   return { env, o };
 }
 const cookie = async (env, ten_dn) => "tk=" + (await kyPhienTk(env, { id: "TK-ABCDEFGHJK", ten_dn, ver: 1 }));
@@ -152,6 +157,10 @@ test("worker: đăng ký kèm người mời, xem /toi, tự khai, chặn trang 
   res = await xuLyCayMoi(new Request(u("/api/cay-moi/toi"), { headers: { Cookie: await cookie(env, "duong") } }), env, u("/api/cay-moi/toi"));
   const toi = await res.json();
   assert.equal(toi.ten_dn, "duong"); assert.equal(toi.tong, 1);
+  // Cookie của tài khoản cũ (mã khác, ví dụ tài khoản đã xóa) không đọc được sổ.
+  const cu = "tk=" + (await kyPhienTk(env, { id: "TK-ZZZZZZZZZZ", ten_dn: "duong", ver: 1 }));
+  res = await xuLyCayMoi(new Request(u("/api/cay-moi/toi"), { headers: { Cookie: cu } }), env, u("/api/cay-moi/toi"));
+  assert.equal(res.status, 401);
 
   const nhan = (origin) => new Request(u("/api/cay-moi/nhan"), { method: "POST", headers: { Cookie: "", Origin: origin }, body: JSON.stringify({ nguoi_moi: "anh" }) });
   const rq = nhan("https://la.com"); rq.headers.set("Cookie", await cookie(env, "binh"));

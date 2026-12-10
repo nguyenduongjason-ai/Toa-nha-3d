@@ -32,6 +32,19 @@ Viết 5 câu về một ngày của bạn, ít nhất 2 câu có always, usuall
 - finish | xong, kết thúc | I finish work at five.
 - check | kiểm tra | I check orders first.
 - office | văn phòng | My office is on the third floor.
+- get up | thức dậy | I get up at six.
+- wake | thức giấc | I wake before my alarm.
+- brush | chải | I brush my teeth after breakfast.
+- shower | tắm vòi sen | I shower before I leave home.
+- dress | mặc quần áo | I dress quickly on weekdays.
+- open | mở cửa | Our shop opens at seven.
+- close | đóng cửa | We close the shop at five.
+- lunch | bữa trưa | I pack my lunch at home.
+- cook | nấu ăn | Lan cooks dinner after work.
+- clean | dọn dẹp | I clean my desk every evening.
+- drive | lái xe | Nam drives to work every day.
+- daily | hằng ngày | I walk to the office daily.
+- routine | nếp sinh hoạt | This is my usual morning routine.
 
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js

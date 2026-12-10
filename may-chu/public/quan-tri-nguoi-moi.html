@@ -128,7 +128,8 @@ $("xuat").onclick = async () => {
       const d = await goi(`?xuat=1&sau_khoa=${encodeURIComponent(tiep)}`);
       dong = dong.concat(d.dong); tiep = d.tiep || "";
     } while (tiep);
-    const q = (s) => `"${String(s).replace(/"/g, '""')}"`;
+    // Ô bắt đầu bằng = + - @ tab hoặc CR thì Excel coi là công thức: thêm dấu ' đằng trước.
+    const q = (s) => `"${String(s ?? "").replace(/^[=+\-@\t\r]/, "'$&").replace(/"/g, '""')}"`;
     const csv = "﻿" + ["ten_dang_nhap,nguoi_moi,ten_hien_thi,ngay_vao_so,nguon,da_xoa"]
       .concat(dong.map((x) => [x.ten_dn, x.nguoi_moi, x.ten, ngay(x.tao), x.nguon, x.xoa ? "co" : ""].map(q).join(","))).join("\r\n");
     const a = document.createElement("a");

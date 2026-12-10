@@ -32,3 +32,16 @@ Tưởng tượng bạn đi nước ngoài. Viết 6 câu: 2 câu ở sân bay, 
 - trip | chuyến đi | It was a great trip.
 - leave | rời đi | We leave at six.
 - arrive | đến nơi | We arrive at noon.
+- passport | hộ chiếu | May I see your passport, please?
+- boarding pass | thẻ lên máy bay | Please show your boarding pass at the gate.
+- gate | cửa ra máy bay | Our flight leaves from gate twelve.
+- entrance | lối vào | The taxi is waiting by the entrance.
+- hotel | khách sạn | Our hotel is near the train station.
+- desk | quầy | Please leave your key at the front desk.
+- station | nhà ga | How far is the station from here?
+- abroad | ra nước ngoài | This is my first time travelling abroad.
+- check in | làm thủ tục | Where can we check in for our flight?
+- guide | hướng dẫn viên | Our guide is waiting outside the hotel.
+- direction | chỉ dẫn đường đi | Could you give me directions to the hotel?
+- bag | túi | Can I take this bag on board?
+- board | lên máy bay | When can we board the plane?

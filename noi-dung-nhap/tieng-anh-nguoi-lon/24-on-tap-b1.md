@@ -32,3 +32,16 @@ Viết và đọc to bài tự giới thiệu 3 phút theo 5 phần ở đoạn 
 - partner | đối tác | We look for partners.
 - confident | tự tin | I feel more confident now.
 - review | ôn lại | Let's review the lessons.
+- achieve | đạt được | We achieved our main goal this year.
+- challenge | thử thách | Speaking without notes was a real challenge.
+- manage | xoay xở | I managed to finish the report on time.
+- progress | tiến bộ | I've made steady progress with my English.
+- describe | mô tả | Can you describe your role in the team?
+- effective | hiệu quả | This is an effective way to practise speaking.
+- likely | có khả năng | We're likely to open a second shop soon.
+- although | mặc dù | Although I felt nervous, I answered every question.
+- recent | gần đây | Let me describe a recent success.
+- approach | cách tiếp cận | We tried a different approach to finding customers.
+- avoid | tránh | I try to avoid repeating the same points.
+- communicate | giao tiếp | We communicate with our partners in English.
+- depend | phụ thuộc | The final decision depends on the results.

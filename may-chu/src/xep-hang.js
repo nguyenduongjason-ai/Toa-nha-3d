@@ -121,7 +121,10 @@ async function goiBang(env, body) {
   catch { return { ok: false, loi: "may_chu" }; }
 }
 export async function xoaKhoiBang(env, id) {
-  if (xepHangBat(env) && id) await goiBang(env, { op: "xoa", id });
+  if (!xepHangBat(env) || !id) return true;
+  const r = await goiBang(env, { op: "xoa", id });
+  if (!r.ok) console.error("xoa tai khoan: bang xep hang loi", r.loi);
+  return !!r.ok;
 }
 export async function doiTenTrenBang(env, id, ten, tenDn) {
   if (xepHangBat(env) && id) await goiBang(env, { op: "ten", id, ten: tenCongKhai(ten, tenDn) });

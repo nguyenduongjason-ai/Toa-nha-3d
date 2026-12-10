@@ -32,6 +32,19 @@ Nhớ lại một lần khách phàn nàn thật với bạn. Viết lại bằn
 - solve | giải quyết | Let me solve this for you.
 - apologize | xin lỗi (trang trọng) | We apologize for the delay.
 - refund | hoàn tiền | We can give you a full refund.
+- complain | phàn nàn | Two customers complained about the late delivery.
+- delay | sự chậm trễ | We are sorry about the delay.
+- damage | làm hư hỏng | The rain damaged two packages.
+- fault | lỗi | This was our fault, not yours.
+- late | trễ | Your package will be two days late.
+- resolve | giải quyết | We can resolve this issue today.
+- issue | vấn đề | Could you describe the issue?
+- solution | cách giải quyết | We can discuss a different solution.
+- correct | sửa cho đúng | We'll correct the amount on the invoice.
+- handle | xử lý | I'll handle this request myself.
+- unhappy | không hài lòng | The customer was unhappy with the delivery.
+- excuse | thứ lỗi | Excuse me, this isn't what I ordered.
+- respond | phản hồi | We'll respond to your complaint today.
 
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js

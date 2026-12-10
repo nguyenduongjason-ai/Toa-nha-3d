@@ -32,3 +32,16 @@ Viết 5 câu về cách bạn thu tiền: hình thức thanh toán, hạn thanh
 - save | tiết kiệm | I want to save money.
 - spend | tiêu | Don't spend too much.
 - bill | hóa đơn, tiền | Can I have the bill?
+- payment | khoản thanh toán | We received your payment this morning.
+- credit | tín dụng | You can buy the printer on credit.
+- fee | phí | Is there a fee for this transfer?
+- balance | số dư | You can view your balance online.
+- loan | khoản vay | We applied for a small business loan.
+- borrow | vay | I need to borrow money from the bank.
+- lend | cho vay | Will the bank lend us enough money?
+- deposit | gửi tiền | I'd like to deposit some cash.
+- withdraw | rút tiền | Where can I withdraw some cash?
+- reminder | lời nhắc | We sent a friendly reminder about the invoice.
+- due | đến hạn | The payment is due next Friday.
+- owe | nợ | How much do we still owe you?
+- currency | tiền tệ | What currency should I pay in?

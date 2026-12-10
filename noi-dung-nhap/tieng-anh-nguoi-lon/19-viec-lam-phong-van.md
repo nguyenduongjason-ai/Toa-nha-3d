@@ -32,3 +32,16 @@ Viết 4 câu trả lời cho 4 câu hỏi: nói về bản thân, điểm mạn
 - apply | ứng tuyển | I want to apply for this job.
 - learn | học | I learn new things fast.
 - opportunity | cơ hội | Thank you for the opportunity.
+- hire | tuyển dụng | We need to hire two more people.
+- employer | người sử dụng lao động | My last employer was a small company.
+- position | vị trí công việc | Is the position still open?
+- career | sự nghiệp | I want a career in sales.
+- candidate | ứng viên | We interviewed three candidates this morning.
+- application | đơn ứng tuyển | Have you sent in your application yet?
+- responsible | chịu trách nhiệm | I was responsible for training new staff.
+- training | đào tạo | Does the company offer training for new staff?
+- typical | điển hình | What does a typical day look like?
+- independent | tự chủ | I'm an independent worker who learns quickly.
+- reference | người giới thiệu | Can you provide a reference from your employer?
+- previous | trước đây | What did you do at your previous job?
+- qualify | đủ điều kiện | Do I qualify for this position?

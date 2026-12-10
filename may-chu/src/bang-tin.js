@@ -6,7 +6,7 @@
 // Chống rác: phải đăng nhập mới đăng/đáp; hạn mức mỗi ngày; số điện thoại/nhiều đường link trong nội dung bị từ chối;
 // 3 người báo cáo khác nhau thì tin tự ẩn chờ chủ hệ thống xem; tin tự hết hạn.
 // MỘT Durable Object chung ("chung"): chỉ vài chục tin mỗi ngày nên không thành nút thắt (như DanhBa).
-import { docPhien, coDanhTinh } from "./diem.js";
+import { docPhienKq, coDanhTinh } from "./diem.js";
 import { ngayVN, dungNhau } from "./su-kien.js";
 
 export const LOAI = {
@@ -119,6 +119,27 @@ export class BangTin {
       return json({ ok: true, tin: ds.slice(0, 100).map((p) => nhin(p, ma, now)) });
     }
 
+    if (d.op === "xoa_nguoi") {   // tài khoản bị xóa: bỏ tin của người đó, xóa lời nhắn và cách liên hệ người đó để lại ở tin khác
+      if (!ma) return loi("du_lieu");
+      await st.put("x:" + ma, now);   // dấu chặn lượt đăng / quan tâm đến muộn
+      const moi = [];   // quét HẾT tin theo trang (tatCa chỉ lấy 2.000)
+      for (let sau = ""; ;) {
+        const m = await st.list({ prefix: "p:", limit: 1000, ...(sau ? { startAfter: sau } : {}) });
+        const ks = [...(m instanceof Map ? m.keys() : [])];
+        for (const k of ks) moi.push(m.get(k));
+        if (ks.length < 1000) break;
+        sau = ks[ks.length - 1];
+      }
+      for (const p of moi) {
+        if (p.ma === ma) { await st.delete("p:" + p.id); continue; }
+        let doi = false;
+        for (const q of p.qt) if (q.ma === ma) { Object.assign(q, { ma: "-", ten: "Thành viên đã rời", loi: "", lien_he: "", chon: false }); doi = true; }
+        for (const b of p.bc) if (b.ma === ma) { b.ma = "-"; doi = true; }
+        if (doi) await st.put("p:" + p.id, p);
+      }
+      await st.delete("dem:" + ma);
+      return json({ ok: true });
+    }
     if (d.op === "quan_tri_xem") {
       const ds = (await tatCa(st)).filter((p) => p.tt === "an" || p.tt === "go" || p.bc.length > 0).sort((a, b) => b.t - a.t);
       return json({ ok: true, tin: ds.slice(0, 200).map((p) => ({ id: p.id, loai: p.loai, tieu_de: p.tieu_de, noi_dung: p.noi_dung, lien_he: p.lien_he, tt: p.tt, bao_cao: p.bc.map((b) => b.ly), t: p.t })) });
@@ -133,8 +154,8 @@ export class BangTin {
       return json({ ok: true, tt: p.tt });
     }
 
-    // từ đây trở xuống đều cần đã đăng nhập
-    if (!ma) return loi("can_dang_nhap");
+    // từ đây trở xuống đều cần đã đăng nhập (và tài khoản chưa bị xóa)
+    if (!ma || (await st.get("x:" + ma))) return loi("can_dang_nhap");
     const ngay = ngayVN(now);
     const dem = async () => {
       const x = (await st.get("dem:" + ma)) || { ngay, tin: 0, qt: 0 };
@@ -215,7 +236,8 @@ export async function xuLyBangTin(request, env, url) {
   const post = request.method === "POST";
   if (!post && request.method !== "GET") return tra({ ok: false }, 405);
   const doi = env.BANG_TIN.get(env.BANG_TIN.idFromName("chung"));
-  const code = await docPhien(env, request.headers.get("Cookie"));
+  const { code, ban } = await docPhienKq(env, request.headers.get("Cookie"));
+  if (ban && post) return tra({ ok: false, loi: "may_chu" }, 503);   // máy chủ tài khoản bận: chưa xác minh được người gửi
   let body;
   if (!post) {
     body = { op: "xem", ma: code, loai: url.searchParams.get("loai"), q: url.searchParams.get("q"), toi: url.searchParams.get("toi") === "1" };

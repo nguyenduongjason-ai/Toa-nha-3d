@@ -32,6 +32,19 @@ Thu âm bạn đọc 3 câu ở Đoạn 4. Nghe lại và đánh dấu âm cuố
 - speak | nói | Do you speak English?
 - mouth | miệng | Open your mouth a little.
 - mistake | lỗi | It's okay to make mistakes.
+- bus | xe buýt | I take the bus home.
+- book | quyển sách | She reads two books a week.
+- red | màu đỏ | I have two red pens.
+- eat | ăn | We eat lunch at twelve.
+- need | cần | I need two black pens.
+- good | tốt | This is a good book.
+- want | muốn | I want some hot tea.
+- play | chơi | They played tennis last night.
+- tooth | răng | Touch your top teeth lightly.
+- tongue | lưỡi | Put your tongue behind your teeth.
+- pronounce | phát âm | Can you pronounce this word?
+- consonant | phụ âm | The word ends with a consonant.
+- vowel | nguyên âm | Each word has a vowel sound.
 
 ## Dạng dán vào BAI_HOC (public/bai-hoc.js)
 ```js

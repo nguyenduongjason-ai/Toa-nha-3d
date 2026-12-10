@@ -16,7 +16,7 @@ test("giữ dữ liệu cũ và chia 24 bài thành 96 phần có mã câu hỏi
   for (const [i, b] of bai.entries()) {
     assert.equal(b.so, i + 1);
     assert.equal(b.doan.length, 4);
-    assert.equal(b.tu_vung.length, 12);
+    assert.equal(b.tu_vung.length, 25);
     assert.ok(b.bai_tap);
     assert.equal(b.bai_nho.length, 4);
     for (const [j, p] of b.bai_nho.entries()) {

@@ -32,3 +32,16 @@ Viết bài giới thiệu 30 giây về một món bạn bán hoặc một vi�
 - question | câu hỏi | Do you have any questions?
 - audience | khán giả | The audience was very quiet.
 - conclusion | kết luận | My conclusion is clear.
+- everyone | mọi người | Good morning, everyone, and thanks for coming.
+- percentage | tỷ lệ phần trăm | This slide shows the results as percentages.
+- data | dữ liệu | The data shows an increase in sales.
+- light | nhẹ | The new notebook is light but strong.
+- thick | dày | The paper is thick enough for markers.
+- strong | chắc, bền | The cover is strong and easy to clean.
+- affordable | giá phải chăng | These notebooks are affordable for most students.
+- compare | so sánh | Let's compare this year's sales with last year's.
+- chart | biểu đồ | This chart shows sales by month.
+- pause | tạm dừng | Pause briefly after each main point.
+- emphasize | nhấn mạnh | I want to emphasize one important point.
+- overview | phần tổng quan | Here's a quick overview of our findings.
+- sum up | tóm lại | To sum up, sales are still growing.

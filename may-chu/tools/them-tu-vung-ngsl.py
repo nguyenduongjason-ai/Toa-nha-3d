@@ -1,3 +1,4 @@
+# CŨ, KHÔNG CHẠY LẠI: từ 2026-12-10 mỗi bài có 25 từ cốt lõi sửa thẳng trong tệp .md; chạy công cụ này sẽ ghi đè bài 1-12 về 12 từ.
 # Thêm mục "## Từ vựng cốt lõi" vào 12 bài nháp noi-dung-nhap/tieng-anh-nguoi-lon/*.md (chạy 1 lần; chạy lại sẽ thay mục cũ).
 # Danh sách từ chọn theo chủ đề từng bài; nghĩa + câu ví dụ do cô soạn. Thứ hạng phổ biến tra từ NGSL 1.2
 # (Browne, Culligan & Phillips, CC BY-SA 4.0) ở bước dựng bai.json (xay-tieng-anh-nguoi-lon.py).
