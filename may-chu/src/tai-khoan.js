@@ -9,6 +9,7 @@
 // Xu/chợ vẫn ở hệ điểm (src/diem.js), đăng nhập riêng ở "ô xu". Tài khoản tòa nhà KHÔNG đụng tới xu.
 import { ghiSai, conKhoa } from "./gioi-han.js";
 import { kiemNguoiMoi, ghiKhiDangKy, danhDauXoa } from "./cay-moi.js";   // sổ ai mời ai (chỉ ghi nhận, không xu)
+import { xoaKhoiBang, doiTenTrenBang } from "./xep-hang.js";   // bảng xếp hạng tuần lớp tiếng Anh (không xu)
 
 const enc = new TextEncoder();
 const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
@@ -241,6 +242,12 @@ async function goiTk(env, tenDn, body) {
   try { return await (await tkDo(env, tenDn).fetch("https://tk/", { method: "POST", body: JSON.stringify(body) })).json(); }
   catch { return { ok: false, loi: "may_chu" }; }
 }
+// Xác minh phiên còn hiệu lực và lấy tên hiển thị (cho bảng xếp hạng): {ok, ten} | {ok:false, ban:true nếu máy chủ bận}.
+export async function tenTk(env, phien) {
+  const r = await goiTk(env, phien.ten_dn, { op: "xem", id: phien.id, ver: phien.ver });
+  if (r.ok) return { ok: true, ten: r.ten || "" };
+  return { ok: false, ban: r.loi === "may_chu" };
+}
 
 export async function xuLyTaiKhoan(request, env, url) {
   if (!tkBat(env)) return tra({ ok: false, loi: "chua_bat" }, 501);
@@ -324,6 +331,7 @@ export async function xuLyTaiKhoan(request, env, url) {
     }
     if (b.ten !== undefined) body.ten = chuanTen(b.ten) || undefined;
     const r = await goiTk(env, phien.ten_dn, body);
+    if (r.ok && body.ten) await doiTenTrenBang(env, phien.id, body.ten, phien.ten_dn);
     return r.ok ? tra(r) : loi(r);
   }
   if (duong === "doi-mat-khau") {
@@ -339,7 +347,7 @@ export async function xuLyTaiKhoan(request, env, url) {
   }
   if (duong === "xoa") {
     const r = await goiTk(env, phien.ten_dn, { op: "xoa", ...ai, mk: String(b.mat_khau ?? "").slice(0, 200) });
-    if (r.ok) await danhDauXoa(env, phien.ten_dn);   // sổ ai mời ai: giữ chỗ, bỏ tên
+    if (r.ok) { await danhDauXoa(env, phien.ten_dn); await xoaKhoiBang(env, phien.id); }   // sổ ai mời ai: giữ chỗ, bỏ tên; bảng xếp hạng: bỏ hẳn
     return r.ok ? tra({ ok: true }, 200, xoaCookie) : loi(r.loi === "sai" ? { loi: "sai_cu" } : r);
   }
   return tra({ ok: false }, 404);

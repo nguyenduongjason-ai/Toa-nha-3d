@@ -17,6 +17,8 @@ export { BangTin } from "./bang-tin.js";
 export { TaiKhoan } from "./tai-khoan.js";
 import { xuLyTaiKhoan, xuLyQuanTriTaiKhoan } from "./tai-khoan.js";
 export { CayMoi } from "./cay-moi.js";
+export { BangXepHang } from "./xep-hang.js";
+import { xuLyXepHang } from "./xep-hang.js";
 import { xuLyCayMoi, xuLyQuanTriCayMoi } from "./cay-moi.js";
 import { xuLyBangTin, xuLyQuanTriBangTin } from "./bang-tin.js";
 
@@ -108,6 +110,7 @@ export default {
     if (url.pathname.startsWith("/api/ca-phe/")) return xuLyCaPhe(request, env, url);   // quán cà phê: vé vào bàn gọi nhóm
     if (url.pathname.startsWith("/api/tk/")) return xuLyTaiKhoan(request, env, url);   // tài khoản tòa nhà: đăng ký, đăng nhập, lưu tiến độ
     if (url.pathname.startsWith("/api/cay-moi/")) return xuLyCayMoi(request, env, url); // ai mời tôi, tôi mời ai (chỉ ghi nhận)
+    if (url.pathname.startsWith("/api/xep-hang/")) return xuLyXepHang(request, env, url); // bảng xếp hạng tuần lớp tiếng Anh (không xu)
     return env.ASSETS.fetch(request);
   },
 };

@@ -141,6 +141,8 @@ try {
   assert.equal(await ev("JSON.parse(localStorage.getItem('tanl_tien_do')).mo_phan"), 2);
   assert.equal(await ev("document.querySelector('.duong-nut.tiep').id"), "vong-5-1");
   assert.match(await ev("document.querySelector('#duongKetQua').textContent"), /20\/20.*Đã mở Phần 2!/);
+  assert.equal(await ev("Number(document.querySelector('#diemHomNay').textContent)"), soCauNhay + 5);
+  assert.match(await ev("document.querySelector('#duongDiem').textContent"), /Đạt mục tiêu hôm nay! Chuỗi: 1 ngày/);
   assert.equal(await ev("document.documentElement.scrollWidth <= innerWidth"), true);
   await chup("00b-sau-nhay-coc");
   await ev("localStorage.removeItem('tanl_tien_do')");
@@ -154,6 +156,7 @@ try {
   const dau = await cho(hienTai);
   const cacLoai = new Set();
   const ds = [];
+  const maOn = new Set();
   let tong;
   const enter = async () => {
     await send("Input.dispatchKeyEvent", { type: "keyDown", key: "Enter", code: "Enter", windowsVirtualKeyCode: 13 });
@@ -169,6 +172,7 @@ try {
     const thu = ds.length;
     ds.push(q.id);
     cacLoai.add(q.loai);
+    if (q.loai !== "noi_theo") maOn.add(q.id);
     assert.equal(await ev(`(() => {
       const giua = document.querySelector(".lt-giua"), duoi = document.querySelector(".lt-duoi");
       return giua.scrollWidth <= giua.clientWidth && giua.getBoundingClientRect().bottom <= duoi.getBoundingClientRect().top
@@ -233,6 +237,22 @@ try {
   assert.match(await ev("document.getElementById('luyen').textContent"), /Luyện tập phần 2/);
   await bam("#veDs");
   assert.equal(await ev("document.querySelector('.the[data-so=\"1\"] .so-phan').textContent"), "1/4 phần");
+  assert.equal(await ev("Number(document.querySelector('#diemHomNay').textContent)"), td.tot + 5);
+  assert.match(await ev("document.querySelector('#duongDiem').textContent"), new RegExp("^\\+" + (td.tot + 5) + " điểm hôm nay"));
+  await send("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
+  await chay((ids) => {
+    const key = "tanl_tien_do", td = JSON.parse(localStorage.getItem(key));
+    td.on = Object.fromEntries(ids.map((id) => [id, { m: 0, h: "2000-01-01", t: 1 }]));
+    localStorage.setItem(key, JSON.stringify(td));
+  }, [...maOn].slice(0, 2));
+  await moDuong("vong-1-2");
+  await cho(() => ev("document.querySelector('#xepHangTuan')?.textContent.includes('chưa mở ở máy chủ này')"));
+  assert.equal(await ev("document.querySelector('#onTap').textContent"), "🔁 Ôn tập hôm nay (2 câu)");
+  assert.equal(await ev("document.documentElement.scrollWidth <= innerWidth"), true);
+  await bam("#onTap");
+  assert.ok(maOn.has((await cho(hienTai)).id));
+  assert.equal(await ev("document.querySelector('.lt-tien').max"), 2);
+  assert.equal(await ev("document.documentElement.scrollWidth <= innerWidth"), true);
   assert.deepEqual(loiTrang, []);
   console.log("Đạt luồng luyện tập đủ 8 kiểu câu trên " + (mobile ? "điện thoại." : "máy tính."));
 } finally {
