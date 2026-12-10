@@ -7,6 +7,8 @@ Muốn biết file nào nằm ở đâu: xem `BAN-DO.md` (bản đồ thư mục
 ## Đang chạy thật
 - https://toa-nha-tri-thuc.euroviaalu.workers.dev (Cloudflare Workers + Durable Object, tài khoản RIÊNG nguyenduongjason, chưa có tên miền).
 - Đang MỞ cho mọi người có link (user bỏ mã mời ngày 2026-11-06). Cổng mã vẫn còn trong code: bật lại bằng `npx wrangler secret put MA_MOI`.
+- **2026-12-10: ĐÃ deploy toàn bộ `may-chu/` (Version ce21f31a-cd28-47f3-a5ef-1562e0db6ee4; bản trước ba08c44c-c488-41d9-92d0-61f3e35f2ce9 của 2026-12-08, quay lui bằng `npx wrangler rollback`): Tiếng Anh người lớn kiểu Duolingo (con đường, luyện tập, điểm, chuỗi ngày, ôn tập, Kho từ 1.468 từ, 25 từ mỗi bài), bảng xếp hạng tuần (Durable Object BangXepHang, migration v10), bản sửa bảo mật tài khoản, bỏ nút Sang tòa nhà Amway. Smoke thật đạt hết; npm test 177/177 (sau `npm ci`).**
+- **2026-12-08: ĐÃ deploy (Version ba08c44c): khu đô thị ẩn tòa Amway; bản này cũng đưa tài khoản tòa nhà + sổ người mời (migration v8, v9) lên web.**
 - **2026-11-22: ĐÃ deploy toàn bộ `may-chu/` (Version cc40eb3d-b4e8-4a34-8851-6ba20056e238; bản trước 2fc65970): sở thú thú thật GLB (có ghi công trong sổ tem), đồ quán cà phê Kenney, cây/thế giới khu đô thị. Smoke thật đạt hết; test 125/125.**
 - **2026-11-20: ĐÃ deploy toàn bộ `may-chu/` (Version e8c69738-cf52-4bac-aab6-962621993f3e): quán cà phê + gọi nhóm theo bàn, sở thú làm đẹp, lớp sức khỏe, lớp AI, hoc-khoa.**
 - **2026-11-13: ĐÃ deploy toàn bộ `may-chu/` (Version 438b8c19-5311-458d-993a-ca344acd2e29; bản trước 7121e8a7-d5fc-406e-8ff4-0a01968c3a16, quay lui bằng `npx wrangler rollback`).** Mọi chữ "CHƯA deploy" bên dưới/trong hang-muc/ ghi trước ngày này nghĩa là ĐÃ lên web 2026-11-13, trừ hệ điểm (`token-cloudflare`, worker riêng, chưa deploy bản mới) và cố vấn AI (chưa có khóa, vẫn dùng kịch bản). Smoke thật: đạt tới bước "nguồn lạ 403"; bước 50 kết nối cùng IP bị giới hạn 429 (giới hạn mới, bình thường). Chưa thử điện thoại thật.
@@ -26,7 +28,7 @@ Muốn biết file nào nằm ở đâu: xem `BAN-DO.md` (bản đồ thư mục
 | hang-muc/03-nhan-vat.md | Nhân vật: 17 vai người Việt (MakeHuman, có em bé, thiếu niên, lớn tuổi) + TỦ ĐỒ tự chọn đồ (2026-11-09, CHƯA deploy); CHIBI trong tòa nhà + dấu hiệu thầy cô bằng mã MA_GV (2026-11-11, CHƯA deploy) |
 | hang-muc/04-giao-dien.md | Giao diện, điều khiển, mạng phía trình duyệt (index.html) |
 | hang-muc/05-noi-dung-hoc.md | Bài học các tầng (bai-hoc.js) |
-| hang-muc/06-dang-nhap-bao-cao.md | Đăng nhập, lưu điểm, báo cáo/chặn người; TÀI KHOẢN TÒA NHÀ tự đăng ký (src/tai-khoan.js + public/tai-khoan.js) XONG 2026-11-20, ĐÃ lên web cùng bản 2026-12-08; bản sửa bảo mật 2026-12-10 chưa lên |
+| hang-muc/06-dang-nhap-bao-cao.md | Đăng nhập, lưu điểm, báo cáo/chặn người; TÀI KHOẢN TÒA NHÀ tự đăng ký (src/tai-khoan.js + public/tai-khoan.js) XONG 2026-11-20, ĐÃ lên web cùng bản 2026-12-08; bản sửa bảo mật lên web 2026-12-10 |
 | hang-muc/07-cho-xu.md | Chợ, xu nội bộ, thanh toán; cầu nối bài học → xu + chợ 3D tầng 8; ĐÃ BẬT THẬT 2026-11-07, hệ điểm ở he-diem-noi-bo.euroviaalu.workers.dev (cùng tài khoản) |
 | hang-muc/08-video-buoi-giang.md | Video buổi giảng trực tiếp |
 | hang-muc/09-noi-chuyen-giong-noi.md | Nói chuyện với cố vấn bằng micro (co-van.js, tuong-tac.js); XONG bản kịch bản + cố vấn AI Claude (chưa có khóa) 2026-11-06, CHƯA deploy; user chạy DatKhoaAI.bat rồi DuaLenWeb.bat |

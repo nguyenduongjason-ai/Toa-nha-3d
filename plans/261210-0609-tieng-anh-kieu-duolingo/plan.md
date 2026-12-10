@@ -77,7 +77,7 @@ Mỗi giai đoạn xong là dùng được ngay, không phải chờ giai đoạ
 - Tiêu chí đạt: phép thử đổi ngày giả để kiểm chuỗi tăng, chuỗi mất, ngày nghỉ phép, lịch ôn.
 - Giao: Claude tự làm phần tính lịch ôn và chuỗi (logic dễ sai), agy làm phần hiển thị.
 - Tiến độ 2026-12-10: XONG. Luật ở `may-chu/public/chuoi-ngay.js` (Claude viết, 8 phép thử trong `test/chuoi-ngay.test.js`); giao diện do Codex làm. Chuỗi ngày tính lại từ các ngày đạt mục tiêu (không lưu sẵn) nên gộp hai máy không lệch. Lịch ôn theo từng câu hỏi (mã câu), không theo từ.
-- Bảng xếp hạng tuần làm sớm cùng giai đoạn này (chủ dự án yêu cầu 2026-12-10): `may-chu/src/xep-hang.js`, Durable Object `BangXepHang` (migration v10), 9 phép thử trong `test/xep-hang.test.js`, Codex soát độc lập, đã sửa 7/8 lỗi. Giới hạn đã biết: máy chủ không tự chấm đáp án (câu hỏi nằm ở trình duyệt), chỉ giới hạn bằng trần 25 điểm/lượt, 30 giây/lượt, 400 điểm/ngày. Trang người lớn đã gắn `tai-khoan.js`. Chưa đưa lên web.
+- Bảng xếp hạng tuần làm sớm cùng giai đoạn này (chủ dự án yêu cầu 2026-12-10): `may-chu/src/xep-hang.js`, Durable Object `BangXepHang` (migration v10), 9 phép thử trong `test/xep-hang.test.js`, Codex soát độc lập, đã sửa 7/8 lỗi. Giới hạn đã biết: máy chủ không tự chấm đáp án (câu hỏi nằm ở trình duyệt), chỉ giới hạn bằng trần 25 điểm/lượt, 30 giây/lượt, 400 điểm/ngày. Trang người lớn đã gắn `tai-khoan.js`. Đã lên web 2026-12-10 (Version ce21f31a), cùng Kho từ và 25 từ mỗi bài.
 
 ### Giai đoạn 4b: Kho từ (nâng từ, bước 3)
 - Lấy danh sách NGSL đã có ở `tu-lieu/nguon-mo/ngsl/` (giấy phép CC BY-SA, ghi công như hiện nay): đợt 1 là 1.000 từ thông dụng nhất (mức A2), đợt 2 lên 2.000 từ (mức B1). Bỏ những từ đã có trong khóa.

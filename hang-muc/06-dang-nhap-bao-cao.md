@@ -1,6 +1,6 @@
 # 06. Đăng nhập, lưu điểm, báo cáo và chặn người
 
-**Trạng thái (2026-12-10):** TÀI KHOẢN TÒA NHÀ **ĐÃ chạy trên web từ lần deploy 2026-12-08** (bản ba08c44c; `/api/tk/toi` trả 200 trên bản thật, tài liệu cũ ghi "chưa deploy" là sai). Soát bảo mật 2026-12-10 (Claude rồi Codex soát lại bản sửa) đã sửa trong mã, CHƯA đưa bản sửa lên web:
+**Trạng thái (2026-12-10):** TÀI KHOẢN TÒA NHÀ **ĐÃ chạy trên web từ lần deploy 2026-12-08** (bản ba08c44c; `/api/tk/toi` trả 200 trên bản thật, tài liệu cũ ghi "chưa deploy" là sai). Soát bảo mật 2026-12-10 (Claude rồi Codex soát lại bản sửa) đã sửa và ĐÃ lên web 2026-12-10 (Version ce21f31a):
 - Đổi mật khẩu / đăng xuất mọi máy / xóa tài khoản trước đây KHÔNG đẩy máy khác ra ở sổ ghi, Phòng kết nối, sổ người mời: nay mọi nơi hỏi lại phiên-bản qua op `kiem` (gọn, không trả bản lưu). Phiên mật khẩu tạm (`can_doi`) bị chặn ở máy chủ, kể cả ở các sổ khác.
 - Xóa tài khoản: kiểm mật khẩu → dọn sổ ghi, danh bạ, tin + lời quan tâm ở Phòng kết nối, sổ người mời, bảng xếp hạng (mỗi sổ đặt dấu chặn lượt ghi đến muộn) → chỉ khi dọn xong hết mới xóa tài khoản, sổ nào lỗi thì trả 503 để bấm lại. Tên đăng nhập đã xóa không cấp lại (dấu `da_xoa`, và nút `xoa` trong sổ người mời cho tài khoản xóa trước bản này).
 - Khóa chống dò: theo cặp (tài khoản, IP băm) 10 lần sai/10 phút, theo tài khoản 100 lần sai (mọi IP); người lạ không còn khóa được chủ thật. Băm giả khi tên chưa có; đếm lượt tạo tài khoản theo IP trước khi tra người mời; xuất CSV quản trị chặn chèn công thức.
