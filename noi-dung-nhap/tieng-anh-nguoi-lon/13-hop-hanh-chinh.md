@@ -23,7 +23,7 @@ Viết 5 câu bạn muốn nói trong một buổi họp thật của mình: 1 c
 - meeting | cuộc họp | We have a meeting at nine.
 - agree | đồng ý | I agree with your idea.
 - discuss | bàn bạc | Let's discuss the budget.
-- idea | ý kiến | That is a good idea.
+- idea | ý tưởng | That is a good idea.
 - plan | kế hoạch | We need a clear plan.
 - problem | vấn đề | We have a small problem.
 - suggest | đề xuất | I suggest a new price.

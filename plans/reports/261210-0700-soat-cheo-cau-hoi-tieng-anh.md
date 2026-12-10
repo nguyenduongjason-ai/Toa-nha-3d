@@ -1,0 +1,275 @@
+# Soát chéo câu hỏi luyện tiếng Anh cho người lớn
+
+Đã soát 1.378 câu trong 24 bài, gồm câu dẫn, lựa chọn và đáp án trong bản xem trước. Phát hiện 259 lỗi trên 252 câu. Một câu có thể xuất hiện ở nhiều loại lỗi.
+
+| Loại lỗi | Số lỗi |
+| --- | ---: |
+| SAI_NGU_PHAP | 5 |
+| SAI_NGHIA | 13 |
+| NHIEU_DAP_AN | 114 |
+| LO_DAP_AN | 103 |
+| KHONG_PHU_HOP | 24 |
+
+Các câu nghe và nói được soát theo văn bản trong bản xem trước. Âm thanh và cách ứng dụng chấm câu trả lời chưa được kiểm tra.
+
+## Danh sách lỗi và đề xuất sửa
+
+- b1-p1-q4, NHIEU_DAP_AN, Ngoài `name`, `friend` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b1-p1-q10, LO_DAP_AN, Có thể chọn `meet` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`nice`, `friend`, `name`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b1-p2-q3, NHIEU_DAP_AN, Ngoài `làm việc`, `công việc` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b1-p2-q4, LO_DAP_AN, Có thể chọn `live` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`nice`, `family`, `friend`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b1-p2-q10, LO_DAP_AN, Có thể chọn `work` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`family`, `call`, `company`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b1-p2-q13, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b1-p3-q4, NHIEU_DAP_AN, Có thể giới thiệu `friend` hoặc `company` khi đang nói với Nam. Thêm ngữ cảnh giới thiệu một người, hoặc thay `company`.
+- b1-p3-q10, NHIEU_DAP_AN, Ngoài `job`, `work`, `friend` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b1-p3-q12, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b1-p4-q5, LO_DAP_AN, Có thể chọn `nice` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`new`, `company`, `name`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b1-p4-q10, LO_DAP_AN, Có thể chọn `call` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`work`, `nice`, `company`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b2-p1-q3, NHIEU_DAP_AN, Ngoài `price`, `half` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b2-p1-q6, LO_DAP_AN, `floors` chỉ việc lát sàn; `arrives`, `customers` không khớp cấu trúc chỉ giá. Dùng danh từ hoặc động từ đúng dạng và cùng cấu trúc với đáp án.
+- b2-p1-q9, LO_DAP_AN, Có thể chọn `pay` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`date`, `hour`, `today`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b2-p2-q8, LO_DAP_AN, Có thể chọn `money` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`cost`, `today`, `date`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b2-p2-q15, NHIEU_DAP_AN, Ngoài `hour`, `month` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b2-p3-q6, LO_DAP_AN, Có thể chọn `month` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`date`, `hour`, `today`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b2-p3-q13, LO_DAP_AN, Có thể chọn `week` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`minute`, `hour`, `pay`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b2-p4-q7, LO_DAP_AN, Có thể chọn `Today` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`Pay`, `Price`, `Week`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b2-p4-q14, LO_DAP_AN, Có thể chọn `half` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`cost`, `hour`, `tomorrow`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b3-p1-q1, NHIEU_DAP_AN, Ngoài `sound`, `practice` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b3-p1-q4, NHIEU_DAP_AN, Ngoài `word`, `mistake` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b3-p1-q7, NHIEU_DAP_AN, Ngoài `end`, `sound` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b3-p2-q3, KHONG_PHU_HOP, Cụm `two books` lấy từ ví dụ phát âm và đứng riêng trong bài luyện. Dùng cặp `I need one book.` và `I need two books.` để luyện âm số nhiều.
+- b3-p2-q4, NHIEU_DAP_AN, Ngoài `Listen`, `Practice` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b3-p2-q5, KHONG_PHU_HOP, Cụm `one book` lấy từ ví dụ phát âm và đứng riêng trong bài luyện. Dùng cặp `I need one book.` và `I need two books.` để luyện âm số nhiều.
+- b3-p2-q8, KHONG_PHU_HOP, Cụm `two books` lấy từ ví dụ phát âm và đứng riêng trong bài luyện. Dùng cặp `I need one book.` và `I need two books.` để luyện âm số nhiều.
+- b3-p2-q9, KHONG_PHU_HOP, Cụm `one book` lấy từ ví dụ phát âm và đứng riêng trong bài luyện. Dùng cặp `I need one book.` và `I need two books.` để luyện âm số nhiều.
+- b3-p2-q10, LO_DAP_AN, Có thể chọn `repeat` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`mouth`, `word`, `slow`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b3-p2-q11, KHONG_PHU_HOP, Cụm `two books` lấy từ ví dụ phát âm và đứng riêng trong bài luyện. Dùng cặp `I need one book.` và `I need two books.` để luyện âm số nhiều.
+- b3-p2-q14, KHONG_PHU_HOP, Cụm `one book` lấy từ ví dụ phát âm và đứng riêng trong bài luyện. Dùng cặp `I need one book.` và `I need two books.` để luyện âm số nhiều.
+- b3-p3-q5, LO_DAP_AN, Có thể chọn `practice` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`slow`, `voice`, `mouth`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b3-p3-q8, NHIEU_DAP_AN, Ngoài `voice`, `mouth` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b3-p3-q12, NHIEU_DAP_AN, Ngoài `sound`, `word` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b3-p4-q7, LO_DAP_AN, Có thể chọn `speak` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`mouth`, `word`, `clear`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b3-p4-q14, LO_DAP_AN, Có thể chọn `mouth` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`slow`, `end`, `clear`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b4-p1-q6, NHIEU_DAP_AN, Ngoài `always`, `never`, `often`, `sometimes` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b4-p1-q13, NHIEU_DAP_AN, Ngoài `usually`, `often`, `never` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b4-p2-q2, NHIEU_DAP_AN, Ngoài `never`, `sometimes` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b4-p2-q5, LO_DAP_AN, Có thể chọn `every` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`always`, `evening`, `never`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b4-p2-q11, NHIEU_DAP_AN, Ngoài `often`, `never`, `always` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b4-p2-q14, NHIEU_DAP_AN, Ngoài `often`, `usually` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b4-p3-q5, LO_DAP_AN, Có thể chọn `evening` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`check`, `sometimes`, `finish`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b4-p3-q11, LO_DAP_AN, Có thể chọn `morning` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`office`, `finish`, `check`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b4-p4-q1, NHIEU_DAP_AN, Ngoài `finish`, `never` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b4-p4-q4, NHIEU_DAP_AN, Ngoài `check`, `sometimes` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b4-p4-q7, LO_DAP_AN, Có thể chọn `office` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`sometimes`, `always`, `morning`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b5-p1-q2, NHIEU_DAP_AN, Ngoài `buy`, `deliver`, `order`, `discount` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b5-p1-q8, NHIEU_DAP_AN, Ngoài `sell`, `deliver` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b5-p1-q10, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b5-p2-q6, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b5-p2-q14, LO_DAP_AN, Có thể chọn `customers` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`posts`, `costs`, `understands`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b5-p3-q4, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b5-p3-q9, NHIEU_DAP_AN, Ngoài `deliver`, `order`, `sell` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b5-p4-q5, LO_DAP_AN, Có thể chọn `cheap` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`discount`, `buy`, `customer`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b5-p4-q6, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b5-p4-q11, NHIEU_DAP_AN, Ngoài `total`, `discount` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b6-p1-q1, NHIEU_DAP_AN, Ngoài `rảnh, có mặt`, `rảnh` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b6-p1-q4, LO_DAP_AN, Có thể chọn `message` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`back`, `confirm`, `meeting`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b6-p1-q7, SAI_NGU_PHAP, Cụm `from An Phat company` thiếu mạo từ khi `company` là danh từ chung. Dùng `Hello, this is Minh from An Phat.`.
+- b6-p1-q10, LO_DAP_AN, Có thể chọn `phone` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`available`, `moment`, `message`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b6-p1-q11, NHIEU_DAP_AN, Cả `free` và `available` đều có nghĩa là rảnh khi hẹn lịch. Tách hai từ sang hai câu hoặc ghép theo ngữ cảnh.
+- b6-p1-q12, SAI_NGU_PHAP, Cụm `from An Phat company` thiếu mạo từ khi `company` là danh từ chung. Dùng `Hello, this is Minh from An Phat.`.
+- b6-p1-q15, SAI_NGU_PHAP, Cụm `from An Phat company` thiếu mạo từ khi `company` là danh từ chung. Dùng `Hello, this is Minh from An Phat.`.
+- b6-p1-q15, NHIEU_DAP_AN, Ngoài `Hello, this is Minh from An Phat company.`, `Hello, Minh is from An Phat company.` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b6-p2-q7, SAI_NGHIA, `Can I take a message?` là lời đề nghị nhận lời nhắn cho người vắng mặt. Dùng `Ông ấy hiện không có ở đây. Anh/chị có muốn để lại lời nhắn không?`.
+- b6-p2-q9, NHIEU_DAP_AN, Ngoài `meeting`, `phone` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b6-p2-q10, NHIEU_DAP_AN, Cả `free` và `available` đều có nghĩa là rảnh khi hẹn lịch. Tách hai từ sang hai câu hoặc ghép theo ngữ cảnh.
+- b6-p3-q2, LO_DAP_AN, Có thể chọn `moment` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`back`, `busy`, `speak`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b6-p3-q8, LO_DAP_AN, Có thể chọn `back` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`busy`, `number`, `arrange`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b6-p3-q11, NHIEU_DAP_AN, Ngoài `Are you free on Monday?`, `Are you available on Monday?` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b6-p4-q4, LO_DAP_AN, Có thể chọn `confirm` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`message`, `busy`, `meeting`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b6-p4-q10, LO_DAP_AN, Có thể chọn `arrange` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`meeting`, `free`, `speak`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b7-p1-q6, LO_DAP_AN, Có thể chọn `send` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`attach`, `question`, `please`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b7-p1-q8, SAI_NGHIA, Gợi ý `trang trọng` chỉ là nhãn, thiếu nội dung cần dịch. Dùng `Kính gửi ông Smith,`.
+- b7-p1-q13, NHIEU_DAP_AN, Ngoài `email`, `agreement` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b7-p2-q9, NHIEU_DAP_AN, Ngoài `receive`, `attach` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b7-p2-q11, KHONG_PHU_HOP, Câu dừng ở mệnh đề phụ và dấu chấm lửng. Thêm mệnh đề chính, ví dụ `As we discussed on the phone, I'll send the quotation today.`.
+- b7-p3-q3, SAI_NGHIA, `regard` đứng riêng không mang nghĩa lời chúc trong chữ ký email. Hỏi cả cụm `Best regards` và dùng nghĩa `Trân trọng`.
+- b7-p3-q4, NHIEU_DAP_AN, Ngoài `Could you please send me the catalogue?`, `Could you please email me the catalogue?` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b7-p3-q5, LO_DAP_AN, Có thể chọn `soon` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`send`, `please`, `receive`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b7-p3-q11, SAI_NGHIA, `regard` đứng riêng không có nghĩa là lời chào cuối thư. Dùng `Best regards` và `Trân trọng`.
+- b7-p3-q12, NHIEU_DAP_AN, Ngoài `questions`, `opinions` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b7-p4-q2, NHIEU_DAP_AN, Ngoài `request`, `email`, `reply` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b7-p4-q5, LO_DAP_AN, Có thể chọn `Please` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`Receive`, `Information`, `Soon`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b7-p4-q8, LO_DAP_AN, Có thể chọn `Thank` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`Question`, `Soon`, `Regard`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b7-p4-q10, SAI_NGHIA, `regard` đứng riêng không có nghĩa là lời chào cuối thư. Dùng `Best regards` và `Trân trọng`.
+- b8-p1-q3, NHIEU_DAP_AN, Ngoài `đồ ăn`, `món ăn` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b8-p1-q6, NHIEU_DAP_AN, Ngoài `restaurant`, `menu` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b8-p1-q12, LO_DAP_AN, Có thể chọn `invite` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`delicious`, `bill`, `food`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b8-p2-q11, NHIEU_DAP_AN, Ngoài `dish`, `food` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b8-p2-q14, SAI_NGU_PHAP, Dấu phẩy nối hai mệnh đề độc lập trong câu tiếng Anh. Dùng `Try this ___. It's pho.`.
+- b8-p2-q14, NHIEU_DAP_AN, Ngoài `dish`, `food` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b8-p2-q15, NHIEU_DAP_AN, Ngoài `món ăn`, `đồ ăn` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b8-p3-q7, LO_DAP_AN, Có thể chọn `delicious` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`dish`, `invite`, `menu`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b8-p3-q13, LO_DAP_AN, Có thể chọn `hungry` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`restaurant`, `favourite`, `bill`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b8-p4-q4, NHIEU_DAP_AN, Ngoài `bill`, `menu` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b8-p4-q10, LO_DAP_AN, Có thể chọn `share` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`favourite`, `delicious`, `restaurant`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b9-p1-q1, NHIEU_DAP_AN, Ngoài `Yesterday`, `Before` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b9-p1-q3, NHIEU_DAP_AN, Ngoài `trước (last week)`, `trước đó` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b9-p1-q4, LO_DAP_AN, Có thể chọn `Last` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`Remember`, `Finally`, `Story`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b9-p1-q7, LO_DAP_AN, Có thể chọn `ago` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`during`, `remember`, `happen`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b9-p1-q8, NHIEU_DAP_AN, Ngoài `ago`, `before` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b9-p1-q9, SAI_NGHIA, Trong ví dụ gốc, `after` đứng trước `lunch` với nghĩa `sau`. Ghép `after lunch` với `sau bữa trưa`.
+- b9-p2-q2, NHIEU_DAP_AN, Ngoài `before`, `then`, `after` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b9-p2-q8, NHIEU_DAP_AN, Ngoài `happened`, `helped` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b9-p3-q6, NHIEU_DAP_AN, Ngoài `After`, `During` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b9-p3-q7, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b9-p3-q8, SAI_NGHIA, Ví dụ gốc dùng `after` trước `lunch`, nghĩa là sau bữa trưa. Hỏi `after lunch` hoặc dùng nghĩa `sau`.
+- b9-p3-q10, SAI_NGHIA, `sau đó` có thể dịch riêng, song ví dụ gốc dùng `after lunch`. Hỏi `sau bữa trưa` và cho chọn `after lunch`.
+- b9-p3-q12, LO_DAP_AN, Có thể chọn `Then` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`Ago`, `Visit`, `Remember`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b9-p3-q13, SAI_NGHIA, Trong ví dụ gốc, `after` đứng trước `lunch` với nghĩa `sau`. Ghép `after lunch` với `sau bữa trưa`.
+- b9-p3-q13, NHIEU_DAP_AN, Cả `after` và `then` có thể dịch là sau đó. Dùng `after lunch` và `then we went home` cùng nghĩa đầy đủ.
+- b9-p3-q14, SAI_NGU_PHAP, Phương án `Did you sent` dùng sai dạng động từ sau `did`. Dùng một câu hỏi hoàn chỉnh và đúng ngữ pháp làm phương án nhiễu.
+- b9-p3-q14, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b9-p3-q15, NHIEU_DAP_AN, Ngoài `rồi, sau đó`, `sau đó` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b9-p4-q5, LO_DAP_AN, Có thể chọn `Finally` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`Visit`, `Happen`, `During`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b9-p4-q8, LO_DAP_AN, Có thể chọn `During` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`Visit`, `Then`, `Happen`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b10-p1-q2, KHONG_PHU_HOP, `be going to` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b10-p1-q7, NHIEU_DAP_AN, Ngoài `goal`, `plan` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b10-p1-q10, KHONG_PHU_HOP, `be going to` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b10-p1-q13, NHIEU_DAP_AN, Ngoài `plans`, `strengths` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b10-p1-q13, LO_DAP_AN, `cashes` là động từ trong cách dùng thông thường. Dùng danh từ hoặc động từ đúng dạng và cùng cấu trúc với đáp án.
+- b10-p1-q14, KHONG_PHU_HOP, `be going to` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b10-p2-q2, LO_DAP_AN, Có thể chọn `Next` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`Improve`, `Future`, `Grow`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b10-p2-q8, NHIEU_DAP_AN, Ngoài `hope`, `plan` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b10-p2-q11, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b10-p3-q1, NHIEU_DAP_AN, Ngoài `tăng`, `phát triển` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b10-p3-q7, LO_DAP_AN, Có thể chọn `improve` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`hope`, `will`, `plan`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b10-p3-q12, NHIEU_DAP_AN, Ngoài `phát triển`, `tăng` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b10-p4-q1, LO_DAP_AN, Có thể chọn `will` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`plan`, `improve`, `year`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b10-p4-q4, LO_DAP_AN, Có thể chọn `year` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`plan`, `hope`, `decide`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b10-p4-q7, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b10-p4-q8, KHONG_PHU_HOP, `My goal is to ...` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b10-p4-q10, NHIEU_DAP_AN, Ngoài `team`, `goal` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b10-p4-q12, KHONG_PHU_HOP, `My goal is to ...` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b10-p4-q13, KHONG_PHU_HOP, `My goal is to ...` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b10-p4-q14, KHONG_PHU_HOP, `My goal is to ...` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b11-p1-q14, NHIEU_DAP_AN, Hai mục đều có thể ghép với nghĩa xin lỗi. Dùng `be sorry` và `apologize` trong hai cụm phân biệt tính từ với động từ.
+- b11-p2-q1, NHIEU_DAP_AN, Ngoài `sửa`, `giải quyết` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b11-p2-q3, LO_DAP_AN, Có thể chọn `wrong` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`help`, `replace`, `solve`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b11-p2-q9, NHIEU_DAP_AN, Ngoài `fix`, `replace`, `solve` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b11-p2-q12, SAI_NGHIA, Gợi ý chỉ nói về văn phong và bỏ nội dung xin lỗi. Dùng `Tôi xin lỗi vì sai sót này.`.
+- b11-p4-q7, LO_DAP_AN, Có thể chọn `apologize` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`wait`, `mistake`, `sorry`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b11-p4-q14, NHIEU_DAP_AN, Ngoài `solve`, `replace` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b12-p1-q1, NHIEU_DAP_AN, Ngoài `business`, `service` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b12-p1-q4, NHIEU_DAP_AN, Ngoài `market`, `customer`, `business`, `office` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b12-p1-q7, LO_DAP_AN, Có thể chọn `service` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`success`, `staff`, `quality`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b12-p2-q2, NHIEU_DAP_AN, Ngoài `customers`, `offices` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b12-p2-q8, LO_DAP_AN, Có thể chọn `experience` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`staff`, `business`, `partner`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b12-p3-q3, LO_DAP_AN, Có thể chọn `staff` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`service`, `business`, `experience`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b12-p3-q6, LO_DAP_AN, Có thể chọn `includes` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`skills`, `hopes`, `menus`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b12-p3-q9, LO_DAP_AN, Có thể chọn `provide` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`partner`, `service`, `experience`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b12-p4-q3, NHIEU_DAP_AN, Ngoài `partners`, `signs`, `mistakes` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b12-p4-q3, LO_DAP_AN, `learns` là động từ, trong khi ô trống cần danh từ. Dùng danh từ hoặc động từ đúng dạng và cùng cấu trúc với đáp án.
+- b12-p4-q6, NHIEU_DAP_AN, Ngoài `success`, `customer` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b12-p4-q9, NHIEU_DAP_AN, Ngoài `office`, `business` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b13-p1-q6, LO_DAP_AN, Có thể chọn `agree` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`discuss`, `suggest`, `idea`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b13-p2-q1, SAI_NGHIA, Trong ví dụ bài gốc, `a good idea` là một ý tưởng hay. Dùng `ý tưởng` hoặc hỏi cả câu ví dụ.
+- b13-p2-q6, NHIEU_DAP_AN, Ngoài `idea`, `summary` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b13-p2-q12, NHIEU_DAP_AN, Ngoài `idea`, `opinion` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b13-p2-q14, NHIEU_DAP_AN, Ngoài `plan`, `idea` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b13-p3-q2, NHIEU_DAP_AN, Ngoài `opinion`, `deadline`, `result` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b13-p4-q4, LO_DAP_AN, Có thể chọn `summary` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`meeting`, `suggest`, `discuss`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b13-p4-q10, NHIEU_DAP_AN, Ngoài `deadline`, `result` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b14-p1-q7, NHIEU_DAP_AN, Ngoài `offer`, `increase` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b14-p1-q13, NHIEU_DAP_AN, Ngoài `price`, `budget`, `increase` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b14-p2-q6, LO_DAP_AN, Có thể chọn `contract` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`increase`, `accept`, `benefit`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b14-p2-q12, NHIEU_DAP_AN, Ngoài `agreement`, `offer`, `increase` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b14-p3-q13, LO_DAP_AN, Có thể chọn `reduce` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`sign`, `condition`, `budget`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b14-p4-q9, NHIEU_DAP_AN, Ngoài `benefit`, `contract`, `budget` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b15-p1-q3, NHIEU_DAP_AN, Ngoài `present`, `explain`, `question` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b15-p1-q6, NHIEU_DAP_AN, Ngoài `slide`, `increase`, `conclusion` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b15-p2-q2, KHONG_PHU_HOP, `First, ... Second, ... Finally, ...` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b15-p2-q3, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b15-p2-q6, KHONG_PHU_HOP, `First, ... Second, ... Finally, ...` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b15-p2-q7, KHONG_PHU_HOP, `First, ... Second, ... Finally, ...` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b15-p2-q9, KHONG_PHU_HOP, `First, ... Second, ... Finally, ...` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b15-p2-q14, NHIEU_DAP_AN, Ngoài `example`, `increase` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b15-p3-q3, NHIEU_DAP_AN, Ngoài `cho xem`, `trình bày` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b15-p3-q12, LO_DAP_AN, Có thể chọn `show` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`conclusion`, `increase`, `important`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b15-p4-q2, NHIEU_DAP_AN, Ngoài `questions`, `photos`, `topics` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b15-p4-q5, LO_DAP_AN, Có thể chọn `audience` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`explain`, `slide`, `show`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b15-p4-q8, NHIEU_DAP_AN, Ngoài `conclusion`, `topic` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b16-p1-q10, NHIEU_DAP_AN, Ngoài `ticket`, `flight`, `taxi`, `reservation` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b16-p2-q6, NHIEU_DAP_AN, Ngoài `reservation`, `taxi`, `trip` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b16-p2-q13, NHIEU_DAP_AN, Ngoài `luggage`, `map` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b16-p3-q7, LO_DAP_AN, Có thể chọn `floor` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`leave`, `map`, `reservation`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b16-p3-q15, NHIEU_DAP_AN, Ngoài `map`, `room`, `flight`, `reservation` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b16-p4-q5, NHIEU_DAP_AN, Ngoài `leave`, `arrive` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b17-p1-q3, NHIEU_DAP_AN, Ngoài `cơn đau`, `đau` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b17-p1-q5, KHONG_PHU_HOP, `I have a headache / a cough / a fever.` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b17-p1-q9, KHONG_PHU_HOP, `I have a headache / a cough / a fever.` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b17-p1-q12, KHONG_PHU_HOP, `I have a headache / a cough / a fever.` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b17-p1-q13, LO_DAP_AN, Có thể chọn `doctor` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`sleep`, `medicine`, `fever`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b17-p2-q6, LO_DAP_AN, Có thể chọn `cough` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`breathe`, `hospital`, `sick`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b17-p2-q12, LO_DAP_AN, Có thể chọn `fever` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`hospital`, `pain`, `sleep`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b17-p3-q5, LO_DAP_AN, Có thể chọn `healthy` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`doctor`, `breathe`, `sick`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b17-p3-q7, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b17-p3-q11, NHIEU_DAP_AN, Ngoài `sick`, `hurt` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b17-p4-q8, LO_DAP_AN, Có thể chọn `Breathe` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`Doctor`, `Medicine`, `Fever`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b17-p4-q15, LO_DAP_AN, Có thể chọn `hospital` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`medicine`, `rest`, `fever`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b18-p1-q5, NHIEU_DAP_AN, Ngoài `phone`, `photo`, `password` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b18-p1-q9, NHIEU_DAP_AN, Ngoài `message`, `phone`, `video` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b18-p2-q3, NHIEU_DAP_AN, Ngoài `video`, `update` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b18-p2-q9, NHIEU_DAP_AN, Ngoài `photo`, `password`, `message` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b18-p3-q6, NHIEU_DAP_AN, Ngoài `Follow`, `Message` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b18-p3-q13, LO_DAP_AN, Có thể chọn `post` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`photo`, `internet`, `account`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b18-p4-q4, NHIEU_DAP_AN, Ngoài `password`, `message` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b19-p1-q5, LO_DAP_AN, Có thể chọn `experience` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`job`, `learn`, `strength`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b19-p1-q12, NHIEU_DAP_AN, Ngoài `job`, `team`, `manager` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b19-p2-q13, NHIEU_DAP_AN, Ngoài `strength`, `skill` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b19-p4-q5, LO_DAP_AN, Có thể chọn `apply` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`salary`, `strength`, `skill`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b19-p4-q12, LO_DAP_AN, Có thể chọn `learn` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`team`, `strength`, `interview`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b20-p2-q6, LO_DAP_AN, Có thể chọn `sunny` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`family`, `rain`, `friend`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b20-p2-q12, LO_DAP_AN, Có thể chọn `rain` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`friend`, `travel`, `weather`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b20-p3-q15, LO_DAP_AN, Có thể chọn `hobby` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`family`, `enjoy`, `travel`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b21-p1-q1, NHIEU_DAP_AN, Ngoài `tiền mặt`, `tiền` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b21-p1-q9, NHIEU_DAP_AN, Ngoài `pay`, `cost` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b21-p2-q4, LO_DAP_AN, Có thể chọn `card` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`tax`, `save`, `receipt`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b21-p2-q10, LO_DAP_AN, Có thể chọn `bank` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`spend`, `transfer`, `save`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b21-p3-q1, LO_DAP_AN, Có thể chọn `tax` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`money`, `cash`, `spend`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b21-p3-q3, NHIEU_DAP_AN, Ngoài `receipt`, `bill` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b21-p3-q9, NHIEU_DAP_AN, Ngoài `cost`, `tax` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b21-p4-q2, NHIEU_DAP_AN, Ngoài `hóa đơn, tiền`, `biên lai` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh phân biệt hoặc thay phương án chồng nghĩa.
+- b21-p4-q7, LO_DAP_AN, Có thể chọn `spend` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`cost`, `cash`, `card`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b21-p4-q14, NHIEU_DAP_AN, Ngoài `save`, `transfer` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b22-p1-q2, NHIEU_DAP_AN, Ngoài `menu`, `order`, `breakfast` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b22-p1-q9, NHIEU_DAP_AN, Ngoài `order`, `recommend` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b22-p2-q4, NHIEU_DAP_AN, Ngoài `sweet`, `spicy` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b22-p2-q10, NHIEU_DAP_AN, Ngoài `fresh`, `spicy` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b22-p3-q2, NHIEU_DAP_AN, Ngoài `drink`, `vegetable` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b22-p3-q9, NHIEU_DAP_AN, Ngoài `recommend`, `drink` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b22-p4-q8, LO_DAP_AN, Có thể chọn `rice` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`sweet`, `delicious`, `spicy`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b23-p1-q3, NHIEU_DAP_AN, Ngoài `help`, `thank` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b23-p1-q6, NHIEU_DAP_AN, Ngoài `improve`, `change` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b23-p1-q12, NHIEU_DAP_AN, Ngoài `feedback`, `check`, `change`, `fix` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b23-p2-q4, NHIEU_DAP_AN, Ngoài `check`, `change`, `improve` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b23-p2-q10, NHIEU_DAP_AN, Ngoài `change`, `fix` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b23-p3-q5, LO_DAP_AN, Có thể chọn `clear` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`check`, `busy`, `change`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b23-p3-q6, SAI_NGHIA, `That's a good point` công nhận nhận xét có lý. Dùng `Bạn nói có lý. Tôi sẽ sửa.`.
+- b23-p3-q12, LO_DAP_AN, Có thể chọn `mistake` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`clear`, `mind`, `thank`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b23-p4-q4, LO_DAP_AN, Có thể chọn `mind` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`clear`, `feedback`, `check`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b23-p4-q10, LO_DAP_AN, Có thể chọn `busy` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`change`, `clear`, `help`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b24-p1-q1, LO_DAP_AN, `remembers` là động từ, trong khi ô trống cần danh từ. Dùng danh từ hoặc động từ đúng dạng và cùng cấu trúc với đáp án.
+- b24-p1-q4, LO_DAP_AN, Có thể chọn `experience` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`partner`, `customer`, `introduce`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b24-p1-q7, LO_DAP_AN, Có thể chọn `introduce` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`success`, `review`, `service`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b24-p2-q5, KHONG_PHU_HOP, `I have been doing` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b24-p2-q10, LO_DAP_AN, Có phương án nhiễu là mẩu cấu trúc dở dang, dễ loại trước khi nghe. Dùng phương án có độ dài và cấu trúc gần với câu nghe.
+- b24-p2-q11, KHONG_PHU_HOP, `I have been doing` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b24-p2-q12, KHONG_PHU_HOP, `I have been doing` là mẩu cấu trúc hoặc chuỗi phương án, thiếu câu hoàn chỉnh để luyện độc lập. Cho một câu hoàn chỉnh trong ngữ cảnh bài. Nếu có nhiều mẫu, tách mỗi mẫu thành một câu.
+- b24-p2-q14, SAI_NGHIA, Bản dịch thiếu sắc thái việc đã kéo dài năm năm đến hiện tại. Dùng `Tôi đã làm việc này được năm năm.`.
+- b24-p3-q3, LO_DAP_AN, Có thể chọn `improve` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`success`, `goal`, `introduce`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b24-p3-q6, NHIEU_DAP_AN, Ngoài `future`, `success` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b24-p3-q13, NHIEU_DAP_AN, Ngoài `Success`, `Experience` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b24-p4-q3, LO_DAP_AN, Có thể chọn `review` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`success`, `partner`, `confident`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b24-p4-q6, LO_DAP_AN, Có thể chọn `confident` bằng cách loại các phương án lệch từ loại, cấu trúc hoặc kết hợp từ quá rõ (`service`, `goal`, `review`). Dùng phương án nhiễu cùng cấu trúc và độ tự nhiên, rồi thêm ngữ cảnh để phân biệt nghĩa.
+- b24-p4-q9, NHIEU_DAP_AN, Ngoài `partners`, `businesses`, `discounts` cũng có thể chấp nhận trong ngữ cảnh hiện có. Thêm ngữ cảnh hoặc câu tiếng Việt để chỉ còn một đáp án.
+- b24-p4-q9, LO_DAP_AN, `confidents` là dạng danh từ không phù hợp với từ `confident` đang dạy. Dùng danh từ hoặc động từ đúng dạng và cùng cấu trúc với đáp án.

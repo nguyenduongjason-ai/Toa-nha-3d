@@ -8,7 +8,7 @@
 Bài cuối cô cùng các bạn ôn tập. Một bài tự giới thiệu 3 phút có 5 phần: bạn là ai, công việc bạn làm, điều bạn làm tốt, kế hoạch sắp tới, lời kết. Mẫu mở đầu: "Hello, my name is Minh. I run a small shop that sells office supplies in Ho Chi Minh City." (Xin chào, tôi là Minh. Tôi có một cửa hàng nhỏ bán văn phòng phẩm ở TP. Hồ Chí Minh.)
 
 ## Đoạn 2
-Phần giữa: "I have been doing this for five years. My customers are schools and small companies. I'm proud of our fast delivery and fair prices." (Tôi làm việc này năm năm. Khách của tôi là trường học và công ty nhỏ. Tôi tự hào vì giao nhanh và giá hợp lý.) Chú ý "I have been doing" nghĩa là "tôi đã và đang làm" bao lâu rồi.
+Phần giữa: "I have been doing this for five years. My customers are schools and small companies. I'm proud of our fast delivery and fair prices." (Tôi đã làm việc này được năm năm. Khách của tôi là trường học và công ty nhỏ. Tôi tự hào vì giao nhanh và giá hợp lý.) Chú ý "I have been doing" nghĩa là "tôi đã và đang làm" bao lâu rồi.
 
 ## Đoạn 3
 Phần kế hoạch và lời kết: "Next year, I'm going to open a second shop and sell online. I'd love to work with partners from other countries. Thank you for listening." (Năm sau, tôi sẽ mở cửa hàng thứ hai và bán online. Tôi mong hợp tác với đối tác nước ngoài. Cảm ơn đã lắng nghe.)

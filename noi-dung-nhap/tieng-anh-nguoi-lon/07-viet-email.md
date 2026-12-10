@@ -28,7 +28,7 @@ Viết một email 4 đến 5 câu trả lời một khách hỏi giá, dùng í
 - information | thông tin | Here is the information you need.
 - question | câu hỏi | Please let me know if you have any questions.
 - soon | sớm | I hope to hear from you soon.
-- regard | lời chúc (Best regards) | Best regards, Lan.
+- Best regards | Trân trọng (cuối thư) | Best regards, Lan.
 - request | yêu cầu | We received your request.
 - please | làm ơn, vui lòng | Please check the file.
 - thank | cảm ơn | Thank you for your time.

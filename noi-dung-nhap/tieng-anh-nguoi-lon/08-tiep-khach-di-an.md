@@ -23,7 +23,7 @@ Thanh toán: "Can we have the bill, please?" "It's my treat." (Để tôi mời.
 - invite | mời | I'd like to invite you to dinner.
 - restaurant | nhà hàng | This restaurant is very famous.
 - food | đồ ăn | Vietnamese food is very good.
-- dish | món ăn | Try this dish, it's pho.
+- dish | món ăn | Try this dish. It's pho.
 - drink | đồ uống, uống | What would you like to drink?
 - menu | thực đơn | Here is the menu.
 - hungry | đói | Are you hungry?

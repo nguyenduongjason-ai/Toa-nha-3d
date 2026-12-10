@@ -26,7 +26,7 @@ Kể bằng 5 câu những gì bạn làm hôm qua, dùng ít nhất 3 động t
 - happen | xảy ra | What happened?
 - visit | thăm | We visited the factory.
 - before | trước đó | I worked in a bank before.
-- after | sau đó | After lunch, we had a meeting.
+- after | sau, sau khi | After lunch, we had a meeting.
 - then | rồi, sau đó | Then we went home.
 - story | câu chuyện | Let me tell you a story.
 - remember | nhớ | I remember that day.

@@ -5,10 +5,10 @@
 - Trạng thái: BẢN NHÁP, chờ chủ dự án duyệt
 
 ## Đoạn 1
-Hôm nay mình học nói chuyện điện thoại, việc nhiều bạn ngại nhất vì không nhìn được mặt người kia. Mở đầu cuộc gọi: "Hello, this is Minh from An Phat company." (Xin chào, tôi là Minh ở công ty An Phát.) Cô lưu ý: trên điện thoại nói "this is Minh", không nói "I am Minh".
+Hôm nay mình học nói chuyện điện thoại, việc nhiều bạn ngại nhất vì không nhìn được mặt người kia. Mở đầu cuộc gọi: "Hello, this is Minh from An Phat." (Xin chào, tôi là Minh ở công ty An Phát.) Cô lưu ý: trên điện thoại nói "this is Minh", không nói "I am Minh".
 
 ## Đoạn 2
-Khi muốn gặp ai: "Can I speak to Mr. John, please?" (Cho tôi nói chuyện với ông John được không?) Nếu người đó vắng, bạn sẽ nghe: "He's not here right now. Can I take a message?" (Ông ấy không có ở đây. Tôi nhắn lại giúp được không?) Bạn đáp: "Yes, please ask him to call me back." (Vâng, nhờ ông ấy gọi lại cho tôi.)
+Khi muốn gặp ai: "Can I speak to Mr. John, please?" (Cho tôi nói chuyện với ông John được không?) Nếu người đó vắng, bạn sẽ nghe: "He's not here right now. Can I take a message?" (Ông ấy không có ở đây. Anh/chị có muốn để lại lời nhắn không?) Bạn đáp: "Yes, please ask him to call me back." (Vâng, nhờ ông ấy gọi lại cho tôi.)
 
 ## Đoạn 3
 Hẹn gặp: "Are you free on Monday?" (Thứ Hai anh/chị rảnh không?) "How about 10 a.m.?" (10 giờ sáng được không?) "Let's meet at your office." (Mình gặp ở văn phòng anh/chị nhé.) Các thứ trong tuần: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Dùng "on" trước thứ: "on Monday"; dùng "at" trước giờ: "at 10 a.m.".
@@ -39,8 +39,8 @@ Tự đóng hai vai, viết một cuộc gọi 6 câu: chào, xin gặp một ng
     tieu_de: "Bài 6: Gọi điện và hẹn gặp bằng tiếng Anh",
     nguon: "Cô giáo tiếng Anh của tòa nhà soạn, kiến thức tiếng Anh phổ thông.",
     doan: [
-      "Hôm nay mình học nói chuyện điện thoại, việc nhiều bạn ngại nhất vì không nhìn được mặt người kia. Mở đầu cuộc gọi: \"Hello, this is Minh from An Phat company.\" (Xin chào, tôi là Minh ở công ty An Phát.) Cô lưu ý: trên điện thoại nói \"this is Minh\", không nói \"I am Minh\".",
-      "Khi muốn gặp ai: \"Can I speak to Mr. John, please?\" (Cho tôi nói chuyện với ông John được không?) Nếu người đó vắng, bạn sẽ nghe: \"He's not here right now. Can I take a message?\" (Ông ấy không có ở đây. Tôi nhắn lại giúp được không?) Bạn đáp: \"Yes, please ask him to call me back.\" (Vâng, nhờ ông ấy gọi lại cho tôi.)",
+      "Hôm nay mình học nói chuyện điện thoại, việc nhiều bạn ngại nhất vì không nhìn được mặt người kia. Mở đầu cuộc gọi: \"Hello, this is Minh from An Phat.\" (Xin chào, tôi là Minh ở công ty An Phát.) Cô lưu ý: trên điện thoại nói \"this is Minh\", không nói \"I am Minh\".",
+      "Khi muốn gặp ai: \"Can I speak to Mr. John, please?\" (Cho tôi nói chuyện với ông John được không?) Nếu người đó vắng, bạn sẽ nghe: \"He's not here right now. Can I take a message?\" (Ông ấy không có ở đây. Anh/chị có muốn để lại lời nhắn không?) Bạn đáp: \"Yes, please ask him to call me back.\" (Vâng, nhờ ông ấy gọi lại cho tôi.)",
       "Hẹn gặp: \"Are you free on Monday?\" (Thứ Hai anh/chị rảnh không?) \"How about 10 a.m.?\" (10 giờ sáng được không?) \"Let's meet at your office.\" (Mình gặp ở văn phòng anh/chị nhé.) Các thứ trong tuần: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Dùng \"on\" trước thứ: \"on Monday\"; dùng \"at\" trước giờ: \"at 10 a.m.\".",
       "Nghe không kịp thì đừng giả vờ hiểu. Ba câu cứu nguy cô dặn thuộc lòng: \"Sorry, could you say that again?\" (Xin lỗi, anh/chị nói lại được không?) \"Could you speak more slowly, please?\" (Anh/chị nói chậm hơn được không?) \"Could you spell that, please?\" (Anh/chị đánh vần giúp được không?) Người nước ngoài rất sẵn lòng nhắc lại khi bạn hỏi lịch sự."
     ],
