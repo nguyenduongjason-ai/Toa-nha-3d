@@ -116,7 +116,7 @@
   const dapAnCua = (q) => q.loai === "ghep_cap" ? q.cap.map((c) => c.join(" – ")).join("; ") : q.dung ?? q.cau;
   let phien = null;
 
-  function mo({ goc, cauHoi, noi, tieuDe, xong, thoat, baoLoi, luuKetQua, maPhan = tieuDe }) {
+  function mo({ goc, cauHoi, noi, tieuDe, xong, thoat, baoLoi, luuKetQua, maPhan = tieuDe, nhanXong = "Tiếp tục bài học" }) {
     phien?.dong();
     goc.replaceChildren();
     const man = tao(goc, "section", null, "lt");
@@ -385,7 +385,7 @@
           tao(ds, "li", (hoi ? hoi + " — " : "") + dapAnCua(c));
         });
       }
-      nut(duoi, "Tiếp tục bài học", () => {
+      nut(duoi, nhanXong, () => {
         dong();
         xong(ketQua);
       }, "chinh lt-rong");

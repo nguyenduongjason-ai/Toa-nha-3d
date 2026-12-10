@@ -67,6 +67,7 @@ Mỗi giai đoạn xong là dùng được ngay, không phải chờ giai đoạ
 - Cuối mỗi phần có "Kiểm tra cuối phần". Người đã biết có thể làm "Kiểm tra nhảy cóc" để mở cả phần.
 - Tiêu chí đạt: vào trang thấy ngay "Học tiếp", mở khóa đúng thứ tự, nhảy cóc đạt 80% thì mở phần.
 - Giao: agy.
+- Tiến độ 2026-12-10: XONG. Luật mở khóa ở `may-chu/public/duong-hoc.js` (Claude viết, 7 phép thử trong `test/duong-hoc.test.js`); giao diện do Codex làm thay agy (agy hết lượt). Vòng xong khi làm xong một lần, bất kể điểm; kiểm tra cuối phần 15 câu, nhảy cóc 20 câu, đều cần 80%, không có câu nói theo. Bài giảng vẫn đọc tự do. Phép thử trình duyệt đạt ở khổ máy tính và 390 px.
 
 ### Giai đoạn 4: Chuỗi ngày, điểm, ôn tập (lưu trong máy)
 - Điểm (XP): mỗi câu đúng 1 điểm, xong bài nhỏ thêm 5. Mục tiêu ngày chọn 10, 20 hoặc 30 điểm.

@@ -83,12 +83,74 @@ try {
   };
   await send("Page.enable");
   await send("Runtime.enable");
+  const url = base + "/tieng-anh-nguoi-lon.html";
+  const hienTai = () => ev("window.LuyenTap?.hienTai()");
+  await send("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
+  const moDuong = async (canMo) => {
+    const r = await send("Page.navigate", { url: url + "?e2e=" + canMo });
+    assert.ok(!r.errorText, r.errorText);
+    await cho(() => chay((id) => document.querySelector(".duong-nut.tiep")?.id === id, canMo));
+  };
+  await moDuong("vong-1-1");
+  assert.deepEqual(await ev("[...document.querySelectorAll('.duong-nut:not(.khoa)')].map(b => b.id)"), ["vong-1-1"]);
+  assert.equal(await ev("document.documentElement.scrollWidth <= innerWidth"), true);
+  assert.equal(await ev("[...document.querySelectorAll('.duong-nut')].every(b => b.offsetWidth >= 56 && b.offsetHeight >= 56)"), true);
+  await chay(() => document.querySelector(".duong-phan").scrollIntoView());
+  await chup("00a-con-duong-moi");
+  await bam("#vong-1-2");
+  assert.match(await ev("document.querySelector('#nhac-1').textContent"), /Làm xong vòng trước/);
+  await bam("#vong-1-1");
+  await bam("#luyen");
+  await cho(hienTai);
+  await bam(".lt-tren button");
+  assert.equal(await ev("document.activeElement.id"), "vong-1-1");
+  await ev(`localStorage.setItem("tanl_tien_do", JSON.stringify({
+    luyen: Object.fromEntries(Array.from({ length: 16 }, (_, i) =>
+      [Math.floor(i / 4) + 1 + "-" + (i % 4 + 1), { tot: 10, tong: 10, lan: 1, gan: 1 }]))
+  }))`);
+  await moDuong("vong-k1");
+  assert.equal(await ev("document.querySelector('.duong-nut.tiep').id"), "vong-k1");
+  assert.equal(await ev("document.querySelector('#hocTiep').textContent"), "Kiểm tra cuối phần 1");
+  await bam("#nhay-2");
+  let soCauNhay = 0;
+  for (let q = await cho(hienTai); q; q = await hienTai()) {
+    assert.ok(++soCauNhay <= 20, "Đề nhảy cóc chỉ có 20 câu");
+    if (q.loai === "ghep_cap") {
+      for (const [en, vi] of q.cap) {
+        await bam(".lt-cap > :first-child button", en);
+        await bam(".lt-cap > :last-child button", vi);
+      }
+    } else {
+      if (q.loai === "xep_cau") {
+        for (const tu of q.dung.split(/\s+/)) await bam(".lt-kho button", tu);
+      } else if (q.loai === "nghe_go") {
+        await chay((a) => {
+          const o = document.querySelector(".lt-go");
+          o.value = a;
+          o.dispatchEvent(new Event("input", { bubbles: true }));
+        }, q.dung);
+      } else await bam(".lt-lua", q.dung);
+      await bam(".lt-duoi .chinh", "Kiểm tra");
+    }
+    assert.equal(await ev("document.querySelector('.lt-duoi strong').textContent"), "Đúng rồi!", q.id);
+    await bam(".lt-duoi .chinh", "Tiếp tục");
+  }
+  assert.equal(soCauNhay, 20);
+  await bam(".lt-duoi .chinh", "Về con đường");
+  assert.equal(await ev("TANL.tienDo().mo_phan"), 2);
+  assert.equal(await ev("JSON.parse(localStorage.getItem('tanl_tien_do')).mo_phan"), 2);
+  assert.equal(await ev("document.querySelector('.duong-nut.tiep').id"), "vong-5-1");
+  assert.match(await ev("document.querySelector('#duongKetQua').textContent"), /20\/20.*Đã mở Phần 2!/);
+  assert.equal(await ev("document.documentElement.scrollWidth <= innerWidth"), true);
+  await chup("00b-sau-nhay-coc");
+  await ev("localStorage.removeItem('tanl_tien_do')");
+  console.log("Đạt luồng con đường bài học và bố cục 390 px.");
+
   const mobile = process.env.DT === "1";
   await send("Emulation.setDeviceMetricsOverride", { width: mobile ? 390 : 1100,
     height: mobile ? 844 : 800, deviceScaleFactor: mobile ? 2 : 1, mobile });
-  const dieuHuong = await send("Page.navigate", { url: base + "/tieng-anh-nguoi-lon.html?bai=1&luyen=1" });
+  const dieuHuong = await send("Page.navigate", { url: url + "?bai=1&luyen=1" });
   assert.ok(!dieuHuong.errorText, dieuHuong.errorText);
-  const hienTai = () => ev("window.LuyenTap?.hienTai()");
   const dau = await cho(hienTai);
   const cacLoai = new Set();
   const ds = [];

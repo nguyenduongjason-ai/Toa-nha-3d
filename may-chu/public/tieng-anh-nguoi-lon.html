@@ -49,6 +49,23 @@ textarea{width:100%;min-height:130px;border:1px solid var(--vien);border-radius:
 .nguon{font-size:14px;color:var(--nhat);margin-top:24px}
 .nguon a{color:var(--chinh)}
 .the .so-phan{flex:none;white-space:nowrap}
+.duong-phan{background:var(--giay);border:1px solid var(--vien);border-radius:12px;padding:14px 16px;margin:16px 0}
+.duong-phan h2{margin:0}
+.duong-bai{text-align:center;margin:16px 0 0}
+.duong-bai h3{font-size:16px;margin:0 0 4px}
+.duong-vong{display:grid;justify-items:center;gap:8px;padding:4px 0 8px}
+.duong-nut{display:grid;place-items:center;width:60px;height:60px;padding:0;border-radius:50%;border:2px solid transparent;background:var(--chinh);color:white;box-shadow:0 4px #174975;font-weight:bold;cursor:pointer;scroll-margin-top:80px}
+.duong-vong .duong-nut:nth-child(odd){transform:translateX(-20px)}
+.duong-vong .duong-nut:nth-child(even){transform:translateX(20px)}
+.duong-nut.xong{background:var(--xanh);box-shadow:0 4px #205b30}
+.duong-nut.khoa{background:#e5e5e5;color:#454545;box-shadow:0 4px #b9b9b9}
+.duong-nut:focus-visible,.duong-nut.tiep{outline:2px solid var(--chinh);outline-offset:3px}
+.duong-nut.tiep{animation:nhip-vong 2s ease-in-out infinite}
+.duong-nut small{font-size:9px;line-height:1.1}
+.duong-kiem{display:grid;justify-items:center;gap:6px;margin-top:16px;text-align:center}
+.duong-nhac,.duong-ket-qua{color:var(--chinh);font-weight:bold;margin:8px 0 0}
+@keyframes nhip-vong{50%{outline-offset:6px}}
+@media (prefers-reduced-motion:reduce){.duong-nut.tiep{animation:none}}
 body:has(.lt){overflow:hidden}
 body:has(.lt) #thanh{visibility:hidden}
 .lt{position:fixed;inset:0;z-index:4;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:var(--nen)}
@@ -86,23 +103,29 @@ body:has(.lt) #thanh{visibility:hidden}
 <script src="so-ghi.js" data-lop="anh"></script>
 <script src="quay-ve.js"></script>
 <script src="luyen-tap.js"></script>
+<script src="duong-hoc.js"></script>
 <script>
 "use strict";
 (function () {
   const KEY = "tanl_tien_do";
   const $ = (id) => document.getElementById(id);
   const m = $("m");
-  let D = null, td = { xong: {}, viet: {}, gan: 0, luyen: {} }, toc = 0.8;
+  let D = null, td = { xong: {}, viet: {}, gan: 0, luyen: {}, kiem: {} }, toc = 0.8;
   try { td = Object.assign(td, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) { /* không lưu được: vẫn học */ }
   // Gộp với bản đang lưu trước khi ghi, để hai tab cùng mở không xóa tiến độ của nhau.
   const luu = () => {
     try {
-      const cu = JSON.parse(localStorage.getItem(KEY) || "{}"), lt = Object.assign({}, cu.luyen);
-      for (const [k, v] of Object.entries(td.luyen || {})) {
-        const c = lt[k];
-        lt[k] = c ? { tot: Math.max(c.tot, v.tot), tong: v.tong, lan: Math.max(c.lan, v.lan), gan: Math.max(c.gan, v.gan) } : v;
-      }
-      td = Object.assign({}, cu, td, { xong: Object.assign({}, cu.xong, td.xong), viet: Object.assign({}, cu.viet, td.viet), luyen: lt });
+      const cu = JSON.parse(localStorage.getItem(KEY) || "{}");
+      const gopDiem = (loai) => {
+        const ds = { ...cu[loai] };
+        for (const [k, v] of Object.entries(td[loai] || {})) {
+          const c = ds[k];
+          ds[k] = c ? { tot: Math.max(c.tot, v.tot), tong: v.tong, lan: Math.max(c.lan || 0, v.lan || 0), gan: Math.max(c.gan || 0, v.gan || 0) } : v;
+        }
+        return ds;
+      };
+      td = Object.assign({}, cu, td, { xong: Object.assign({}, cu.xong, td.xong), viet: Object.assign({}, cu.viet, td.viet),
+        luyen: gopDiem("luyen"), kiem: gopDiem("kiem"), mo_phan: Math.max(cu.mo_phan || 0, td.mo_phan || 0) });
       localStorage.setItem(KEY, JSON.stringify(td));
       return true;
     } catch (e) { return false; }
@@ -152,38 +175,88 @@ body:has(.lt) #thanh{visibility:hidden}
     goc.querySelectorAll(".en").forEach((b) => { b.onclick = () => { dung(); noi(b.dataset.c, b); }; });
   }
 
-  // ---------- trang chính: danh sách bài ----------
-  function trangChinh() {
+  function veVong(v, tiep) {
+    const dangTiep = v === tiep;
+    const trangThai = !v.mo ? "đã khóa" : v.xong ? "đã xong" : "đang mở";
+    const ten = v.loai === "kiem" ? v.ten : "Bài " + v.so + ", vòng " + v.buoc;
+    const dau = !v.mo ? "🔒" : v.xong ? "✓" : v.loai === "kiem" ? "🏆" : v.buoc;
+    return '<button class="duong-nut' + (!v.mo ? " khoa" : v.xong ? " xong" : " mo") + (dangTiep ? " tiep" : "") +
+      '" id="vong-' + v.khoa + '" aria-label="' + esc(ten + ", " + trangThai) + '"><span aria-hidden="true">' +
+      dau + (dangTiep ? "<br><small>BẮT ĐẦU</small>" : "") + "</span></button>";
+  }
+
+  // ---------- trang chính: con đường và bài giảng ----------
+  function trangChinh(veKhoa, thongBao = "") {
     window.LuyenTap.dong();
     dung();
-    const k = D.khoa, soXong = D.bai.filter((b) => td.xong[b.so]).length;
-    const tiep = D.bai.find((b) => !td.xong[b.so]) || D.bai[0];
+    const k = D.khoa, { ds, tiep, phanMo, xongHet } = DuongHoc.trangThai(D, td);
+    const soXong = ds.filter((v) => v.xong).length;
     let h = '<p class="nhap">BẢN NHÁP: câu mẫu do AI soạn, cần người giỏi tiếng Anh đọc lại trước khi dạy chính thức.</p>' +
       '<div class="co"><div class="mat">👩‍🏫</div><div><p><b>Cô chào cả lớp!</b> Mỗi bài cô dạy 4 đoạn ngắn, các bạn bấm vào câu tiếng Anh màu xanh để nghe rồi đọc to theo cô. Cuối bài có một bài tập nhỏ dưới 10 phút.</p></div></div>' +
       "<h1>" + esc(k.tieu_de) + "</h1>" +
       '<p class="ttin">Dành cho: ' + esc(k["Dành cho"] || "") + "</p>" +
       '<p class="ttin">Mục tiêu: ' + esc(k["Mục tiêu"] || "") + "</p>" +
-      '<div class="hang"><button class="nut chinh" id="hocTiep">' + (soXong ? "▶ Học tiếp: Bài " + tiep.so : "▶ Bắt đầu Bài 1") + '</button><div class="tien"><i style="width:' + Math.round(soXong / D.bai.length * 100) + '%"></i></div><span class="nho">' + soXong + "/" + D.bai.length + " bài</span></div>";
-    k.phan.forEach((p) => {
-      h += "<h2>" + esc(p.ten) + '</h2><div class="ds">';
+      (thongBao ? '<p class="duong-ket-qua" id="duongKetQua" role="status" tabindex="-1">' + esc(thongBao) + "</p>" : "");
+    const nhanTiep = xongHet ? "🎉 Đã xong cả khóa" : tiep.loai === "kiem" ? tiep.ten :
+      soXong || td.mo_phan > 1 ? "▶ Học tiếp: Bài " + tiep.so + ", vòng " + tiep.buoc : "▶ Bắt đầu";
+    h += '<div class="hang">' + (xongHet ? "<strong>" + nhanTiep + "</strong>" :
+      '<button class="nut chinh" id="hocTiep">' + esc(nhanTiep) + "</button>") +
+      '<div class="tien" role="progressbar" aria-label="Số vòng đã xong" aria-valuemin="0" aria-valuemax="' + ds.length +
+      '" aria-valuenow="' + soXong + '"><i style="width:' + Math.round(soXong / ds.length * 100) +
+      '%"></i></div><span class="nho">' + soXong + "/" + ds.length + " vòng</span></div>";
+    k.phan.forEach((p, at) => {
+      const i = at + 1, vongPhan = ds.filter((v) => v.phan === i);
+      const vongKiem = vongPhan.find((v) => v.loai === "kiem");
+      h += '<section class="duong-phan"><h2>' + esc(p.ten) + '</h2><p class="ttin">' +
+        vongPhan.filter((v) => v.xong).length + "/" + vongPhan.length + " vòng</p>";
+      if (!phanMo[i]) h += '<button class="nut" id="nhay-' + i + '">⚡ Kiểm tra nhảy cóc tới phần này</button>' +
+        '<p class="ttin">Đạt 80% thì mở phần này. Các phần trước được tính là đã qua.</p>';
       p.bai.forEach((so) => {
-        const b = D.bai.find((x) => x.so === so); if (!b) return;
-        const phan = b.bai_nho || [];
-        const daLuyen = phan.filter((p) => td.luyen?.[so + "-" + p.so]).length;
-        h += '<button class="the' + (td.xong[so] ? " xong" : "") + '" data-so="' + so + '"><span class="so">' + (td.xong[so] ? "✓" : so) + "</span><span>" + esc(b.ten.replace(/^Bài \d+:\s*/, "")) +
-          '</span><span class="nho so-phan">' + daLuyen + "/" + phan.length + " phần</span></button>";
+        const b = D.bai.find((x) => x.so === so);
+        if (!b) return;
+        h += '<div class="duong-bai"><h3>' + esc(b.ten) + '</h3><div class="duong-vong">' +
+          vongPhan.filter((v) => v.so === so).map((v) => veVong(v, tiep)).join("") + "</div></div>";
       });
-      h += "</div>";
+      h += '<div class="duong-kiem">' + veVong(vongKiem, tiep) + '<span>🏆 Kiểm tra cuối phần</span></div>' +
+        '<p class="duong-nhac" id="nhac-' + i + '" role="status"></p></section>';
     });
+    h += '<h2>📖 Bài giảng (đọc tự do)</h2><div class="ds">';
+    D.bai.forEach((b) => {
+      const so = b.so, phan = b.bai_nho || [];
+      const daLuyen = phan.filter((p) => td.luyen?.[so + "-" + p.so]).length;
+      h += '<button class="the' + (td.xong[so] ? " xong" : "") + '" data-so="' + so + '"><span class="so">' + (td.xong[so] ? "✓" : so) + "</span><span>" + esc(b.ten.replace(/^Bài \d+:\s*/, "")) +
+        '</span><span class="nho so-phan">' + daLuyen + "/" + phan.length + " phần</span></button>";
+    });
+    h += "</div>";
     if (D.nguon_mo) h += '<p class="nguon">Tài liệu mở dùng trong khoá:<br>' + D.nguon_mo.map(esc).join("<br>") + "</p>";
     m.innerHTML = h;
-    $("hocTiep").onclick = () => moBai(tiep.so, 0);
+    const moVong = (v) => {
+      if (!v.mo) {
+        const nhac = $("nhac-" + v.phan);
+        nhac.textContent = "Làm xong vòng trước, hoặc làm kiểm tra nhảy cóc để mở.";
+        nhac.scrollIntoView({ block: "nearest" });
+      } else if (v.loai === "kiem") kiem(v.phan);
+      else moBai(v.so, v.buoc - 1, v.khoa);
+    };
+    if (tiep) $("hocTiep").onclick = () => moVong(tiep);
+    ds.forEach((v) => { $("vong-" + v.khoa).onclick = () => moVong(v); });
+    k.phan.forEach((_, at) => {
+      const nut = $("nhay-" + (at + 1));
+      if (nut) nut.onclick = () => nhay(at + 1);
+    });
     m.querySelectorAll(".the").forEach((b) => { b.onclick = () => moBai(+b.dataset.so, 0); });
-    window.scrollTo(0, 0);
+    const vongCu = veKhoa && $("vong-" + veKhoa);
+    if (vongCu) {
+      vongCu.focus({ preventScroll: true });
+      vongCu.scrollIntoView({ block: "center" });
+    } else {
+      window.scrollTo(0, 0);
+      $("duongKetQua")?.focus({ preventScroll: true });
+    }
   }
 
   // ---------- một bài: 4 đoạn rồi bài tập ----------
-  function moBai(so, buoc) {
+  function moBai(so, buoc, tuDuong) {
     window.LuyenTap.dong();
     dung();
     const b = D.bai.find((x) => x.so === so); if (!b) return trangChinh();
@@ -232,11 +305,11 @@ body:has(.lt) #thanh{visibility:hidden}
         : '<button class="nut chinh" id="xongBai">✓ Xong bài ' + so + "</button>") + "</div>";
     m.innerHTML = h;
     gan(m);
-    $("veDs").onclick = trangChinh;
-    $("truoc").onclick = () => moBai(so, buoc - 1);
-    if ($("luyen")) $("luyen").onclick = () => luyen(so, buoc + 1);
+    $("veDs").onclick = () => trangChinh(tuDuong);
+    $("truoc").onclick = () => moBai(so, buoc - 1, tuDuong);
+    if ($("luyen")) $("luyen").onclick = () => luyen(so, buoc + 1, tuDuong);
     if (buoc < N) {
-      $("sau").onclick = () => moBai(so, buoc + 1);
+      $("sau").onclick = () => moBai(so, buoc + 1, tuDuong);
       if ($("nghe")) $("nghe").onclick = async () => { dung(); const toi = luot; for (const n of m.querySelectorAll("#dd .en")) { if (toi !== luot) break; await noi(n.dataset.c, n); } };
       tocAm();
     } else {
@@ -249,7 +322,7 @@ body:has(.lt) #thanh{visibility:hidden}
         m.innerHTML = '<div class="co"><div class="mat">🌟</div><div><p><b>Giỏi lắm!</b> Bạn đã xong ' + esc(b.ten) + ". Mỗi ngày đọc to lại câu mẫu một lần, tiếng Anh sẽ quen miệng dần.</p></div></div>" +
           '<div class="hang">' + (ke ? '<button class="nut chinh" id="ke">Sang Bài ' + ke.so + " ›</button>" : "") + '<button class="nut" id="veDs2">☰ Danh sách bài</button></div>';
         if (ke) $("ke").onclick = () => moBai(ke.so, 0);
-        $("veDs2").onclick = trangChinh;
+        $("veDs2").onclick = () => trangChinh();
       };
     }
     window.scrollTo(0, 0);
@@ -263,7 +336,7 @@ body:has(.lt) #thanh{visibility:hidden}
       return true;
     } catch { return false; }   // màn luyện tập sẽ báo "Chưa lưu được"
   }
-  function luyen(so, phan) {
+  function luyen(so, phan, tuDuong) {
     const b = D?.bai.find((x) => x.so === so);
     const p = b?.bai_nho?.find((x) => x.so === phan);
     if (!p?.cau_hoi.length) { if (D) moBai(so, 0); return; }
@@ -271,11 +344,11 @@ body:has(.lt) #thanh{visibility:hidden}
     td.gan = so;
     luu();
     const key = so + "-" + phan, maPhan = "bai-" + so + "-p" + phan;
-    const veDoanCu = () => moBai(so, phan - 1);
+    const ve = () => tuDuong ? trangChinh(key) : moBai(so, phan - 1);
     window.LuyenTap.mo({
       goc: m, cauHoi: p.cau_hoi, tieuDe: b.ten + " · " + p.ten, maPhan,
       noi: (cau, cham) => { dung(); return noi(cau, null, cham ? 0.6 : toc); },
-      thoat: veDoanCu, xong: veDoanCu, baoLoi,
+      thoat: ve, xong: ve, baoLoi,
       luuKetQua(kq) {
         td.luyen ??= {};
         const cu = td.luyen[key];
@@ -285,7 +358,39 @@ body:has(.lt) #thanh{visibility:hidden}
       }
     });
   }
-  window.TANL = { moBai, trangChinh, luyen, tienDo: () => td };
+  function moKiemTra(cauHoi, tieuDe, maPhan, luuKetQua, loiDat, veKhoa) {
+    dung();
+    window.LuyenTap.mo({
+      goc: m, cauHoi, tieuDe, maPhan, luuKetQua, baoLoi, nhanXong: "Về con đường",
+      noi: (cau, cham) => { dung(); return noi(cau, null, cham ? 0.6 : toc); },
+      thoat: () => trangChinh(veKhoa),
+      xong(kq) {
+        const dat = DuongHoc.datDiem({ tot: kq.dung, tong: kq.tong });
+        const can = Math.ceil(kq.tong * DuongHoc.DAT);
+        trangChinh(null, "Bạn đạt " + kq.dung + "/" + kq.tong + (dat ? ". " + loiDat :
+          ", cần 80% (" + can + " câu). Làm lại khi sẵn sàng."));
+      }
+    });
+  }
+  function kiem(i) {
+    if (!D || !DuongHoc.trangThai(D, td).ds.some((v) => v.khoa === "k" + i && v.mo)) return;
+    moKiemTra(DuongHoc.deKiem(D, i), "Kiểm tra cuối phần " + i, "kiem-" + i, (kq) => {
+      td.kiem ??= {};
+      const cu = td.kiem[i];
+      td.kiem[i] = { tot: Math.max(cu?.tot || 0, kq.dung), tong: kq.tong, lan: (cu?.lan || 0) + 1, gan: Date.now() };
+      luu();
+    }, i < D.khoa.phan.length ? "Đã mở Phần " + (i + 1) + "!" : "Đã qua phần cuối!", "k" + i);
+  }
+  function nhay(k) {
+    if (!D || !Number.isInteger(k) || k < 2 || k > D.khoa.phan.length || DuongHoc.trangThai(D, td).phanMo[k]) return;
+    moKiemTra(DuongHoc.deNhay(D, td, k), "Kiểm tra nhảy cóc tới phần " + k, "nhay-" + k, (kq) => {
+      if (DuongHoc.datDiem({ tot: kq.dung, tong: kq.tong })) {
+        td.mo_phan = Math.max(td.mo_phan || 0, k);
+        luu();
+      }
+    }, "Đã mở Phần " + k + "!");
+  }
+  window.TANL = { moBai, trangChinh, luyen, kiem, nhay, tienDo: () => td };
   fetch("tieng-anh-nguoi-lon/bai.json").then((r) => r.json()).then((j) => {
     D = j; $("tde").textContent = j.khoa.tieu_de;
     const qs = new URLSearchParams(location.search);
