@@ -34,7 +34,7 @@ async function main() {
   else await send("Emulation.setDeviceMetricsOverride", { width: 1100, height: 800, deviceScaleFactor: 1, mobile: false });
   // ---------- Tiếng Anh người lớn ----------
   await send("Page.navigate", { url: BASE + "/tieng-anh-nguoi-lon.html" }); await sleep(1500);
-  ok((await ev("document.querySelectorAll('.the').length")) === 24, "người lớn: có 24 bài");
+  ok((await ev("document.querySelectorAll('.the').length")) === 36, "người lớn: có 36 bài");
   ok((await ev("document.body.innerText")).includes("New General Service List"), "người lớn: trang chính ghi nguồn NGSL");
   ok((await ev("document.body.innerText")).includes("VOA Learning English"), "người lớn: trang chính ghi nguồn VOA");
   await ev("TANL.moBai(1,3)"); await sleep(200);

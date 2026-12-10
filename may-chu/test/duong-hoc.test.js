@@ -15,8 +15,8 @@ const xongVong = (ds, phan) => Object.fromEntries(ds.filter((v) => v.loai === "v
 let hat = 1;
 const rand = () => ((hat = (hat * 16807) % 2147483647) - 1) / 2147483646;
 
-test("6 phần, mỗi phần 4 bài x 4 vòng + 1 kiểm tra", () => {
-  assert.equal(ds.length, 6 * (16 + 1));
+test("9 phần, mỗi phần 4 bài x 4 vòng + 1 kiểm tra", () => {
+  assert.equal(ds.length, 9 * (16 + 1));
   assert.equal(new Set(ds.map((v) => v.khoa)).size, ds.length);
   assert.deepEqual(J(ds.slice(0, 2).map((v) => v.khoa)), ["1-1", "1-2"]);
   assert.equal(ds[16].loai, "kiem");
@@ -60,8 +60,8 @@ test("nhảy cóc tới phần 3: mở hết phần 1-2, phần 3 học từ vò
 });
 
 test("xong hết thì không còn vòng tiếp", () => {
-  const kiem = Object.fromEntries([1, 2, 3, 4, 5, 6].map((i) => [i, { tot: 15, tong: 15 }]));
-  const t = trangThai(D, td({ luyen: xongVong(ds, 6), kiem }));
+  const kiem = Object.fromEntries(D.khoa.phan.map((_, i) => [i + 1, { tot: 15, tong: 15 }]));
+  const t = trangThai(D, td({ luyen: xongVong(ds, D.khoa.phan.length), kiem }));
   assert.equal(t.xongHet, true);
 });
 

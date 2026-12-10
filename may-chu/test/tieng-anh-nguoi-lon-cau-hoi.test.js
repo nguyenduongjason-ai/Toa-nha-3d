@@ -7,10 +7,10 @@ const { bai, khoa, nguon_mo } = JSON.parse(readFileSync(
 ));
 const soLuaChon = { chon_nghia: 4, chon_tu: 4, dien_trong: 4, nghe_chon: 3 };
 
-test("giữ dữ liệu cũ và chia 24 bài thành 96 phần có mã câu hỏi riêng", () => {
+test("giữ dữ liệu cũ và chia 36 bài thành 144 phần có mã câu hỏi riêng", () => {
   assert.ok(khoa.tieu_de);
   assert.ok(nguon_mo.length);
-  assert.equal(bai.length, 24);
+  assert.equal(bai.length, 36);
   assert.equal(bai.filter((b) => b.nghe).length, 12);
   const ids = new Set();
   for (const [i, b] of bai.entries()) {

@@ -49,20 +49,60 @@ textarea{width:100%;min-height:130px;border:1px solid var(--vien);border-radius:
 .nguon{font-size:14px;color:var(--nhat);margin-top:24px}
 .nguon a{color:var(--chinh)}
 .the .so-phan{flex:none;white-space:nowrap}
-.duong-phan{background:var(--giay);border:1px solid var(--vien);border-radius:12px;padding:14px 16px;margin:16px 0}
-.duong-phan h2{margin:0}
-.duong-bai{text-align:center;margin:16px 0 0}
-.duong-bai h3{font-size:16px;margin:0 0 4px}
-.duong-vong{display:grid;justify-items:center;gap:8px;padding:4px 0 8px}
-.duong-nut{display:grid;place-items:center;width:60px;height:60px;padding:0;border-radius:50%;border:2px solid transparent;background:var(--chinh);color:white;box-shadow:0 4px #174975;font-weight:bold;cursor:pointer;scroll-margin-top:80px}
-.duong-vong .duong-nut:nth-child(odd){transform:translateX(-20px)}
-.duong-vong .duong-nut:nth-child(even){transform:translateX(20px)}
-.duong-nut.xong{background:var(--xanh);box-shadow:0 4px #205b30}
-.duong-nut.khoa{background:#e5e5e5;color:#454545;box-shadow:0 4px #b9b9b9}
-.duong-nut:focus-visible,.duong-nut.tiep{outline:2px solid var(--chinh);outline-offset:3px}
-.duong-nut.tiep{animation:nhip-vong 2s ease-in-out infinite}
-.duong-nut small{font-size:9px;line-height:1.1}
-.duong-kiem{display:grid;justify-items:center;gap:6px;margin-top:16px;text-align:center}
+.duong-phan{background:var(--giay);border:1px solid var(--vien);border-radius:18px;padding:0 12px 12px;margin:20px 0}
+.duong-tieu-de{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--mau-phan);color:white;border-radius:16px 16px 0 0;margin:0 -12px 12px;padding:14px 16px}
+.duong-tieu-de h2,.duong-tieu-de p{margin:0}
+.duong-tieu-de p{font-size:16px}
+.duong-hinh-phan{font-size:clamp(36px,12vw,64px);line-height:1.1}
+.duong-bai{text-align:center;margin:20px auto 0;max-width:460px}
+.duong-bai h3{font-size:18px;margin:0 0 8px}
+.duong-vong,.duong-kiem{position:relative;display:grid;justify-items:center;text-align:center}
+.duong-nac{position:relative;display:grid;place-items:center;width:100%;min-height:86px;padding-top:14px}
+.duong-vong .duong-nac::after{content:"";position:absolute;top:calc(100% - 34px);left:50%;height:86px;border-left:4px dotted var(--vien);transform:translateX(-50%) skewX(var(--noi));pointer-events:none}
+.duong-nac:has(.tiep){padding-top:37px}
+.duong-nac:nth-child(odd){--lech:-22px;--noi:25deg}
+.duong-nac:nth-child(even){--lech:22px;--noi:-25deg}
+.duong-nac:has(+.duong-minh-hoa)::after{height:54px;left:calc(50% + 11px);transform:skewX(-23deg)}
+.duong-nut{position:relative;z-index:1;left:var(--lech,0px);display:grid;place-items:center;width:60px;height:60px;padding:0;border-radius:50%;border:2px solid transparent;background:var(--mau-phan);color:white;box-shadow:0 7px #23354b;font:bold 26px/1 system-ui;cursor:pointer;scroll-margin-top:80px}
+.duong-nut.xong{background:var(--xanh);box-shadow:0 7px #205b30}
+.duong-nut.khoa{background:#e5e5e5;color:#454545;box-shadow:0 7px #b9b9b9}
+.duong-nut.tiep{width:68px;height:68px;outline:2px solid var(--mau-phan);outline-offset:3px;animation:nhip-vong 2s ease-in-out infinite}
+.duong-nut small{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%);white-space:nowrap;padding:5px 8px;border-radius:8px;background:#23354b;color:white;font-size:10px;letter-spacing:.04em}
+.duong-nut small::after{content:"";position:absolute;top:100%;left:calc(50% - 4px);border:4px solid transparent;border-top-color:#23354b}
+.duong-minh-hoa{position:absolute;top:36%;left:3%;display:grid;place-items:center;width:clamp(68px,23%,106px);aspect-ratio:1;border-radius:32%;font-size:clamp(23px,6vw,38px);background:linear-gradient(145deg,#fff6df,color-mix(in srgb,var(--mau-phan) 20%,white));transform:rotate(-8deg)}
+.duong-bai:nth-of-type(even) .duong-minh-hoa{left:auto;right:3%;transform:rotate(8deg)}
+.duong-vong:has(.tiep) .duong-minh-hoa{top:57%}
+.duong-trau{position:absolute;right:0;bottom:4px;width:clamp(78px,29%,128px);display:grid;justify-items:center;line-height:1.15}
+.duong-nac:nth-child(even) .duong-trau,.duong-kiem .duong-trau{right:auto;left:0}
+.duong-trau span{background:#fff6df;color:#583b24;border-radius:10px;padding:4px;font-size:13px;font-weight:bold}
+.duong-trau svg{width:64px;height:52px}
+.duong-kiem{gap:8px;margin:24px auto 0;max-width:460px}
+.duong-kiem .duong-nac{--lech:0px}
+.duong-qua{position:relative;min-width:52px;min-height:48px;border:0;border-radius:14px;background:#fff0c6;color:#523819;font-size:26px;line-height:1;cursor:pointer}
+.duong-qua.lon{min-width:68px;min-height:58px;font-size:34px}
+.duong-qua.khoa{background:#eeedf0;filter:grayscale(75%)}
+.duong-qua.khoa span:first-child{opacity:.5}
+.duong-qua-khoa{position:absolute;right:1px;bottom:2px;font-size:13px}
+.duong-qua.san-sang{animation:lac-qua 2.4s ease-in-out infinite}
+.duong-qua svg,.duong-bat-qua svg{display:block;width:1.3em;margin:auto}
+.duong-nhac:empty{display:none}
+.duong-nhac-qua{max-width:100%;margin:0;color:#583b24;font-size:16px}
+.duong-nhac-qua:not(:empty){margin-top:8px}
+.duong-bo-suu-tap{margin:0 0 8px;min-height:44px}
+.duong-hop{width:min(560px,calc(100% - 32px));max-height:calc(100% - 32px);border:1px solid var(--vien);border-radius:18px;padding:20px;background:var(--giay);color:var(--chu);text-align:center}
+.duong-hop::backdrop{background:#17283ab8}
+.duong-hop h2{margin:0 0 12px}
+.duong-hop .nut,.duong-hop .en{min-height:44px;min-width:44px}
+.duong-luoi-dan{display:grid;grid-template-columns:repeat(auto-fit,minmax(86px,1fr));gap:8px;margin:12px 0}
+.duong-hinh-dan{display:grid;justify-items:center;align-content:center;min-width:0;border-radius:14px;background:#fff1cd;padding:6px;overflow-wrap:anywhere}
+.duong-hinh-dan span{font-size:32px;line-height:1.2}
+.duong-hinh-dan small{font-size:15px}
+.duong-hinh-dan.chua-co{min-height:70px;background:#eee;color:#62626b}
+.duong-bat-qua{position:relative;display:grid;place-items:center;font-size:44px;isolation:isolate}
+.duong-mo-qua .nap-qua{transform-box:fill-box;transform-origin:right bottom;animation:bat-nap .65s ease-out both}
+.duong-bat-qua i{position:absolute;z-index:-1;width:7px;height:12px;border-radius:2px;background:var(--mau);animation:phao-giay .85s .15s ease-out both}
+.duong-mo-qua .duong-hinh-dan{animation:bay-dan .55s .18s ease-out both}
+.duong-phan button:focus-visible,.duong-hop button:focus-visible,.duong-bo-suu-tap:focus-visible{outline:3px solid #174975;outline-offset:4px}
 .duong-nhac,.duong-ket-qua{color:var(--chinh);font-weight:bold;margin:8px 0 0}
 .duong-tien-do,.duong-xep-hang{background:var(--giay);border:1px solid var(--vien);border-radius:12px;padding:10px 12px;margin:12px 0}
 .duong-tien-do{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}
@@ -82,7 +122,11 @@ textarea{width:100%;min-height:130px;border:1px solid var(--vien);border-radius:
 .duong-xep-hang th:first-child,.duong-xep-hang td:first-child,.duong-xep-hang th:last-child,.duong-xep-hang td:last-child{width:1%;white-space:nowrap;text-align:right}
 .duong-xep-hang .la-toi{background:var(--chinh2);font-weight:bold}
 @keyframes nhip-vong{50%{outline-offset:6px}}
-@media (prefers-reduced-motion:reduce){.duong-nut.tiep{animation:none}}
+@keyframes lac-qua{0%,72%,100%{transform:none}78%,90%{transform:rotate(-8deg)}84%,96%{transform:rotate(8deg)}}
+@keyframes bat-nap{from{transform:translate(1px,7px) rotate(23deg)}}
+@keyframes bay-dan{from{opacity:0;transform:translateY(-34px) scale(.7)}}
+@keyframes phao-giay{from{opacity:0}25%{opacity:1}to{opacity:0;transform:translate(var(--x),var(--y)) rotate(130deg)}}
+@media (prefers-reduced-motion:reduce){.duong-nut.tiep,.duong-qua.san-sang,.duong-bat-qua *,.duong-mo-qua .duong-hinh-dan{animation:none}.duong-bat-qua i{display:none}}
 body:has(.lt){overflow:hidden}
 body:has(.lt) #thanh{visibility:hidden}
 .lt{position:fixed;inset:0;z-index:4;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:var(--nen)}
@@ -121,6 +165,7 @@ body:has(.lt) #thanh{visibility:hidden}
 <script src="quay-ve.js"></script>
 <script src="luyen-tap.js"></script>
 <script src="duong-hoc.js"></script>
+<script src="ruong-qua.js"></script>
 <script src="chuoi-ngay.js"></script>
 <script src="kho-tu.js"></script>
 <script src="tai-khoan.js"></script>
@@ -150,6 +195,7 @@ body:has(.lt) #thanh{visibility:hidden}
         luyen: gopDiem("luyen"), kiem: gopDiem("kiem"), mo_phan: Math.max(cu.mo_phan || 0, td.mo_phan || 0) });
       Object.assign(td, ChuoiNgay.gop(cu, td));
       td.kho = KhoTu.gop(cu.kho, td.kho);
+      td.ruong = RuongQua.gop(cu.ruong, td.ruong);
       localStorage.setItem(KEY, JSON.stringify(td));
       return true;
     } catch (e) { return false; }
@@ -199,14 +245,119 @@ body:has(.lt) #thanh{visibility:hidden}
     goc.querySelectorAll(".en").forEach((b) => { b.onclick = () => { dung(); noi(b.dataset.c, b); }; });
   }
 
+  const CAC_PHAN = [
+    ["#245787", "🌱", "A1"], ["#0c655e", "💼", "A1–A2"], ["#62428a", "💬", "A2"],
+    ["#8a4030", "🎤", "B1"], ["#365e36", "🌍", "B1"], ["#793868", "💡", "B1"],
+    ["#354486", "📨", "B2"], ["#79501c", "🤝", "B2"], ["#274b62", "🏆", "B2"]
+  ];
+  const CAC_BAI = [
+    "", "👋💬", "📅⏰", "👄🎧", "💼☕", "🛒🏷️", "📞📆", "💻✉️", "🍽️🤝",
+    "🕰️📖", "🎯📝", "🛎️💬", "🏢🎙️", "🗣️📋", "🤝💰", "🎤🖥️", "✈️🧳",
+    "🩺💊", "📱🌐", "💼📝", "🌤️💬", "💳🏦", "🍜🥢", "💬🤲", "🎙️🏅",
+    "📧🖋️", "📋👥", "📈🔢", "🧩💡", "🎤🎯", "🤝📜", "💭⚖️", "🛍️💛",
+    "💬✨", "📰🎧", "🌏🤝", "🎓🏆"
+  ];
+  const TRAU = `<div class="duong-trau" aria-hidden="true"><span><b lang="en">Let's go!</b><br>Học tiếp nào!</span>
+    <svg viewBox="0 0 86 70" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#edd5ac" stroke="#503528" stroke-width="2" d="M23 31Q7 28 9 12q8 9 20 8m34 11q16-3 14-19-8 9-20 8"/>
+      <path fill="#9d6245" d="M22 29C6 24 2 39 19 43m45-14c16-5 20 10 3 14"/>
+      <rect x="17" y="16" width="52" height="49" rx="22" fill="#ac7457"/>
+      <ellipse cx="43" cy="50" rx="19" ry="12" fill="#e5ac84"/>
+      <path fill="none" stroke="#312c43" stroke-width="5" d="M14 39V30a29 24 0 0 1 58 0v9"/>
+      <g fill="#267a85"><rect x="9" y="33" width="12" height="18" rx="5"/><rect x="65" y="33" width="12" height="18" rx="5"/></g>
+      <g fill="#38261f"><circle cx="32" cy="36" r="2.7"/><circle cx="54" cy="36" r="2.7"/><circle cx="36" cy="48" r="2"/><circle cx="50" cy="48" r="2"/></g>
+      <path fill="none" stroke="#583422" stroke-width="2" stroke-linecap="round" d="M39 55q4 3 8 0"/>
+    </svg></div>`;
+  const QUA_MO = `<svg viewBox="0 0 60 52" aria-hidden="true">
+    <path fill="#d87520" d="M8 27h44l-5 22H13z"/><path fill="#ffbf50" d="M8 28h44v7H8zM26 35h8v14h-8z"/>
+    <g class="nap-qua" transform="rotate(-22 30 18)"><path fill="none" stroke="#bc344d" stroke-width="3" d="M30 15Q11 12 19 5q5-4 11 10Q36 1 42 6q6 6-12 9"/>
+      <rect x="6" y="14" width="48" height="9" rx="3" fill="#ed5066"/><path fill="#ffce62" d="M26 14h8v9h-8z"/></g>
+    </svg>`;
+
+  function veQua(r) {
+    if (!r) return "";
+    const ten = r.loai === "lon" ? "Hộp quà lớn phần " + r.phan : "Hộp quà bài " + r.so;
+    return '<button class="duong-qua ' + r.loai + '" data-qua="' + r.ma + '" data-ten="' + ten + '"></button>' +
+      '<p class="duong-nhac-qua" role="status"></p>';
+  }
+
+  function capNhatQua(ruong) {
+    for (const r of ruong) {
+      const nut = m.querySelector('[data-qua="' + r.ma + '"]');
+      if (!nut) continue;
+      nut.classList.toggle("da-mo", r.da_mo);
+      nut.classList.toggle("san-sang", r.mo && !r.da_mo);
+      nut.classList.toggle("khoa", !r.mo && !r.da_mo);
+      nut.setAttribute("aria-label", nut.dataset.ten + (r.da_mo ? ", đã mở" : r.mo ? ", có thể mở" : ", đã khóa"));
+      nut.innerHTML = r.da_mo ? QUA_MO : '<span aria-hidden="true">🎁</span>' +
+        (r.mo ? "" : '<span class="duong-qua-khoa" aria-hidden="true">🔒</span>');
+    }
+    $("boSuuTap").textContent = "🎁 Bộ sưu tập hình dán " + RuongQua.daCo(td).size + "/" + RuongQua.DAN.length;
+  }
+
+  function veHinhDan(dan) {
+    return '<div class="duong-hinh-dan"><span aria-hidden="true">' + esc(dan.e) + '</span>' +
+      '<button class="en" lang="en" data-c="' + esc(dan.en) + '">' + esc(dan.en) + '</button><small>' + esc(dan.vi) + '</small></div>';
+  }
+
+  function ganQua(ruong) {
+    const hop = $("hopQua");
+    capNhatQua(ruong);
+    let nutMo;
+    const hien = (nut, ten, noiDung, nhanDong, moi = false) => {
+      nutMo = nut;
+      hop.classList.toggle("duong-mo-qua", moi);
+      hop.innerHTML = '<h2 id="tenHopQua">' + esc(ten) + '</h2>' + noiDung +
+        '<form method="dialog"><button class="nut chinh" autofocus>' + nhanDong + '</button></form>';
+      gan(hop);
+      hop.showModal();
+      hop.scrollTop = 0;
+    };
+    hop.onclose = () => { dung(); nutMo?.focus({ preventScroll: true }); };
+    $("boSuuTap").onclick = (e) => {
+      const co = RuongQua.daCo(td);
+      const luoi = RuongQua.DAN.map((d, i) => co.has(i) ? veHinhDan(d) :
+        '<div class="duong-hinh-dan chua-co"><span role="img" aria-label="Hình dán chưa có">?</span></div>').join("");
+      hien(e.currentTarget, e.currentTarget.textContent, '<div class="duong-luoi-dan">' + luoi + '</div>', "Đóng");
+    };
+    for (const r of ruong) {
+      const nut = m.querySelector('[data-qua="' + r.ma + '"]');
+      if (!nut) continue;
+      nut.onclick = () => {
+        luu();
+        const ttMoi = DuongHoc.trangThai(D, td);
+        const qua = RuongQua.mo(D, td, ttMoi, r.ma);
+        const nhac = nut.nextElementSibling;
+        if (!qua) {
+          nhac.textContent = r.loai === "lon" ? "Qua kiểm tra cuối phần để mở hộp lớn" : "Xong 4 vòng của bài để mở hộp quà";
+          nhac.scrollIntoView({ block: "nearest" });
+          return;
+        }
+        nhac.textContent = "";
+        const daLuu = luu();
+        const dan = td.ruong[r.ma].dan.map((i) => RuongQua.DAN[i]).filter(Boolean);
+        capNhatQua(RuongQua.trangThai(D, td, ttMoi));
+        const phao = [
+          [-78, -22, "#c04f75"], [75, -18, "#297d9b"], [-58, 28, "#318a6b"], [53, 30, "#b87823"],
+          [-24, -35, "#8159a2"], [29, -36, "#d06928"]
+        ].map(([x, y, mau]) => '<i style="--x:' + x + 'px;--y:' + y + 'px;--mau:' + mau + '"></i>').join("");
+        hien(nut, qua.moi ? "Mở hộp quà!" : nut.dataset.ten,
+          '<div class="duong-bat-qua" aria-hidden="true">' + QUA_MO + (qua.moi ? phao : "") + '</div>' +
+          (dan.length ? '<div class="duong-luoi-dan">' + dan.map(veHinhDan).join("") + '</div>' : '<p>Đã sưu tập đủ hình dán!</p>') +
+          '<p class="ttin">Quà để sưu tập, không đổi ra xu.</p>' +
+          (daLuu ? "" : '<p role="status">Trình duyệt chưa lưu được hộp quà.</p>'), "Tuyệt!", qua.moi);
+      };
+    }
+  }
+
   function veVong(v, tiep) {
     const dangTiep = v === tiep;
     const trangThai = !v.mo ? "đã khóa" : v.xong ? "đã xong" : "đang mở";
     const ten = v.loai === "kiem" ? v.ten : "Bài " + v.so + ", vòng " + v.buoc;
-    const dau = !v.mo ? "🔒" : v.xong ? "✓" : v.loai === "kiem" ? "🏆" : v.buoc;
-    return '<button class="duong-nut' + (!v.mo ? " khoa" : v.xong ? " xong" : " mo") + (dangTiep ? " tiep" : "") +
+    const dau = !v.mo ? "🔒" : v.xong ? "✓" : "⭐";
+    return '<div class="duong-nac"><button class="duong-nut' + (!v.mo ? " khoa" : v.xong ? " xong" : " mo") + (dangTiep ? " tiep" : "") +
       '" id="vong-' + v.khoa + '" aria-label="' + esc(ten + ", " + trangThai) + '"><span aria-hidden="true">' +
-      dau + (dangTiep ? "<br><small>BẮT ĐẦU</small>" : "") + "</span></button>";
+      dau + (dangTiep ? "<small>BẮT ĐẦU</small>" : "") + "</span></button>" + (dangTiep ? TRAU : "") + "</div>";
   }
 
   function veTienDo() {
@@ -362,7 +513,10 @@ body:has(.lt) #thanh{visibility:hidden}
   function trangChinh(veKhoa, thongBao = "") {
     window.LuyenTap.dong();
     dung();
-    const k = D.khoa, { ds, tiep, phanMo, xongHet } = DuongHoc.trangThai(D, td);
+    const k = D.khoa, tt = DuongHoc.trangThai(D, td);
+    const { ds, tiep, phanMo, xongHet } = tt;
+    const ruong = RuongQua.trangThai(D, td, tt);
+    const theoMa = new Map(ruong.map((r) => [r.ma, r]));
     const soXong = ds.filter((v) => v.xong).length;
     let h = '<p class="nhap">BẢN NHÁP: câu mẫu do AI soạn, cần người giỏi tiếng Anh đọc lại trước khi dạy chính thức.</p>' +
       '<div class="co"><div class="mat">👩‍🏫</div><div><p><b>Cô chào cả lớp!</b> Mỗi bài cô dạy 4 đoạn ngắn, các bạn bấm vào câu tiếng Anh màu xanh để nghe rồi đọc to theo cô. Cuối bài có một bài tập nhỏ dưới 10 phút.</p></div></div>' +
@@ -371,7 +525,9 @@ body:has(.lt) #thanh{visibility:hidden}
       '<p class="ttin">Mục tiêu: ' + esc(k["Mục tiêu"] || "") + "</p>" +
       (thongBao ? '<p class="duong-ket-qua" id="duongKetQua" role="status" tabindex="-1">' + esc(thongBao) + "</p>" : "") +
       (baoDiem ? '<p class="duong-ket-qua" id="duongDiem" role="status" tabindex="-1">' + esc(baoDiem) + "</p>" : "") +
-      veTienDo() + veKhoTu() + '<details class="duong-xep-hang" open><summary>🏆 Bảng xếp hạng tuần này</summary>' +
+      veTienDo() + veKhoTu() + '<button class="nut duong-bo-suu-tap" id="boSuuTap" aria-haspopup="dialog"></button>' +
+      '<dialog class="duong-hop" id="hopQua" aria-labelledby="tenHopQua"></dialog>' +
+      '<details class="duong-xep-hang" open><summary>🏆 Bảng xếp hạng tuần này</summary>' +
       '<div id="xepHangTuan" class="ttin">Đang tải bảng xếp hạng…</div>' +
       '<p class="nho">Điểm tuần tính từ thứ Hai, do máy chủ tính từ các lượt làm bài. Chỉ để vui, không đổi ra xu.</p></details>';
     baoDiem = "";
@@ -385,17 +541,24 @@ body:has(.lt) #thanh{visibility:hidden}
     k.phan.forEach((p, at) => {
       const i = at + 1, vongPhan = ds.filter((v) => v.phan === i);
       const vongKiem = vongPhan.find((v) => v.loai === "kiem");
-      h += '<section class="duong-phan"><h2>' + esc(p.ten) + '</h2><p class="ttin">' +
-        vongPhan.filter((v) => v.xong).length + "/" + vongPhan.length + " vòng</p>";
+      const [mau, hinh, muc] = CAC_PHAN[at % CAC_PHAN.length];
+      const ten = p.ten.replace(/^Phần \d+\s*:\s*/, "").replace(/\s*\([ABC][12]\)$/, "");
+      h += '<section class="duong-phan" style="--mau-phan:' + mau + '"><header class="duong-tieu-de"><div>' +
+        '<p>Phần ' + i + ' · ' + muc + '</p><h2>' + esc(ten) + '</h2><p>' +
+        vongPhan.filter((v) => v.xong).length + "/" + vongPhan.length + ' vòng</p></div>' +
+        '<span class="duong-hinh-phan" aria-hidden="true">' + hinh + '</span></header>';
       if (!phanMo[i]) h += '<button class="nut" id="nhay-' + i + '">⚡ Kiểm tra nhảy cóc tới phần này</button>' +
         '<p class="ttin">Đạt 80% thì mở phần này. Các phần trước được tính là đã qua.</p>';
       p.bai.forEach((so) => {
         const b = D.bai.find((x) => x.so === so);
         if (!b) return;
         h += '<div class="duong-bai"><h3>' + esc(b.ten) + '</h3><div class="duong-vong">' +
-          vongPhan.filter((v) => v.so === so).map((v) => veVong(v, tiep)).join("") + "</div></div>";
+          vongPhan.filter((v) => v.so === so).map((v) => veVong(v, tiep)).join("") +
+          '<span class="duong-minh-hoa" aria-hidden="true">' + (CAC_BAI[so] || "📘💬") + '</span>' +
+          veQua(theoMa.get("b" + so)) + '</div></div>';
       });
-      h += '<div class="duong-kiem">' + veVong(vongKiem, tiep) + '<span>🏆 Kiểm tra cuối phần</span></div>' +
+      h += '<div class="duong-kiem">' + veVong(vongKiem, tiep) + '<span>🏆 Kiểm tra cuối phần</span>' +
+        veQua(theoMa.get("p" + i)) + '</div>' +
         '<p class="duong-nhac" id="nhac-' + i + '" role="status"></p></section>';
     });
     h += '<h2>📖 Bài giảng (đọc tự do)</h2><div class="ds">';
@@ -418,6 +581,7 @@ body:has(.lt) #thanh{visibility:hidden}
     });
     if ($("onTap")) $("onTap").onclick = onTap;
     ganKhoTu();
+    ganQua(ruong);
     taiXepHang();
     const moVong = (v) => {
       if (!v.mo) {

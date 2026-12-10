@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test test/giao-thuc.test.js test/co-van.test.js test/co-van-ai.test.js test/lark.test.js test/rieng.test.js test/diem.test.js test/lop-tieng-anh.test.js test/gioi-han.test.js test/cong.test.js test/sao-luu.test.js test/su-kien.test.js test/bang-tin.test.js test/tai-khoan.test.js test/ca-phe.test.js test/cay-moi.test.js test/tieng-anh-nguoi-lon-cau-hoi.test.js test/luyen-tap.test.js test/duong-hoc.test.js test/chuoi-ngay.test.js test/kho-tu.test.js test/xep-hang.test.js",
+    "test": "node --test test/giao-thuc.test.js test/co-van.test.js test/co-van-ai.test.js test/lark.test.js test/rieng.test.js test/diem.test.js test/lop-tieng-anh.test.js test/gioi-han.test.js test/cong.test.js test/sao-luu.test.js test/su-kien.test.js test/bang-tin.test.js test/tai-khoan.test.js test/ca-phe.test.js test/cay-moi.test.js test/tieng-anh-nguoi-lon-cau-hoi.test.js test/luyen-tap.test.js test/duong-hoc.test.js test/chuoi-ngay.test.js test/kho-tu.test.js test/ruong-qua.test.js test/xep-hang.test.js",
     "dev": "wrangler dev --local",
     "smoke": "node test/smoke.mjs",
     "deploy": "wrangler deploy"
