@@ -15,6 +15,11 @@ TU_TRONG_BAI = NGUON / "tu-trong-bai.tsv"
 # NGSL không có số đếm: coi là từ đã biết để giữ câu về số, giá, giờ.
 KHONG_NOI = re.compile(r"(không|đừng|tránh)\s+(nói|viết|dùng)[^\"]*$", re.I)
 GHI_CHU = re.compile(r"(trang trọng|thân mật|lịch sự|dùng |nói |cách |viết )", re.I)
+# Từ gần nghĩa: không dùng làm phương án nhiễu của nhau (soát chéo lần 2).
+DONG_NGHIA = [{"dish", "food"}, {"contract", "agreement", "deal"}, {"send", "forward"}, {"again", "back"}, {"wi-fi", "internet"}]
+# Câu xếp chữ có cách xếp khác cũng đúng (bỏ một thẻ).
+DUNG_KHAC = {"Sales grew by 20 percent last year.": ["Sales grew 20 percent last year."],
+             "Could you help me connect to the Wi-Fi?": ["Could you help me connect to Wi-Fi?"]}
 SO_DEM = set("zero two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million first second third fourth fifth".split())
 XEM_TRUOC = GOC.parent / "plans" / "261210-0609-tieng-anh-kieu-duolingo" / "xem-truoc-cau-hoi.md"
 TRICH_CAU = re.compile(r'"([^"\n]+)"(?:\s*\(((?:[^()\n]|\([^()\n]*\))+)\))?')
@@ -137,6 +142,16 @@ def doc_nghia():
                 for tu, _, nghia in [dong.partition("\t")] if tu.strip() and nghia.strip()}
 
 
+def gan_nghia(a, b):
+    a, b = chuan(a), chuan(b)
+    return any(a in n and b in n for n in DONG_NGHIA)
+
+
+def cau_tron(cau):
+    # Chỉ câu hoàn chỉnh (kết thúc bằng . ? !) mới dùng cho nghe và nói.
+    return bool(re.search(r"[.?!]$", cau))
+
+
 def chon_khac(rng, dung, cac_nhom, so):
     da_co = {chuan(dung)}
     chon = []
@@ -164,7 +179,7 @@ def dien_trong(w, tu_bai, tu_khoa, cac_dang, rng):
     dung = m[0]
     # Ưu tiên dạng chia cùng đuôi, rồi dùng dạng gốc làm phương án dự phòng.
     duoi = next((d for d in ("ing", "ed", "est", "er", "s") if chuan(dung) != tu and chuan(dung).endswith(d)), "")
-    goc_bai, goc_khoa = ([v["tu"] for v in ds if chuan(v["tu"]) not in dang and chuan(v["tu"]) != tu]
+    goc_bai, goc_khoa = ([v["tu"] for v in ds if chuan(v["tu"]) not in dang and chuan(v["tu"]) != tu and not gan_nghia(v["tu"], tu)]
                          for ds in (tu_bai, tu_khoa))
     # Chỉ lấy dạng chia đều (gốc + đuôi) để tránh dạng lạ như "conditionings".
     deu = lambda goc, t: t in (goc + duoi, goc + "e" + duoi, goc[:-1] + duoi, goc[:-1] + "i" + duoi)
@@ -207,7 +222,7 @@ def trung_nghia(a, b):
 
 def cau_hoi_tu(w, tu_bai, tu_khoa, cac_dang, rng):
     for loai, hoi, dap_an in [("chon_nghia", "tu", "nghia"), ("chon_tu", "nghia", "tu")]:
-        nhom = ([v[dap_an] for v in ds if chuan(v[hoi]) != chuan(w[hoi]) and not trung_nghia(v["nghia"], w["nghia"])]
+        nhom = ([v[dap_an] for v in ds if chuan(v[hoi]) != chuan(w[hoi]) and not trung_nghia(v["nghia"], w["nghia"]) and not gan_nghia(v["tu"], w["tu"])]
                 for ds in (tu_bai, tu_khoa))
         chon = chon_khac(rng, w[dap_an], nhom, 4)
         if chon:
@@ -232,10 +247,13 @@ def cau_hoi_cau(cau_doan, cau_bai, tu_bai, rng):
             if len(nhieu) >= 2:
                 chu = cau.split() + rng.sample(nhieu, 2)
                 rng.shuffle(chu)
-                yield {"loai": "xep_cau", "nghia": nghia, "dung": cau, "chu": chu}
-        if 2 <= len(cau.split()) <= 15:  # đoạn dài (email mẫu) không hợp để nghe/nói một lượt
+                q = {"loai": "xep_cau", "nghia": nghia, "dung": cau, "chu": chu}
+                if cau in DUNG_KHAC:
+                    q["dung_khac"] = DUNG_KHAC[cau]
+                yield q
+        if 2 <= len(cau.split()) <= 15 and cau_tron(cau):  # đoạn dài (email mẫu) không hợp để nghe/nói một lượt
             tieng = re.sub(r"[^\w\s]", "", chuan(cau))
-            nhieu = [d for d in cau_bai if 3 <= len(d.split()) <= 15 and re.sub(r"[^\w\s]", "", chuan(d)) != tieng]
+            nhieu = [d for d in cau_bai if 3 <= len(d.split()) <= 15 and cau_tron(d) and re.sub(r"[^\w\s]", "", chuan(d)) != tieng]
             chon = chon_khac(rng, cau, [nhieu], 3)
             if chon:
                 yield {"loai": "nghe_chon", "doc": cau, "dung": cau, "chon": chon}

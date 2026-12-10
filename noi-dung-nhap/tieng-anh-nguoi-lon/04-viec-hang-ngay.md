@@ -5,7 +5,7 @@
 - Trạng thái: BẢN NHÁP, chờ chủ dự án duyệt
 
 ## Đoạn 1
-Để nói việc lặp lại mỗi ngày, ta dùng thì hiện tại đơn. Đọc theo cô: "I get up at 6 a.m." (Tôi dậy lúc 6 giờ.) "I go to work at 8." (Tôi đi làm lúc 8 giờ.) "I check emails every morning." (Sáng nào tôi cũng xem email.) Với I, you, we, they: động từ giữ nguyên.
+Để nói việc lặp lại mỗi ngày, ta dùng thì hiện tại đơn. Đọc theo cô: "I get up at 6 a.m." (Tôi dậy lúc 6 giờ sáng.) "I go to work at 8." (Tôi đi làm lúc 8 giờ.) "I check emails every morning." (Sáng nào tôi cũng xem email.) Với I, you, we, they: động từ giữ nguyên.
 
 ## Đoạn 2
 Với he, she, it thì động từ thêm "s" hoặc "es": "She works in an office." "He goes to work by motorbike." "My shop opens at 7." Đây là lỗi người Việt quên nhiều nhất, cô gọi nó là "chữ s của anh ấy, chị ấy".

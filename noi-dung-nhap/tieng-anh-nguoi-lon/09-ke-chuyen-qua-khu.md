@@ -21,7 +21,7 @@ Kể bằng 5 câu những gì bạn làm hôm qua, dùng ít nhất 3 động t
 
 ## Từ vựng cốt lõi
 - yesterday | hôm qua | Yesterday I visited a customer.
-- last | trước (last week) | Last week I went to Hue.
+- last | trước, vừa qua | Last week I went to Hue.
 - ago | cách đây | I started my shop two years ago.
 - happen | xảy ra | What happened?
 - visit | thăm | We visited the factory.

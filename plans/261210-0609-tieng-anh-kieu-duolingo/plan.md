@@ -60,6 +60,8 @@ Mỗi giai đoạn xong là dùng được ngay, không phải chờ giai đoạ
 - Tiêu chí đạt: làm hết một bài nhỏ trên máy tính và khổ điện thoại; phép thử tự động làm đúng và sai từng kiểu câu hỏi.
 - Giao: agy (giao diện). Claude soát mã và chạy thử.
 
+**Tiến độ 2026-12-10: XONG.** `public/luyen-tap.js` (dùng chung, 8 kiểu câu, làm lại câu sai một lần, báo câu hỏi sai lưu localStorage `tanl_bao_loi`), nút "✍ Luyện tập phần i" ở mỗi đoạn, trang chính hiện "x/4 phần", mở thẳng `?bai=3&luyen=2`. Chấm: bỏ qua hoa thường/dấu câu/viết tắt, số chữ = chữ số ("twenty-five thousand" = "25,000"), giờ/a.m., số thứ tự; gõ nhầm nhẹ chỉ tha khi số giống hệt; nói theo mất "not" hoặc sai số thì không đạt. Soát chéo lần 2 (Codex, `plans/reports/261210-0800-soat-cheo-lan-2.md`): nội dung 75 lỗi (lần 1: 259) và 9 lỗi mã; đã sửa cả 9 lỗi mã, các câu nghe/nói chỉ dùng câu hoàn chỉnh, lọc từ gần nghĩa, sửa nghĩa từ. Còn lại: khoảng 28 câu điền chỗ trống có phương án khác từ loại (cần dữ liệu từ loại, chưa có). Kiểm: `npm test` 130/131 (co-van-ai lỗi sẵn), `test/luyen-tap-e2e.mjs` đạt máy tính + DT=1, `test/nguon-mo-e2e.mjs` 22/22. Chưa thử micro thật, chưa thử điện thoại thật.
+
 ### Giai đoạn 3: Con đường bài học
 - Màn đầu của trang người lớn đổi thành con đường các vòng tròn: 6 phần, mỗi phần 4 bài, mỗi bài 3 đến 4 vòng (bài nhỏ). Vòng xong đổi màu, vòng kế mở khóa.
 - Cuối mỗi phần có "Kiểm tra cuối phần". Người đã biết có thể làm "Kiểm tra nhảy cóc" để mở cả phần.

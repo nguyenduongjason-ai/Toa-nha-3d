@@ -1441,13 +1441,13 @@
       {
        "id": "b2-p2-q1",
        "loai": "chon_nghia",
-       "hoi": "money",
-       "dung": "tiền",
+       "hoi": "minute",
+       "dung": "phút",
        "chon": [
-        "tiền",
-        "đồng",
-        "tuần",
-        "chín"
+        "giờ đúng",
+        "phút",
+        "nghìn",
+        "tháng"
        ]
       },
       {
@@ -1456,152 +1456,182 @@
        "hoi": "tiền",
        "dung": "money",
        "chon": [
+        "thirty",
         "money",
-        "thousand",
-        "thirteen",
-        "two"
+        "month",
+        "date"
        ]
       },
       {
        "id": "b2-p2-q3",
        "loai": "chon_nghia",
-       "hoi": "thirty",
-       "dung": "ba mươi",
+       "hoi": "thousand",
+       "dung": "nghìn",
        "chon": [
-        "ngày mai",
-        "một nửa, rưỡi",
+        "sau giữa trưa",
         "ba mươi",
-        "trăm"
+        "trăm",
+        "nghìn"
        ]
       },
       {
        "id": "b2-p2-q4",
-       "loai": "nghe_chon",
-       "doc": "a hundred",
-       "dung": "a hundred",
+       "loai": "chon_tu",
+       "hoi": "phút",
+       "dung": "minute",
        "chon": [
-        "a hundred",
-        "It's half past nine.",
-        "It's nine o'clock."
+        "thirty",
+        "minute",
+        "cost",
+        "week"
        ]
       },
       {
        "id": "b2-p2-q5",
        "loai": "chon_nghia",
-       "hoi": "thirteen",
-       "dung": "mười ba",
+       "hoi": "money",
+       "dung": "tiền",
        "chon": [
-        "mười ba",
-        "có giá, tốn",
-        "sau giữa trưa",
-        "tháng"
+        "triệu",
+        "giờ đồng hồ",
+        "ba mươi",
+        "tiền"
        ]
       },
       {
        "id": "b2-p2-q6",
-       "loai": "nghe_go",
-       "doc": "a thousand",
-       "dung": "a thousand"
+       "loai": "dien_trong",
+       "cau": "The meeting is one ___.",
+       "dung": "hour",
+       "chon": [
+        "dong",
+        "hour",
+        "million",
+        "week"
+       ],
+       "goi_y": "giờ đồng hồ"
       },
       {
        "id": "b2-p2-q7",
        "loai": "chon_nghia",
-       "hoi": "minute",
-       "dung": "phút",
+       "hoi": "hour",
+       "dung": "giờ đồng hồ",
        "chon": [
-        "hai",
-        "giá",
-        "qua (giờ)",
-        "phút"
+        "sau giữa trưa",
+        "giờ đồng hồ",
+        "nghìn",
+        "hai"
        ]
       },
       {
        "id": "b2-p2-q8",
-       "loai": "noi_theo",
-       "cau": "a thousand"
-      },
-      {
-       "id": "b2-p2-q9",
        "loai": "chon_tu",
        "hoi": "ba mươi",
        "dung": "thirty",
        "chon": [
+        "week",
         "thirty",
-        "past",
-        "cost",
-        "pay"
+        "date",
+        "nine"
+       ]
+      },
+      {
+       "id": "b2-p2-q9",
+       "loai": "chon_nghia",
+       "hoi": "thirty",
+       "dung": "ba mươi",
+       "chon": [
+        "qua (giờ)",
+        "sau giữa trưa",
+        "ba mươi",
+        "nghìn"
        ]
       },
       {
        "id": "b2-p2-q10",
-       "loai": "chon_nghia",
-       "hoi": "hour",
-       "dung": "giờ đồng hồ",
+       "loai": "dien_trong",
+       "cau": "Wait a ___, please.",
+       "dung": "minute",
        "chon": [
-        "giờ đồng hồ",
-        "nghìn",
-        "hôm nay",
-        "ngày tháng"
-       ]
+        "minute",
+        "tomorrow",
+        "pay",
+        "p.m."
+       ],
+       "goi_y": "phút"
       },
       {
        "id": "b2-p2-q11",
-       "loai": "dien_trong",
-       "cau": "I don't have much ___.",
-       "dung": "money",
+       "loai": "chon_nghia",
+       "hoi": "thirteen",
+       "dung": "mười ba",
        "chon": [
-        "money",
-        "tomorrow",
-        "month",
-        "hour"
-       ],
-       "goi_y": "tiền"
+        "hai",
+        "giá",
+        "tiền",
+        "mười ba"
+       ]
       },
       {
        "id": "b2-p2-q12",
-       "loai": "nghe_chon",
-       "doc": "a thousand",
-       "dung": "a thousand",
+       "loai": "chon_tu",
+       "hoi": "giờ đồng hồ",
+       "dung": "hour",
        "chon": [
-        "a thousand",
-        "What time is it?",
-        "My birthday is on May 5th."
+        "hundred",
+        "fifty",
+        "thirty",
+        "hour"
        ]
       },
       {
        "id": "b2-p2-q13",
-       "loai": "nghe_go",
-       "doc": "a hundred",
-       "dung": "a hundred"
+       "loai": "chon_nghia",
+       "hoi": "hundred",
+       "dung": "trăm",
+       "chon": [
+        "trăm",
+        "có giá, tốn",
+        "qua (giờ)",
+        "năm mươi"
+       ]
       },
       {
        "id": "b2-p2-q14",
-       "loai": "noi_theo",
-       "cau": "a hundred"
+       "loai": "dien_trong",
+       "cau": "I don't have much ___.",
+       "dung": "money",
+       "chon": [
+        "cost",
+        "money",
+        "half",
+        "nine"
+       ],
+       "goi_y": "tiền"
       },
       {
        "id": "b2-p2-q15",
        "loai": "ghep_cap",
        "cap": [
         [
-         "minute",
-         "phút"
-        ],
-        [
-         "million",
-         "triệu"
-        ],
-        [
-         "hour",
-         "giờ đồng hồ"
-        ],
-        [
          "money",
          "tiền"
         ],
         [
-         "o'clock",
-         "giờ đúng"
+         "p.m.",
+         "sau giữa trưa"
+        ],
+        [
+         "minute",
+         "phút"
+        ],
+        [
+         "thirty",
+         "ba mươi"
+        ],
+        [
+         "hour",
+         "giờ đồng hồ"
         ]
        ]
       }
@@ -1629,9 +1659,9 @@
        "doc": "It's nine o'clock.",
        "dung": "It's nine o'clock.",
        "chon": [
-        "It's nine thirty.",
         "It's nine o'clock.",
-        "My birthday is on May 5th."
+        "What time is it?",
+        "It's nine thirty."
        ]
       },
       {
@@ -1682,10 +1712,10 @@
        "hoi": "week",
        "dung": "tuần",
        "chon": [
-        "tuần",
-        "trăm",
-        "hôm nay",
-        "nghìn"
+        "đồng",
+        "mười ba",
+        "chín",
+        "tuần"
        ]
       },
       {
@@ -1694,9 +1724,9 @@
        "doc": "What time is it?",
        "dung": "What time is it?",
        "chon": [
-        "at 3 p.m.",
-        "It's nine thirty.",
-        "What time is it?"
+        "What time is it?",
+        "It's nine o'clock.",
+        "My birthday is on May 5th."
        ]
       },
       {
@@ -1719,10 +1749,10 @@
        "hoi": "month",
        "dung": "tháng",
        "chon": [
-        "năm mươi",
+        "hôm nay",
         "tháng",
-        "triệu",
-        "phút"
+        "mười ba",
+        "triệu"
        ]
       },
       {
@@ -1737,10 +1767,10 @@
        "hoi": "tuần",
        "dung": "week",
        "chon": [
-        "week",
-        "p.m.",
         "o'clock",
-        "million"
+        "thousand",
+        "week",
+        "minute"
        ]
       },
       {
@@ -1775,9 +1805,9 @@
        "cau": "I work five days a ___.",
        "dung": "week",
        "chon": [
-        "minute",
-        "month",
-        "million",
+        "dong",
+        "thirty",
+        "today",
         "week"
        ],
        "goi_y": "tuần"
@@ -1796,147 +1826,130 @@
       {
        "id": "b2-p4-q1",
        "loai": "chon_nghia",
-       "hoi": "half",
-       "dung": "một nửa, rưỡi",
+       "hoi": "thousand",
+       "dung": "nghìn",
        "chon": [
         "một nửa, rưỡi",
-        "giờ đồng hồ",
-        "qua (giờ)",
-        "có giá, tốn"
+        "có giá, tốn",
+        "nghìn",
+        "tuần"
        ]
       },
       {
        "id": "b2-p4-q2",
-       "loai": "noi_theo",
-       "cau": "on March 3rd"
+       "loai": "dien_trong",
+       "cau": "It's ___ past seven.",
+       "dung": "half",
+       "chon": [
+        "price",
+        "half",
+        "month",
+        "date"
+       ],
+       "goi_y": "một nửa, rưỡi"
       },
       {
        "id": "b2-p4-q3",
        "loai": "chon_nghia",
-       "hoi": "tomorrow",
-       "dung": "ngày mai",
+       "hoi": "today",
+       "dung": "hôm nay",
        "chon": [
-        "ngày mai",
-        "giờ đồng hồ",
-        "tháng",
-        "có giá, tốn"
+        "sinh nhật",
+        "một nửa, rưỡi",
+        "đồng",
+        "hôm nay"
        ]
       },
       {
        "id": "b2-p4-q4",
+       "loai": "noi_theo",
+       "cau": "My birthday is on May 5th."
+      },
+      {
+       "id": "b2-p4-q5",
+       "loai": "chon_nghia",
+       "hoi": "thirteen",
+       "dung": "mười ba",
+       "chon": [
+        "triệu",
+        "mười ba",
+        "nghìn",
+        "hai"
+       ]
+      },
+      {
+       "id": "b2-p4-q6",
+       "loai": "chon_tu",
+       "hoi": "một nửa, rưỡi",
+       "dung": "half",
+       "chon": [
+        "half",
+        "cost",
+        "week",
+        "past"
+       ]
+      },
+      {
+       "id": "b2-p4-q7",
+       "loai": "chon_nghia",
+       "hoi": "tomorrow",
+       "dung": "ngày mai",
+       "chon": [
+        "trả tiền",
+        "hai",
+        "ngày mai",
+        "mười ba"
+       ]
+      },
+      {
+       "id": "b2-p4-q8",
        "loai": "nghe_go",
        "doc": "My birthday is on May 5th.",
        "dung": "My birthday is on May 5th."
       },
       {
-       "id": "b2-p4-q5",
-       "loai": "chon_nghia",
-       "hoi": "today",
-       "dung": "hôm nay",
-       "chon": [
-        "mười ba",
-        "tháng",
-        "có giá, tốn",
-        "hôm nay"
-       ]
-      },
-      {
-       "id": "b2-p4-q6",
-       "loai": "dien_trong",
-       "cau": "It's ___ past seven.",
-       "dung": "half",
-       "chon": [
-        "tomorrow",
-        "past",
-        "half",
-        "price"
-       ],
-       "goi_y": "một nửa, rưỡi"
-      },
-      {
-       "id": "b2-p4-q7",
-       "loai": "chon_tu",
-       "hoi": "nghìn",
-       "dung": "thousand",
-       "chon": [
-        "today",
-        "thousand",
-        "money",
-        "tomorrow"
-       ]
-      },
-      {
-       "id": "b2-p4-q8",
-       "loai": "nghe_chon",
-       "doc": "My birthday is on May 5th.",
-       "dung": "My birthday is on May 5th.",
-       "chon": [
-        "It's nine o'clock.",
-        "My birthday is on May 5th.",
-        "at 3 p.m."
-       ]
-      },
-      {
        "id": "b2-p4-q9",
-       "loai": "chon_nghia",
-       "hoi": "thousand",
-       "dung": "nghìn",
-       "chon": [
-        "nghìn",
-        "ngày tháng",
-        "đồng",
-        "chín"
-       ]
-      },
-      {
-       "id": "b2-p4-q10",
-       "loai": "noi_theo",
-       "cau": "My birthday is on May 5th."
-      },
-      {
-       "id": "b2-p4-q11",
-       "loai": "nghe_go",
-       "doc": "on March 3rd",
-       "dung": "on March 3rd"
-      },
-      {
-       "id": "b2-p4-q12",
        "loai": "dien_trong",
        "cau": "___ is Monday.",
        "dung": "Today",
        "chon": [
-        "Week",
+        "Date",
         "Today",
-        "Fifty",
-        "Half"
+        "Money",
+        "Cost"
        ],
        "goi_y": "hôm nay"
       },
       {
-       "id": "b2-p4-q13",
-       "loai": "chon_tu",
-       "hoi": "một nửa, rưỡi",
-       "dung": "half",
+       "id": "b2-p4-q10",
+       "loai": "chon_nghia",
+       "hoi": "half",
+       "dung": "một nửa, rưỡi",
        "chon": [
-        "hundred",
-        "tomorrow",
-        "pay",
-        "half"
+        "hôm nay",
+        "một nửa, rưỡi",
+        "đồng",
+        "giá"
        ]
       },
       {
-       "id": "b2-p4-q14",
+       "id": "b2-p4-q11",
        "loai": "nghe_chon",
-       "doc": "on March 3rd",
-       "dung": "on March 3rd",
+       "doc": "My birthday is on May 5th.",
+       "dung": "My birthday is on May 5th.",
        "chon": [
-        "on March 3rd",
-        "It's nine o'clock.",
-        "at 3 p.m."
+        "My birthday is on May 5th.",
+        "at 3 p.m.",
+        "It's nine o'clock."
        ]
       },
       {
-       "id": "b2-p4-q15",
+       "id": "b2-p4-q12",
+       "loai": "noi_theo",
+       "cau": "at 3 p.m."
+      },
+      {
+       "id": "b2-p4-q13",
        "loai": "ghep_cap",
        "cap": [
         [
@@ -1944,22 +1957,40 @@
          "hôm nay"
         ],
         [
-         "nine",
-         "chín"
-        ],
-        [
          "half",
          "một nửa, rưỡi"
         ],
         [
-         "thirteen",
-         "mười ba"
+         "thirty",
+         "ba mươi"
+        ],
+        [
+         "million",
+         "triệu"
         ],
         [
          "tomorrow",
          "ngày mai"
         ]
        ]
+      },
+      {
+       "id": "b2-p4-q14",
+       "loai": "chon_tu",
+       "hoi": "nghìn",
+       "dung": "thousand",
+       "chon": [
+        "cost",
+        "half",
+        "pay",
+        "thousand"
+       ]
+      },
+      {
+       "id": "b2-p4-q15",
+       "loai": "nghe_go",
+       "doc": "at 3 p.m.",
+       "dung": "at 3 p.m."
       }
      ]
     }
@@ -2366,122 +2397,89 @@
       {
        "id": "b3-p2-q1",
        "loai": "chon_nghia",
-       "hoi": "listen",
-       "dung": "nghe",
+       "hoi": "could",
+       "dung": "có thể",
        "chon": [
-        "lỗi",
-        "nói",
         "có thể",
-        "nghe"
+        "cần",
+        "chậm",
+        "buổi tối"
        ]
       },
       {
        "id": "b3-p2-q2",
-       "loai": "nghe_go",
-       "doc": "one book",
-       "dung": "one book"
+       "loai": "chon_tu",
+       "hoi": "cần",
+       "dung": "need",
+       "chon": [
+        "practice",
+        "mistake",
+        "end",
+        "need"
+       ]
       },
       {
        "id": "b3-p2-q3",
        "loai": "chon_nghia",
-       "hoi": "book",
-       "dung": "quyển sách",
+       "hoi": "listen",
+       "dung": "nghe",
        "chon": [
-        "chậm",
+        "lỗi",
+        "có thể",
         "quyển sách",
-        "giọng nói",
         "nghe"
        ]
       },
       {
        "id": "b3-p2-q4",
-       "loai": "noi_theo",
-       "cau": "two books"
+       "loai": "chon_tu",
+       "hoi": "rõ ràng",
+       "dung": "clear",
+       "chon": [
+        "clear",
+        "mouth",
+        "book",
+        "sound"
+       ]
       },
       {
        "id": "b3-p2-q5",
        "loai": "chon_nghia",
-       "hoi": "repeat",
-       "dung": "lặp lại",
+       "hoi": "night",
+       "dung": "buổi tối",
        "chon": [
-        "nghe",
-        "từ",
-        "giọng nói",
-        "lặp lại"
+        "buổi tối",
+        "nói",
+        "rõ ràng",
+        "luyện tập"
        ]
       },
       {
        "id": "b3-p2-q6",
-       "loai": "nghe_chon",
-       "doc": "two books",
-       "dung": "two books",
+       "loai": "chon_tu",
+       "hoi": "nghe",
+       "dung": "listen",
        "chon": [
-        "two books",
-        "Could you send me the price list?",
-        "She worked last night."
+        "sound",
+        "listen",
+        "mistake",
+        "need"
        ]
       },
       {
        "id": "b3-p2-q7",
        "loai": "chon_nghia",
-       "hoi": "need",
-       "dung": "cần",
+       "hoi": "repeat",
+       "dung": "lặp lại",
        "chon": [
-        "cần",
-        "nói",
-        "âm, âm thanh",
-        "luyện tập"
+        "luyện tập",
+        "lặp lại",
+        "phần cuối",
+        "quyển sách"
        ]
       },
       {
        "id": "b3-p2-q8",
-       "loai": "dien_trong",
-       "cau": "___ and repeat.",
-       "dung": "Listen",
-       "chon": [
-        "Sound",
-        "Speak",
-        "Need",
-        "Listen"
-       ],
-       "goi_y": "nghe"
-      },
-      {
-       "id": "b3-p2-q9",
-       "loai": "nghe_go",
-       "doc": "two books",
-       "dung": "two books"
-      },
-      {
-       "id": "b3-p2-q10",
-       "loai": "noi_theo",
-       "cau": "one book"
-      },
-      {
-       "id": "b3-p2-q11",
-       "loai": "chon_nghia",
-       "hoi": "clear",
-       "dung": "rõ ràng",
-       "chon": [
-        "có thể",
-        "rõ ràng",
-        "giọng nói",
-        "phần cuối"
-       ]
-      },
-      {
-       "id": "b3-p2-q12",
-       "loai": "nghe_chon",
-       "doc": "one book",
-       "dung": "one book",
-       "chon": [
-        "one book",
-        "I need two books.",
-        "She worked last night."
-       ]
-      },
-      {
-       "id": "b3-p2-q13",
        "loai": "dien_trong",
        "cau": "Can you ___ that?",
        "dung": "repeat",
@@ -2494,19 +2492,68 @@
        "goi_y": "lặp lại"
       },
       {
-       "id": "b3-p2-q14",
-       "loai": "chon_tu",
-       "hoi": "cần",
-       "dung": "need",
+       "id": "b3-p2-q9",
+       "loai": "chon_nghia",
+       "hoi": "list",
+       "dung": "danh sách",
        "chon": [
-        "practice",
-        "mistake",
-        "end",
-        "need"
+        "buổi tối",
+        "phần cuối",
+        "rõ ràng",
+        "danh sách"
        ]
       },
       {
-       "id": "b3-p2-q15",
+       "id": "b3-p2-q10",
+       "loai": "chon_tu",
+       "hoi": "lặp lại",
+       "dung": "repeat",
+       "chon": [
+        "mistake",
+        "end",
+        "repeat",
+        "night"
+       ]
+      },
+      {
+       "id": "b3-p2-q11",
+       "loai": "chon_nghia",
+       "hoi": "need",
+       "dung": "cần",
+       "chon": [
+        "cần",
+        "nói",
+        "âm, âm thanh",
+        "luyện tập"
+       ]
+      },
+      {
+       "id": "b3-p2-q12",
+       "loai": "dien_trong",
+       "cau": "___ and repeat.",
+       "dung": "Listen",
+       "chon": [
+        "Listen",
+        "Speak",
+        "Mistake",
+        "Mouth"
+       ],
+       "goi_y": "nghe"
+      },
+      {
+       "id": "b3-p2-q13",
+       "loai": "chon_nghia",
+       "hoi": "clear",
+       "dung": "rõ ràng",
+       "chon": [
+        "rõ ràng",
+        "từ",
+        "có thể",
+        "miệng"
+       ]
+      },
+      {
+       "id": "b3-p2-q14",
        "loai": "ghep_cap",
        "cap": [
         [
@@ -2529,6 +2576,18 @@
          "could",
          "có thể"
         ]
+       ]
+      },
+      {
+       "id": "b3-p2-q15",
+       "loai": "chon_nghia",
+       "hoi": "book",
+       "dung": "quyển sách",
+       "chon": [
+        "chậm",
+        "quyển sách",
+        "giọng nói",
+        "nghe"
        ]
       }
      ]
@@ -2916,7 +2975,7 @@
    "so": 4,
    "ten": "Bài 4: Nói về công việc hằng ngày",
    "doan": [
-    "Để nói việc lặp lại mỗi ngày, ta dùng thì hiện tại đơn. Đọc theo cô: \"I get up at 6 a.m.\" (Tôi dậy lúc 6 giờ.) \"I go to work at 8.\" (Tôi đi làm lúc 8 giờ.) \"I check emails every morning.\" (Sáng nào tôi cũng xem email.) Với I, you, we, they: động từ giữ nguyên.",
+    "Để nói việc lặp lại mỗi ngày, ta dùng thì hiện tại đơn. Đọc theo cô: \"I get up at 6 a.m.\" (Tôi dậy lúc 6 giờ sáng.) \"I go to work at 8.\" (Tôi đi làm lúc 8 giờ.) \"I check emails every morning.\" (Sáng nào tôi cũng xem email.) Với I, you, we, they: động từ giữ nguyên.",
     "Với he, she, it thì động từ thêm \"s\" hoặc \"es\": \"She works in an office.\" \"He goes to work by motorbike.\" \"My shop opens at 7.\" Đây là lỗi người Việt quên nhiều nhất, cô gọi nó là \"chữ s của anh ấy, chị ấy\".",
     "Câu phủ định và câu hỏi: \"I don't work on Sunday.\" (Chủ nhật tôi không làm.) \"She doesn't drink coffee.\" Hỏi: \"Do you work on Saturday?\" Trả lời: \"Yes, I do.\" hoặc \"No, I don't.\" \"What time does your shop open?\" Cô nhắc: sau \"does\" và \"doesn't\", động từ không thêm \"s\" nữa.",
     "Từ chỉ mức độ thường xuyên: always (luôn luôn), usually (thường), sometimes (đôi khi), never (không bao giờ), đặt trước động từ. Đọc đoạn mẫu theo cô: \"I usually get up at six. I have breakfast with my family. Then I go to my shop. I always check orders first.\""
@@ -3203,7 +3262,7 @@
       {
        "id": "b4-p1-q8",
        "loai": "xep_cau",
-       "nghia": "Tôi dậy lúc 6 giờ.",
+       "nghia": "Tôi dậy lúc 6 giờ sáng.",
        "dung": "I get up at 6 a.m.",
        "chu": [
         "I",
@@ -4121,27 +4180,27 @@
       {
        "id": "b5-p1-q1",
        "loai": "chon_nghia",
-       "hoi": "quotation",
-       "dung": "bản báo giá",
+       "hoi": "delivery",
+       "dung": "giao hàng",
        "chon": [
-        "bản báo giá",
-        "tổng cộng",
-        "rẻ",
+        "đề nghị, chào giá",
+        "đặt (hàng)",
+        "cho",
         "giao hàng"
        ]
       },
       {
        "id": "b5-p1-q2",
-       "loai": "xep_cau",
-       "nghia": "giảm giá cho khách",
-       "dung": "give a discount",
-       "chu": [
-        "a",
-        "discount",
-        "place",
-        "product",
-        "give"
-       ]
+       "loai": "dien_trong",
+       "cau": "We ___ office supplies.",
+       "dung": "sell",
+       "chon": [
+        "sell",
+        "delivery",
+        "quotation",
+        "much"
+       ],
+       "goi_y": "bán"
       },
       {
        "id": "b5-p1-q3",
@@ -4149,55 +4208,38 @@
        "hoi": "order",
        "dung": "đơn hàng, đặt hàng",
        "chon": [
-        "tổng cộng",
-        "đắt",
-        "bao nhiêu",
-        "đơn hàng, đặt hàng"
+        "chào",
+        "đơn hàng, đặt hàng",
+        "bản báo giá",
+        "sản phẩm"
        ]
       },
       {
        "id": "b5-p1-q4",
        "loai": "chon_tu",
-       "hoi": "bản báo giá",
-       "dung": "quotation",
+       "hoi": "bán",
+       "dung": "sell",
        "chon": [
-        "quotation",
-        "order",
-        "off",
-        "hi"
+        "give",
+        "notebook",
+        "delivery",
+        "sell"
        ]
       },
       {
        "id": "b5-p1-q5",
        "loai": "chon_nghia",
-       "hoi": "buy",
-       "dung": "mua",
+       "hoi": "quotation",
+       "dung": "bản báo giá",
        "chon": [
-        "mua",
-        "giảm",
-        "hai mươi",
-        "sổ tay"
+        "sổ tay",
+        "chất lượng",
+        "bán",
+        "bản báo giá"
        ]
       },
       {
        "id": "b5-p1-q6",
-       "loai": "noi_theo",
-       "cau": "give a discount"
-      },
-      {
-       "id": "b5-p1-q7",
-       "loai": "chon_nghia",
-       "hoi": "sell",
-       "dung": "bán",
-       "chon": [
-        "đặt (hàng)",
-        "bán",
-        "bao nhiêu",
-        "thế nào"
-       ]
-      },
-      {
-       "id": "b5-p1-q8",
        "loai": "xep_cau",
        "nghia": "đặt hàng",
        "dung": "place an order",
@@ -4210,17 +4252,41 @@
        ]
       },
       {
-       "id": "b5-p1-q9",
+       "id": "b5-p1-q7",
+       "loai": "chon_nghia",
+       "hoi": "invoice",
+       "dung": "hóa đơn",
+       "chon": [
+        "hóa đơn",
+        "mua",
+        "giao hàng",
+        "cho"
+       ]
+      },
+      {
+       "id": "b5-p1-q8",
        "loai": "dien_trong",
        "cau": "I want to ___ ten boxes.",
        "dung": "buy",
        "chon": [
-        "hi",
         "ten",
         "buy",
-        "total"
+        "delivery",
+        "how"
        ],
        "goi_y": "mua"
+      },
+      {
+       "id": "b5-p1-q9",
+       "loai": "chon_nghia",
+       "hoi": "buy",
+       "dung": "mua",
+       "chon": [
+        "mua",
+        "đơn hàng, đặt hàng",
+        "giảm giá",
+        "tổng cộng"
+       ]
       },
       {
        "id": "b5-p1-q10",
@@ -4228,70 +4294,86 @@
        "hoi": "mua",
        "dung": "buy",
        "chon": [
-        "give",
-        "buy",
-        "how",
-        "discount"
+        "delivery",
+        "discount",
+        "quotation",
+        "buy"
        ]
       },
       {
        "id": "b5-p1-q11",
-       "loai": "chon_nghia",
-       "hoi": "invoice",
-       "dung": "hóa đơn",
-       "chon": [
-        "tổng cộng",
-        "mua",
-        "hóa đơn",
-        "rẻ"
+       "loai": "xep_cau",
+       "nghia": "giảm giá cho khách",
+       "dung": "give a discount",
+       "chu": [
+        "give",
+        "expensive",
+        "much",
+        "a",
+        "discount"
        ]
       },
       {
        "id": "b5-p1-q12",
-       "loai": "nghe_chon",
-       "doc": "place an order",
-       "dung": "place an order",
+       "loai": "dien_trong",
+       "cau": "I'd like to place an ___.",
+       "dung": "order",
        "chon": [
-        "place an order",
-        "If you buy ten, I can give you 10% off.",
-        "Sure, I'll send it today."
-       ]
+        "off",
+        "order",
+        "offer",
+        "invoice"
+       ],
+       "goi_y": "đơn hàng, đặt hàng"
       },
       {
        "id": "b5-p1-q13",
-       "loai": "noi_theo",
-       "cau": "place an order"
+       "loai": "chon_nghia",
+       "hoi": "sell",
+       "dung": "bán",
+       "chon": [
+        "bán",
+        "đặt (hàng)",
+        "hai mươi",
+        "chất lượng"
+       ]
       },
       {
        "id": "b5-p1-q14",
-       "loai": "nghe_go",
-       "doc": "place an order",
-       "dung": "place an order"
-      },
-      {
-       "id": "b5-p1-q15",
        "loai": "ghep_cap",
        "cap": [
         [
-         "invoice",
-         "hóa đơn"
+         "order",
+         "đơn hàng, đặt hàng"
+        ],
+        [
+         "much",
+         "bao nhiêu"
+        ],
+        [
+         "give",
+         "cho"
         ],
         [
          "sell",
          "bán"
         ],
         [
-         "order",
-         "đơn hàng, đặt hàng"
-        ],
-        [
-         "how",
-         "thế nào"
-        ],
-        [
          "buy",
          "mua"
         ]
+       ]
+      },
+      {
+       "id": "b5-p1-q15",
+       "loai": "chon_tu",
+       "hoi": "bản báo giá",
+       "dung": "quotation",
+       "chon": [
+        "expensive",
+        "twenty",
+        "quotation",
+        "place"
        ]
       }
      ]
@@ -4306,17 +4388,17 @@
        "hoi": "quality",
        "dung": "chất lượng",
        "chon": [
-        "đặt (hàng)",
-        "đề nghị, chào giá",
-        "bán",
-        "chất lượng"
+        "chất lượng",
+        "rẻ",
+        "hóa đơn",
+        "chào"
        ]
       },
       {
        "id": "b5-p2-q2",
        "loai": "nghe_go",
-       "doc": "How much is this?",
-       "dung": "How much is this?"
+       "doc": "Can you send me a quotation?",
+       "dung": "Can you send me a quotation?"
       },
       {
        "id": "b5-p2-q3",
@@ -4324,134 +4406,86 @@
        "hoi": "quotation",
        "dung": "bản báo giá",
        "chon": [
-        "bản báo giá",
-        "tuyệt",
-        "mua",
-        "giảm"
+        "đặt (hàng)",
+        "giao hàng",
+        "hóa đơn",
+        "bản báo giá"
        ]
       },
       {
        "id": "b5-p2-q4",
-       "loai": "xep_cau",
-       "nghia": "Cái này bao nhiêu?",
-       "dung": "How much is this?",
-       "chu": [
-        "give",
-        "How",
-        "this?",
-        "expensive",
-        "is",
-        "much"
-       ]
+       "loai": "dien_trong",
+       "cau": "This ___ is very popular.",
+       "dung": "product",
+       "chon": [
+        "product",
+        "place",
+        "notebook",
+        "quotation"
+       ],
+       "goi_y": "sản phẩm"
       },
       {
        "id": "b5-p2-q5",
        "loai": "chon_nghia",
-       "hoi": "customer",
-       "dung": "khách hàng",
+       "hoi": "product",
+       "dung": "sản phẩm",
        "chon": [
-        "khách hàng",
-        "giảm giá",
-        "đắt",
-        "bản báo giá"
+        "cho",
+        "thế nào",
+        "được chứ",
+        "sản phẩm"
        ]
       },
       {
        "id": "b5-p2-q6",
        "loai": "chon_tu",
-       "hoi": "khách hàng",
-       "dung": "customer",
+       "hoi": "hóa đơn",
+       "dung": "invoice",
        "chon": [
-        "cheap",
-        "give",
-        "customer",
-        "much"
+        "twenty",
+        "invoice",
+        "expensive",
+        "cheap"
        ]
       },
       {
        "id": "b5-p2-q7",
        "loai": "chon_nghia",
-       "hoi": "invoice",
-       "dung": "hóa đơn",
+       "hoi": "customer",
+       "dung": "khách hàng",
        "chon": [
-        "bao nhiêu",
-        "hóa đơn",
+        "bán",
+        "mười",
         "đắt",
-        "bản báo giá"
+        "khách hàng"
        ]
       },
       {
        "id": "b5-p2-q8",
-       "loai": "nghe_go",
-       "doc": "Can you send me a quotation?",
-       "dung": "Can you send me a quotation?"
+       "loai": "noi_theo",
+       "cau": "How much is this?"
       },
       {
        "id": "b5-p2-q9",
-       "loai": "chon_nghia",
-       "hoi": "product",
-       "dung": "sản phẩm",
-       "chon": [
-        "giảm",
-        "thế nào",
-        "sản phẩm",
-        "mười"
-       ]
+       "loai": "nghe_go",
+       "doc": "How much is this?",
+       "dung": "How much is this?"
       },
       {
        "id": "b5-p2-q10",
-       "loai": "nghe_chon",
-       "doc": "How much is this?",
-       "dung": "How much is this?",
+       "loai": "chon_nghia",
+       "hoi": "invoice",
+       "dung": "hóa đơn",
        "chon": [
-        "Sure, I'll send it today.",
-        "Great! When do you need delivery?",
-        "How much is this?"
+        "tổng cộng",
+        "giảm giá",
+        "hóa đơn",
+        "giao hàng"
        ]
       },
       {
        "id": "b5-p2-q11",
-       "loai": "xep_cau",
-       "nghia": "Bạn gửi tôi báo giá được không?",
-       "dung": "Can you send me a quotation?",
-       "chu": [
-        "me",
-        "send",
-        "a",
-        "you",
-        "quotation?",
-        "order",
-        "sure",
-        "Can"
-       ]
-      },
-      {
-       "id": "b5-p2-q12",
-       "loai": "dien_trong",
-       "cau": "Our ___ are very happy.",
-       "dung": "customers",
-       "chon": [
-        "customers",
-        "offices",
-        "orders",
-        "arrives"
-       ],
-       "goi_y": "khách hàng"
-      },
-      {
-       "id": "b5-p2-q13",
-       "loai": "chon_tu",
-       "hoi": "hóa đơn",
-       "dung": "invoice",
-       "chon": [
-        "how",
-        "invoice",
-        "hi",
-        "total"
-       ]
-      },
-      {
-       "id": "b5-p2-q14",
        "loai": "ghep_cap",
        "cap": [
         [
@@ -4467,19 +4501,64 @@
          "sản phẩm"
         ],
         [
-         "quality",
-         "chất lượng"
+         "quotation",
+         "bản báo giá"
         ],
         [
-         "give",
-         "cho"
+         "quality",
+         "chất lượng"
         ]
        ]
       },
       {
+       "id": "b5-p2-q12",
+       "loai": "dien_trong",
+       "cau": "Our ___ are very happy.",
+       "dung": "customers",
+       "chon": [
+        "sounds",
+        "lots",
+        "customers",
+        "ways"
+       ],
+       "goi_y": "khách hàng"
+      },
+      {
+       "id": "b5-p2-q13",
+       "loai": "chon_tu",
+       "hoi": "khách hàng",
+       "dung": "customer",
+       "chon": [
+        "customer",
+        "twenty",
+        "total",
+        "off"
+       ]
+      },
+      {
+       "id": "b5-p2-q14",
+       "loai": "nghe_chon",
+       "doc": "How much is this?",
+       "dung": "How much is this?",
+       "chon": [
+        "If you buy ten, I can give you 10% off.",
+        "Sorry, this is our best price.",
+        "How much is this?"
+       ]
+      },
+      {
        "id": "b5-p2-q15",
-       "loai": "noi_theo",
-       "cau": "How much is this?"
+       "loai": "xep_cau",
+       "nghia": "Cái này bao nhiêu?",
+       "dung": "How much is this?",
+       "chu": [
+        "give",
+        "How",
+        "this?",
+        "expensive",
+        "is",
+        "much"
+       ]
       }
      ]
     },
@@ -4518,10 +4597,10 @@
        "hoi": "discount",
        "dung": "giảm giá",
        "chon": [
+        "mười",
         "giảm giá",
-        "chất lượng",
-        "khách hàng",
-        "sổ tay"
+        "hai mươi",
+        "cho"
        ]
       },
       {
@@ -4607,9 +4686,9 @@
        "cau": "Can you give me a ___?",
        "dung": "discount",
        "chon": [
+        "notebook",
+        "delivery",
         "twenty",
-        "sure",
-        "give",
         "discount"
        ],
        "goi_y": "giảm giá"
@@ -4637,17 +4716,17 @@
        "nghia": "Nếu anh/chị mua mười cái, tôi giảm 10%.",
        "dung": "If you buy ten, I can give you 10% off.",
        "chu": [
-        "can",
-        "you",
-        "off.",
-        "ten,",
-        "If",
-        "total",
         "10%",
+        "If",
+        "place",
         "buy",
         "you",
+        "ten,",
+        "can",
+        "off.",
+        "twenty",
         "I",
-        "how",
+        "you",
         "give"
        ]
       },
@@ -4663,9 +4742,9 @@
        "doc": "Can you give me a discount?",
        "dung": "Can you give me a discount?",
        "chon": [
-        "Great! When do you need delivery?",
         "Can you give me a discount?",
-        "I'd like twenty, please."
+        "It's 25,000 dong.",
+        "Great! When do you need delivery?"
        ]
       }
      ]
@@ -4677,43 +4756,51 @@
       {
        "id": "b5-p4-q1",
        "loai": "chon_nghia",
-       "hoi": "cheap",
-       "dung": "rẻ",
+       "hoi": "quotation",
+       "dung": "bản báo giá",
        "chon": [
         "bản báo giá",
-        "được chứ",
-        "rẻ",
-        "cho"
+        "sản phẩm",
+        "chào",
+        "giảm"
        ]
       },
       {
        "id": "b5-p4-q2",
-       "loai": "nghe_chon",
-       "doc": "It's 25,000 dong.",
-       "dung": "It's 25,000 dong.",
+       "loai": "dien_trong",
+       "cau": "This one is ___.",
+       "dung": "cheap",
        "chon": [
-        "It's 25,000 dong.",
-        "If you buy ten, I can give you 10% off.",
-        "I'd like twenty, please."
-       ]
+        "give",
+        "sell",
+        "offer",
+        "cheap"
+       ],
+       "goi_y": "rẻ"
       },
       {
        "id": "b5-p4-q3",
        "loai": "chon_nghia",
-       "hoi": "place",
-       "dung": "đặt (hàng)",
+       "hoi": "cheap",
+       "dung": "rẻ",
        "chon": [
-        "giảm",
-        "đặt (hàng)",
-        "khách hàng",
-        "giảm giá"
+        "chất lượng",
+        "hai mươi",
+        "được chứ",
+        "rẻ"
        ]
       },
       {
        "id": "b5-p4-q4",
-       "loai": "nghe_go",
-       "doc": "Hi, how much is this notebook?",
-       "dung": "Hi, how much is this notebook?"
+       "loai": "chon_tu",
+       "hoi": "đặt (hàng)",
+       "dung": "place",
+       "chon": [
+        "off",
+        "place",
+        "customer",
+        "discount"
+       ]
       },
       {
        "id": "b5-p4-q5",
@@ -4721,16 +4808,22 @@
        "hoi": "expensive",
        "dung": "đắt",
        "chon": [
-        "thế nào",
-        "cho",
+        "sổ tay",
         "đắt",
-        "được chứ"
+        "sản phẩm",
+        "khách hàng"
        ]
       },
       {
        "id": "b5-p4-q6",
-       "loai": "noi_theo",
-       "cau": "Hi, how much is this notebook?"
+       "loai": "nghe_chon",
+       "doc": "It's 25,000 dong.",
+       "dung": "It's 25,000 dong.",
+       "chon": [
+        "It's 25,000 dong.",
+        "Great! When do you need delivery?",
+        "It's 50,000 dong."
+       ]
       },
       {
        "id": "b5-p4-q7",
@@ -4738,75 +4831,42 @@
        "hoi": "total",
        "dung": "tổng cộng",
        "chon": [
-        "được chứ",
-        "bán",
         "tổng cộng",
-        "sổ tay"
+        "rẻ",
+        "hai mươi",
+        "đơn hàng, đặt hàng"
        ]
       },
       {
        "id": "b5-p4-q8",
-       "loai": "dien_trong",
-       "cau": "This one is ___.",
-       "dung": "cheap",
-       "chon": [
-        "notebook",
-        "cheap",
-        "product",
-        "customer"
-       ],
-       "goi_y": "rẻ"
+       "loai": "nghe_go",
+       "doc": "Hi, how much is this notebook?",
+       "dung": "Hi, how much is this notebook?"
       },
       {
        "id": "b5-p4-q9",
-       "loai": "chon_tu",
-       "hoi": "đặt (hàng)",
-       "dung": "place",
+       "loai": "dien_trong",
+       "cau": "The ___ is two million dong.",
+       "dung": "total",
        "chon": [
-        "how",
-        "offer",
-        "delivery",
-        "place"
-       ]
+        "order",
+        "much",
+        "buy",
+        "total"
+       ],
+       "goi_y": "tổng cộng"
       },
       {
        "id": "b5-p4-q10",
-       "loai": "chon_nghia",
-       "hoi": "quotation",
-       "dung": "bản báo giá",
-       "chon": [
-        "giao hàng",
-        "bản báo giá",
-        "bán",
-        "đặt (hàng)"
-       ]
-      },
-      {
-       "id": "b5-p4-q11",
-       "loai": "nghe_chon",
-       "doc": "Hi, how much is this notebook?",
-       "dung": "Hi, how much is this notebook?",
-       "chon": [
-        "Can you give me a discount?",
-        "By Friday, please.",
-        "Hi, how much is this notebook?"
-       ]
-      },
-      {
-       "id": "b5-p4-q12",
        "loai": "ghep_cap",
        "cap": [
-        [
-         "cheap",
-         "rẻ"
-        ],
         [
          "total",
          "tổng cộng"
         ],
         [
-         "much",
-         "bao nhiêu"
+         "cheap",
+         "rẻ"
         ],
         [
          "expensive",
@@ -4815,32 +4875,58 @@
         [
          "hi",
          "chào"
+        ],
+        [
+         "place",
+         "đặt (hàng)"
         ]
        ]
       },
       {
+       "id": "b5-p4-q11",
+       "loai": "chon_nghia",
+       "hoi": "place",
+       "dung": "đặt (hàng)",
+       "chon": [
+        "khách hàng",
+        "đặt (hàng)",
+        "bán",
+        "tuyệt"
+       ]
+      },
+      {
+       "id": "b5-p4-q12",
+       "loai": "chon_tu",
+       "hoi": "tổng cộng",
+       "dung": "total",
+       "chon": [
+        "order",
+        "offer",
+        "total",
+        "sure"
+       ]
+      },
+      {
        "id": "b5-p4-q13",
-       "loai": "nghe_go",
-       "doc": "It's 25,000 dong.",
-       "dung": "It's 25,000 dong."
+       "loai": "noi_theo",
+       "cau": "Hi, how much is this notebook?"
       },
       {
        "id": "b5-p4-q14",
-       "loai": "noi_theo",
-       "cau": "It's 25,000 dong."
+       "loai": "nghe_chon",
+       "doc": "Hi, how much is this notebook?",
+       "dung": "Hi, how much is this notebook?",
+       "chon": [
+        "Hi, how much is this notebook?",
+        "Can you give me a discount?",
+        "Sorry, this is our best price."
+       ]
       },
       {
        "id": "b5-p4-q15",
-       "loai": "dien_trong",
-       "cau": "The ___ is two million dong.",
-       "dung": "total",
-       "chon": [
-        "invoice",
-        "buy",
-        "customer",
-        "total"
-       ],
-       "goi_y": "tổng cộng"
+       "loai": "nghe_go",
+       "doc": "It's 25,000 dong.",
+       "dung": "It's 25,000 dong."
       }
      ]
     }
@@ -5043,72 +5129,87 @@
       {
        "id": "b6-p1-q1",
        "loai": "chon_nghia",
-       "hoi": "message",
-       "dung": "tin nhắn, lời nhắn",
+       "hoi": "mr",
+       "dung": "ông",
        "chon": [
-        "chậm rãi",
-        "số",
-        "tin nhắn, lời nhắn",
-        "lại (gọi lại)"
+        "một lát",
+        "sắp xếp",
+        "đánh vần",
+        "ông"
        ]
       },
       {
        "id": "b6-p1-q2",
-       "loai": "noi_theo",
-       "cau": "this is Minh"
+       "loai": "dien_trong",
+       "cau": "Can I have your ___ number?",
+       "dung": "phone",
+       "chon": [
+        "phone",
+        "available",
+        "ask",
+        "right"
+       ],
+       "goi_y": "điện thoại"
       },
       {
        "id": "b6-p1-q3",
        "loai": "chon_nghia",
-       "hoi": "phone",
-       "dung": "điện thoại",
+       "hoi": "available",
+       "dung": "rảnh, có mặt",
        "chon": [
+        "rảnh, có mặt",
+        "hãy",
         "lại",
-        "bận",
-        "điện thoại",
-        "bây giờ"
+        "nhờ"
        ]
       },
       {
        "id": "b6-p1-q4",
-       "loai": "nghe_go",
-       "doc": "Hello, this is Minh from An Phat.",
-       "dung": "Hello, this is Minh from An Phat."
+       "loai": "dien_trong",
+       "cau": "Are you ___ on Monday?",
+       "dung": "available",
+       "chon": [
+        "back",
+        "available",
+        "busy",
+        "here"
+       ],
+       "goi_y": "rảnh, có mặt"
       },
       {
        "id": "b6-p1-q5",
        "loai": "chon_nghia",
-       "hoi": "here",
-       "dung": "ở đây",
+       "hoi": "phone",
+       "dung": "điện thoại",
        "chon": [
-        "đánh vần",
-        "xác nhận",
-        "tin nhắn, lời nhắn",
-        "ở đây"
+        "hãy",
+        "điện thoại",
+        "lại (gọi lại)",
+        "đánh vần"
        ]
       },
       {
        "id": "b6-p1-q6",
        "loai": "chon_tu",
-       "hoi": "điện thoại",
-       "dung": "phone",
+       "hoi": "ông",
+       "dung": "mr",
        "chon": [
-        "arrange",
-        "spell",
-        "phone",
-        "again"
+        "number",
+        "back",
+        "available",
+        "mr"
        ]
       },
       {
        "id": "b6-p1-q7",
        "loai": "chon_nghia",
-       "hoi": "available",
-       "dung": "rảnh, có mặt",
+       "hoi": "here",
+       "dung": "ở đây",
        "chon": [
-        "sắp xếp",
-        "rảnh, có mặt",
-        "nói chuyện",
-        "số"
+        "lại (gọi lại)",
+        "đánh vần",
+        "xác nhận",
+        "ở đây"
        ]
       },
       {
@@ -5130,87 +5231,87 @@
       },
       {
        "id": "b6-p1-q9",
-       "loai": "chon_nghia",
-       "hoi": "mr",
-       "dung": "ông",
+       "loai": "dien_trong",
+       "cau": "Can I leave a ___?",
+       "dung": "message",
        "chon": [
-        "ở đây",
-        "rảnh, có mặt",
-        "ông",
-        "rảnh"
-       ]
+        "message",
+        "right",
+        "now",
+        "busy"
+       ],
+       "goi_y": "tin nhắn, lời nhắn"
       },
       {
        "id": "b6-p1-q10",
-       "loai": "noi_theo",
-       "cau": "Hello, this is Minh from An Phat."
+       "loai": "chon_nghia",
+       "hoi": "message",
+       "dung": "tin nhắn, lời nhắn",
+       "chon": [
+        "tin nhắn, lời nhắn",
+        "chậm rãi",
+        "bây giờ",
+        "lại (gọi lại)"
+       ]
       },
       {
        "id": "b6-p1-q11",
+       "loai": "nghe_go",
+       "doc": "Hello, this is Minh from An Phat.",
+       "dung": "Hello, this is Minh from An Phat."
+      },
+      {
+       "id": "b6-p1-q12",
        "loai": "nghe_chon",
        "doc": "Hello, this is Minh from An Phat.",
        "dung": "Hello, this is Minh from An Phat.",
        "chon": [
-        "this is Minh",
-        "He's not here right now. Can I take a message?",
+        "Can I speak to Mr. John, please?",
+        "Yes, please ask him to call me back.",
         "Hello, this is Minh from An Phat."
        ]
       },
       {
-       "id": "b6-p1-q12",
-       "loai": "nghe_go",
-       "doc": "this is Minh",
-       "dung": "this is Minh"
-      },
-      {
        "id": "b6-p1-q13",
-       "loai": "dien_trong",
-       "cau": "Can I have your ___ number?",
-       "dung": "phone",
-       "chon": [
-        "moment",
-        "available",
-        "phone",
-        "slowly"
-       ],
-       "goi_y": "điện thoại"
-      },
-      {
-       "id": "b6-p1-q14",
-       "loai": "chon_tu",
-       "hoi": "ông",
-       "dung": "mr",
-       "chon": [
-        "mr",
-        "again",
-        "right",
-        "confirm"
-       ]
-      },
-      {
-       "id": "b6-p1-q15",
        "loai": "ghep_cap",
        "cap": [
         [
-         "message",
-         "tin nhắn, lời nhắn"
+         "phone",
+         "điện thoại"
         ],
         [
          "available",
          "rảnh, có mặt"
         ],
         [
-         "mr",
-         "ông"
-        ],
-        [
          "right",
          "ngay"
         ],
         [
-         "phone",
-         "điện thoại"
+         "message",
+         "tin nhắn, lời nhắn"
+        ],
+        [
+         "here",
+         "ở đây"
         ]
+       ]
+      },
+      {
+       "id": "b6-p1-q14",
+       "loai": "noi_theo",
+       "cau": "Hello, this is Minh from An Phat."
+      },
+      {
+       "id": "b6-p1-q15",
+       "loai": "chon_tu",
+       "hoi": "điện thoại",
+       "dung": "phone",
+       "chon": [
+        "ask",
+        "busy",
+        "phone",
+        "available"
        ]
       }
      ]
@@ -5237,7 +5338,7 @@
        "doc": "Can I speak to Mr. John, please?",
        "dung": "Can I speak to Mr. John, please?",
        "chon": [
-        "at 10 a.m.",
+        "Sorry, could you say that again?",
         "Can I speak to Mr. John, please?",
         "Could you spell that, please?"
        ]
@@ -5322,9 +5423,9 @@
        "doc": "He's not here right now. Can I take a message?",
        "dung": "He's not here right now. Can I take a message?",
        "chon": [
-        "Could you spell that, please?",
         "He's not here right now. Can I take a message?",
-        "Can I speak to Mr. John, please?"
+        "Are you free on Monday?",
+        "Yes, please ask him to call me back."
        ]
       },
       {
@@ -5425,10 +5526,10 @@
        "hoi": "right",
        "dung": "ngay",
        "chon": [
-        "ở đây",
+        "lại (gọi lại)",
         "ngay",
-        "rảnh",
-        "hãy"
+        "số",
+        "ở đây"
        ]
       },
       {
@@ -5443,10 +5544,10 @@
        "hoi": "moment",
        "dung": "một lát",
        "chon": [
-        "một lát",
         "nói chuyện",
-        "rảnh",
-        "tin nhắn, lời nhắn"
+        "một lát",
+        "chậm rãi",
+        "điện thoại"
        ]
       },
       {
@@ -5460,12 +5561,12 @@
        "nghia": "10 giờ sáng được không?",
        "dung": "How about 10 a.m.?",
        "chu": [
-        "about",
+        "moment",
+        "available",
         "10",
+        "How",
         "a.m.?",
-        "ask",
-        "free",
-        "How"
+        "about"
        ]
       },
       {
@@ -5474,10 +5575,10 @@
        "hoi": "back",
        "dung": "lại (gọi lại)",
        "chon": [
-        "ngay",
-        "lại (gọi lại)",
-        "sắp xếp",
-        "hãy"
+        "đánh vần",
+        "ông",
+        "cuộc họp",
+        "lại (gọi lại)"
        ]
       },
       {
@@ -5486,10 +5587,10 @@
        "hoi": "ngay",
        "dung": "right",
        "chon": [
-        "spell",
-        "arrange",
+        "meeting",
+        "number",
         "right",
-        "back"
+        "mr"
        ]
       },
       {
@@ -5550,10 +5651,10 @@
        "hoi": "number",
        "dung": "số",
        "chon": [
-        "ông",
+        "tin nhắn, lời nhắn",
+        "hãy",
         "số",
-        "bận",
-        "bây giờ"
+        "rảnh, có mặt"
        ]
       },
       {
@@ -5562,9 +5663,9 @@
        "doc": "Are you free on Monday?",
        "dung": "Are you free on Monday?",
        "chon": [
-        "Yes, please ask him to call me back.",
-        "Are you free on Monday?",
-        "Sorry, could you say that again?"
+        "He's not here right now. Can I take a message?",
+        "Could you speak more slowly, please?",
+        "Are you free on Monday?"
        ]
       },
       {
@@ -5573,10 +5674,10 @@
        "cau": "I will call you ___.",
        "dung": "back",
        "chon": [
-        "back",
-        "meeting",
-        "spell",
-        "number"
+        "let",
+        "speak",
+        "now",
+        "back"
        ],
        "goi_y": "lại (gọi lại)"
       },
@@ -5588,8 +5689,8 @@
        "chon": [
         "spell",
         "back",
-        "message",
-        "ask"
+        "number",
+        "free"
        ]
       }
      ]
@@ -5721,8 +5822,8 @@
        "doc": "Sorry, could you say that again?",
        "dung": "Sorry, could you say that again?",
        "chon": [
+        "Let's meet at your office.",
         "How about 10 a.m.?",
-        "Are you free on Monday?",
         "Sorry, could you say that again?"
        ]
       },
@@ -5998,51 +6099,50 @@
       {
        "id": "b7-p1-q1",
        "loai": "chon_nghia",
-       "hoi": "dear",
-       "dung": "kính gửi",
+       "hoi": "write",
+       "dung": "viết",
        "chon": [
-        "về phía trước",
-        "trả lời",
-        "làm ơn, vui lòng",
-        "kính gửi"
+        "Trân trọng (cuối thư)",
+        "quý bà",
+        "viết",
+        "sớm"
        ]
       },
       {
        "id": "b7-p1-q2",
        "loai": "chon_tu",
-       "hoi": "thư điện tử",
-       "dung": "email",
+       "hoi": "gửi",
+       "dung": "send",
        "chon": [
-        "receive",
-        "email",
-        "attach",
-        "Best regards"
+        "thank",
+        "sir",
+        "send",
+        "look"
        ]
       },
       {
        "id": "b7-p1-q3",
        "loai": "chon_nghia",
-       "hoi": "send",
-       "dung": "gửi",
+       "hoi": "dear",
+       "dung": "kính gửi",
        "chon": [
-        "Trân trọng (cuối thư)",
-        "gửi",
+        "kính gửi",
         "sớm",
+        "mong chờ",
         "đính kèm"
        ]
       },
       {
        "id": "b7-p1-q4",
-       "loai": "dien_trong",
-       "cau": "Please ___ me the price list.",
-       "dung": "send",
+       "loai": "chon_tu",
+       "hoi": "thư điện tử",
+       "dung": "email",
        "chon": [
-        "catalog",
-        "reply",
-        "send",
-        "forward"
-       ],
-       "goi_y": "gửi"
+        "email",
+        "please",
+        "forward",
+        "catalog"
+       ]
       },
       {
        "id": "b7-p1-q5",
@@ -6051,92 +6151,121 @@
        "dung": "ngài, ông",
        "chon": [
         "thông tin",
-        "quý bà",
+        "danh mục sản phẩm",
         "ngài, ông",
-        "bà"
+        "sớm"
        ]
       },
       {
        "id": "b7-p1-q6",
-       "loai": "nghe_go",
-       "doc": "Dear Sir or Madam,",
-       "dung": "Dear Sir or Madam,"
+       "loai": "dien_trong",
+       "cau": "I ___ the file.",
+       "dung": "attach",
+       "chon": [
+        "attach",
+        "find",
+        "madam",
+        "look"
+       ],
+       "goi_y": "đính kèm"
       },
       {
        "id": "b7-p1-q7",
        "loai": "chon_nghia",
-       "hoi": "attach",
-       "dung": "đính kèm",
+       "hoi": "madam",
+       "dung": "quý bà",
        "chon": [
-        "đính kèm",
-        "về phía trước",
-        "bà",
-        "mong chờ"
+        "quý bà",
+        "gửi",
+        "kính gửi",
+        "trả lời"
        ]
       },
       {
        "id": "b7-p1-q8",
-       "loai": "noi_theo",
-       "cau": "Dear Sir or Madam,"
-      },
-      {
-       "id": "b7-p1-q9",
-       "loai": "chon_nghia",
-       "hoi": "email",
-       "dung": "thư điện tử",
-       "chon": [
-        "nhận",
-        "quý bà",
-        "bà",
-        "thư điện tử"
-       ]
-      },
-      {
-       "id": "b7-p1-q10",
        "loai": "chon_tu",
        "hoi": "kính gửi",
        "dung": "dear",
        "chon": [
-        "reply",
         "dear",
-        "Best regards",
-        "find"
+        "look",
+        "hear",
+        "email"
        ]
       },
       {
-       "id": "b7-p1-q11",
-       "loai": "dien_trong",
-       "cau": "I will send you an ___.",
-       "dung": "email",
+       "id": "b7-p1-q9",
+       "loai": "chon_nghia",
+       "hoi": "attach",
+       "dung": "đính kèm",
        "chon": [
-        "opportunity",
-        "attach",
+        "câu hỏi",
+        "quý bà",
+        "đính kèm",
+        "kính gửi"
+       ]
+      },
+      {
+       "id": "b7-p1-q10",
+       "loai": "dien_trong",
+       "cau": "Please ___ me the price list.",
+       "dung": "send",
+       "chon": [
+        "sir",
         "email",
-        "information"
+        "send",
+        "dear"
        ],
-       "goi_y": "thư điện tử"
+       "goi_y": "gửi"
+      },
+      {
+       "id": "b7-p1-q11",
+       "loai": "chon_nghia",
+       "hoi": "email",
+       "dung": "thư điện tử",
+       "chon": [
+        "sớm",
+        "thư điện tử",
+        "câu hỏi",
+        "ngài, ông"
+       ]
       },
       {
        "id": "b7-p1-q12",
-       "loai": "nghe_go",
-       "doc": "Dear Mr. Smith,",
-       "dung": "Dear Mr. Smith,"
+       "loai": "chon_tu",
+       "hoi": "đính kèm",
+       "dung": "attach",
+       "chon": [
+        "dear",
+        "receive",
+        "forward",
+        "attach"
+       ]
       },
       {
        "id": "b7-p1-q13",
-       "loai": "nghe_chon",
-       "doc": "Dear Mr. Smith,",
-       "dung": "Dear Mr. Smith,",
+       "loai": "chon_nghia",
+       "hoi": "send",
+       "dung": "gửi",
        "chon": [
-        "Please find attached our quotation.",
-        "Thank you for your email.",
-        "Dear Mr. Smith,"
+        "yêu cầu",
+        "gửi",
+        "trả lời",
+        "Trân trọng (cuối thư)"
        ]
       },
       {
        "id": "b7-p1-q14",
-       "loai": "noi_theo",
-       "cau": "Dear Mr. Smith,"
+       "loai": "dien_trong",
+       "cau": "I will send you an ___.",
+       "dung": "email",
+       "chon": [
+        "attach",
+        "idea",
+        "information",
+        "email"
+       ],
+       "goi_y": "thư điện tử"
       },
       {
        "id": "b7-p1-q15",
@@ -6179,7 +6308,7 @@
         "nhận",
         "câu hỏi",
         "thư điện tử",
-        "xem"
+        "về phía trước"
        ]
       },
       {
@@ -6212,16 +6341,16 @@
        "nghia": "Tôi viết thư để hỏi giá.",
        "dung": "I am writing to ask about your prices.",
        "chu": [
-        "to",
+        "prices.",
         "writing",
         "ask",
-        "am",
-        "prices.",
+        "reply",
         "about",
-        "attach",
         "I",
-        "madam",
-        "your"
+        "to",
+        "catalog",
+        "your",
+        "am"
        ]
       },
       {
@@ -6243,8 +6372,8 @@
        "dung": "I am writing to ask about your prices.",
        "chon": [
         "I am writing to ask about your prices.",
-        "Dear Sir or Madam,",
-        "I look forward to hearing from you."
+        "Could you please send me the catalogue?",
+        "Thank you for your email."
        ]
       },
       {
@@ -6292,9 +6421,9 @@
        "doc": "Thank you for your email.",
        "dung": "Thank you for your email.",
        "chon": [
-        "Thank you for your email.",
-        "Could you please send me the catalogue?",
-        "I look forward to hearing from you."
+        "I look forward to hearing from you.",
+        "Please find attached our quotation.",
+        "Thank you for your email."
        ]
       },
       {
@@ -6368,30 +6497,6 @@
       {
        "id": "b7-p3-q1",
        "loai": "chon_nghia",
-       "hoi": "madam",
-       "dung": "quý bà",
-       "chon": [
-        "quý bà",
-        "mong chờ",
-        "về phía trước",
-        "yêu cầu"
-       ]
-      },
-      {
-       "id": "b7-p3-q2",
-       "loai": "chon_tu",
-       "hoi": "câu hỏi",
-       "dung": "question",
-       "chon": [
-        "attach",
-        "request",
-        "question",
-        "madam"
-       ]
-      },
-      {
-       "id": "b7-p3-q3",
-       "loai": "chon_nghia",
        "hoi": "soon",
        "dung": "sớm",
        "chon": [
@@ -6399,6 +6504,31 @@
         "yêu cầu",
         "viết",
         "ngài, ông"
+       ]
+      },
+      {
+       "id": "b7-p3-q2",
+       "loai": "dien_trong",
+       "cau": "I hope to hear from you ___.",
+       "dung": "soon",
+       "chon": [
+        "email",
+        "look",
+        "soon",
+        "find"
+       ],
+       "goi_y": "sớm"
+      },
+      {
+       "id": "b7-p3-q3",
+       "loai": "chon_nghia",
+       "hoi": "question",
+       "dung": "câu hỏi",
+       "chon": [
+        "cảm ơn",
+        "ngài, ông",
+        "yêu cầu",
+        "câu hỏi"
        ]
       },
       {
@@ -6410,17 +6540,34 @@
       {
        "id": "b7-p3-q5",
        "loai": "chon_nghia",
-       "hoi": "Best regards",
-       "dung": "Trân trọng (cuối thư)",
+       "hoi": "madam",
+       "dung": "quý bà",
        "chon": [
-        "yêu cầu",
-        "cảm ơn",
         "quý bà",
-        "Trân trọng (cuối thư)"
+        "mong chờ",
+        "về phía trước",
+        "yêu cầu"
        ]
       },
       {
        "id": "b7-p3-q6",
+       "loai": "noi_theo",
+       "cau": "Please find attached our quotation."
+      },
+      {
+       "id": "b7-p3-q7",
+       "loai": "chon_nghia",
+       "hoi": "dear",
+       "dung": "kính gửi",
+       "chon": [
+        "bà",
+        "viết",
+        "sớm",
+        "kính gửi"
+       ]
+      },
+      {
+       "id": "b7-p3-q8",
        "loai": "dien_trong",
        "cau": "Please let me know if you have any ___.",
        "dung": "questions",
@@ -6433,27 +6580,38 @@
        "goi_y": "câu hỏi"
       },
       {
-       "id": "b7-p3-q7",
-       "loai": "xep_cau",
-       "nghia": "Gửi kèm bảng báo giá.",
-       "dung": "Please find attached our quotation.",
-       "chu": [
-        "our",
-        "request",
-        "Please",
-        "hear",
-        "attached",
-        "quotation.",
-        "find"
+       "id": "b7-p3-q9",
+       "loai": "chon_nghia",
+       "hoi": "Best regards",
+       "dung": "Trân trọng (cuối thư)",
+       "chon": [
+        "yêu cầu",
+        "cảm ơn",
+        "quý bà",
+        "Trân trọng (cuối thư)"
        ]
       },
       {
-       "id": "b7-p3-q8",
+       "id": "b7-p3-q10",
+       "loai": "nghe_go",
+       "doc": "Could you please send me the catalogue?",
+       "dung": "Could you please send me the catalogue?"
+      },
+      {
+       "id": "b7-p3-q11",
        "loai": "ghep_cap",
        "cap": [
         [
-         "sir",
-         "ngài, ông"
+         "madam",
+         "quý bà"
+        ],
+        [
+         "Best regards",
+         "Trân trọng (cuối thư)"
+        ],
+        [
+         "soon",
+         "sớm"
         ],
         [
          "question",
@@ -6462,42 +6620,11 @@
         [
          "hear",
          "nhận tin"
-        ],
-        [
-         "soon",
-         "sớm"
-        ],
-        [
-         "Best regards",
-         "Trân trọng (cuối thư)"
         ]
        ]
       },
       {
-       "id": "b7-p3-q9",
-       "loai": "chon_nghia",
-       "hoi": "question",
-       "dung": "câu hỏi",
-       "chon": [
-        "cảm ơn",
-        "ngài, ông",
-        "yêu cầu",
-        "câu hỏi"
-       ]
-      },
-      {
-       "id": "b7-p3-q10",
-       "loai": "nghe_chon",
-       "doc": "Could you please send me the catalogue?",
-       "dung": "Could you please send me the catalogue?",
-       "chon": [
-        "Could you please send me the catalogue?",
-        "Thank you for your email.",
-        "Dear Sir or Madam,"
-       ]
-      },
-      {
-       "id": "b7-p3-q11",
+       "id": "b7-p3-q12",
        "loai": "chon_tu",
        "hoi": "quý bà",
        "dung": "madam",
@@ -6509,28 +6636,20 @@
        ]
       },
       {
-       "id": "b7-p3-q12",
+       "id": "b7-p3-q13",
        "loai": "noi_theo",
        "cau": "Could you please send me the catalogue?"
       },
       {
-       "id": "b7-p3-q13",
-       "loai": "nghe_go",
-       "doc": "Could you please send me the catalogue?",
-       "dung": "Could you please send me the catalogue?"
-      },
-      {
        "id": "b7-p3-q14",
-       "loai": "dien_trong",
-       "cau": "I hope to hear from you ___.",
-       "dung": "soon",
+       "loai": "nghe_chon",
+       "doc": "Could you please send me the catalogue?",
+       "dung": "Could you please send me the catalogue?",
        "chon": [
-        "email",
-        "look",
-        "soon",
-        "find"
-       ],
-       "goi_y": "sớm"
+        "Could you please send me the catalogue?",
+        "I am writing to ask about your prices.",
+        "I look forward to hearing from you."
+       ]
       },
       {
        "id": "b7-p3-q15",
@@ -7282,8 +7401,8 @@
        "cau": "Try this ___. It's pho.",
        "dung": "dish",
        "chon": [
-        "anything",
-        "food",
+        "eat",
+        "drink",
         "invite",
         "dish"
        ],
@@ -7756,7 +7875,7 @@
     },
     {
      "tu": "last",
-     "nghia": "trước (last week)",
+     "nghia": "trước, vừa qua",
      "vd": "Last week I went to Hue.",
      "hang": 101,
      "nhom": "500 từ đầu"
@@ -7904,25 +8023,25 @@
       {
        "id": "b9-p1-q1",
        "loai": "chon_nghia",
-       "hoi": "ago",
-       "dung": "cách đây",
+       "hoi": "three",
+       "dung": "ba",
        "chon": [
-        "thăm",
-        "rồi, sau đó",
-        "lớn",
-        "cách đây"
+        "ba",
+        "trước, vừa qua",
+        "cách đây",
+        "câu chuyện"
        ]
       },
       {
        "id": "b9-p1-q2",
        "loai": "chon_tu",
-       "hoi": "trước (last week)",
-       "dung": "last",
+       "hoi": "hôm qua",
+       "dung": "yesterday",
        "chon": [
-        "happen",
-        "last",
-        "very",
-        "then"
+        "yesterday",
+        "before",
+        "then",
+        "happen"
        ]
       },
       {
@@ -7931,87 +8050,63 @@
        "hoi": "yesterday",
        "dung": "hôm qua",
        "chon": [
-        "ba",
         "hôm qua",
-        "câu chuyện",
-        "rất"
+        "rồi, sau đó",
+        "sau, sau khi",
+        "hài lòng"
        ]
       },
       {
        "id": "b9-p1-q4",
-       "loai": "chon_tu",
-       "hoi": "hôm qua",
-       "dung": "yesterday",
+       "loai": "dien_trong",
+       "cau": "___ week I went to Hue.",
+       "dung": "Last",
        "chon": [
-        "three",
-        "remember",
-        "yesterday",
-        "school"
-       ]
+        "Ago",
+        "Last",
+        "Before",
+        "School"
+       ],
+       "goi_y": "trước, vừa qua"
       },
       {
        "id": "b9-p1-q5",
        "loai": "chon_nghia",
        "hoi": "last",
-       "dung": "trước (last week)",
+       "dung": "trước, vừa qua",
        "chon": [
-        "nhớ",
+        "trước, vừa qua",
+        "rồi, sau đó",
         "câu chuyện",
-        "trước (last week)",
-        "cuối cùng"
+        "sau, sau khi"
        ]
       },
       {
        "id": "b9-p1-q6",
-       "loai": "dien_trong",
-       "cau": "___ week I went to Hue.",
-       "dung": "Last",
-       "chon": [
-        "Last",
-        "Three",
-        "Ago",
-        "Before"
-       ],
-       "goi_y": "trước (last week)"
-      },
-      {
-       "id": "b9-p1-q7",
-       "loai": "chon_nghia",
-       "hoi": "three",
-       "dung": "ba",
-       "chon": [
-        "trước (last week)",
-        "trước đó",
-        "ba",
-        "nhớ"
-       ]
-      },
-      {
-       "id": "b9-p1-q8",
        "loai": "chon_tu",
        "hoi": "ba",
        "dung": "three",
        "chon": [
-        "then",
-        "after",
-        "late",
-        "three"
+        "school",
+        "three",
+        "happen",
+        "ago"
        ]
       },
       {
-       "id": "b9-p1-q9",
+       "id": "b9-p1-q7",
        "loai": "chon_nghia",
-       "hoi": "big",
-       "dung": "lớn",
+       "hoi": "ago",
+       "dung": "cách đây",
        "chon": [
-        "lớn",
-        "rồi, sau đó",
-        "câu chuyện",
-        "thăm"
+        "trong suốt",
+        "nhớ",
+        "cách đây",
+        "xảy ra"
        ]
       },
       {
-       "id": "b9-p1-q10",
+       "id": "b9-p1-q8",
        "loai": "xep_cau",
        "nghia": "Hôm qua tôi gọi ba khách hàng.",
        "dung": "Yesterday I called three customers.",
@@ -8026,28 +8121,46 @@
        ]
       },
       {
-       "id": "b9-p1-q11",
-       "loai": "nghe_chon",
-       "doc": "Yesterday I called three customers.",
-       "dung": "Yesterday I called three customers.",
+       "id": "b9-p1-q9",
+       "loai": "chon_nghia",
+       "hoi": "big",
+       "dung": "lớn",
        "chon": [
-        "Last week we sold 500 notebooks.",
-        "Yesterday I called three customers.",
-        "I didn't go to work yesterday."
+        "thăm",
+        "lớn",
+        "trước, vừa qua",
+        "trước đó"
        ]
       },
       {
-       "id": "b9-p1-q12",
+       "id": "b9-p1-q10",
        "loai": "dien_trong",
        "cau": "___ I visited a customer.",
        "dung": "Yesterday",
        "chon": [
         "Remember",
-        "Happen",
-        "Yesterday",
-        "Finally"
+        "School",
+        "Ago",
+        "Yesterday"
        ],
        "goi_y": "hôm qua"
+      },
+      {
+       "id": "b9-p1-q11",
+       "loai": "noi_theo",
+       "cau": "Yesterday I called three customers."
+      },
+      {
+       "id": "b9-p1-q12",
+       "loai": "chon_tu",
+       "hoi": "trước, vừa qua",
+       "dung": "last",
+       "chon": [
+        "after",
+        "happen",
+        "last",
+        "happy"
+       ]
       },
       {
        "id": "b9-p1-q13",
@@ -8057,8 +8170,14 @@
       },
       {
        "id": "b9-p1-q14",
-       "loai": "noi_theo",
-       "cau": "Yesterday I called three customers."
+       "loai": "nghe_chon",
+       "doc": "Yesterday I called three customers.",
+       "dung": "Yesterday I called three customers.",
+       "chon": [
+        "Last week we sold 500 notebooks.",
+        "I didn't go to work yesterday.",
+        "Yesterday I called three customers."
+       ]
       },
       {
        "id": "b9-p1-q15",
@@ -8069,20 +8188,20 @@
          "hôm qua"
         ],
         [
-         "big",
-         "lớn"
+         "last",
+         "trước, vừa qua"
         ],
         [
          "ago",
          "cách đây"
         ],
         [
-         "late",
-         "muộn"
+         "very",
+         "rất"
         ],
         [
-         "last",
-         "trước (last week)"
+         "three",
+         "ba"
         ]
        ]
       }
@@ -8148,7 +8267,7 @@
        "hoi": "school",
        "dung": "trường học",
        "chon": [
-        "trước (last week)",
+        "trước, vừa qua",
         "ba",
         "trường học",
         "xảy ra"
@@ -8173,7 +8292,7 @@
        "dung": "xảy ra",
        "chon": [
         "hôm qua",
-        "cách đây",
+        "trường học",
         "thăm",
         "xảy ra"
        ]
@@ -8226,9 +8345,9 @@
        "doc": "Last week we sold 500 notebooks.",
        "dung": "Last week we sold 500 notebooks.",
        "chon": [
+        "Last week we sold 500 notebooks.",
         "Yesterday I called three customers.",
-        "Did you send",
-        "Last week we sold 500 notebooks."
+        "I didn't go to work yesterday."
        ]
       },
       {
@@ -8287,10 +8406,10 @@
        "hoi": "story",
        "dung": "câu chuyện",
        "chon": [
+        "thăm",
+        "rồi, sau đó",
         "câu chuyện",
-        "trường học",
-        "cách đây",
-        "xảy ra"
+        "trước, vừa qua"
        ]
       },
       {
@@ -8305,9 +8424,9 @@
        "hoi": "after",
        "dung": "sau, sau khi",
        "chon": [
-        "thăm",
-        "hôm qua",
-        "xảy ra",
+        "trong suốt",
+        "muộn",
+        "trường học",
         "sau, sau khi"
        ]
       },
@@ -8318,9 +8437,9 @@
        "dung": "Then",
        "chon": [
         "Then",
-        "Story",
-        "During",
-        "Three"
+        "Very",
+        "Happy",
+        "Happen"
        ],
        "goi_y": "rồi, sau đó"
       },
@@ -8330,10 +8449,10 @@
        "hoi": "then",
        "dung": "rồi, sau đó",
        "chon": [
-        "cách đây",
-        "câu chuyện",
         "rồi, sau đó",
-        "rất"
+        "xảy ra",
+        "hôm qua",
+        "cách đây"
        ]
       },
       {
@@ -8342,7 +8461,7 @@
        "doc": "I didn't go to work yesterday.",
        "dung": "I didn't go to work yesterday.",
        "chon": [
-        "Did you send the invoice?",
+        "Last week we sold 500 notebooks.",
         "I didn't go to work yesterday.",
         "Yes, I did."
        ]
@@ -8359,9 +8478,9 @@
        "dung": "after",
        "chon": [
         "last",
-        "remember",
-        "after",
-        "late"
+        "finally",
+        "three",
+        "after"
        ]
       },
       {
@@ -8388,9 +8507,9 @@
        "cau": "___ lunch, we had a meeting.",
        "dung": "After",
        "chon": [
-        "Three",
-        "Visit",
         "After",
+        "Ago",
+        "Three",
         "Finally"
        ],
        "goi_y": "sau, sau khi"
@@ -8401,9 +8520,9 @@
        "doc": "Did you send the invoice?",
        "dung": "Did you send the invoice?",
        "chon": [
+        "Did you send the invoice?",
         "Yesterday I called three customers.",
-        "I didn't go to work yesterday.",
-        "Did you send the invoice?"
+        "Yes, I did."
        ]
       },
       {
@@ -8610,7 +8729,7 @@
         "cách đây",
         "nhớ",
         "thăm",
-        "trước (last week)"
+        "trước, vừa qua"
        ]
       },
       {
@@ -8843,91 +8962,85 @@
       {
        "id": "b10-p1-q1",
        "loai": "chon_nghia",
-       "hoi": "goal",
-       "dung": "mục tiêu",
+       "hoi": "factory",
+       "dung": "nhà máy",
        "chon": [
-        "mục tiêu",
-        "cải thiện",
-        "tăng",
-        "đội, nhóm"
+        "hy vọng",
+        "đội, nhóm",
+        "lo lắng",
+        "nhà máy"
        ]
       },
       {
        "id": "b10-p1-q2",
-       "loai": "chon_tu",
-       "hoi": "nhà máy",
-       "dung": "factory",
-       "chon": [
-        "factory",
-        "improve",
-        "worry",
-        "long"
+       "loai": "xep_cau",
+       "nghia": "Năm sau tôi sẽ mở thêm cửa hàng.",
+       "dung": "I'm going to open a new shop next year.",
+       "chu": [
+        "I'm",
+        "new",
+        "a",
+        "to",
+        "plan",
+        "long",
+        "next",
+        "shop",
+        "year.",
+        "going",
+        "open"
        ]
       },
       {
        "id": "b10-p1-q3",
        "loai": "chon_nghia",
-       "hoi": "worry",
-       "dung": "lo lắng",
+       "hoi": "future",
+       "dung": "tương lai",
        "chon": [
-        "lo lắng",
-        "kế hoạch",
-        "lâu",
-        "quyết định"
+        "phát triển",
+        "nhà máy",
+        "thường xuyên",
+        "tương lai"
        ]
       },
       {
        "id": "b10-p1-q4",
-       "loai": "xep_cau",
-       "nghia": "Thứ Sáu chúng tôi sẽ đi thăm nhà máy.",
-       "dung": "We are going to visit the factory on Friday.",
-       "chu": [
-        "Friday.",
-        "to",
+       "loai": "dien_trong",
+       "cau": "My ___ is to speak English well.",
+       "dung": "goal",
+       "chon": [
+        "long",
+        "improve",
         "goal",
-        "worry",
-        "on",
-        "are",
-        "We",
-        "factory",
-        "going",
-        "the",
-        "visit"
-       ]
+        "grow"
+       ],
+       "goi_y": "mục tiêu"
       },
       {
        "id": "b10-p1-q5",
-       "loai": "chon_nghia",
-       "hoi": "factory",
-       "dung": "nhà máy",
-       "chon": [
-        "phát triển",
-        "hy vọng",
-        "nhà máy",
-        "lo lắng"
-       ]
+       "loai": "noi_theo",
+       "cau": "We are going to visit the factory on Friday."
       },
       {
        "id": "b10-p1-q6",
-       "loai": "nghe_chon",
-       "doc": "be going to",
-       "dung": "be going to",
+       "loai": "chon_nghia",
+       "hoi": "plan",
+       "dung": "kế hoạch",
        "chon": [
-        "I'll call you back.",
-        "We are going to visit the factory on Friday.",
-        "be going to"
+        "thường xuyên",
+        "kế hoạch",
+        "sẽ",
+        "lâu"
        ]
       },
       {
        "id": "b10-p1-q7",
-       "loai": "chon_nghia",
-       "hoi": "future",
-       "dung": "tương lai",
+       "loai": "nghe_chon",
+       "doc": "We are going to visit the factory on Friday.",
+       "dung": "We are going to visit the factory on Friday.",
        "chon": [
-        "ngày",
-        "hy vọng",
-        "thường xuyên",
-        "tương lai"
+        "I'm meeting a customer at 3 p.m.",
+        "We are going to visit the factory on Friday.",
+        "It won't take long."
        ]
       },
       {
@@ -8937,42 +9050,79 @@
        "dung": "plan",
        "chon": [
         "next",
-        "year",
         "plan",
-        "grow"
+        "worry",
+        "decide"
        ]
       },
       {
        "id": "b10-p1-q9",
-       "loai": "chon_nghia",
-       "hoi": "plan",
-       "dung": "kế hoạch",
-       "chon": [
-        "sẽ",
-        "cải thiện",
-        "năm",
-        "kế hoạch"
+       "loai": "xep_cau",
+       "nghia": "Thứ Sáu chúng tôi sẽ đi thăm nhà máy.",
+       "dung": "We are going to visit the factory on Friday.",
+       "chu": [
+        "visit",
+        "on",
+        "the",
+        "We",
+        "to",
+        "Friday.",
+        "plan",
+        "team",
+        "going",
+        "factory",
+        "are"
        ]
       },
       {
        "id": "b10-p1-q10",
+       "loai": "dien_trong",
+       "cau": "What are your ___ for next year?",
+       "dung": "plans",
+       "chon": [
+        "businesses",
+        "plans",
+        "units",
+        "glasses"
+       ],
+       "goi_y": "kế hoạch"
+      },
+      {
+       "id": "b10-p1-q11",
+       "loai": "noi_theo",
+       "cau": "I'm going to open a new shop next year."
+      },
+      {
+       "id": "b10-p1-q12",
+       "loai": "chon_nghia",
+       "hoi": "goal",
+       "dung": "mục tiêu",
+       "chon": [
+        "quyết định",
+        "mục tiêu",
+        "nhà máy",
+        "hy vọng"
+       ]
+      },
+      {
+       "id": "b10-p1-q13",
        "loai": "ghep_cap",
        "cap": [
+        [
+         "worry",
+         "lo lắng"
+        ],
         [
          "plan",
          "kế hoạch"
         ],
         [
-         "day",
-         "ngày"
-        ],
-        [
-         "long",
-         "lâu"
-        ],
-        [
          "future",
          "tương lai"
+        ],
+        [
+         "regular",
+         "thường xuyên"
         ],
         [
          "goal",
@@ -8981,58 +9131,27 @@
        ]
       },
       {
-       "id": "b10-p1-q11",
-       "loai": "xep_cau",
-       "nghia": "Năm sau tôi sẽ mở thêm cửa hàng.",
-       "dung": "I'm going to open a new shop next year.",
-       "chu": [
-        "a",
-        "factory",
-        "to",
-        "going",
-        "year.",
-        "new",
-        "next",
-        "I'm",
-        "open",
-        "will",
-        "shop"
-       ]
-      },
-      {
-       "id": "b10-p1-q12",
-       "loai": "nghe_go",
-       "doc": "be going to",
-       "dung": "be going to"
-      },
-      {
-       "id": "b10-p1-q13",
-       "loai": "dien_trong",
-       "cau": "What are your ___ for next year?",
-       "dung": "plans",
-       "chon": [
-        "presents",
-        "pains",
-        "businesses",
-        "plans"
-       ],
-       "goi_y": "kế hoạch"
-      },
-      {
        "id": "b10-p1-q14",
        "loai": "nghe_chon",
        "doc": "I'm going to open a new shop next year.",
        "dung": "I'm going to open a new shop next year.",
        "chon": [
+        "What are you doing this weekend?",
         "I'll call you back.",
-        "I'm meeting a customer at 3 p.m.",
         "I'm going to open a new shop next year."
        ]
       },
       {
        "id": "b10-p1-q15",
-       "loai": "noi_theo",
-       "cau": "be going to"
+       "loai": "chon_tu",
+       "hoi": "nhà máy",
+       "dung": "factory",
+       "chon": [
+        "grow",
+        "factory",
+        "next",
+        "day"
+       ]
       }
      ]
     },
@@ -9046,10 +9165,10 @@
        "hoi": "next",
        "dung": "tới, sau",
        "chon": [
-        "quyết định",
-        "tương lai",
+        "hy vọng",
         "ngày",
-        "tới, sau"
+        "tới, sau",
+        "đội, nhóm"
        ]
       },
       {
@@ -9075,9 +9194,9 @@
        "doc": "I'll send it tomorrow.",
        "dung": "I'll send it tomorrow.",
        "chon": [
-        "I'll send it tomorrow.",
-        "I'll call you back.",
-        "What are your plans for next year?"
+        "It won't take long.",
+        "What are you doing this weekend?",
+        "I'll send it tomorrow."
        ]
       },
       {
@@ -9086,10 +9205,10 @@
        "hoi": "hope",
        "dung": "hy vọng",
        "chon": [
-        "lo lắng",
-        "mục tiêu",
-        "ngày",
-        "hy vọng"
+        "đội, nhóm",
+        "nhà máy",
+        "hy vọng",
+        "cải thiện"
        ]
       },
       {
@@ -9098,10 +9217,10 @@
        "cau": "___ month I am going to Singapore.",
        "dung": "Next",
        "chon": [
-        "Regular",
-        "Year",
+        "Goal",
         "Next",
-        "Increase"
+        "Future",
+        "Hope"
        ],
        "goi_y": "tới, sau"
       },
@@ -9130,10 +9249,10 @@
        "hoi": "decide",
        "dung": "quyết định",
        "chon": [
-        "mục tiêu",
-        "tương lai",
-        "quyết định",
-        "lo lắng"
+        "lo lắng",
+        "nhà máy",
+        "năm",
+        "quyết định"
        ]
       },
       {
@@ -9154,9 +9273,9 @@
        "doc": "I'll call you back.",
        "dung": "I'll call you back.",
        "chon": [
-        "I'll call you back.",
-        "What are your plans for next year?",
-        "What are you doing this weekend?"
+        "We are going to visit the factory on Friday.",
+        "Don't worry, I'll help you.",
+        "I'll call you back."
        ]
       },
       {
@@ -9165,10 +9284,10 @@
        "cau": "I ___ to see you soon.",
        "dung": "hope",
        "chon": [
-        "long",
+        "day",
         "hope",
-        "future",
-        "increase"
+        "factory",
+        "improve"
        ],
        "goi_y": "hy vọng"
       },
@@ -9180,8 +9299,8 @@
        "chu": [
         "goal",
         "take",
-        "worry",
         "won't",
+        "future",
         "It",
         "long."
        ]
@@ -9242,8 +9361,8 @@
        "doc": "What are you doing this weekend?",
        "dung": "What are you doing this weekend?",
        "chon": [
+        "I'll send it tomorrow.",
         "I'll call you back.",
-        "We are going to visit the factory on Friday.",
         "What are you doing this weekend?"
        ]
       },
@@ -9308,7 +9427,7 @@
        "dung": "I'm meeting a customer at 3 p.m.",
        "chon": [
         "I'm meeting a customer at 3 p.m.",
-        "be going to",
+        "I'm going to open a new shop next year.",
         "It won't take long."
        ]
       },
@@ -9781,7 +9900,7 @@
      "tu": "excuse",
      "hang": 1915,
      "nhom": "2000 từ đầu",
-     "nghia": "xin lỗi",
+     "nghia": "tha lỗi (Excuse me: xin lỗi, cho tôi hỏi)",
      "cau": "Excuse me, I think there's a mistake on the bill."
     }
    ],
@@ -9907,12 +10026,12 @@
          "vấn đề"
         ],
         [
-         "okay",
-         "ổn"
+         "excuse",
+         "tha lỗi (Excuse me: xin lỗi, cho tôi hỏi)"
         ],
         [
-         "delay",
-         "sự chậm trễ"
+         "okay",
+         "ổn"
         ]
        ]
       },
@@ -10138,7 +10257,7 @@
         ],
         [
          "excuse",
-         "xin lỗi"
+         "tha lỗi (Excuse me: xin lỗi, cho tôi hỏi)"
         ]
        ]
       },
@@ -10347,7 +10466,7 @@
        "chon": [
         "sai sót",
         "giải quyết",
-        "xin lỗi",
+        "tha lỗi (Excuse me: xin lỗi, cho tôi hỏi)",
         "ổn"
        ]
       },
@@ -10386,10 +10505,10 @@
        "id": "b11-p4-q5",
        "loai": "chon_nghia",
        "hoi": "excuse",
-       "dung": "xin lỗi",
+       "dung": "tha lỗi (Excuse me: xin lỗi, cho tôi hỏi)",
        "chon": [
         "vấn đề",
-        "xin lỗi",
+        "tha lỗi (Excuse me: xin lỗi, cho tôi hỏi)",
         "sự chậm trễ",
         "giải quyết"
        ]
@@ -10414,7 +10533,7 @@
       {
        "id": "b11-p4-q8",
        "loai": "chon_tu",
-       "hoi": "xin lỗi",
+       "hoi": "tha lỗi (Excuse me: xin lỗi, cho tôi hỏi)",
        "dung": "excuse",
        "chon": [
         "wrong",
@@ -10890,24 +11009,6 @@
       {
        "id": "b12-p2-q1",
        "loai": "chon_nghia",
-       "hoi": "reasonable",
-       "dung": "hợp lý",
-       "chon": [
-        "văn phòng",
-        "phục vụ",
-        "hợp lý",
-        "chất lượng"
-       ]
-      },
-      {
-       "id": "b12-p2-q2",
-       "loai": "nghe_go",
-       "doc": "reasonable price",
-       "dung": "reasonable price"
-      },
-      {
-       "id": "b12-p2-q3",
-       "loai": "chon_nghia",
        "hoi": "experience",
        "dung": "kinh nghiệm",
        "chon": [
@@ -10918,7 +11019,56 @@
        ]
       },
       {
+       "id": "b12-p2-q2",
+       "loai": "dien_trong",
+       "cau": "___ is our first priority.",
+       "dung": "Quality",
+       "chon": [
+        "Include",
+        "Since",
+        "Provide",
+        "Quality"
+       ],
+       "goi_y": "chất lượng"
+      },
+      {
+       "id": "b12-p2-q3",
+       "loai": "chon_nghia",
+       "hoi": "customer",
+       "dung": "khách hàng",
+       "chon": [
+        "khách hàng",
+        "chất lượng",
+        "kinh nghiệm",
+        "phục vụ"
+       ]
+      },
+      {
        "id": "b12-p2-q4",
+       "loai": "chon_tu",
+       "hoi": "khách hàng",
+       "dung": "customer",
+       "chon": [
+        "customer",
+        "success",
+        "high",
+        "serve"
+       ]
+      },
+      {
+       "id": "b12-p2-q5",
+       "loai": "chon_nghia",
+       "hoi": "high",
+       "dung": "cao",
+       "chon": [
+        "chất lượng",
+        "kinh doanh, doanh nghiệp",
+        "cao",
+        "hợp lý"
+       ]
+      },
+      {
+       "id": "b12-p2-q6",
        "loai": "dien_trong",
        "cau": "We have ten years of ___.",
        "dung": "experience",
@@ -10931,19 +11081,19 @@
        "goi_y": "kinh nghiệm"
       },
       {
-       "id": "b12-p2-q5",
+       "id": "b12-p2-q7",
        "loai": "chon_nghia",
-       "hoi": "quality",
-       "dung": "chất lượng",
+       "hoi": "reasonable",
+       "dung": "hợp lý",
        "chon": [
-        "dịch vụ",
-        "thị trường",
-        "cung cấp",
+        "văn phòng",
+        "phục vụ",
+        "hợp lý",
         "chất lượng"
        ]
       },
       {
-       "id": "b12-p2-q6",
+       "id": "b12-p2-q8",
        "loai": "chon_tu",
        "hoi": "hợp lý",
        "dung": "reasonable",
@@ -10955,71 +11105,47 @@
        ]
       },
       {
-       "id": "b12-p2-q7",
-       "loai": "noi_theo",
-       "cau": "high quality"
-      },
-      {
-       "id": "b12-p2-q8",
-       "loai": "nghe_go",
-       "doc": "high quality",
-       "dung": "high quality"
-      },
-      {
        "id": "b12-p2-q9",
        "loai": "chon_nghia",
-       "hoi": "customer",
-       "dung": "khách hàng",
+       "hoi": "quality",
+       "dung": "chất lượng",
        "chon": [
-        "cao",
-        "nhanh",
+        "dịch vụ",
+        "thị trường",
         "cung cấp",
-        "khách hàng"
+        "chất lượng"
        ]
       },
       {
        "id": "b12-p2-q10",
-       "loai": "dien_trong",
-       "cau": "We have over 500 ___.",
-       "dung": "customers",
-       "chon": [
-        "wants",
-        "customers",
-        "meats",
-        "jobs"
-       ],
-       "goi_y": "khách hàng"
-      },
-      {
-       "id": "b12-p2-q11",
-       "loai": "chon_tu",
-       "hoi": "khách hàng",
-       "dung": "customer",
-       "chon": [
-        "include",
-        "partner",
-        "customer",
-        "than"
-       ]
-      },
-      {
-       "id": "b12-p2-q12",
        "loai": "xep_cau",
        "nghia": "Chúng tôi có mười năm kinh nghiệm.",
        "dung": "We have ten years of experience.",
        "chu": [
-        "We",
         "of",
-        "than",
+        "ten",
+        "serve",
+        "years",
+        "We",
         "have",
         "experience.",
-        "business",
-        "years",
-        "ten"
+        "office"
        ]
       },
       {
-       "id": "b12-p2-q13",
+       "id": "b12-p2-q11",
+       "loai": "chon_nghia",
+       "hoi": "fast",
+       "dung": "nhanh",
+       "chon": [
+        "cao",
+        "kể từ",
+        "nhanh",
+        "cung cấp"
+       ]
+      },
+      {
+       "id": "b12-p2-q12",
        "loai": "ghep_cap",
        "cap": [
         [
@@ -11045,20 +11171,28 @@
        ]
       },
       {
+       "id": "b12-p2-q13",
+       "loai": "dien_trong",
+       "cau": "We have over 500 ___.",
+       "dung": "customers",
+       "chon": [
+        "tables",
+        "customers",
+        "accepts",
+        "updates"
+       ],
+       "goi_y": "khách hàng"
+      },
+      {
        "id": "b12-p2-q14",
-       "loai": "noi_theo",
-       "cau": "reasonable price"
+       "loai": "nghe_go",
+       "doc": "We have ten years of experience.",
+       "dung": "We have ten years of experience."
       },
       {
        "id": "b12-p2-q15",
-       "loai": "nghe_chon",
-       "doc": "high quality",
-       "dung": "high quality",
-       "chon": [
-        "We'd love to work with you.",
-        "high quality",
-        "We have ten years of experience."
-       ]
+       "loai": "noi_theo",
+       "cau": "We have ten years of experience."
       }
      ]
     },
@@ -11620,7 +11754,7 @@
      "tu": "course",
      "hang": 164,
      "nhom": "500 từ đầu",
-     "nghia": "dĩ nhiên",
+     "nghia": "khóa học (of course: dĩ nhiên)",
      "cau": "Of course. What is it?"
     },
     {
@@ -11930,7 +12064,7 @@
         ],
         [
          "course",
-         "dĩ nhiên"
+         "khóa học (of course: dĩ nhiên)"
         ],
         [
          "problem",
@@ -11944,7 +12078,7 @@
        "hoi": "something",
        "dung": "điều gì đó",
        "chon": [
-        "dĩ nhiên",
+        "khóa học (of course: dĩ nhiên)",
         "quan điểm",
         "đồng ý",
         "điều gì đó"
@@ -12575,66 +12709,75 @@
       {
        "id": "b14-p1-q1",
        "loai": "chon_nghia",
-       "hoi": "price",
-       "dung": "giá",
+       "hoi": "fair",
+       "dung": "hợp lý",
        "chon": [
-        "đơn vị",
-        "muốn",
+        "bốn mươi",
+        "hợp lý",
         "giá",
-        "từ chối"
+        "điều kiện"
        ]
       },
       {
        "id": "b14-p1-q2",
-       "loai": "noi_theo",
-       "cau": "our offer"
+       "loai": "chon_tu",
+       "hoi": "hợp lý",
+       "dung": "fair",
+       "chon": [
+        "fair",
+        "low",
+        "unit",
+        "reduce"
+       ]
       },
       {
        "id": "b14-p1-q3",
        "loai": "chon_nghia",
-       "hoi": "offer",
-       "dung": "chào giá, đề nghị",
+       "hoi": "budget",
+       "dung": "ngân sách",
        "chon": [
-        "thỏa thuận",
-        "ký",
-        "chào giá, đề nghị",
-        "quan hệ đối tác"
+        "từ chối",
+        "phần trăm",
+        "chấp nhận",
+        "ngân sách"
        ]
       },
       {
        "id": "b14-p1-q4",
-       "loai": "nghe_chon",
-       "doc": "our offer",
-       "dung": "our offer",
+       "loai": "chon_tu",
+       "hoi": "giá",
+       "dung": "price",
        "chon": [
-        "Let me think about it.",
-        "Okay, forty. We have a deal.",
-        "our offer"
+        "price",
+        "accept",
+        "long-term",
+        "deal"
        ]
       },
       {
        "id": "b14-p1-q5",
        "loai": "chon_nghia",
-       "hoi": "fair",
-       "dung": "hợp lý",
+       "hoi": "deal",
+       "dung": "thỏa thuận",
        "chon": [
+        "tăng",
+        "điều khoản",
         "thỏa thuận",
-        "thấp",
-        "hợp lý",
-        "nhiều"
+        "giảm"
        ]
       },
       {
        "id": "b14-p1-q6",
-       "loai": "chon_tu",
-       "hoi": "hợp lý",
-       "dung": "fair",
+       "loai": "dien_trong",
+       "cau": "The ___ is fair.",
+       "dung": "price",
        "chon": [
-        "forty",
-        "fair",
-        "want",
-        "accept"
-       ]
+        "many",
+        "increase",
+        "refuse",
+        "price"
+       ],
+       "goi_y": "giá"
       },
       {
        "id": "b14-p1-q7",
@@ -12642,109 +12785,124 @@
        "hoi": "term",
        "dung": "điều khoản",
        "chon": [
-        "hợp lý",
-        "giá",
-        "từ chối",
+        "bốn mươi",
+        "thỏa thuận",
+        "nhiều",
         "điều khoản"
        ]
       },
       {
        "id": "b14-p1-q8",
-       "loai": "noi_theo",
-       "cau": "your budget"
+       "loai": "chon_tu",
+       "hoi": "chào giá, đề nghị",
+       "dung": "offer",
+       "chon": [
+        "offer",
+        "increase",
+        "sign",
+        "term"
+       ]
       },
       {
        "id": "b14-p1-q9",
+       "loai": "chon_nghia",
+       "hoi": "offer",
+       "dung": "chào giá, đề nghị",
+       "chon": [
+        "hợp đồng",
+        "đơn vị",
+        "giảm",
+        "chào giá, đề nghị"
+       ]
+      },
+      {
+       "id": "b14-p1-q10",
        "loai": "dien_trong",
        "cau": "This is our final ___.",
        "dung": "offer",
        "chon": [
-        "many",
-        "increase",
+        "reduce",
+        "accept",
         "refuse",
         "offer"
        ],
        "goi_y": "chào giá, đề nghị"
       },
       {
-       "id": "b14-p1-q10",
-       "loai": "xep_cau",
-       "nghia": "giá hợp lý",
-       "dung": "a fair price",
-       "chu": [
-        "price",
-        "term",
-        "fair",
-        "a",
-        "only"
-       ]
-      },
-      {
        "id": "b14-p1-q11",
-       "loai": "nghe_chon",
-       "doc": "your budget",
-       "dung": "your budget",
+       "loai": "chon_nghia",
+       "hoi": "price",
+       "dung": "giá",
        "chon": [
-        "make a deal",
-        "your budget",
-        "I need to check with my manager."
+        "thỏa thuận",
+        "ký",
+        "giá",
+        "thấp"
        ]
       },
       {
        "id": "b14-p1-q12",
-       "loai": "nghe_go",
-       "doc": "our offer",
-       "dung": "our offer"
+       "loai": "chon_tu",
+       "hoi": "ngân sách",
+       "dung": "budget",
+       "chon": [
+        "budget",
+        "percent",
+        "fair",
+        "reduce"
+       ]
       },
       {
        "id": "b14-p1-q13",
-       "loai": "chon_nghia",
-       "hoi": "budget",
-       "dung": "ngân sách",
-       "chon": [
-        "nhiều",
-        "bốn mươi",
-        "từ chối",
-        "ngân sách"
-       ]
-      },
-      {
-       "id": "b14-p1-q14",
-       "loai": "chon_tu",
-       "hoi": "chào giá, đề nghị",
-       "dung": "offer",
-       "chon": [
-        "offer",
-        "accept",
-        "long-term",
-        "deal"
-       ]
-      },
-      {
-       "id": "b14-p1-q15",
        "loai": "ghep_cap",
        "cap": [
         [
-         "price",
-         "giá"
-        ],
-        [
-         "offer",
-         "chào giá, đề nghị"
-        ],
-        [
-         "deal",
-         "thỏa thuận"
+         "partnership",
+         "quan hệ đối tác"
         ],
         [
          "budget",
          "ngân sách"
         ],
         [
-         "percent",
-         "phần trăm"
+         "price",
+         "giá"
+        ],
+        [
+         "forty",
+         "bốn mươi"
+        ],
+        [
+         "offer",
+         "chào giá, đề nghị"
         ]
        ]
+      },
+      {
+       "id": "b14-p1-q14",
+       "loai": "xep_cau",
+       "nghia": "giá hợp lý",
+       "dung": "a fair price",
+       "chu": [
+        "price",
+        "a",
+        "budget",
+        "long-term",
+        "fair"
+       ]
+      },
+      {
+       "id": "b14-p1-q15",
+       "loai": "dien_trong",
+       "cau": "My ___ is limited.",
+       "dung": "budget",
+       "chon": [
+        "benefit",
+        "budget",
+        "long-term",
+        "unit"
+       ],
+       "goi_y": "ngân sách"
       }
      ]
     },
@@ -12758,10 +12916,10 @@
        "hoi": "contract",
        "dung": "hợp đồng",
        "chon": [
-        "lợi ích",
         "hợp đồng",
+        "điều kiện",
         "quan hệ đối tác",
-        "giá"
+        "phần trăm"
        ]
       },
       {
@@ -12775,9 +12933,9 @@
        "hoi": "condition",
        "dung": "điều kiện",
        "chon": [
-        "chấp nhận",
-        "hợp lý",
-        "hợp đồng",
+        "phần trăm",
+        "giảm",
+        "nhiều",
         "điều kiện"
        ]
       },
@@ -12787,18 +12945,18 @@
        "nghia": "Chúng tôi giảm giá nếu bạn đặt nhiều hơn.",
        "dung": "We can offer a lower price if you order more.",
        "chu": [
+        "lower",
+        "more.",
+        "We",
+        "a",
+        "order",
         "can",
         "price",
-        "order",
-        "lower",
-        "a",
-        "you",
-        "We",
+        "low",
         "if",
-        "more.",
-        "want",
-        "long-term",
-        "offer"
+        "you",
+        "offer",
+        "fair"
        ]
       },
       {
@@ -12807,10 +12965,10 @@
        "hoi": "hợp đồng",
        "dung": "contract",
        "chon": [
-        "agreement",
-        "unit",
-        "forty",
-        "contract"
+        "want",
+        "contract",
+        "offer",
+        "benefit"
        ]
       },
       {
@@ -12819,10 +12977,10 @@
        "hoi": "agreement",
        "dung": "thỏa thuận",
        "chon": [
-        "tăng",
-        "thỏa thuận",
+        "chấp nhận",
         "điều khoản",
-        "muốn"
+        "điều kiện",
+        "thỏa thuận"
        ]
       },
       {
@@ -12831,9 +12989,9 @@
        "doc": "We can offer a lower price if you order more.",
        "dung": "We can offer a lower price if you order more.",
        "chon": [
-        "a fair price",
         "We can offer a lower price if you order more.",
-        "We want a long-term partnership."
+        "About ten percent lower.",
+        "Your price is a little high."
        ]
       },
       {
@@ -12847,10 +13005,10 @@
        "cau": "We will sign the ___.",
        "dung": "contract",
        "chon": [
-        "many",
-        "long-term",
+        "condition",
+        "partnership",
         "contract",
-        "price"
+        "reduce"
        ],
        "goi_y": "hợp đồng"
       },
@@ -12901,10 +13059,10 @@
        "hoi": "điều khoản",
        "dung": "term",
        "chon": [
-        "refuse",
-        "deal",
-        "increase",
-        "term"
+        "agreement",
+        "benefit",
+        "term",
+        "accept"
        ]
       },
       {
@@ -12913,10 +13071,10 @@
        "hoi": "term",
        "dung": "điều khoản",
        "chon": [
-        "muốn",
-        "dài hạn",
-        "hợp lý",
-        "điều khoản"
+        "giảm",
+        "điều khoản",
+        "quan hệ đối tác",
+        "tăng"
        ]
       },
       {
@@ -12925,9 +13083,9 @@
        "doc": "We want a long-term partnership.",
        "dung": "We want a long-term partnership.",
        "chon": [
-        "We want a long-term partnership.",
-        "We have a deal.",
-        "Fifty is too many. Let's say forty."
+        "Fifty is too many. Let's say forty.",
+        "Okay, forty. We have a deal.",
+        "We want a long-term partnership."
        ]
       },
       {
@@ -12948,10 +13106,10 @@
        "hoi": "fair",
        "dung": "hợp lý",
        "chon": [
+        "điều khoản",
         "hợp lý",
-        "thấp",
-        "tăng",
-        "giảm"
+        "phần trăm",
+        "chỉ"
        ]
       },
       {
@@ -12966,9 +13124,9 @@
        "hoi": "reduce",
        "dung": "giảm",
        "chon": [
-        "muốn",
-        "điều khoản",
-        "từ chối",
+        "chỉ",
+        "thỏa thuận",
+        "điều kiện",
         "giảm"
        ]
       },
@@ -12978,10 +13136,10 @@
        "cau": "Can you ___ the price?",
        "dung": "reduce",
        "chon": [
+        "sign",
+        "only",
         "reduce",
-        "many",
-        "accept",
-        "increase"
+        "fair"
        ],
        "goi_y": "giảm"
       },
@@ -12991,10 +13149,10 @@
        "hoi": "increase",
        "dung": "tăng",
        "chon": [
-        "giá",
+        "điều khoản",
         "tăng",
-        "hợp lý",
-        "điều khoản"
+        "ký",
+        "chỉ"
        ]
       },
       {
@@ -13003,10 +13161,10 @@
        "hoi": "giảm",
        "dung": "reduce",
        "chon": [
-        "reduce",
+        "condition",
         "sign",
-        "term",
-        "budget"
+        "reduce",
+        "only"
        ]
       },
       {
@@ -13015,10 +13173,10 @@
        "hoi": "accept",
        "dung": "chấp nhận",
        "chon": [
-        "ký",
-        "hợp lý",
-        "ngân sách",
-        "chấp nhận"
+        "thỏa thuận",
+        "tăng",
+        "chấp nhận",
+        "từ chối"
        ]
       },
       {
@@ -13033,10 +13191,10 @@
        "hoi": "deal",
        "dung": "thỏa thuận",
        "chon": [
-        "hợp đồng",
-        "ký",
-        "phần trăm",
-        "thỏa thuận"
+        "thỏa thuận",
+        "giá",
+        "bốn mươi",
+        "điều khoản"
        ]
       },
       {
@@ -13045,8 +13203,8 @@
        "doc": "I need to check with my manager.",
        "dung": "I need to check with my manager.",
        "chon": [
-        "I understand. What is your budget?",
-        "We can offer a lower price if you order more.",
+        "We want a long-term partnership.",
+        "We have a deal.",
         "I need to check with my manager."
        ]
       },
@@ -13073,10 +13231,10 @@
        "cau": "Prices will ___ next month.",
        "dung": "increase",
        "chon": [
-        "condition",
-        "increase",
-        "want",
-        "only"
+        "accept",
+        "deal",
+        "unit",
+        "increase"
        ],
        "goi_y": "tăng"
       },
@@ -13086,10 +13244,10 @@
        "hoi": "thỏa thuận",
        "dung": "deal",
        "chon": [
-        "refuse",
-        "many",
+        "reduce",
+        "accept",
         "deal",
-        "forty"
+        "unit"
        ]
       },
       {
@@ -13132,170 +13290,169 @@
       {
        "id": "b14-p4-q1",
        "loai": "chon_nghia",
-       "hoi": "fair",
-       "dung": "hợp lý",
+       "hoi": "sign",
+       "dung": "ký",
        "chon": [
-        "hợp lý",
-        "giảm",
-        "thỏa thuận",
-        "từ chối"
+        "hợp đồng",
+        "muốn",
+        "ký",
+        "hợp lý"
        ]
       },
       {
        "id": "b14-p4-q2",
-       "loai": "nghe_go",
-       "doc": "Your price is a little high.",
-       "dung": "Your price is a little high."
+       "loai": "noi_theo",
+       "cau": "I understand. What is your budget?"
       },
       {
        "id": "b14-p4-q3",
+       "loai": "chon_nghia",
+       "hoi": "refuse",
+       "dung": "từ chối",
+       "chon": [
+        "lợi ích",
+        "muốn",
+        "phần trăm",
+        "từ chối"
+       ]
+      },
+      {
+       "id": "b14-p4-q4",
+       "loai": "nghe_chon",
+       "doc": "I understand. What is your budget?",
+       "dung": "I understand. What is your budget?",
+       "chon": [
+        "If you order fifty units, I can do that.",
+        "We want a long-term partnership.",
+        "I understand. What is your budget?"
+       ]
+      },
+      {
+       "id": "b14-p4-q5",
+       "loai": "chon_nghia",
+       "hoi": "benefit",
+       "dung": "lợi ích",
+       "chon": [
+        "lợi ích",
+        "điều khoản",
+        "ký",
+        "nhiều"
+       ]
+      },
+      {
+       "id": "b14-p4-q6",
+       "loai": "dien_trong",
+       "cau": "Both sides get a ___.",
+       "dung": "benefit",
+       "chon": [
+        "reduce",
+        "budget",
+        "percent",
+        "benefit"
+       ],
+       "goi_y": "lợi ích"
+      },
+      {
+       "id": "b14-p4-q7",
        "loai": "chon_nghia",
        "hoi": "want",
        "dung": "muốn",
        "chon": [
         "từ chối",
-        "thấp",
-        "muốn",
-        "điều khoản"
-       ]
-      },
-      {
-       "id": "b14-p4-q4",
-       "loai": "dien_trong",
-       "cau": "He ___ the offer.",
-       "dung": "refused",
-       "chon": [
-        "weathered",
-        "righted",
-        "serviced",
-        "refused"
-       ],
-       "goi_y": "từ chối"
-      },
-      {
-       "id": "b14-p4-q5",
-       "loai": "chon_nghia",
-       "hoi": "refuse",
-       "dung": "từ chối",
-       "chon": [
-        "quan hệ đối tác",
-        "tăng",
-        "từ chối",
-        "lợi ích"
-       ]
-      },
-      {
-       "id": "b14-p4-q6",
-       "loai": "noi_theo",
-       "cau": "I understand. What is your budget?"
-      },
-      {
-       "id": "b14-p4-q7",
-       "loai": "chon_nghia",
-       "hoi": "sign",
-       "dung": "ký",
-       "chon": [
-        "ký",
-        "muốn",
-        "chấp nhận",
-        "lợi ích"
+        "thỏa thuận",
+        "phần trăm",
+        "muốn"
        ]
       },
       {
        "id": "b14-p4-q8",
-       "loai": "chon_tu",
-       "hoi": "từ chối",
-       "dung": "refuse",
-       "chon": [
-        "term",
-        "long-term",
-        "sign",
-        "refuse"
-       ]
+       "loai": "nghe_go",
+       "doc": "Your price is a little high.",
+       "dung": "Your price is a little high."
       },
       {
        "id": "b14-p4-q9",
+       "loai": "chon_nghia",
+       "hoi": "fair",
+       "dung": "hợp lý",
+       "chon": [
+        "chào giá, đề nghị",
+        "hợp lý",
+        "phần trăm",
+        "từ chối"
+       ]
+      },
+      {
+       "id": "b14-p4-q10",
+       "loai": "chon_tu",
+       "hoi": "muốn",
+       "dung": "want",
+       "chon": [
+        "want",
+        "agreement",
+        "reduce",
+        "sign"
+       ]
+      },
+      {
+       "id": "b14-p4-q11",
+       "loai": "noi_theo",
+       "cau": "Your price is a little high."
+      },
+      {
+       "id": "b14-p4-q12",
+       "loai": "nghe_chon",
+       "doc": "Your price is a little high.",
+       "dung": "Your price is a little high.",
+       "chon": [
+        "Your price is a little high.",
+        "I understand. What is your budget?",
+        "Fifty is too many. Let's say forty."
+       ]
+      },
+      {
+       "id": "b14-p4-q13",
+       "loai": "dien_trong",
+       "cau": "He ___ the offer.",
+       "dung": "refused",
+       "chon": [
+        "passed",
+        "experienced",
+        "refused",
+        "totaled"
+       ],
+       "goi_y": "từ chối"
+      },
+      {
+       "id": "b14-p4-q14",
+       "loai": "nghe_go",
+       "doc": "I understand. What is your budget?",
+       "dung": "I understand. What is your budget?"
+      },
+      {
+       "id": "b14-p4-q15",
        "loai": "ghep_cap",
        "cap": [
         [
-         "benefit",
-         "lợi ích"
+         "refuse",
+         "từ chối"
+        ],
+        [
+         "sign",
+         "ký"
         ],
         [
          "only",
          "chỉ"
         ],
         [
-         "refuse",
-         "từ chối"
+         "benefit",
+         "lợi ích"
         ],
         [
-         "unit",
-         "đơn vị"
-        ],
-        [
-         "sign",
-         "ký"
+         "want",
+         "muốn"
         ]
-       ]
-      },
-      {
-       "id": "b14-p4-q10",
-       "loai": "nghe_go",
-       "doc": "I understand. What is your budget?",
-       "dung": "I understand. What is your budget?"
-      },
-      {
-       "id": "b14-p4-q11",
-       "loai": "dien_trong",
-       "cau": "Both sides get a ___.",
-       "dung": "benefit",
-       "chon": [
-        "condition",
-        "percent",
-        "benefit",
-        "long-term"
-       ],
-       "goi_y": "lợi ích"
-      },
-      {
-       "id": "b14-p4-q12",
-       "loai": "chon_nghia",
-       "hoi": "benefit",
-       "dung": "lợi ích",
-       "chon": [
-        "giá",
-        "bốn mươi",
-        "lợi ích",
-        "giảm"
-       ]
-      },
-      {
-       "id": "b14-p4-q13",
-       "loai": "noi_theo",
-       "cau": "Your price is a little high."
-      },
-      {
-       "id": "b14-p4-q14",
-       "loai": "chon_tu",
-       "hoi": "muốn",
-       "dung": "want",
-       "chon": [
-        "many",
-        "want",
-        "low",
-        "price"
-       ]
-      },
-      {
-       "id": "b14-p4-q15",
-       "loai": "nghe_chon",
-       "doc": "Your price is a little high.",
-       "dung": "Your price is a little high.",
-       "chon": [
-        "Your price is a little high.",
-        "We can offer a lower price if you order more.",
-        "If you order fifty units, I can do that."
        ]
       }
      ]
@@ -13939,6 +14096,9 @@
         "20",
         "grew",
         "by"
+       ],
+       "dung_khac": [
+        "Sales grew 20 percent last year."
        ]
       },
       {
@@ -14436,7 +14596,7 @@
      "tu": "under",
      "hang": 193,
      "nhom": "500 từ đầu",
-     "nghia": "dưới tên",
+     "nghia": "dưới (under the name: dưới tên)",
      "cau": "I have a reservation under the name Nguyen."
     },
     {
@@ -14476,95 +14636,35 @@
       {
        "id": "b16-p1-q1",
        "loai": "chon_nghia",
-       "hoi": "suitcase",
-       "dung": "vali",
-       "chon": [
-        "chuyến đi",
-        "xe taxi",
-        "vali",
-        "mười hai"
-       ]
-      },
-      {
-       "id": "b16-p1-q2",
-       "loai": "xep_cau",
-       "nghia": "Bạn có hành lý ký gửi không?",
-       "dung": "Do you have any luggage to check?",
-       "chu": [
-        "any",
-        "you",
-        "luggage",
-        "to",
-        "arrive",
-        "Do",
-        "check?",
-        "have",
-        "suitcase"
-       ]
-      },
-      {
-       "id": "b16-p1-q3",
-       "loai": "chon_nghia",
-       "hoi": "passport",
-       "dung": "hộ chiếu",
-       "chon": [
-        "hành lý",
-        "chuyến bay",
-        "đến nơi",
-        "hộ chiếu"
-       ]
-      },
-      {
-       "id": "b16-p1-q4",
-       "loai": "dien_trong",
-       "cau": "I have a ___.",
-       "dung": "ticket",
-       "chon": [
-        "taxi",
-        "conditioner",
-        "ticket",
-        "trip"
-       ],
-       "goi_y": "vé"
-      },
-      {
-       "id": "b16-p1-q5",
-       "loai": "chon_nghia",
        "hoi": "airport",
        "dung": "sân bay",
        "chon": [
-        "vé",
-        "vali",
+        "máy điều hòa",
+        "đặt chỗ",
         "thứ năm",
         "sân bay"
        ]
       },
       {
-       "id": "b16-p1-q6",
-       "loai": "chon_tu",
-       "hoi": "sân bay",
-       "dung": "airport",
-       "chon": [
-        "airport",
-        "exit",
-        "trip",
-        "under"
-       ]
+       "id": "b16-p1-q2",
+       "loai": "nghe_go",
+       "doc": "Do you have any luggage to check?",
+       "dung": "Do you have any luggage to check?"
       },
       {
-       "id": "b16-p1-q7",
+       "id": "b16-p1-q3",
        "loai": "chon_nghia",
-       "hoi": "ticket",
-       "dung": "vé",
+       "hoi": "suitcase",
+       "dung": "vali",
        "chon": [
-        "vé",
-        "chuyến bay",
-        "đặt chỗ",
-        "trả phòng"
+        "thẻ",
+        "cửa ra máy bay",
+        "vali",
+        "xe taxi"
        ]
       },
       {
-       "id": "b16-p1-q8",
+       "id": "b16-p1-q4",
        "loai": "xep_cau",
        "nghia": "Tôi muốn làm thủ tục.",
        "dung": "I'd like to check in, please.",
@@ -14580,45 +14680,113 @@
        ]
       },
       {
-       "id": "b16-p1-q9",
-       "loai": "dien_trong",
-       "cau": "I am at the ___.",
-       "dung": "airport",
+       "id": "b16-p1-q5",
+       "loai": "chon_nghia",
+       "hoi": "ticket",
+       "dung": "vé",
        "chon": [
-        "map",
-        "way",
-        "airport",
-        "flight"
-       ],
-       "goi_y": "sân bay"
+        "hộ chiếu",
+        "chuyến bay",
+        "rời đi",
+        "vé"
+       ]
       },
       {
-       "id": "b16-p1-q10",
+       "id": "b16-p1-q6",
+       "loai": "chon_tu",
+       "hoi": "sân bay",
+       "dung": "airport",
+       "chon": [
+        "ticket",
+        "map",
+        "suitcase",
+        "airport"
+       ]
+      },
+      {
+       "id": "b16-p1-q7",
+       "loai": "chon_nghia",
+       "hoi": "flight",
+       "dung": "chuyến bay",
+       "chon": [
+        "chuyến bay",
+        "vali",
+        "hộ chiếu",
+        "phòng"
+       ]
+      },
+      {
+       "id": "b16-p1-q8",
        "loai": "nghe_go",
        "doc": "I'd like to check in, please.",
        "dung": "I'd like to check in, please."
       },
       {
-       "id": "b16-p1-q11",
-       "loai": "nghe_chon",
-       "doc": "I'd like to check in, please.",
-       "dung": "I'd like to check in, please.",
+       "id": "b16-p1-q9",
+       "loai": "chon_nghia",
+       "hoi": "passport",
+       "dung": "hộ chiếu",
        "chon": [
-        "Could I have a late check-out?",
-        "What time is breakfast?",
-        "I'd like to check in, please."
+        "tầng",
+        "hành lý",
+        "hộ chiếu",
+        "cửa ra máy bay"
+       ]
+      },
+      {
+       "id": "b16-p1-q10",
+       "loai": "dien_trong",
+       "cau": "I am at the ___.",
+       "dung": "airport",
+       "chon": [
+        "twelve",
+        "reservation",
+        "board",
+        "airport"
+       ],
+       "goi_y": "sân bay"
+      },
+      {
+       "id": "b16-p1-q11",
+       "loai": "xep_cau",
+       "nghia": "Bạn có hành lý ký gửi không?",
+       "dung": "Do you have any luggage to check?",
+       "chu": [
+        "check?",
+        "any",
+        "fifth",
+        "Do",
+        "you",
+        "luggage",
+        "have",
+        "conditioner",
+        "to"
        ]
       },
       {
        "id": "b16-p1-q12",
-       "loai": "chon_nghia",
-       "hoi": "flight",
-       "dung": "chuyến bay",
-       "chon": [
-        "máy điều hòa",
-        "phòng",
-        "dưới tên",
-        "chuyến bay"
+       "loai": "ghep_cap",
+       "cap": [
+        [
+         "airport",
+         "sân bay"
+        ],
+        [
+         "flight",
+         "chuyến bay"
+        ],
+        [
+         "ticket",
+         "vé"
+        ],
+        [
+         "pass",
+         "thẻ"
+        ],
+        [
+         "passport",
+         "hộ chiếu"
+        ]
        ]
       },
       {
@@ -14627,10 +14795,10 @@
        "hoi": "vali",
        "dung": "suitcase",
        "chon": [
-        "floor",
-        "luggage",
+        "trip",
+        "taxi",
         "suitcase",
-        "gate"
+        "twelve"
        ]
       },
       {
@@ -14640,28 +14808,13 @@
       },
       {
        "id": "b16-p1-q15",
-       "loai": "ghep_cap",
-       "cap": [
-        [
-         "ticket",
-         "vé"
-        ],
-        [
-         "gate",
-         "cửa ra máy bay"
-        ],
-        [
-         "flight",
-         "chuyến bay"
-        ],
-        [
-         "under",
-         "dưới tên"
-        ],
-        [
-         "airport",
-         "sân bay"
-        ]
+       "loai": "nghe_chon",
+       "doc": "I'd like to check in, please.",
+       "dung": "I'd like to check in, please.",
+       "chon": [
+        "I'd like to check in, please.",
+        "I have a reservation under the name Nguyen.",
+        "Do you have any luggage to check?"
        ]
       }
      ]
@@ -14676,9 +14829,9 @@
        "hoi": "room",
        "dung": "phòng",
        "chon": [
-        "máy điều hòa",
-        "lối ra",
-        "đặt chỗ",
+        "chuyến đi",
+        "đến nơi",
+        "vé",
         "phòng"
        ]
       },
@@ -14694,10 +14847,10 @@
        "hoi": "suitcase",
        "dung": "vali",
        "chon": [
-        "vali",
-        "thứ năm",
-        "máy điều hòa",
-        "lên máy bay"
+        "không khí",
+        "thẻ",
+        "lối ra",
+        "vali"
        ]
       },
       {
@@ -14711,10 +14864,10 @@
        "hoi": "reservation",
        "dung": "đặt chỗ",
        "chon": [
-        "phòng",
-        "đường",
+        "vé",
+        "không khí",
         "đặt chỗ",
-        "mười hai"
+        "sân bay"
        ]
       },
       {
@@ -14723,10 +14876,10 @@
        "cau": "Where is my ___?",
        "dung": "luggage",
        "chon": [
+        "ticket",
+        "fifth",
         "luggage",
-        "room",
-        "taxi",
-        "exit"
+        "twelve"
        ],
        "goi_y": "hành lý"
       },
@@ -14736,10 +14889,10 @@
        "hoi": "luggage",
        "dung": "hành lý",
        "chon": [
-        "mười hai",
         "hành lý",
-        "lối ra",
-        "trả phòng"
+        "chuyến đi",
+        "máy điều hòa",
+        "đặt chỗ"
        ]
       },
       {
@@ -14775,10 +14928,10 @@
        "hoi": "passport",
        "dung": "hộ chiếu",
        "chon": [
-        "hộ chiếu",
-        "xe taxi",
         "trả phòng",
-        "sân bay"
+        "sân bay",
+        "rời đi",
+        "hộ chiếu"
        ]
       },
       {
@@ -14787,10 +14940,10 @@
        "cau": "I have a ___.",
        "dung": "reservation",
        "chon": [
-        "leave",
-        "trip",
-        "fifth",
-        "reservation"
+        "ticket",
+        "passport",
+        "reservation",
+        "gate"
        ],
        "goi_y": "đặt chỗ"
       },
@@ -14826,8 +14979,8 @@
        "doc": "Excuse me, where is gate twelve?",
        "dung": "Excuse me, where is gate twelve?",
        "chon": [
-        "Could I have a late check-out?",
         "Excuse me, where is gate twelve?",
+        "Could I have a late check-out?",
         "I'd like to check in, please."
        ]
       },
@@ -14837,10 +14990,10 @@
        "hoi": "hộ chiếu",
        "dung": "passport",
        "chon": [
-        "exit",
+        "board",
         "passport",
-        "trip",
-        "arrive"
+        "twelve",
+        "suitcase"
        ]
       }
      ]
@@ -14857,8 +15010,8 @@
        "chon": [
         "bản đồ",
         "tầng",
-        "lên máy bay",
-        "không khí"
+        "dưới (under the name: dưới tên)",
+        "trả phòng"
        ]
       },
       {
@@ -14867,9 +15020,9 @@
        "doc": "I have a reservation under the name Nguyen.",
        "dung": "I have a reservation under the name Nguyen.",
        "chon": [
-        "I have a reservation under the name Nguyen.",
-        "What time will the flight leave?",
-        "The air conditioner doesn't work."
+        "Could I have a late check-out?",
+        "Excuse me, where is gate twelve?",
+        "I have a reservation under the name Nguyen."
        ]
       },
       {
@@ -14937,9 +15090,9 @@
        "doc": "What time is breakfast?",
        "dung": "What time is breakfast?",
        "chon": [
-        "Here you are",
-        "Thank you. Your room is on the fifth floor.",
-        "What time is breakfast?"
+        "Excuse me, where is gate twelve?",
+        "What time is breakfast?",
+        "Yes, one suitcase."
        ]
       },
       {
@@ -14961,11 +15114,11 @@
        "dung": "What time is breakfast?",
        "chu": [
         "What",
-        "under",
         "time",
-        "breakfast?",
+        "luggage",
         "is",
-        "pass"
+        "breakfast?",
+        "arrive"
        ]
       },
       {
@@ -15039,168 +15192,169 @@
       {
        "id": "b16-p4-q1",
        "loai": "chon_nghia",
-       "hoi": "leave",
-       "dung": "rời đi",
+       "hoi": "suitcase",
+       "dung": "vali",
        "chon": [
-        "rời đi",
-        "xe taxi",
-        "đường",
-        "vé"
+        "tầng",
+        "thứ năm",
+        "hộ chiếu",
+        "vali"
        ]
       },
       {
        "id": "b16-p4-q2",
-       "loai": "noi_theo",
-       "cau": "Hi, I have a reservation for two nights."
+       "loai": "dien_trong",
+       "cau": "We ___ at six.",
+       "dung": "leave",
+       "chon": [
+        "floor",
+        "leave",
+        "fifth",
+        "room"
+       ],
+       "goi_y": "rời đi"
       },
       {
        "id": "b16-p4-q3",
        "loai": "chon_nghia",
-       "hoi": "trip",
-       "dung": "chuyến đi",
+       "hoi": "arrive",
+       "dung": "đến nơi",
        "chon": [
-        "phòng",
-        "vali",
-        "không khí",
-        "chuyến đi"
+        "đến nơi",
+        "thẻ",
+        "mười hai",
+        "trả phòng"
        ]
       },
       {
        "id": "b16-p4-q4",
-       "loai": "chon_tu",
-       "hoi": "chuyến đi",
-       "dung": "trip",
-       "chon": [
-        "twelve",
-        "check-out",
-        "taxi",
-        "trip"
-       ]
+       "loai": "nghe_go",
+       "doc": "May I see your passport, please?",
+       "dung": "May I see your passport, please?"
       },
       {
        "id": "b16-p4-q5",
        "loai": "chon_nghia",
-       "hoi": "arrive",
-       "dung": "đến nơi",
+       "hoi": "leave",
+       "dung": "rời đi",
        "chon": [
-        "vé",
-        "hành lý",
-        "thẻ",
-        "đến nơi"
+        "dưới (under the name: dưới tên)",
+        "rời đi",
+        "đường",
+        "thẻ"
        ]
       },
       {
        "id": "b16-p4-q6",
-       "loai": "nghe_go",
-       "doc": "Good evening. How can I help you?",
-       "dung": "Good evening. How can I help you?"
-      },
-      {
-       "id": "b16-p4-q7",
-       "loai": "chon_nghia",
-       "hoi": "suitcase",
-       "dung": "vali",
-       "chon": [
-        "vali",
-        "xe taxi",
-        "đường",
-        "dưới tên"
-       ]
-      },
-      {
-       "id": "b16-p4-q8",
        "loai": "nghe_chon",
        "doc": "Hi, I have a reservation for two nights.",
        "dung": "Hi, I have a reservation for two nights.",
        "chon": [
-        "Thank you. Your room is on the fifth floor.",
         "Here you are.",
+        "Good evening. How can I help you?",
         "Hi, I have a reservation for two nights."
        ]
       },
       {
-       "id": "b16-p4-q9",
+       "id": "b16-p4-q7",
        "loai": "chon_nghia",
        "hoi": "pass",
        "dung": "thẻ",
        "chon": [
         "thẻ",
-        "vé",
-        "hành lý",
-        "lối ra"
+        "bản đồ",
+        "sân bay",
+        "máy điều hòa"
        ]
       },
       {
-       "id": "b16-p4-q10",
+       "id": "b16-p4-q8",
+       "loai": "noi_theo",
+       "cau": "Good evening. How can I help you?"
+      },
+      {
+       "id": "b16-p4-q9",
        "loai": "dien_trong",
        "cau": "It was a great ___.",
        "dung": "trip",
        "chon": [
+        "pass",
         "under",
-        "way",
-        "twelve",
+        "map",
         "trip"
        ],
        "goi_y": "chuyến đi"
       },
       {
+       "id": "b16-p4-q10",
+       "loai": "chon_nghia",
+       "hoi": "trip",
+       "dung": "chuyến đi",
+       "chon": [
+        "phòng",
+        "không khí",
+        "đường",
+        "chuyến đi"
+       ]
+      },
+      {
        "id": "b16-p4-q11",
-       "loai": "noi_theo",
-       "cau": "Good evening. How can I help you?"
+       "loai": "chon_tu",
+       "hoi": "thẻ",
+       "dung": "pass",
+       "chon": [
+        "pass",
+        "ticket",
+        "luggage",
+        "exit"
+       ]
       },
       {
        "id": "b16-p4-q12",
+       "loai": "nghe_go",
+       "doc": "Good evening. How can I help you?",
+       "dung": "Good evening. How can I help you?"
+      },
+      {
+       "id": "b16-p4-q13",
+       "loai": "nghe_chon",
+       "doc": "Good evening. How can I help you?",
+       "dung": "Good evening. How can I help you?",
+       "chon": [
+        "Good evening. How can I help you?",
+        "Thank you. Your room is on the fifth floor.",
+        "Hi, I have a reservation for two nights."
+       ]
+      },
+      {
+       "id": "b16-p4-q14",
+       "loai": "noi_theo",
+       "cau": "Hi, I have a reservation for two nights."
+      },
+      {
+       "id": "b16-p4-q15",
        "loai": "ghep_cap",
        "cap": [
         [
-         "fifth",
-         "thứ năm"
+         "leave",
+         "rời đi"
         ],
         [
-         "trip",
-         "chuyến đi"
+         "twelve",
+         "mười hai"
         ],
         [
          "arrive",
          "đến nơi"
         ],
         [
-         "exit",
-         "lối ra"
+         "pass",
+         "thẻ"
         ],
         [
-         "leave",
-         "rời đi"
+         "trip",
+         "chuyến đi"
         ]
-       ]
-      },
-      {
-       "id": "b16-p4-q13",
-       "loai": "chon_tu",
-       "hoi": "thẻ",
-       "dung": "pass",
-       "chon": [
-        "pass",
-        "flight",
-        "way",
-        "luggage"
-       ]
-      },
-      {
-       "id": "b16-p4-q14",
-       "loai": "nghe_go",
-       "doc": "May I see your passport, please?",
-       "dung": "May I see your passport, please?"
-      },
-      {
-       "id": "b16-p4-q15",
-       "loai": "nghe_chon",
-       "doc": "Good evening. How can I help you?",
-       "dung": "Good evening. How can I help you?",
-       "chon": [
-        "Good evening. How can I help you?",
-        "Here you are",
-        "Hi, I have a reservation for two nights."
        ]
       }
      ]
@@ -16290,7 +16444,7 @@
      "tu": "log",
      "hang": 2226,
      "nhom": "2800 từ NGSL",
-     "nghia": "đăng nhập",
+     "nghia": "ghi lại (log in: đăng nhập)",
      "cau": "I can't log in to my account."
     },
     {
@@ -16344,13 +16498,38 @@
        "dung": "tin nhắn",
        "chon": [
         "tin nhắn",
-        "phần mềm",
-        "trang",
-        "đăng bài"
+        "trực tuyến",
+        "quên",
+        "mạng không dây"
        ]
       },
       {
        "id": "b18-p1-q4",
+       "loai": "dien_trong",
+       "cau": "The ___ is slow.",
+       "dung": "internet",
+       "chon": [
+        "software",
+        "internet",
+        "link",
+        "battery"
+       ],
+       "goi_y": "mạng"
+      },
+      {
+       "id": "b18-p1-q5",
+       "loai": "chon_nghia",
+       "hoi": "link",
+       "dung": "liên kết",
+       "chon": [
+        "mạng không dây",
+        "pin",
+        "trực tuyến",
+        "liên kết"
+       ]
+      },
+      {
+       "id": "b18-p1-q6",
        "loai": "chon_tu",
        "hoi": "điện thoại",
        "dung": "phone",
@@ -16362,7 +16541,45 @@
        ]
       },
       {
-       "id": "b18-p1-q5",
+       "id": "b18-p1-q7",
+       "loai": "chon_nghia",
+       "hoi": "internet",
+       "dung": "mạng",
+       "chon": [
+        "video",
+        "mạng",
+        "ứng dụng",
+        "pin"
+       ]
+      },
+      {
+       "id": "b18-p1-q8",
+       "loai": "ghep_cap",
+       "cap": [
+        [
+         "message",
+         "tin nhắn"
+        ],
+        [
+         "forget",
+         "quên"
+        ],
+        [
+         "internet",
+         "mạng"
+        ],
+        [
+         "phone",
+         "điện thoại"
+        ],
+        [
+         "app",
+         "ứng dụng"
+        ]
+       ]
+      },
+      {
+       "id": "b18-p1-q9",
        "loai": "chon_nghia",
        "hoi": "phone",
        "dung": "điện thoại",
@@ -16374,7 +16591,7 @@
        ]
       },
       {
-       "id": "b18-p1-q6",
+       "id": "b18-p1-q10",
        "loai": "dien_trong",
        "cau": "My ___ is new.",
        "dung": "phone",
@@ -16387,19 +16604,12 @@
        "goi_y": "điện thoại"
       },
       {
-       "id": "b18-p1-q7",
-       "loai": "chon_nghia",
-       "hoi": "link",
-       "dung": "liên kết",
-       "chon": [
-        "mạng không dây",
-        "pin",
-        "trực tuyến",
-        "liên kết"
-       ]
+       "id": "b18-p1-q11",
+       "loai": "noi_theo",
+       "cau": "I post a photo every day."
       },
       {
-       "id": "b18-p1-q8",
+       "id": "b18-p1-q12",
        "loai": "chon_tu",
        "hoi": "bình luận",
        "dung": "comment",
@@ -16411,77 +16621,10 @@
        ]
       },
       {
-       "id": "b18-p1-q9",
-       "loai": "chon_nghia",
-       "hoi": "internet",
-       "dung": "mạng",
-       "chon": [
-        "video",
-        "mạng",
-        "ứng dụng",
-        "pin"
-       ]
-      },
-      {
-       "id": "b18-p1-q10",
-       "loai": "dien_trong",
-       "cau": "The ___ is slow.",
-       "dung": "internet",
-       "chon": [
-        "post",
-        "message",
-        "wi-fi",
-        "internet"
-       ],
-       "goi_y": "mạng"
-      },
-      {
-       "id": "b18-p1-q11",
-       "loai": "xep_cau",
-       "nghia": "Mỗi ngày tôi đăng một bức ảnh.",
-       "dung": "I post a photo every day.",
-       "chu": [
-        "day.",
-        "post",
-        "every",
-        "video",
-        "password",
-        "photo",
-        "a",
-        "I"
-       ]
-      },
-      {
-       "id": "b18-p1-q12",
+       "id": "b18-p1-q13",
        "loai": "nghe_go",
        "doc": "I post a photo every day.",
        "dung": "I post a photo every day."
-      },
-      {
-       "id": "b18-p1-q13",
-       "loai": "ghep_cap",
-       "cap": [
-        [
-         "message",
-         "tin nhắn"
-        ],
-        [
-         "app",
-         "ứng dụng"
-        ],
-        [
-         "internet",
-         "mạng"
-        ],
-        [
-         "wi-fi",
-         "mạng không dây"
-        ],
-        [
-         "phone",
-         "điện thoại"
-        ]
-       ]
       },
       {
        "id": "b18-p1-q14",
@@ -16496,8 +16639,19 @@
       },
       {
        "id": "b18-p1-q15",
-       "loai": "noi_theo",
-       "cau": "I post a photo every day."
+       "loai": "xep_cau",
+       "nghia": "Mỗi ngày tôi đăng một bức ảnh.",
+       "dung": "I post a photo every day.",
+       "chu": [
+        "day.",
+        "post",
+        "every",
+        "video",
+        "password",
+        "photo",
+        "a",
+        "I"
+       ]
       }
      ]
     },
@@ -16646,7 +16800,7 @@
         ],
         [
          "log",
-         "đăng nhập"
+         "ghi lại (log in: đăng nhập)"
         ],
         [
          "share",
@@ -16680,6 +16834,9 @@
         "Wi-Fi?",
         "page",
         "the"
+       ],
+       "dung_khac": [
+        "Could you help me connect to Wi-Fi?"
        ]
       },
       {
@@ -16696,30 +16853,6 @@
       {
        "id": "b18-p3-q1",
        "loai": "chon_nghia",
-       "hoi": "online",
-       "dung": "trực tuyến",
-       "chon": [
-        "mạng",
-        "nhấp",
-        "mật khẩu",
-        "trực tuyến"
-       ]
-      },
-      {
-       "id": "b18-p3-q2",
-       "loai": "chon_tu",
-       "hoi": "kết nối",
-       "dung": "connect",
-       "chon": [
-        "follow",
-        "app",
-        "connect",
-        "internet"
-       ]
-      },
-      {
-       "id": "b18-p3-q3",
-       "loai": "chon_nghia",
        "hoi": "connect",
        "dung": "kết nối",
        "chon": [
@@ -16730,12 +16863,33 @@
        ]
       },
       {
-       "id": "b18-p3-q4",
-       "loai": "noi_theo",
-       "cau": "Send me a message."
+       "id": "b18-p3-q2",
+       "loai": "xep_cau",
+       "nghia": "Nhắn tin cho tôi.",
+       "dung": "Send me a message.",
+       "chu": [
+        "photo",
+        "Send",
+        "me",
+        "message.",
+        "a",
+        "connect"
+       ]
       },
       {
-       "id": "b18-p3-q5",
+       "id": "b18-p3-q3",
+       "loai": "chon_nghia",
+       "hoi": "follow",
+       "dung": "theo dõi",
+       "chon": [
+        "chia sẻ",
+        "tài khoản",
+        "theo dõi",
+        "ảnh"
+       ]
+      },
+      {
+       "id": "b18-p3-q4",
        "loai": "dien_trong",
        "cau": "___ our page.",
        "dung": "Follow",
@@ -16748,42 +16902,36 @@
        "goi_y": "theo dõi"
       },
       {
-       "id": "b18-p3-q6",
+       "id": "b18-p3-q5",
        "loai": "chon_nghia",
-       "hoi": "post",
-       "dung": "đăng bài",
+       "hoi": "online",
+       "dung": "trực tuyến",
        "chon": [
-        "tài khoản",
-        "tin nhắn",
-        "đăng bài",
-        "liên kết"
+        "mạng",
+        "nhấp",
+        "mật khẩu",
+        "trực tuyến"
+       ]
+      },
+      {
+       "id": "b18-p3-q6",
+       "loai": "nghe_chon",
+       "doc": "Check out our new page!",
+       "dung": "Check out our new page!",
+       "chon": [
+        "Check out our new page!",
+        "Maybe. I don't remember it.",
+        "I can't log in to my account."
        ]
       },
       {
        "id": "b18-p3-q7",
-       "loai": "nghe_chon",
+       "loai": "nghe_go",
        "doc": "Send me a message.",
-       "dung": "Send me a message.",
-       "chon": [
-        "Send me a message.",
-        "Click 'Forgot password' and check your email.",
-        "Did you forget your password?"
-       ]
+       "dung": "Send me a message."
       },
       {
        "id": "b18-p3-q8",
-       "loai": "chon_tu",
-       "hoi": "đăng bài",
-       "dung": "post",
-       "chon": [
-        "post",
-        "share",
-        "photo",
-        "app"
-       ]
-      },
-      {
-       "id": "b18-p3-q9",
        "loai": "xep_cau",
        "nghia": "Xem trang mới của chúng tôi nhé!",
        "dung": "Check out our new page!",
@@ -16798,64 +16946,9 @@
        ]
       },
       {
-       "id": "b18-p3-q10",
-       "loai": "noi_theo",
-       "cau": "Check out our new page!"
-      },
-      {
-       "id": "b18-p3-q11",
-       "loai": "dien_trong",
-       "cau": "I ___ every morning.",
-       "dung": "post",
-       "chon": [
-        "update",
-        "wi-fi",
-        "post",
-        "link"
-       ],
-       "goi_y": "đăng bài"
-      },
-      {
-       "id": "b18-p3-q12",
-       "loai": "chon_nghia",
-       "hoi": "follow",
-       "dung": "theo dõi",
-       "chon": [
-        "chia sẻ",
-        "tài khoản",
-        "theo dõi",
-        "ảnh"
-       ]
-      },
-      {
-       "id": "b18-p3-q13",
-       "loai": "nghe_chon",
-       "doc": "Check out our new page!",
-       "dung": "Check out our new page!",
-       "chon": [
-        "Check out our new page!",
-        "Maybe. I don't remember it.",
-        "I can't log in to my account."
-       ]
-      },
-      {
-       "id": "b18-p3-q14",
-       "loai": "nghe_go",
-       "doc": "Check out our new page!",
-       "dung": "Check out our new page!"
-      },
-      {
-       "id": "b18-p3-q15",
+       "id": "b18-p3-q9",
        "loai": "ghep_cap",
        "cap": [
-        [
-         "click",
-         "nhấp"
-        ],
-        [
-         "forget",
-         "quên"
-        ],
         [
          "post",
          "đăng bài"
@@ -16865,10 +16958,77 @@
          "theo dõi"
         ],
         [
+         "connect",
+         "kết nối"
+        ],
+        [
+         "app",
+         "ứng dụng"
+        ],
+        [
          "online",
          "trực tuyến"
         ]
        ]
+      },
+      {
+       "id": "b18-p3-q10",
+       "loai": "dien_trong",
+       "cau": "I ___ every morning.",
+       "dung": "post",
+       "chon": [
+        "comment",
+        "battery",
+        "post",
+        "forget"
+       ],
+       "goi_y": "đăng bài"
+      },
+      {
+       "id": "b18-p3-q11",
+       "loai": "noi_theo",
+       "cau": "Check out our new page!"
+      },
+      {
+       "id": "b18-p3-q12",
+       "loai": "chon_nghia",
+       "hoi": "post",
+       "dung": "đăng bài",
+       "chon": [
+        "tài khoản",
+        "tin nhắn",
+        "theo dõi",
+        "đăng bài"
+       ]
+      },
+      {
+       "id": "b18-p3-q13",
+       "loai": "nghe_chon",
+       "doc": "Send me a message.",
+       "dung": "Send me a message.",
+       "chon": [
+        "Send me a message.",
+        "Click 'Forgot password' and check your email.",
+        "Did you forget your password?"
+       ]
+      },
+      {
+       "id": "b18-p3-q14",
+       "loai": "chon_tu",
+       "hoi": "kết nối",
+       "dung": "connect",
+       "chon": [
+        "follow",
+        "app",
+        "connect",
+        "internet"
+       ]
+      },
+      {
+       "id": "b18-p3-q15",
+       "loai": "nghe_go",
+       "doc": "Check out our new page!",
+       "dung": "Check out our new page!"
       }
      ]
     },
@@ -16885,7 +17045,7 @@
         "mật khẩu",
         "trang",
         "mạng không dây",
-        "đăng nhập"
+        "ghi lại (log in: đăng nhập)"
        ]
       },
       {
@@ -17016,7 +17176,7 @@
         ],
         [
          "log",
-         "đăng nhập"
+         "ghi lại (log in: đăng nhập)"
         ],
         [
          "wi-fi",
@@ -18991,178 +19151,188 @@
       {
        "id": "b21-p1-q1",
        "loai": "chon_nghia",
-       "hoi": "pay",
-       "dung": "trả tiền",
+       "hoi": "payment",
+       "dung": "khoản thanh toán",
        "chon": [
-        "vẫn",
-        "lời nhắc",
-        "trả tiền",
-        "khoản thanh toán"
+        "khoản thanh toán",
+        "chi phí",
+        "tiền",
+        "biên lai"
        ]
       },
       {
        "id": "b21-p1-q2",
-       "loai": "chon_tu",
-       "hoi": "tín dụng",
-       "dung": "credit",
+       "loai": "dien_trong",
+       "cau": "I need more ___.",
+       "dung": "money",
        "chon": [
-        "credit",
-        "receipt",
-        "reminder",
-        "save"
-       ]
+        "payment",
+        "spend",
+        "money",
+        "friendly"
+       ],
+       "goi_y": "tiền"
       },
       {
        "id": "b21-p1-q3",
        "loai": "chon_nghia",
-       "hoi": "cash",
-       "dung": "tiền mặt",
+       "hoi": "credit",
+       "dung": "tín dụng",
        "chon": [
-        "vẫn",
-        "vừa mới",
-        "khoản thanh toán",
-        "tiền mặt"
-       ]
-      },
-      {
-       "id": "b21-p1-q4",
-       "loai": "noi_theo",
-       "cau": "credit card"
-      },
-      {
-       "id": "b21-p1-q5",
-       "loai": "chon_nghia",
-       "hoi": "money",
-       "dung": "tiền",
-       "chon": [
-        "tiền",
         "thẻ",
-        "vẫn",
+        "chưa thanh toán",
+        "tiêu",
         "tín dụng"
        ]
       },
       {
-       "id": "b21-p1-q6",
-       "loai": "nghe_chon",
-       "doc": "bank account",
-       "dung": "bank account",
-       "chon": [
-        "Do you give a receipt?",
-        "Please send the payment by Friday.",
-        "bank account"
-       ]
-      },
-      {
-       "id": "b21-p1-q7",
-       "loai": "chon_nghia",
-       "hoi": "credit",
-       "dung": "tín dụng",
-       "chon": [
-        "tiết kiệm",
-        "tín dụng",
-        "chưa thanh toán",
-        "chi phí"
-       ]
-      },
-      {
-       "id": "b21-p1-q8",
+       "id": "b21-p1-q4",
        "loai": "chon_tu",
        "hoi": "trả tiền",
        "dung": "pay",
        "chon": [
-        "unpaid",
         "pay",
-        "payment",
-        "tax"
+        "save",
+        "reminder",
+        "card"
        ]
       },
       {
-       "id": "b21-p1-q9",
-       "loai": "nghe_go",
-       "doc": "bank account",
-       "dung": "bank account"
+       "id": "b21-p1-q5",
+       "loai": "chon_nghia",
+       "hoi": "pay",
+       "dung": "trả tiền",
+       "chon": [
+        "tiết kiệm",
+        "ngân hàng",
+        "trả tiền",
+        "thẻ"
+       ]
       },
       {
-       "id": "b21-p1-q10",
-       "loai": "noi_theo",
-       "cau": "bank account"
-      },
-      {
-       "id": "b21-p1-q11",
+       "id": "b21-p1-q6",
        "loai": "dien_trong",
        "cau": "I will ___ today.",
        "dung": "pay",
        "chon": [
-        "cash",
-        "payment",
-        "pay",
-        "bank"
+        "card",
+        "bill",
+        "spend",
+        "pay"
        ],
        "goi_y": "trả tiền"
       },
       {
-       "id": "b21-p1-q12",
+       "id": "b21-p1-q7",
        "loai": "chon_nghia",
-       "hoi": "payment",
-       "dung": "khoản thanh toán",
+       "hoi": "cash",
+       "dung": "tiền mặt",
        "chon": [
-        "ngân hàng",
         "lời nhắc",
-        "vừa mới",
-        "khoản thanh toán"
+        "tiền mặt",
+        "tín dụng",
+        "vẫn"
        ]
       },
       {
-       "id": "b21-p1-q13",
-       "loai": "nghe_chon",
-       "doc": "credit card",
-       "dung": "credit card",
+       "id": "b21-p1-q8",
+       "loai": "noi_theo",
+       "cau": "Can I pay by card?"
+      },
+      {
+       "id": "b21-p1-q9",
+       "loai": "chon_nghia",
+       "hoi": "money",
+       "dung": "tiền",
        "chon": [
-        "credit card",
-        "This is a friendly reminder that the invoice is still unpaid.",
-        "Can I pay by card?"
+        "chưa thanh toán",
+        "tiền",
+        "khoản thanh toán",
+        "thân thiện"
        ]
       },
       {
-       "id": "b21-p1-q14",
+       "id": "b21-p1-q10",
        "loai": "xep_cau",
        "nghia": "Tôi trả bằng thẻ được không?",
        "dung": "Can I pay by card?",
        "chu": [
-        "Can",
-        "bill",
         "by",
-        "still",
+        "tax",
+        "payment",
         "I",
         "card?",
-        "pay"
+        "pay",
+        "Can"
        ]
       },
       {
-       "id": "b21-p1-q15",
+       "id": "b21-p1-q11",
+       "loai": "chon_tu",
+       "hoi": "tín dụng",
+       "dung": "credit",
+       "chon": [
+        "tax",
+        "spend",
+        "credit",
+        "friendly"
+       ]
+      },
+      {
+       "id": "b21-p1-q12",
+       "loai": "nghe_go",
+       "doc": "Can I pay by card?",
+       "dung": "Can I pay by card?"
+      },
+      {
+       "id": "b21-p1-q13",
+       "loai": "nghe_chon",
+       "doc": "Can I pay by card?",
+       "dung": "Can I pay by card?",
+       "chon": [
+        "Can I pay by card?",
+        "This is a friendly reminder that the invoice is still unpaid.",
+        "I've just sent the money."
+       ]
+      },
+      {
+       "id": "b21-p1-q14",
        "loai": "ghep_cap",
        "cap": [
-        [
-         "payment",
-         "khoản thanh toán"
-        ],
-        [
-         "friendly",
-         "thân thiện"
-        ],
-        [
-         "money",
-         "tiền"
-        ],
         [
          "cash",
          "tiền mặt"
         ],
         [
+         "just",
+         "vừa mới"
+        ],
+        [
          "pay",
          "trả tiền"
+        ],
+        [
+         "still",
+         "vẫn"
+        ],
+        [
+         "money",
+         "tiền"
         ]
        ]
+      },
+      {
+       "id": "b21-p1-q15",
+       "loai": "dien_trong",
+       "cau": "We accept ___.",
+       "dung": "cash",
+       "chon": [
+        "receipt",
+        "cash",
+        "payment",
+        "pay"
+       ],
+       "goi_y": "tiền mặt"
       }
      ]
     },
@@ -19338,7 +19508,7 @@
        "doc": "We accept cash and bank transfer.",
        "dung": "We accept cash and bank transfer.",
        "chon": [
-        "I've just sent",
+        "Thank you. I'll check it now.",
         "How can I pay?",
         "We accept cash and bank transfer."
        ]
@@ -19367,8 +19537,8 @@
        "doc": "This is a friendly reminder that the invoice is still unpaid.",
        "dung": "This is a friendly reminder that the invoice is still unpaid.",
        "chon": [
-        "We accept cash and bank transfer.",
-        "How can I pay?",
+        "Do you give a receipt?",
+        "I think there is a mistake in the total.",
         "This is a friendly reminder that the invoice is still unpaid."
        ]
       },
@@ -19453,8 +19623,8 @@
        "doc": "I think there is a mistake in the total.",
        "dung": "I think there is a mistake in the total.",
        "chon": [
-        "I've just sent",
-        "I've just sent the money.",
+        "Thank you. I'll check it now.",
+        "Yes, I'll send it by email.",
         "I think there is a mistake in the total."
        ]
       },
@@ -19554,125 +19724,115 @@
       {
        "id": "b21-p4-q1",
        "loai": "chon_nghia",
-       "hoi": "save",
-       "dung": "tiết kiệm",
+       "hoi": "reminder",
+       "dung": "lời nhắc",
        "chon": [
+        "thân thiện",
         "lời nhắc",
-        "chưa thanh toán",
         "tiết kiệm",
-        "trả tiền"
+        "thẻ"
        ]
       },
       {
        "id": "b21-p4-q2",
-       "loai": "chon_tu",
-       "hoi": "lời nhắc",
-       "dung": "reminder",
-       "chon": [
-        "still",
-        "cash",
-        "unpaid",
-        "reminder"
-       ]
-      },
-      {
-       "id": "b21-p4-q3",
-       "loai": "chon_nghia",
-       "hoi": "spend",
-       "dung": "tiêu",
-       "chon": [
-        "thẻ",
-        "vừa mới",
-        "tiêu",
-        "thuế"
-       ]
-      },
-      {
-       "id": "b21-p4-q4",
-       "loai": "nghe_go",
-       "doc": "How can I pay?",
-       "dung": "How can I pay?"
-      },
-      {
-       "id": "b21-p4-q5",
-       "loai": "chon_nghia",
-       "hoi": "bill",
-       "dung": "hóa đơn, tiền",
-       "chon": [
-        "biên lai",
-        "hóa đơn, tiền",
-        "tiết kiệm",
-        "vẫn"
-       ]
-      },
-      {
-       "id": "b21-p4-q6",
        "loai": "dien_trong",
        "cau": "I want to ___ money.",
        "dung": "save",
        "chon": [
-        "still",
-        "payment",
         "cash",
+        "card",
+        "credit",
         "save"
        ],
        "goi_y": "tiết kiệm"
       },
       {
-       "id": "b21-p4-q7",
-       "loai": "noi_theo",
-       "cau": "How can I pay?"
-      },
-      {
-       "id": "b21-p4-q8",
-       "loai": "nghe_chon",
-       "doc": "How can I pay?",
-       "dung": "How can I pay?",
-       "chon": [
-        "Yes, I'll send it by email.",
-        "How can I pay?",
-        "I've just sent"
-       ]
-      },
-      {
-       "id": "b21-p4-q9",
+       "id": "b21-p4-q3",
        "loai": "chon_nghia",
-       "hoi": "reminder",
-       "dung": "lời nhắc",
+       "hoi": "save",
+       "dung": "tiết kiệm",
        "chon": [
-        "lời nhắc",
-        "tiền",
-        "vẫn",
-        "thân thiện"
+        "tiết kiệm",
+        "khoản thanh toán",
+        "tiêu",
+        "hóa đơn, tiền"
        ]
       },
       {
-       "id": "b21-p4-q10",
+       "id": "b21-p4-q4",
        "loai": "chon_tu",
        "hoi": "tiết kiệm",
        "dung": "save",
        "chon": [
-        "still",
-        "save",
-        "money",
-        "tax"
+        "pay",
+        "spend",
+        "cash",
+        "save"
        ]
       },
       {
-       "id": "b21-p4-q11",
+       "id": "b21-p4-q5",
+       "loai": "chon_nghia",
+       "hoi": "spend",
+       "dung": "tiêu",
+       "chon": [
+        "lời nhắc",
+        "ngân hàng",
+        "tín dụng",
+        "tiêu"
+       ]
+      },
+      {
+       "id": "b21-p4-q6",
+       "loai": "noi_theo",
+       "cau": "How can I pay?"
+      },
+      {
+       "id": "b21-p4-q7",
+       "loai": "chon_nghia",
+       "hoi": "bill",
+       "dung": "hóa đơn, tiền",
+       "chon": [
+        "vẫn",
+        "hóa đơn, tiền",
+        "tín dụng",
+        "ngân hàng"
+       ]
+      },
+      {
+       "id": "b21-p4-q8",
+       "loai": "nghe_go",
+       "doc": "How can I pay?",
+       "dung": "How can I pay?"
+      },
+      {
+       "id": "b21-p4-q9",
+       "loai": "dien_trong",
+       "cau": "Don't ___ too much.",
+       "dung": "spend",
+       "chon": [
+        "friendly",
+        "money",
+        "spend",
+        "save"
+       ],
+       "goi_y": "tiêu"
+      },
+      {
+       "id": "b21-p4-q10",
        "loai": "ghep_cap",
        "cap": [
+        [
+         "save",
+         "tiết kiệm"
+        ],
         [
          "payment",
          "khoản thanh toán"
         ],
         [
-         "just",
-         "vừa mới"
-        ],
-        [
-         "save",
-         "tiết kiệm"
+         "unpaid",
+         "chưa thanh toán"
         ],
         [
          "spend",
@@ -19685,23 +19845,39 @@
        ]
       },
       {
+       "id": "b21-p4-q11",
+       "loai": "chon_tu",
+       "hoi": "lời nhắc",
+       "dung": "reminder",
+       "chon": [
+        "reminder",
+        "money",
+        "still",
+        "friendly"
+       ]
+      },
+      {
        "id": "b21-p4-q12",
-       "loai": "nghe_go",
-       "doc": "You can pay by bank transfer.",
-       "dung": "You can pay by bank transfer."
+       "loai": "nghe_chon",
+       "doc": "How can I pay?",
+       "dung": "How can I pay?",
+       "chon": [
+        "How can I pay?",
+        "Can I pay by card?",
+        "Would you like a receipt?"
+       ]
       },
       {
        "id": "b21-p4-q13",
-       "loai": "dien_trong",
-       "cau": "Don't ___ too much.",
-       "dung": "spend",
+       "loai": "chon_nghia",
+       "hoi": "credit",
+       "dung": "tín dụng",
        "chon": [
-        "money",
-        "spend",
-        "receipt",
-        "still"
-       ],
-       "goi_y": "tiêu"
+        "ngân hàng",
+        "chưa thanh toán",
+        "tín dụng",
+        "vừa mới"
+       ]
       },
       {
        "id": "b21-p4-q14",
@@ -19710,14 +19886,9 @@
       },
       {
        "id": "b21-p4-q15",
-       "loai": "nghe_chon",
+       "loai": "nghe_go",
        "doc": "You can pay by bank transfer.",
-       "dung": "You can pay by bank transfer.",
-       "chon": [
-        "Thank you. I'll check it now.",
-        "You can pay by bank transfer.",
-        "I've just sent"
-       ]
+       "dung": "You can pay by bank transfer."
       }
      ]
     }
@@ -19916,123 +20087,32 @@
        "hoi": "menu",
        "dung": "thực đơn",
        "chon": [
-        "cơm, gạo",
-        "thực đơn",
-        "ly",
-        "sẵn sàng"
+        "ngọt",
+        "tươi",
+        "no",
+        "thực đơn"
        ]
       },
       {
        "id": "b22-p1-q2",
-       "loai": "nghe_chon",
-       "doc": "I'd like the chicken soup.",
-       "dung": "I'd like the chicken soup.",
-       "chon": [
-        "I'd like the chicken soup.",
-        "It's a little spicy, but delicious.",
-        "Just the bill"
-       ]
-      },
-      {
-       "id": "b22-p1-q3",
-       "loai": "chon_nghia",
-       "hoi": "order",
-       "dung": "gọi món",
-       "chon": [
-        "gọi món",
-        "ngọt",
-        "đồ uống",
-        "no"
-       ]
-      },
-      {
-       "id": "b22-p1-q4",
        "loai": "nghe_go",
        "doc": "Can I see the menu, please?",
        "dung": "Can I see the menu, please?"
       },
       {
-       "id": "b22-p1-q5",
+       "id": "b22-p1-q3",
        "loai": "chon_nghia",
        "hoi": "spicy",
        "dung": "cay",
        "chon": [
         "cay",
-        "gọi món",
-        "ngon",
-        "bánh mì kẹp"
-       ]
-      },
-      {
-       "id": "b22-p1-q6",
-       "loai": "chon_tu",
-       "hoi": "thực đơn",
-       "dung": "menu",
-       "chon": [
-        "menu",
-        "sandwich",
-        "fried",
-        "vegetable"
-       ]
-      },
-      {
-       "id": "b22-p1-q7",
-       "loai": "xep_cau",
-       "nghia": "Tôi muốn súp gà.",
-       "dung": "I'd like the chicken soup.",
-       "chu": [
-        "chicken",
-        "the",
-        "full",
-        "soup.",
-        "I'd",
-        "like",
-        "breakfast"
-       ]
-      },
-      {
-       "id": "b22-p1-q8",
-       "loai": "nghe_chon",
-       "doc": "Can I see the menu, please?",
-       "dung": "Can I see the menu, please?",
-       "chon": [
-        "Just the bill",
-        "I'm allergic to peanuts.",
-        "Can I see the menu, please?"
-       ]
-      },
-      {
-       "id": "b22-p1-q9",
-       "loai": "chon_nghia",
-       "hoi": "chicken",
-       "dung": "thịt gà",
-       "chon": [
-        "cơm, gạo",
         "đá",
-        "bánh mì kẹp",
-        "thịt gà"
+        "chiên",
+        "ly"
        ]
       },
       {
-       "id": "b22-p1-q10",
-       "loai": "nghe_go",
-       "doc": "I'd like the chicken soup.",
-       "dung": "I'd like the chicken soup."
-      },
-      {
-       "id": "b22-p1-q11",
-       "loai": "chon_tu",
-       "hoi": "thịt gà",
-       "dung": "chicken",
-       "chon": [
-        "chicken",
-        "fresh",
-        "sandwich",
-        "sweet"
-       ]
-      },
-      {
-       "id": "b22-p1-q12",
+       "id": "b22-p1-q4",
        "loai": "xep_cau",
        "nghia": "Cho tôi xem thực đơn.",
        "dung": "Can I see the menu, please?",
@@ -20048,7 +20128,61 @@
        ]
       },
       {
-       "id": "b22-p1-q13",
+       "id": "b22-p1-q5",
+       "loai": "chon_nghia",
+       "hoi": "peanut",
+       "dung": "đậu phộng",
+       "chon": [
+        "ít hơn",
+        "thịt gà",
+        "đậu phộng",
+        "bánh mì kẹp"
+       ]
+      },
+      {
+       "id": "b22-p1-q6",
+       "loai": "chon_tu",
+       "hoi": "thịt gà",
+       "dung": "chicken",
+       "chon": [
+        "full",
+        "menu",
+        "chicken",
+        "glass"
+       ]
+      },
+      {
+       "id": "b22-p1-q7",
+       "loai": "chon_nghia",
+       "hoi": "chicken",
+       "dung": "thịt gà",
+       "chon": [
+        "gợi ý",
+        "thịt gà",
+        "đậu phộng",
+        "cơm, gạo"
+       ]
+      },
+      {
+       "id": "b22-p1-q8",
+       "loai": "nghe_go",
+       "doc": "I'd like the chicken soup.",
+       "dung": "I'd like the chicken soup."
+      },
+      {
+       "id": "b22-p1-q9",
+       "loai": "chon_nghia",
+       "hoi": "order",
+       "dung": "gọi món",
+       "chon": [
+        "đậu phộng",
+        "gọi món",
+        "tươi",
+        "cay"
+       ]
+      },
+      {
+       "id": "b22-p1-q10",
        "loai": "ghep_cap",
        "cap": [
         [
@@ -20056,27 +20190,65 @@
          "cay"
         ],
         [
-         "menu",
-         "thực đơn"
+         "peanut",
+         "đậu phộng"
         ],
         [
-         "dessert",
-         "món tráng miệng"
-        ],
-        [
-         "ice",
-         "đá"
+         "less",
+         "ít hơn"
         ],
         [
          "order",
          "gọi món"
+        ],
+        [
+         "menu",
+         "thực đơn"
         ]
        ]
       },
       {
-       "id": "b22-p1-q14",
+       "id": "b22-p1-q11",
+       "loai": "xep_cau",
+       "nghia": "Tôi muốn súp gà.",
+       "dung": "I'd like the chicken soup.",
+       "chu": [
+        "chicken",
+        "the",
+        "full",
+        "soup.",
+        "I'd",
+        "like",
+        "breakfast"
+       ]
+      },
+      {
+       "id": "b22-p1-q12",
+       "loai": "chon_tu",
+       "hoi": "thực đơn",
+       "dung": "menu",
+       "chon": [
+        "sauce",
+        "menu",
+        "sandwich",
+        "ice"
+       ]
+      },
+      {
+       "id": "b22-p1-q13",
        "loai": "noi_theo",
        "cau": "Can I see the menu, please?"
+      },
+      {
+       "id": "b22-p1-q14",
+       "loai": "nghe_chon",
+       "doc": "Can I see the menu, please?",
+       "dung": "Can I see the menu, please?",
+       "chon": [
+        "It's a little spicy, but delicious.",
+        "I'm allergic to peanuts.",
+        "Can I see the menu, please?"
+       ]
       },
       {
        "id": "b22-p1-q15",
@@ -20086,8 +20258,8 @@
        "chon": [
         "meat",
         "menu",
-        "less",
-        "order"
+        "breakfast",
+        "sweet"
        ],
        "goi_y": "thực đơn"
       }
@@ -20103,34 +20275,33 @@
        "hoi": "fresh",
        "dung": "tươi",
        "chon": [
-        "chiên",
-        "thịt gà",
+        "nước sốt",
+        "đá",
         "tươi",
-        "ngọt"
+        "thịt"
        ]
       },
       {
        "id": "b22-p2-q2",
-       "loai": "chon_tu",
-       "hoi": "ngọt",
-       "dung": "sweet",
+       "loai": "nghe_chon",
+       "doc": "I'm allergic to peanuts.",
+       "dung": "I'm allergic to peanuts.",
        "chon": [
-        "ready",
-        "order",
-        "drink",
-        "sweet"
+        "Pho is a Vietnamese noodle soup with beef or chicken.",
+        "Can I see the menu, please?",
+        "I'm allergic to peanuts."
        ]
       },
       {
        "id": "b22-p2-q3",
        "loai": "chon_nghia",
-       "hoi": "sweet",
-       "dung": "ngọt",
+       "hoi": "chicken",
+       "dung": "thịt gà",
        "chon": [
-        "cay",
         "ngọt",
-        "thịt",
-        "gọi món"
+        "ngon",
+        "đá",
+        "thịt gà"
        ]
       },
       {
@@ -20139,9 +20310,9 @@
        "cau": "The fish is ___.",
        "dung": "fresh",
        "chon": [
-        "vegetable",
-        "sweet",
         "less",
+        "order",
+        "delicious",
         "fresh"
        ],
        "goi_y": "tươi"
@@ -20149,33 +20320,95 @@
       {
        "id": "b22-p2-q5",
        "loai": "chon_nghia",
-       "hoi": "peanut",
-       "dung": "đậu phộng",
+       "hoi": "delicious",
+       "dung": "ngon",
        "chon": [
-        "ngọt",
-        "đồ uống",
-        "đậu phộng",
-        "tươi"
+        "chiên",
+        "tươi",
+        "ngon",
+        "ly"
        ]
       },
       {
        "id": "b22-p2-q6",
-       "loai": "noi_theo",
-       "cau": "I don't eat spicy food."
+       "loai": "chon_tu",
+       "hoi": "đậu phộng",
+       "dung": "peanut",
+       "chon": [
+        "sweet",
+        "drink",
+        "peanut",
+        "fresh"
+       ]
       },
       {
        "id": "b22-p2-q7",
-       "loai": "nghe_chon",
-       "doc": "I'm allergic to peanuts.",
-       "dung": "I'm allergic to peanuts.",
+       "loai": "chon_nghia",
+       "hoi": "sweet",
+       "dung": "ngọt",
        "chon": [
-        "I'm allergic to peanuts.",
-        "I'd like the chicken soup.",
-        "Sure. Would you like dessert?"
+        "ngon",
+        "ly",
+        "ngọt",
+        "gọi món"
        ]
       },
       {
        "id": "b22-p2-q8",
+       "loai": "nghe_chon",
+       "doc": "I don't eat spicy food.",
+       "dung": "I don't eat spicy food.",
+       "chon": [
+        "I'm full, thank you.",
+        "I don't eat spicy food.",
+        "Banh mi is a sandwich with meat, vegetables, and sauce."
+       ]
+      },
+      {
+       "id": "b22-p2-q9",
+       "loai": "noi_theo",
+       "cau": "I don't eat spicy food."
+      },
+      {
+       "id": "b22-p2-q10",
+       "loai": "chon_nghia",
+       "hoi": "peanut",
+       "dung": "đậu phộng",
+       "chon": [
+        "ngọt",
+        "thịt",
+        "ly",
+        "đậu phộng"
+       ]
+      },
+      {
+       "id": "b22-p2-q11",
+       "loai": "ghep_cap",
+       "cap": [
+        [
+         "fresh",
+         "tươi"
+        ],
+        [
+         "sandwich",
+         "bánh mì kẹp"
+        ],
+        [
+         "sweet",
+         "ngọt"
+        ],
+        [
+         "delicious",
+         "ngon"
+        ],
+        [
+         "ready",
+         "sẵn sàng"
+        ]
+       ]
+      },
+      {
+       "id": "b22-p2-q12",
        "loai": "xep_cau",
        "nghia": "Tôi không ăn cay.",
        "dung": "I don't eat spicy food.",
@@ -20190,88 +20423,34 @@
        ]
       },
       {
-       "id": "b22-p2-q9",
-       "loai": "chon_tu",
-       "hoi": "đậu phộng",
-       "dung": "peanut",
+       "id": "b22-p2-q13",
+       "loai": "dien_trong",
+       "cau": "It's too ___.",
+       "dung": "sweet",
        "chon": [
-        "sandwich",
-        "peanut",
-        "less",
-        "recommend"
-       ]
+        "fried",
+        "spicy",
+        "sweet",
+        "vegetable"
+       ],
+       "goi_y": "ngọt"
       },
       {
-       "id": "b22-p2-q10",
+       "id": "b22-p2-q14",
        "loai": "nghe_go",
        "doc": "I don't eat spicy food.",
        "dung": "I don't eat spicy food."
       },
       {
-       "id": "b22-p2-q11",
-       "loai": "ghep_cap",
-       "cap": [
-        [
-         "fresh",
-         "tươi"
-        ],
-        [
-         "delicious",
-         "ngon"
-        ],
-        [
-         "sweet",
-         "ngọt"
-        ],
-        [
-         "meat",
-         "thịt"
-        ],
-        [
-         "full",
-         "no"
-        ]
-       ]
-      },
-      {
-       "id": "b22-p2-q12",
-       "loai": "dien_trong",
-       "cau": "It's too ___.",
+       "id": "b22-p2-q15",
+       "loai": "chon_tu",
+       "hoi": "ngọt",
        "dung": "sweet",
        "chon": [
-        "peanut",
-        "less",
-        "sweet",
-        "rice"
-       ],
-       "goi_y": "ngọt"
-      },
-      {
-       "id": "b22-p2-q13",
-       "loai": "chon_nghia",
-       "hoi": "delicious",
-       "dung": "ngon",
-       "chon": [
-        "bánh mì kẹp",
-        "bữa tối",
-        "tươi",
-        "ngon"
-       ]
-      },
-      {
-       "id": "b22-p2-q14",
-       "loai": "noi_theo",
-       "cau": "I'm allergic to peanuts."
-      },
-      {
-       "id": "b22-p2-q15",
-       "loai": "nghe_chon",
-       "doc": "I don't eat spicy food.",
-       "dung": "I don't eat spicy food.",
-       "chon": [
-        "I'm full, thank you.",
-        "I don't eat spicy food.",
-        "Banh mi is a sandwich with meat, vegetables, and sauce."
+        "spicy",
+        "fried",
+        "drink",
+        "sweet"
        ]
       }
      ]
@@ -20397,7 +20576,7 @@
        "doc": "Pho is a Vietnamese noodle soup with beef or chicken.",
        "dung": "Pho is a Vietnamese noodle soup with beef or chicken.",
        "chon": [
-        "I'd like the chicken soup.",
+        "No, thanks. Just the bill, please.",
         "What do you recommend?",
         "Pho is a Vietnamese noodle soup with beef or chicken."
        ]
@@ -20480,165 +20659,163 @@
       {
        "id": "b22-p4-q1",
        "loai": "chon_nghia",
-       "hoi": "vegetable",
-       "dung": "rau",
-       "chon": [
-        "đậu phộng",
-        "rau",
-        "bánh mì kẹp",
-        "cơm, gạo"
-       ]
-      },
-      {
-       "id": "b22-p4-q2",
-       "loai": "noi_theo",
-       "cau": "Yes, I'll have the fried rice."
-      },
-      {
-       "id": "b22-p4-q3",
-       "loai": "chon_nghia",
-       "hoi": "full",
-       "dung": "no",
-       "chon": [
-        "tươi",
-        "đậu phộng",
-        "no",
-        "bánh mì kẹp"
-       ]
-      },
-      {
-       "id": "b22-p4-q4",
-       "loai": "nghe_go",
-       "doc": "Are you ready to order?",
-       "dung": "Are you ready to order?"
-      },
-      {
-       "id": "b22-p4-q5",
-       "loai": "chon_nghia",
-       "hoi": "dinner",
-       "dung": "bữa tối",
-       "chon": [
-        "bánh mì kẹp",
-        "rau",
-        "đá",
-        "bữa tối"
-       ]
-      },
-      {
-       "id": "b22-p4-q6",
-       "loai": "chon_tu",
-       "hoi": "no",
-       "dung": "full",
-       "chon": [
-        "breakfast",
-        "meat",
-        "full",
-        "sandwich"
-       ]
-      },
-      {
-       "id": "b22-p4-q7",
-       "loai": "chon_nghia",
        "hoi": "rice",
        "dung": "cơm, gạo",
        "chon": [
         "món tráng miệng",
         "đá",
-        "ngon",
-        "cơm, gạo"
+        "cơm, gạo",
+        "ngon"
        ]
       },
       {
-       "id": "b22-p4-q8",
-       "loai": "dien_trong",
-       "cau": "___ is at eight.",
-       "dung": "Dinner",
-       "chon": [
-        "Delicious",
-        "Dinner",
-        "Fried",
-        "Order"
-       ],
-       "goi_y": "bữa tối"
-      },
-      {
-       "id": "b22-p4-q9",
-       "loai": "chon_nghia",
-       "hoi": "chicken",
-       "dung": "thịt gà",
-       "chon": [
-        "món tráng miệng",
-        "rau",
-        "ly",
-        "thịt gà"
-       ]
-      },
-      {
-       "id": "b22-p4-q10",
+       "id": "b22-p4-q2",
        "loai": "noi_theo",
        "cau": "Are you ready to order?"
       },
       {
+       "id": "b22-p4-q3",
+       "loai": "chon_nghia",
+       "hoi": "vegetable",
+       "dung": "rau",
+       "chon": [
+        "ngọt",
+        "gợi ý",
+        "rau",
+        "nước sốt"
+       ]
+      },
+      {
+       "id": "b22-p4-q4",
+       "loai": "chon_tu",
+       "hoi": "no",
+       "dung": "full",
+       "chon": [
+        "full",
+        "meat",
+        "drink",
+        "less"
+       ]
+      },
+      {
+       "id": "b22-p4-q5",
+       "loai": "chon_nghia",
+       "hoi": "full",
+       "dung": "no",
+       "chon": [
+        "đồ uống",
+        "no",
+        "đá",
+        "cơm, gạo"
+       ]
+      },
+      {
+       "id": "b22-p4-q6",
+       "loai": "nghe_go",
+       "doc": "Are you ready to order?",
+       "dung": "Are you ready to order?"
+      },
+      {
+       "id": "b22-p4-q7",
+       "loai": "chon_nghia",
+       "hoi": "chicken",
+       "dung": "thịt gà",
+       "chon": [
+        "bữa tối",
+        "nước sốt",
+        "thịt gà",
+        "sẵn sàng"
+       ]
+      },
+      {
+       "id": "b22-p4-q8",
+       "loai": "nghe_chon",
+       "doc": "Yes, I'll have the fried rice.",
+       "dung": "Yes, I'll have the fried rice.",
+       "chon": [
+        "Yes, I'll have the fried rice.",
+        "Anything to drink?",
+        "Sure. Would you like dessert?"
+       ]
+      },
+      {
+       "id": "b22-p4-q9",
+       "loai": "noi_theo",
+       "cau": "Yes, I'll have the fried rice."
+      },
+      {
+       "id": "b22-p4-q10",
+       "loai": "chon_tu",
+       "hoi": "bữa tối",
+       "dung": "dinner",
+       "chon": [
+        "vegetable",
+        "fresh",
+        "order",
+        "dinner"
+       ]
+      },
+      {
        "id": "b22-p4-q11",
+       "loai": "chon_nghia",
+       "hoi": "dinner",
+       "dung": "bữa tối",
+       "chon": [
+        "nước sốt",
+        "đậu phộng",
+        "bữa tối",
+        "ngọt"
+       ]
+      },
+      {
+       "id": "b22-p4-q12",
        "loai": "nghe_go",
        "doc": "Yes, I'll have the fried rice.",
        "dung": "Yes, I'll have the fried rice."
       },
       {
-       "id": "b22-p4-q12",
+       "id": "b22-p4-q13",
        "loai": "nghe_chon",
        "doc": "Are you ready to order?",
        "dung": "Are you ready to order?",
        "chon": [
+        "Banh mi is a sandwich with meat, vegetables, and sauce.",
         "Are you ready to order?",
-        "Pho is a Vietnamese noodle soup with beef or chicken.",
-        "Yes, I'll have the fried rice."
-       ]
-      },
-      {
-       "id": "b22-p4-q13",
-       "loai": "chon_tu",
-       "hoi": "bữa tối",
-       "dung": "dinner",
-       "chon": [
-        "chicken",
-        "glass",
-        "dessert",
-        "dinner"
+        "It's a little spicy, but delicious."
        ]
       },
       {
        "id": "b22-p4-q14",
        "loai": "dien_trong",
-       "cau": "I eat ___ every day.",
-       "dung": "rice",
+       "cau": "___ is at eight.",
+       "dung": "Dinner",
        "chon": [
-        "recommend",
-        "glass",
-        "less",
-        "rice"
+        "Peanut",
+        "Recommend",
+        "Fried",
+        "Dinner"
        ],
-       "goi_y": "cơm, gạo"
+       "goi_y": "bữa tối"
       },
       {
        "id": "b22-p4-q15",
        "loai": "ghep_cap",
        "cap": [
         [
+         "dinner",
+         "bữa tối"
+        ],
+        [
+         "fried",
+         "chiên"
+        ],
+        [
          "rice",
          "cơm, gạo"
         ],
         [
-         "ready",
-         "sẵn sàng"
-        ],
-        [
-         "meat",
-         "thịt"
-        ],
-        [
-         "dinner",
-         "bữa tối"
+         "sandwich",
+         "bánh mì kẹp"
         ],
         [
          "vegetable",
@@ -21828,43 +22005,6 @@
       {
        "id": "b24-p2-q1",
        "loai": "chon_nghia",
-       "hoi": "country",
-       "dung": "đất nước",
-       "chon": [
-        "đối tác",
-        "tự tin",
-        "đất nước",
-        "thành công"
-       ]
-      },
-      {
-       "id": "b24-p2-q2",
-       "loai": "chon_tu",
-       "hoi": "dịch vụ",
-       "dung": "service",
-       "chon": [
-        "confident",
-        "success",
-        "service",
-        "customer"
-       ]
-      },
-      {
-       "id": "b24-p2-q3",
-       "loai": "dien_trong",
-       "cau": "My ___ is simple.",
-       "dung": "goal",
-       "chon": [
-        "future",
-        "confident",
-        "improve",
-        "goal"
-       ],
-       "goi_y": "mục tiêu"
-      },
-      {
-       "id": "b24-p2-q4",
-       "loai": "chon_nghia",
        "hoi": "proud",
        "dung": "tự hào",
        "chon": [
@@ -21875,19 +22015,19 @@
        ]
       },
       {
-       "id": "b24-p2-q5",
+       "id": "b24-p2-q2",
        "loai": "chon_tu",
-       "hoi": "đất nước",
-       "dung": "country",
+       "hoi": "tự hào",
+       "dung": "proud",
        "chon": [
-        "future",
-        "improve",
-        "country",
-        "customer"
+        "review",
+        "success",
+        "proud",
+        "improve"
        ]
       },
       {
-       "id": "b24-p2-q6",
+       "id": "b24-p2-q3",
        "loai": "dien_trong",
        "cau": "We offer good ___.",
        "dung": "service",
@@ -21900,19 +22040,19 @@
        "goi_y": "dịch vụ"
       },
       {
-       "id": "b24-p2-q7",
+       "id": "b24-p2-q4",
        "loai": "chon_nghia",
-       "hoi": "goal",
-       "dung": "mục tiêu",
+       "hoi": "country",
+       "dung": "đất nước",
        "chon": [
-        "mục tiêu",
-        "kinh nghiệm",
-        "giới thiệu",
-        "cải thiện"
+        "đối tác",
+        "tự tin",
+        "đất nước",
+        "thành công"
        ]
       },
       {
-       "id": "b24-p2-q8",
+       "id": "b24-p2-q5",
        "loai": "chon_tu",
        "hoi": "mục tiêu",
        "dung": "goal",
@@ -21924,7 +22064,7 @@
        ]
       },
       {
-       "id": "b24-p2-q9",
+       "id": "b24-p2-q6",
        "loai": "dien_trong",
        "cau": "I'm ___ of my team.",
        "dung": "proud",
@@ -21937,7 +22077,7 @@
        "goi_y": "tự hào"
       },
       {
-       "id": "b24-p2-q10",
+       "id": "b24-p2-q7",
        "loai": "chon_nghia",
        "hoi": "service",
        "dung": "dịch vụ",
@@ -21949,15 +22089,52 @@
        ]
       },
       {
+       "id": "b24-p2-q8",
+       "loai": "chon_tu",
+       "hoi": "đất nước",
+       "dung": "country",
+       "chon": [
+        "future",
+        "improve",
+        "country",
+        "customer"
+       ]
+      },
+      {
+       "id": "b24-p2-q9",
+       "loai": "dien_trong",
+       "cau": "My ___ is simple.",
+       "dung": "goal",
+       "chon": [
+        "future",
+        "confident",
+        "improve",
+        "goal"
+       ],
+       "goi_y": "mục tiêu"
+      },
+      {
+       "id": "b24-p2-q10",
+       "loai": "chon_nghia",
+       "hoi": "goal",
+       "dung": "mục tiêu",
+       "chon": [
+        "mục tiêu",
+        "kinh nghiệm",
+        "giới thiệu",
+        "cải thiện"
+       ]
+      },
+      {
        "id": "b24-p2-q11",
        "loai": "chon_tu",
-       "hoi": "tự hào",
-       "dung": "proud",
+       "hoi": "dịch vụ",
+       "dung": "service",
        "chon": [
-        "review",
+        "confident",
         "success",
-        "proud",
-        "improve"
+        "service",
+        "customer"
        ]
       },
       {
@@ -21985,17 +22162,6 @@
          "mục tiêu"
         ]
        ]
-      },
-      {
-       "id": "b24-p2-q13",
-       "loai": "noi_theo",
-       "cau": "I have been doing"
-      },
-      {
-       "id": "b24-p2-q14",
-       "loai": "nghe_go",
-       "doc": "I have been doing",
-       "dung": "I have been doing"
       }
      ]
     },

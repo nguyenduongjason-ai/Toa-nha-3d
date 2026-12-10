@@ -1,14 +1,14 @@
 # Xem trước câu hỏi luyện tập tiếng Anh người lớn
 
-- Tổng câu hỏi: 1430
-- chon_nghia: 474
-- chon_tu: 209
-- dien_trong: 183
+- Tổng câu hỏi: 1428
+- chon_nghia: 489
+- chon_tu: 216
+- dien_trong: 196
 - ghep_cap: 96
-- nghe_chon: 125
-- nghe_go: 123
-- noi_theo: 129
-- xep_cau: 91
+- nghe_chon: 114
+- nghe_go: 113
+- noi_theo: 114
+- xep_cau: 90
 - Tổng từ trong bài: 218
 - Số từ chưa nghĩa: 0
 
@@ -108,57 +108,57 @@
 
 ### Phần 2
 
-- b2-p2-q1 · chon_nghia · money / tiền · đồng · tuần · chín → **tiền**
-- b2-p2-q2 · chon_tu · tiền / money · thousand · thirteen · two → **money**
-- b2-p2-q3 · chon_nghia · thirty / ngày mai · một nửa, rưỡi · ba mươi · trăm → **ba mươi**
-- b2-p2-q4 · nghe_chon · a hundred / a hundred · It's half past nine. · It's nine o'clock. → **a hundred**
-- b2-p2-q5 · chon_nghia · thirteen / mười ba · có giá, tốn · sau giữa trưa · tháng → **mười ba**
-- b2-p2-q6 · nghe_go · a thousand → **a thousand**
-- b2-p2-q7 · chon_nghia · minute / hai · giá · qua (giờ) · phút → **phút**
-- b2-p2-q8 · noi_theo · a thousand → **a thousand**
-- b2-p2-q9 · chon_tu · ba mươi / thirty · past · cost · pay → **thirty**
-- b2-p2-q10 · chon_nghia · hour / giờ đồng hồ · nghìn · hôm nay · ngày tháng → **giờ đồng hồ**
-- b2-p2-q11 · dien_trong · I don't have much ___. (gợi ý: tiền) / money · tomorrow · month · hour → **money**
-- b2-p2-q12 · nghe_chon · a thousand / a thousand · What time is it? · My birthday is on May 5th. → **a thousand**
-- b2-p2-q13 · nghe_go · a hundred → **a hundred**
-- b2-p2-q14 · noi_theo · a hundred → **a hundred**
-- b2-p2-q15 · ghep_cap · Ghép 5 cặp từ → **minute → phút; million → triệu; hour → giờ đồng hồ; money → tiền; o'clock → giờ đúng**
+- b2-p2-q1 · chon_nghia · minute / giờ đúng · phút · nghìn · tháng → **phút**
+- b2-p2-q2 · chon_tu · tiền / thirty · money · month · date → **money**
+- b2-p2-q3 · chon_nghia · thousand / sau giữa trưa · ba mươi · trăm · nghìn → **nghìn**
+- b2-p2-q4 · chon_tu · phút / thirty · minute · cost · week → **minute**
+- b2-p2-q5 · chon_nghia · money / triệu · giờ đồng hồ · ba mươi · tiền → **tiền**
+- b2-p2-q6 · dien_trong · The meeting is one ___. (gợi ý: giờ đồng hồ) / dong · hour · million · week → **hour**
+- b2-p2-q7 · chon_nghia · hour / sau giữa trưa · giờ đồng hồ · nghìn · hai → **giờ đồng hồ**
+- b2-p2-q8 · chon_tu · ba mươi / week · thirty · date · nine → **thirty**
+- b2-p2-q9 · chon_nghia · thirty / qua (giờ) · sau giữa trưa · ba mươi · nghìn → **ba mươi**
+- b2-p2-q10 · dien_trong · Wait a ___, please. (gợi ý: phút) / minute · tomorrow · pay · p.m. → **minute**
+- b2-p2-q11 · chon_nghia · thirteen / hai · giá · tiền · mười ba → **mười ba**
+- b2-p2-q12 · chon_tu · giờ đồng hồ / hundred · fifty · thirty · hour → **hour**
+- b2-p2-q13 · chon_nghia · hundred / trăm · có giá, tốn · qua (giờ) · năm mươi → **trăm**
+- b2-p2-q14 · dien_trong · I don't have much ___. (gợi ý: tiền) / cost · money · half · nine → **money**
+- b2-p2-q15 · ghep_cap · Ghép 5 cặp từ → **money → tiền; p.m. → sau giữa trưa; minute → phút; thirty → ba mươi; hour → giờ đồng hồ**
 
 ### Phần 3
 
 - b2-p3-q1 · chon_nghia · date / qua (giờ) · ba mươi · phút · ngày tháng → **ngày tháng**
-- b2-p3-q2 · nghe_chon · It's nine o'clock. / It's nine thirty. · It's nine o'clock. · My birthday is on May 5th. → **It's nine o'clock.**
+- b2-p3-q2 · nghe_chon · It's nine o'clock. / It's nine o'clock. · What time is it? · It's nine thirty. → **It's nine o'clock.**
 - b2-p3-q3 · chon_nghia · thirteen / ngày mai · năm mươi · ngày tháng · mười ba → **mười ba**
 - b2-p3-q4 · nghe_go · It's nine o'clock. → **It's nine o'clock.**
 - b2-p3-q5 · chon_nghia · hundred / qua (giờ) · sau giữa trưa · trăm · triệu → **trăm**
 - b2-p3-q6 · chon_tu · trăm / fifty · thousand · hundred · o'clock → **hundred**
-- b2-p3-q7 · chon_nghia · week / tuần · trăm · hôm nay · nghìn → **tuần**
-- b2-p3-q8 · nghe_chon · What time is it? / at 3 p.m. · It's nine thirty. · What time is it? → **What time is it?**
+- b2-p3-q7 · chon_nghia · week / đồng · mười ba · chín · tuần → **tuần**
+- b2-p3-q8 · nghe_chon · What time is it? / What time is it? · It's nine o'clock. · My birthday is on May 5th. → **What time is it?**
 - b2-p3-q9 · xep_cau · Mấy giờ rồi? / is · cost · What · time · pay · it? → **What time is it?**
-- b2-p3-q10 · chon_nghia · month / năm mươi · tháng · triệu · phút → **tháng**
+- b2-p3-q10 · chon_nghia · month / hôm nay · tháng · mười ba · triệu → **tháng**
 - b2-p3-q11 · nghe_go · What time is it? → **What time is it?**
-- b2-p3-q12 · chon_tu · tuần / week · p.m. · o'clock · million → **week**
+- b2-p3-q12 · chon_tu · tuần / o'clock · thousand · week · minute → **week**
 - b2-p3-q13 · ghep_cap · Ghép 5 cặp từ → **date → ngày tháng; month → tháng; week → tuần; p.m. → sau giữa trưa; two → hai**
-- b2-p3-q14 · dien_trong · I work five days a ___. (gợi ý: tuần) / minute · month · million · week → **week**
+- b2-p3-q14 · dien_trong · I work five days a ___. (gợi ý: tuần) / dong · thirty · today · week → **week**
 - b2-p3-q15 · noi_theo · What time is it? → **What time is it?**
 
 ### Phần 4
 
-- b2-p4-q1 · chon_nghia · half / một nửa, rưỡi · giờ đồng hồ · qua (giờ) · có giá, tốn → **một nửa, rưỡi**
-- b2-p4-q2 · noi_theo · on March 3rd → **on March 3rd**
-- b2-p4-q3 · chon_nghia · tomorrow / ngày mai · giờ đồng hồ · tháng · có giá, tốn → **ngày mai**
-- b2-p4-q4 · nghe_go · My birthday is on May 5th. → **My birthday is on May 5th.**
-- b2-p4-q5 · chon_nghia · today / mười ba · tháng · có giá, tốn · hôm nay → **hôm nay**
-- b2-p4-q6 · dien_trong · It's ___ past seven. (gợi ý: một nửa, rưỡi) / tomorrow · past · half · price → **half**
-- b2-p4-q7 · chon_tu · nghìn / today · thousand · money · tomorrow → **thousand**
-- b2-p4-q8 · nghe_chon · My birthday is on May 5th. / It's nine o'clock. · My birthday is on May 5th. · at 3 p.m. → **My birthday is on May 5th.**
-- b2-p4-q9 · chon_nghia · thousand / nghìn · ngày tháng · đồng · chín → **nghìn**
-- b2-p4-q10 · noi_theo · My birthday is on May 5th. → **My birthday is on May 5th.**
-- b2-p4-q11 · nghe_go · on March 3rd → **on March 3rd**
-- b2-p4-q12 · dien_trong · ___ is Monday. (gợi ý: hôm nay) / Week · Today · Fifty · Half → **Today**
-- b2-p4-q13 · chon_tu · một nửa, rưỡi / hundred · tomorrow · pay · half → **half**
-- b2-p4-q14 · nghe_chon · on March 3rd / on March 3rd · It's nine o'clock. · at 3 p.m. → **on March 3rd**
-- b2-p4-q15 · ghep_cap · Ghép 5 cặp từ → **today → hôm nay; nine → chín; half → một nửa, rưỡi; thirteen → mười ba; tomorrow → ngày mai**
+- b2-p4-q1 · chon_nghia · thousand / một nửa, rưỡi · có giá, tốn · nghìn · tuần → **nghìn**
+- b2-p4-q2 · dien_trong · It's ___ past seven. (gợi ý: một nửa, rưỡi) / price · half · month · date → **half**
+- b2-p4-q3 · chon_nghia · today / sinh nhật · một nửa, rưỡi · đồng · hôm nay → **hôm nay**
+- b2-p4-q4 · noi_theo · My birthday is on May 5th. → **My birthday is on May 5th.**
+- b2-p4-q5 · chon_nghia · thirteen / triệu · mười ba · nghìn · hai → **mười ba**
+- b2-p4-q6 · chon_tu · một nửa, rưỡi / half · cost · week · past → **half**
+- b2-p4-q7 · chon_nghia · tomorrow / trả tiền · hai · ngày mai · mười ba → **ngày mai**
+- b2-p4-q8 · nghe_go · My birthday is on May 5th. → **My birthday is on May 5th.**
+- b2-p4-q9 · dien_trong · ___ is Monday. (gợi ý: hôm nay) / Date · Today · Money · Cost → **Today**
+- b2-p4-q10 · chon_nghia · half / hôm nay · một nửa, rưỡi · đồng · giá → **một nửa, rưỡi**
+- b2-p4-q11 · nghe_chon · My birthday is on May 5th. / My birthday is on May 5th. · at 3 p.m. · It's nine o'clock. → **My birthday is on May 5th.**
+- b2-p4-q12 · noi_theo · at 3 p.m. → **at 3 p.m.**
+- b2-p4-q13 · ghep_cap · Ghép 5 cặp từ → **today → hôm nay; half → một nửa, rưỡi; thirty → ba mươi; million → triệu; tomorrow → ngày mai**
+- b2-p4-q14 · chon_tu · nghìn / cost · half · pay · thousand → **thousand**
+- b2-p4-q15 · nghe_go · at 3 p.m. → **at 3 p.m.**
 
 ## Bài 3: Phát âm âm cuối cho người Việt
 
@@ -182,21 +182,21 @@
 
 ### Phần 2
 
-- b3-p2-q1 · chon_nghia · listen / lỗi · nói · có thể · nghe → **nghe**
-- b3-p2-q2 · nghe_go · one book → **one book**
-- b3-p2-q3 · chon_nghia · book / chậm · quyển sách · giọng nói · nghe → **quyển sách**
-- b3-p2-q4 · noi_theo · two books → **two books**
-- b3-p2-q5 · chon_nghia · repeat / nghe · từ · giọng nói · lặp lại → **lặp lại**
-- b3-p2-q6 · nghe_chon · two books / two books · Could you send me the price list? · She worked last night. → **two books**
-- b3-p2-q7 · chon_nghia · need / cần · nói · âm, âm thanh · luyện tập → **cần**
-- b3-p2-q8 · dien_trong · ___ and repeat. (gợi ý: nghe) / Sound · Speak · Need · Listen → **Listen**
-- b3-p2-q9 · nghe_go · two books → **two books**
-- b3-p2-q10 · noi_theo · one book → **one book**
-- b3-p2-q11 · chon_nghia · clear / có thể · rõ ràng · giọng nói · phần cuối → **rõ ràng**
-- b3-p2-q12 · nghe_chon · one book / one book · I need two books. · She worked last night. → **one book**
-- b3-p2-q13 · dien_trong · Can you ___ that? (gợi ý: lặp lại) / word · repeat · practice · sound → **repeat**
-- b3-p2-q14 · chon_tu · cần / practice · mistake · end · need → **need**
-- b3-p2-q15 · ghep_cap · Ghép 5 cặp từ → **clear → rõ ràng; repeat → lặp lại; listen → nghe; need → cần; could → có thể**
+- b3-p2-q1 · chon_nghia · could / có thể · cần · chậm · buổi tối → **có thể**
+- b3-p2-q2 · chon_tu · cần / practice · mistake · end · need → **need**
+- b3-p2-q3 · chon_nghia · listen / lỗi · có thể · quyển sách · nghe → **nghe**
+- b3-p2-q4 · chon_tu · rõ ràng / clear · mouth · book · sound → **clear**
+- b3-p2-q5 · chon_nghia · night / buổi tối · nói · rõ ràng · luyện tập → **buổi tối**
+- b3-p2-q6 · chon_tu · nghe / sound · listen · mistake · need → **listen**
+- b3-p2-q7 · chon_nghia · repeat / luyện tập · lặp lại · phần cuối · quyển sách → **lặp lại**
+- b3-p2-q8 · dien_trong · Can you ___ that? (gợi ý: lặp lại) / word · repeat · practice · sound → **repeat**
+- b3-p2-q9 · chon_nghia · list / buổi tối · phần cuối · rõ ràng · danh sách → **danh sách**
+- b3-p2-q10 · chon_tu · lặp lại / mistake · end · repeat · night → **repeat**
+- b3-p2-q11 · chon_nghia · need / cần · nói · âm, âm thanh · luyện tập → **cần**
+- b3-p2-q12 · dien_trong · ___ and repeat. (gợi ý: nghe) / Listen · Speak · Mistake · Mouth → **Listen**
+- b3-p2-q13 · chon_nghia · clear / rõ ràng · từ · có thể · miệng → **rõ ràng**
+- b3-p2-q14 · ghep_cap · Ghép 5 cặp từ → **clear → rõ ràng; repeat → lặp lại; listen → nghe; need → cần; could → có thể**
+- b3-p2-q15 · chon_nghia · book / chậm · quyển sách · giọng nói · nghe → **quyển sách**
 
 ### Phần 3
 
@@ -245,7 +245,7 @@
 - b4-p1-q5 · chon_nghia · motorbike / mở cửa · bắt đầu · luôn luôn · xe máy → **xe máy**
 - b4-p1-q6 · chon_tu · buổi sáng / usually · a.m. · always · finish → **a.m.**
 - b4-p1-q7 · chon_nghia · a.m. / trước tiên · hay, thường xuyên · buổi sáng · kiểm tra → **buổi sáng**
-- b4-p1-q8 · xep_cau · Tôi dậy lúc 6 giờ. / I · a.m. · get · at · 6 · up · never · yes → **I get up at 6 a.m.**
+- b4-p1-q8 · xep_cau · Tôi dậy lúc 6 giờ sáng. / I · a.m. · get · at · 6 · up · never · yes → **I get up at 6 a.m.**
 - b4-p1-q9 · dien_trong · I ___ get up at six. (gợi ý: thường) / finish · usually · coffee · first → **usually**
 - b4-p1-q10 · chon_nghia · always / buổi sáng · luôn luôn · đôi khi · bắt đầu → **luôn luôn**
 - b4-p1-q11 · nghe_go · I get up at 6 a.m. → **I get up at 6 a.m.**
@@ -312,107 +312,107 @@
 
 ### Phần 1
 
-- b5-p1-q1 · chon_nghia · quotation / bản báo giá · tổng cộng · rẻ · giao hàng → **bản báo giá**
-- b5-p1-q2 · xep_cau · giảm giá cho khách / a · discount · place · product · give → **give a discount**
-- b5-p1-q3 · chon_nghia · order / tổng cộng · đắt · bao nhiêu · đơn hàng, đặt hàng → **đơn hàng, đặt hàng**
-- b5-p1-q4 · chon_tu · bản báo giá / quotation · order · off · hi → **quotation**
-- b5-p1-q5 · chon_nghia · buy / mua · giảm · hai mươi · sổ tay → **mua**
-- b5-p1-q6 · noi_theo · give a discount → **give a discount**
-- b5-p1-q7 · chon_nghia · sell / đặt (hàng) · bán · bao nhiêu · thế nào → **bán**
-- b5-p1-q8 · xep_cau · đặt hàng / place · notebook · cheap · an · order → **place an order**
-- b5-p1-q9 · dien_trong · I want to ___ ten boxes. (gợi ý: mua) / hi · ten · buy · total → **buy**
-- b5-p1-q10 · chon_tu · mua / give · buy · how · discount → **buy**
-- b5-p1-q11 · chon_nghia · invoice / tổng cộng · mua · hóa đơn · rẻ → **hóa đơn**
-- b5-p1-q12 · nghe_chon · place an order / place an order · If you buy ten, I can give you 10% off. · Sure, I'll send it today. → **place an order**
-- b5-p1-q13 · noi_theo · place an order → **place an order**
-- b5-p1-q14 · nghe_go · place an order → **place an order**
-- b5-p1-q15 · ghep_cap · Ghép 5 cặp từ → **invoice → hóa đơn; sell → bán; order → đơn hàng, đặt hàng; how → thế nào; buy → mua**
+- b5-p1-q1 · chon_nghia · delivery / đề nghị, chào giá · đặt (hàng) · cho · giao hàng → **giao hàng**
+- b5-p1-q2 · dien_trong · We ___ office supplies. (gợi ý: bán) / sell · delivery · quotation · much → **sell**
+- b5-p1-q3 · chon_nghia · order / chào · đơn hàng, đặt hàng · bản báo giá · sản phẩm → **đơn hàng, đặt hàng**
+- b5-p1-q4 · chon_tu · bán / give · notebook · delivery · sell → **sell**
+- b5-p1-q5 · chon_nghia · quotation / sổ tay · chất lượng · bán · bản báo giá → **bản báo giá**
+- b5-p1-q6 · xep_cau · đặt hàng / place · notebook · cheap · an · order → **place an order**
+- b5-p1-q7 · chon_nghia · invoice / hóa đơn · mua · giao hàng · cho → **hóa đơn**
+- b5-p1-q8 · dien_trong · I want to ___ ten boxes. (gợi ý: mua) / ten · buy · delivery · how → **buy**
+- b5-p1-q9 · chon_nghia · buy / mua · đơn hàng, đặt hàng · giảm giá · tổng cộng → **mua**
+- b5-p1-q10 · chon_tu · mua / delivery · discount · quotation · buy → **buy**
+- b5-p1-q11 · xep_cau · giảm giá cho khách / give · expensive · much · a · discount → **give a discount**
+- b5-p1-q12 · dien_trong · I'd like to place an ___. (gợi ý: đơn hàng, đặt hàng) / off · order · offer · invoice → **order**
+- b5-p1-q13 · chon_nghia · sell / bán · đặt (hàng) · hai mươi · chất lượng → **bán**
+- b5-p1-q14 · ghep_cap · Ghép 5 cặp từ → **order → đơn hàng, đặt hàng; much → bao nhiêu; give → cho; sell → bán; buy → mua**
+- b5-p1-q15 · chon_tu · bản báo giá / expensive · twenty · quotation · place → **quotation**
 
 ### Phần 2
 
-- b5-p2-q1 · chon_nghia · quality / đặt (hàng) · đề nghị, chào giá · bán · chất lượng → **chất lượng**
-- b5-p2-q2 · nghe_go · How much is this? → **How much is this?**
-- b5-p2-q3 · chon_nghia · quotation / bản báo giá · tuyệt · mua · giảm → **bản báo giá**
-- b5-p2-q4 · xep_cau · Cái này bao nhiêu? / give · How · this? · expensive · is · much → **How much is this?**
-- b5-p2-q5 · chon_nghia · customer / khách hàng · giảm giá · đắt · bản báo giá → **khách hàng**
-- b5-p2-q6 · chon_tu · khách hàng / cheap · give · customer · much → **customer**
-- b5-p2-q7 · chon_nghia · invoice / bao nhiêu · hóa đơn · đắt · bản báo giá → **hóa đơn**
-- b5-p2-q8 · nghe_go · Can you send me a quotation? → **Can you send me a quotation?**
-- b5-p2-q9 · chon_nghia · product / giảm · thế nào · sản phẩm · mười → **sản phẩm**
-- b5-p2-q10 · nghe_chon · How much is this? / Sure, I'll send it today. · Great! When do you need delivery? · How much is this? → **How much is this?**
-- b5-p2-q11 · xep_cau · Bạn gửi tôi báo giá được không? / me · send · a · you · quotation? · order · sure · Can → **Can you send me a quotation?**
-- b5-p2-q12 · dien_trong · Our ___ are very happy. (gợi ý: khách hàng) / customers · offices · orders · arrives → **customers**
-- b5-p2-q13 · chon_tu · hóa đơn / how · invoice · hi · total → **invoice**
-- b5-p2-q14 · ghep_cap · Ghép 5 cặp từ → **customer → khách hàng; invoice → hóa đơn; product → sản phẩm; quality → chất lượng; give → cho**
-- b5-p2-q15 · noi_theo · How much is this? → **How much is this?**
+- b5-p2-q1 · chon_nghia · quality / chất lượng · rẻ · hóa đơn · chào → **chất lượng**
+- b5-p2-q2 · nghe_go · Can you send me a quotation? → **Can you send me a quotation?**
+- b5-p2-q3 · chon_nghia · quotation / đặt (hàng) · giao hàng · hóa đơn · bản báo giá → **bản báo giá**
+- b5-p2-q4 · dien_trong · This ___ is very popular. (gợi ý: sản phẩm) / product · place · notebook · quotation → **product**
+- b5-p2-q5 · chon_nghia · product / cho · thế nào · được chứ · sản phẩm → **sản phẩm**
+- b5-p2-q6 · chon_tu · hóa đơn / twenty · invoice · expensive · cheap → **invoice**
+- b5-p2-q7 · chon_nghia · customer / bán · mười · đắt · khách hàng → **khách hàng**
+- b5-p2-q8 · noi_theo · How much is this? → **How much is this?**
+- b5-p2-q9 · nghe_go · How much is this? → **How much is this?**
+- b5-p2-q10 · chon_nghia · invoice / tổng cộng · giảm giá · hóa đơn · giao hàng → **hóa đơn**
+- b5-p2-q11 · ghep_cap · Ghép 5 cặp từ → **customer → khách hàng; invoice → hóa đơn; product → sản phẩm; quotation → bản báo giá; quality → chất lượng**
+- b5-p2-q12 · dien_trong · Our ___ are very happy. (gợi ý: khách hàng) / sounds · lots · customers · ways → **customers**
+- b5-p2-q13 · chon_tu · khách hàng / customer · twenty · total · off → **customer**
+- b5-p2-q14 · nghe_chon · How much is this? / If you buy ten, I can give you 10% off. · Sorry, this is our best price. · How much is this? → **How much is this?**
+- b5-p2-q15 · xep_cau · Cái này bao nhiêu? / give · How · this? · expensive · is · much → **How much is this?**
 
 ### Phần 3
 
 - b5-p3-q1 · chon_nghia · offer / giao hàng · đề nghị, chào giá · đặt (hàng) · thế nào → **đề nghị, chào giá**
 - b5-p3-q2 · dien_trong · We ___ in two days. (gợi ý: giao hàng) / deliver · discount · sure · customer → **deliver**
-- b5-p3-q3 · chon_nghia · discount / giảm giá · chất lượng · khách hàng · sổ tay → **giảm giá**
+- b5-p3-q3 · chon_nghia · discount / mười · giảm giá · hai mươi · cho → **giảm giá**
 - b5-p3-q4 · noi_theo · If you buy ten, I can give you 10% off. → **If you buy ten, I can give you 10% off.**
 - b5-p3-q5 · chon_nghia · delivery / giao hàng · chào · cho · giảm giá → **giao hàng**
 - b5-p3-q6 · xep_cau · Bạn giảm giá được không? / quality · a · Can · give · me · you · product · discount? → **Can you give me a discount?**
 - b5-p3-q7 · nghe_go · Can you give me a discount? → **Can you give me a discount?**
 - b5-p3-q8 · chon_nghia · deliver / đặt (hàng) · tổng cộng · giao hàng · bán → **giao hàng**
 - b5-p3-q9 · ghep_cap · Ghép 5 cặp từ → **discount → giảm giá; how → thế nào; off → giảm; deliver → giao hàng; offer → đề nghị, chào giá**
-- b5-p3-q10 · dien_trong · Can you give me a ___? (gợi ý: giảm giá) / twenty · sure · give · discount → **discount**
+- b5-p3-q10 · dien_trong · Can you give me a ___? (gợi ý: giảm giá) / notebook · delivery · twenty · discount → **discount**
 - b5-p3-q11 · noi_theo · Can you give me a discount? → **Can you give me a discount?**
 - b5-p3-q12 · chon_tu · giao hàng / ten · offer · deliver · great → **deliver**
-- b5-p3-q13 · xep_cau · Nếu anh/chị mua mười cái, tôi giảm 10%. / can · you · off. · ten, · If · total · 10% · buy · you · I · how · give → **If you buy ten, I can give you 10% off.**
+- b5-p3-q13 · xep_cau · Nếu anh/chị mua mười cái, tôi giảm 10%. / 10% · If · place · buy · you · ten, · can · off. · twenty · I · you · give → **If you buy ten, I can give you 10% off.**
 - b5-p3-q14 · nghe_go · Sorry, this is our best price. → **Sorry, this is our best price.**
-- b5-p3-q15 · nghe_chon · Can you give me a discount? / Great! When do you need delivery? · Can you give me a discount? · I'd like twenty, please. → **Can you give me a discount?**
+- b5-p3-q15 · nghe_chon · Can you give me a discount? / Can you give me a discount? · It's 25,000 dong. · Great! When do you need delivery? → **Can you give me a discount?**
 
 ### Phần 4
 
-- b5-p4-q1 · chon_nghia · cheap / bản báo giá · được chứ · rẻ · cho → **rẻ**
-- b5-p4-q2 · nghe_chon · It's 25,000 dong. / It's 25,000 dong. · If you buy ten, I can give you 10% off. · I'd like twenty, please. → **It's 25,000 dong.**
-- b5-p4-q3 · chon_nghia · place / giảm · đặt (hàng) · khách hàng · giảm giá → **đặt (hàng)**
-- b5-p4-q4 · nghe_go · Hi, how much is this notebook? → **Hi, how much is this notebook?**
-- b5-p4-q5 · chon_nghia · expensive / thế nào · cho · đắt · được chứ → **đắt**
-- b5-p4-q6 · noi_theo · Hi, how much is this notebook? → **Hi, how much is this notebook?**
-- b5-p4-q7 · chon_nghia · total / được chứ · bán · tổng cộng · sổ tay → **tổng cộng**
-- b5-p4-q8 · dien_trong · This one is ___. (gợi ý: rẻ) / notebook · cheap · product · customer → **cheap**
-- b5-p4-q9 · chon_tu · đặt (hàng) / how · offer · delivery · place → **place**
-- b5-p4-q10 · chon_nghia · quotation / giao hàng · bản báo giá · bán · đặt (hàng) → **bản báo giá**
-- b5-p4-q11 · nghe_chon · Hi, how much is this notebook? / Can you give me a discount? · By Friday, please. · Hi, how much is this notebook? → **Hi, how much is this notebook?**
-- b5-p4-q12 · ghep_cap · Ghép 5 cặp từ → **cheap → rẻ; total → tổng cộng; much → bao nhiêu; expensive → đắt; hi → chào**
-- b5-p4-q13 · nghe_go · It's 25,000 dong. → **It's 25,000 dong.**
-- b5-p4-q14 · noi_theo · It's 25,000 dong. → **It's 25,000 dong.**
-- b5-p4-q15 · dien_trong · The ___ is two million dong. (gợi ý: tổng cộng) / invoice · buy · customer · total → **total**
+- b5-p4-q1 · chon_nghia · quotation / bản báo giá · sản phẩm · chào · giảm → **bản báo giá**
+- b5-p4-q2 · dien_trong · This one is ___. (gợi ý: rẻ) / give · sell · offer · cheap → **cheap**
+- b5-p4-q3 · chon_nghia · cheap / chất lượng · hai mươi · được chứ · rẻ → **rẻ**
+- b5-p4-q4 · chon_tu · đặt (hàng) / off · place · customer · discount → **place**
+- b5-p4-q5 · chon_nghia · expensive / sổ tay · đắt · sản phẩm · khách hàng → **đắt**
+- b5-p4-q6 · nghe_chon · It's 25,000 dong. / It's 25,000 dong. · Great! When do you need delivery? · It's 50,000 dong. → **It's 25,000 dong.**
+- b5-p4-q7 · chon_nghia · total / tổng cộng · rẻ · hai mươi · đơn hàng, đặt hàng → **tổng cộng**
+- b5-p4-q8 · nghe_go · Hi, how much is this notebook? → **Hi, how much is this notebook?**
+- b5-p4-q9 · dien_trong · The ___ is two million dong. (gợi ý: tổng cộng) / order · much · buy · total → **total**
+- b5-p4-q10 · ghep_cap · Ghép 5 cặp từ → **total → tổng cộng; cheap → rẻ; expensive → đắt; hi → chào; place → đặt (hàng)**
+- b5-p4-q11 · chon_nghia · place / khách hàng · đặt (hàng) · bán · tuyệt → **đặt (hàng)**
+- b5-p4-q12 · chon_tu · tổng cộng / order · offer · total · sure → **total**
+- b5-p4-q13 · noi_theo · Hi, how much is this notebook? → **Hi, how much is this notebook?**
+- b5-p4-q14 · nghe_chon · Hi, how much is this notebook? / Hi, how much is this notebook? · Can you give me a discount? · Sorry, this is our best price. → **Hi, how much is this notebook?**
+- b5-p4-q15 · nghe_go · It's 25,000 dong. → **It's 25,000 dong.**
 
 ## Bài 6: Gọi điện và hẹn gặp bằng tiếng Anh
 
 ### Phần 1
 
-- b6-p1-q1 · chon_nghia · message / chậm rãi · số · tin nhắn, lời nhắn · lại (gọi lại) → **tin nhắn, lời nhắn**
-- b6-p1-q2 · noi_theo · this is Minh → **this is Minh**
-- b6-p1-q3 · chon_nghia · phone / lại · bận · điện thoại · bây giờ → **điện thoại**
-- b6-p1-q4 · nghe_go · Hello, this is Minh from An Phat. → **Hello, this is Minh from An Phat.**
-- b6-p1-q5 · chon_nghia · here / đánh vần · xác nhận · tin nhắn, lời nhắn · ở đây → **ở đây**
-- b6-p1-q6 · chon_tu · điện thoại / arrange · spell · phone · again → **phone**
-- b6-p1-q7 · chon_nghia · available / sắp xếp · rảnh, có mặt · nói chuyện · số → **rảnh, có mặt**
+- b6-p1-q1 · chon_nghia · mr / một lát · sắp xếp · đánh vần · ông → **ông**
+- b6-p1-q2 · dien_trong · Can I have your ___ number? (gợi ý: điện thoại) / phone · available · ask · right → **phone**
+- b6-p1-q3 · chon_nghia · available / rảnh, có mặt · hãy · lại · nhờ → **rảnh, có mặt**
+- b6-p1-q4 · dien_trong · Are you ___ on Monday? (gợi ý: rảnh, có mặt) / back · available · busy · here → **available**
+- b6-p1-q5 · chon_nghia · phone / hãy · điện thoại · lại (gọi lại) · đánh vần → **điện thoại**
+- b6-p1-q6 · chon_tu · ông / number · back · available · mr → **mr**
+- b6-p1-q7 · chon_nghia · here / lại (gọi lại) · đánh vần · xác nhận · ở đây → **ở đây**
 - b6-p1-q8 · xep_cau · Xin chào, tôi là Minh ở công ty An Phát. / this · is · Phat. · from · An · Minh · back · Hello, · slowly → **Hello, this is Minh from An Phat.**
-- b6-p1-q9 · chon_nghia · mr / ở đây · rảnh, có mặt · ông · rảnh → **ông**
-- b6-p1-q10 · noi_theo · Hello, this is Minh from An Phat. → **Hello, this is Minh from An Phat.**
-- b6-p1-q11 · nghe_chon · Hello, this is Minh from An Phat. / this is Minh · He's not here right now. Can I take a message? · Hello, this is Minh from An Phat. → **Hello, this is Minh from An Phat.**
-- b6-p1-q12 · nghe_go · this is Minh → **this is Minh**
-- b6-p1-q13 · dien_trong · Can I have your ___ number? (gợi ý: điện thoại) / moment · available · phone · slowly → **phone**
-- b6-p1-q14 · chon_tu · ông / mr · again · right · confirm → **mr**
-- b6-p1-q15 · ghep_cap · Ghép 5 cặp từ → **message → tin nhắn, lời nhắn; available → rảnh, có mặt; mr → ông; right → ngay; phone → điện thoại**
+- b6-p1-q9 · dien_trong · Can I leave a ___? (gợi ý: tin nhắn, lời nhắn) / message · right · now · busy → **message**
+- b6-p1-q10 · chon_nghia · message / tin nhắn, lời nhắn · chậm rãi · bây giờ · lại (gọi lại) → **tin nhắn, lời nhắn**
+- b6-p1-q11 · nghe_go · Hello, this is Minh from An Phat. → **Hello, this is Minh from An Phat.**
+- b6-p1-q12 · nghe_chon · Hello, this is Minh from An Phat. / Can I speak to Mr. John, please? · Yes, please ask him to call me back. · Hello, this is Minh from An Phat. → **Hello, this is Minh from An Phat.**
+- b6-p1-q13 · ghep_cap · Ghép 5 cặp từ → **phone → điện thoại; available → rảnh, có mặt; right → ngay; message → tin nhắn, lời nhắn; here → ở đây**
+- b6-p1-q14 · noi_theo · Hello, this is Minh from An Phat. → **Hello, this is Minh from An Phat.**
+- b6-p1-q15 · chon_tu · điện thoại / ask · busy · phone · available → **phone**
 
 ### Phần 2
 
 - b6-p2-q1 · chon_nghia · meeting / bận · nói chuyện · xác nhận · cuộc họp → **cuộc họp**
-- b6-p2-q2 · nghe_chon · Can I speak to Mr. John, please? / at 10 a.m. · Can I speak to Mr. John, please? · Could you spell that, please? → **Can I speak to Mr. John, please?**
+- b6-p2-q2 · nghe_chon · Can I speak to Mr. John, please? / Sorry, could you say that again? · Can I speak to Mr. John, please? · Could you spell that, please? → **Can I speak to Mr. John, please?**
 - b6-p2-q3 · chon_nghia · free / cuộc họp · ngay · rảnh · lại (gọi lại) → **rảnh**
 - b6-p2-q4 · xep_cau · Ông ấy không có ở đây. Anh/chị có muốn để lại lời nhắn không? / not · message? · I · now. · free · Can · busy · here · right · take · He's · a → **He's not here right now. Can I take a message?**
 - b6-p2-q5 · chon_nghia · here / xác nhận · ông · ở đây · một lát → **ở đây**
 - b6-p2-q6 · chon_tu · ở đây / here · moment · phone · again → **here**
 - b6-p2-q7 · dien_trong · Let's have a ___ on Friday. (gợi ý: cuộc họp) / spell · right · busy · meeting → **meeting**
 - b6-p2-q8 · noi_theo · Can I speak to Mr. John, please? → **Can I speak to Mr. John, please?**
-- b6-p2-q9 · nghe_chon · He's not here right now. Can I take a message? / Could you spell that, please? · He's not here right now. Can I take a message? · Can I speak to Mr. John, please? → **He's not here right now. Can I take a message?**
+- b6-p2-q9 · nghe_chon · He's not here right now. Can I take a message? / He's not here right now. Can I take a message? · Are you free on Monday? · Yes, please ask him to call me back. → **He's not here right now. Can I take a message?**
 - b6-p2-q10 · chon_nghia · busy / bận · rảnh, có mặt · rảnh · tin nhắn, lời nhắn → **bận**
 - b6-p2-q11 · xep_cau · Cho tôi nói chuyện với ông John được không? / speak · Can · I · please? · right · free · to · Mr. · John, → **Can I speak to Mr. John, please?**
 - b6-p2-q12 · ghep_cap · Ghép 5 cặp từ → **busy → bận; again → lại; meeting → cuộc họp; free → rảnh; slowly → chậm rãi**
@@ -422,21 +422,21 @@
 
 ### Phần 3
 
-- b6-p3-q1 · chon_nghia · right / ở đây · ngay · rảnh · hãy → **ngay**
+- b6-p3-q1 · chon_nghia · right / lại (gọi lại) · ngay · số · ở đây → **ngay**
 - b6-p3-q2 · nghe_go · Are you free on Monday? → **Are you free on Monday?**
-- b6-p3-q3 · chon_nghia · moment / một lát · nói chuyện · rảnh · tin nhắn, lời nhắn → **một lát**
+- b6-p3-q3 · chon_nghia · moment / nói chuyện · một lát · chậm rãi · điện thoại → **một lát**
 - b6-p3-q4 · noi_theo · Are you free on Monday? → **Are you free on Monday?**
-- b6-p3-q5 · xep_cau · 10 giờ sáng được không? / about · 10 · a.m.? · ask · free · How → **How about 10 a.m.?**
-- b6-p3-q6 · chon_nghia · back / ngay · lại (gọi lại) · sắp xếp · hãy → **lại (gọi lại)**
-- b6-p3-q7 · chon_tu · ngay / spell · arrange · right · back → **right**
+- b6-p3-q5 · xep_cau · 10 giờ sáng được không? / moment · available · 10 · How · a.m.? · about → **How about 10 a.m.?**
+- b6-p3-q6 · chon_nghia · back / đánh vần · ông · cuộc họp · lại (gọi lại) → **lại (gọi lại)**
+- b6-p3-q7 · chon_tu · ngay / meeting · number · right · mr → **right**
 - b6-p3-q8 · nghe_go · How about 10 a.m.? → **How about 10 a.m.?**
 - b6-p3-q9 · noi_theo · How about 10 a.m.? → **How about 10 a.m.?**
 - b6-p3-q10 · xep_cau · Thứ Hai anh/chị rảnh không? / you · slowly · back · Are · on · free · Monday? → **Are you free on Monday?**
 - b6-p3-q11 · ghep_cap · Ghép 5 cặp từ → **moment → một lát; back → lại (gọi lại); let → hãy; again → lại; number → số**
-- b6-p3-q12 · chon_nghia · number / ông · số · bận · bây giờ → **số**
-- b6-p3-q13 · nghe_chon · Are you free on Monday? / Yes, please ask him to call me back. · Are you free on Monday? · Sorry, could you say that again? → **Are you free on Monday?**
-- b6-p3-q14 · dien_trong · I will call you ___. (gợi ý: lại (gọi lại)) / back · meeting · spell · number → **back**
-- b6-p3-q15 · chon_tu · lại (gọi lại) / spell · back · message · ask → **back**
+- b6-p3-q12 · chon_nghia · number / tin nhắn, lời nhắn · hãy · số · rảnh, có mặt → **số**
+- b6-p3-q13 · nghe_chon · Are you free on Monday? / He's not here right now. Can I take a message? · Could you speak more slowly, please? · Are you free on Monday? → **Are you free on Monday?**
+- b6-p3-q14 · dien_trong · I will call you ___. (gợi ý: lại (gọi lại)) / let · speak · now · back → **back**
+- b6-p3-q15 · chon_tu · lại (gọi lại) / spell · back · number · free → **back**
 
 ### Phần 4
 
@@ -450,7 +450,7 @@
 - b6-p4-q8 · nghe_go · Sorry, could you say that again? → **Sorry, could you say that again?**
 - b6-p4-q9 · xep_cau · Xin lỗi, anh/chị nói lại được không? / Sorry, · could · say · again? · that · you · back · available → **Sorry, could you say that again?**
 - b6-p4-q10 · chon_nghia · now / nói chuyện · chậm rãi · một lát · bây giờ → **bây giờ**
-- b6-p4-q11 · nghe_chon · Sorry, could you say that again? / How about 10 a.m.? · Are you free on Monday? · Sorry, could you say that again? → **Sorry, could you say that again?**
+- b6-p4-q11 · nghe_chon · Sorry, could you say that again? / Let's meet at your office. · How about 10 a.m.? · Sorry, could you say that again? → **Sorry, could you say that again?**
 - b6-p4-q12 · noi_theo · Sorry, could you say that again? → **Sorry, could you say that again?**
 - b6-p4-q13 · ghep_cap · Ghép 5 cặp từ → **again → lại; speak → nói chuyện; mr → ông; arrange → sắp xếp; confirm → xác nhận**
 - b6-p4-q14 · chon_tu · bây giờ / number · phone · now · ask → **now**
@@ -460,34 +460,34 @@
 
 ### Phần 1
 
-- b7-p1-q1 · chon_nghia · dear / về phía trước · trả lời · làm ơn, vui lòng · kính gửi → **kính gửi**
-- b7-p1-q2 · chon_tu · thư điện tử / receive · email · attach · Best regards → **email**
-- b7-p1-q3 · chon_nghia · send / Trân trọng (cuối thư) · gửi · sớm · đính kèm → **gửi**
-- b7-p1-q4 · dien_trong · Please ___ me the price list. (gợi ý: gửi) / catalog · reply · send · forward → **send**
-- b7-p1-q5 · chon_nghia · sir / thông tin · quý bà · ngài, ông · bà → **ngài, ông**
-- b7-p1-q6 · nghe_go · Dear Sir or Madam, → **Dear Sir or Madam,**
-- b7-p1-q7 · chon_nghia · attach / đính kèm · về phía trước · bà · mong chờ → **đính kèm**
-- b7-p1-q8 · noi_theo · Dear Sir or Madam, → **Dear Sir or Madam,**
-- b7-p1-q9 · chon_nghia · email / nhận · quý bà · bà · thư điện tử → **thư điện tử**
-- b7-p1-q10 · chon_tu · kính gửi / reply · dear · Best regards · find → **dear**
-- b7-p1-q11 · dien_trong · I will send you an ___. (gợi ý: thư điện tử) / opportunity · attach · email · information → **email**
-- b7-p1-q12 · nghe_go · Dear Mr. Smith, → **Dear Mr. Smith,**
-- b7-p1-q13 · nghe_chon · Dear Mr. Smith, / Please find attached our quotation. · Thank you for your email. · Dear Mr. Smith, → **Dear Mr. Smith,**
-- b7-p1-q14 · noi_theo · Dear Mr. Smith, → **Dear Mr. Smith,**
+- b7-p1-q1 · chon_nghia · write / Trân trọng (cuối thư) · quý bà · viết · sớm → **viết**
+- b7-p1-q2 · chon_tu · gửi / thank · sir · send · look → **send**
+- b7-p1-q3 · chon_nghia · dear / kính gửi · sớm · mong chờ · đính kèm → **kính gửi**
+- b7-p1-q4 · chon_tu · thư điện tử / email · please · forward · catalog → **email**
+- b7-p1-q5 · chon_nghia · sir / thông tin · danh mục sản phẩm · ngài, ông · sớm → **ngài, ông**
+- b7-p1-q6 · dien_trong · I ___ the file. (gợi ý: đính kèm) / attach · find · madam · look → **attach**
+- b7-p1-q7 · chon_nghia · madam / quý bà · gửi · kính gửi · trả lời → **quý bà**
+- b7-p1-q8 · chon_tu · kính gửi / dear · look · hear · email → **dear**
+- b7-p1-q9 · chon_nghia · attach / câu hỏi · quý bà · đính kèm · kính gửi → **đính kèm**
+- b7-p1-q10 · dien_trong · Please ___ me the price list. (gợi ý: gửi) / sir · email · send · dear → **send**
+- b7-p1-q11 · chon_nghia · email / sớm · thư điện tử · câu hỏi · ngài, ông → **thư điện tử**
+- b7-p1-q12 · chon_tu · đính kèm / dear · receive · forward · attach → **attach**
+- b7-p1-q13 · chon_nghia · send / yêu cầu · gửi · trả lời · Trân trọng (cuối thư) → **gửi**
+- b7-p1-q14 · dien_trong · I will send you an ___. (gợi ý: thư điện tử) / attach · idea · information · email → **email**
 - b7-p1-q15 · ghep_cap · Ghép 5 cặp từ → **attach → đính kèm; email → thư điện tử; send → gửi; dear → kính gửi; hear → nhận tin**
 
 ### Phần 2
 
-- b7-p2-q1 · chon_nghia · receive / nhận · câu hỏi · thư điện tử · xem → **nhận**
+- b7-p2-q1 · chon_nghia · receive / nhận · câu hỏi · thư điện tử · về phía trước → **nhận**
 - b7-p2-q2 · chon_tu · nhận / question · receive · information · Best regards → **receive**
 - b7-p2-q3 · chon_nghia · sir / câu hỏi · thư điện tử · quý bà · ngài, ông → **ngài, ông**
-- b7-p2-q4 · xep_cau · Tôi viết thư để hỏi giá. / to · writing · ask · am · prices. · about · attach · I · madam · your → **I am writing to ask about your prices.**
+- b7-p2-q4 · xep_cau · Tôi viết thư để hỏi giá. / prices. · writing · ask · reply · about · I · to · catalog · your · am → **I am writing to ask about your prices.**
 - b7-p2-q5 · chon_nghia · information / viết · thông tin · thư điện tử · mong chờ → **thông tin**
-- b7-p2-q6 · nghe_chon · I am writing to ask about your prices. / I am writing to ask about your prices. · Dear Sir or Madam, · I look forward to hearing from you. → **I am writing to ask about your prices.**
+- b7-p2-q6 · nghe_chon · I am writing to ask about your prices. / I am writing to ask about your prices. · Could you please send me the catalogue? · Thank you for your email. → **I am writing to ask about your prices.**
 - b7-p2-q7 · chon_nghia · reply / thông tin · bà · trả lời · thư điện tử → **trả lời**
 - b7-p2-q8 · chon_tu · ngài, ông / please · question · sir · madam → **sir**
 - b7-p2-q9 · xep_cau · Cảm ơn email của anh/chị. / information · your · email. · reply · you · for · Thank → **Thank you for your email.**
-- b7-p2-q10 · nghe_chon · Thank you for your email. / Thank you for your email. · Could you please send me the catalogue? · I look forward to hearing from you. → **Thank you for your email.**
+- b7-p2-q10 · nghe_chon · Thank you for your email. / I look forward to hearing from you. · Please find attached our quotation. · Thank you for your email. → **Thank you for your email.**
 - b7-p2-q11 · chon_nghia · dear / nhận tin · xem · nhận · kính gửi → **kính gửi**
 - b7-p2-q12 · noi_theo · Thank you for your email. → **Thank you for your email.**
 - b7-p2-q13 · dien_trong · Did you ___ my email? (gợi ý: nhận) / Best regards · question · receive · attach → **receive**
@@ -496,20 +496,20 @@
 
 ### Phần 3
 
-- b7-p3-q1 · chon_nghia · madam / quý bà · mong chờ · về phía trước · yêu cầu → **quý bà**
-- b7-p3-q2 · chon_tu · câu hỏi / attach · request · question · madam → **question**
-- b7-p3-q3 · chon_nghia · soon / sớm · yêu cầu · viết · ngài, ông → **sớm**
+- b7-p3-q1 · chon_nghia · soon / sớm · yêu cầu · viết · ngài, ông → **sớm**
+- b7-p3-q2 · dien_trong · I hope to hear from you ___. (gợi ý: sớm) / email · look · soon · find → **soon**
+- b7-p3-q3 · chon_nghia · question / cảm ơn · ngài, ông · yêu cầu · câu hỏi → **câu hỏi**
 - b7-p3-q4 · nghe_go · Please find attached our quotation. → **Please find attached our quotation.**
-- b7-p3-q5 · chon_nghia · Best regards / yêu cầu · cảm ơn · quý bà · Trân trọng (cuối thư) → **Trân trọng (cuối thư)**
-- b7-p3-q6 · dien_trong · Please let me know if you have any ___. (gợi ý: câu hỏi) / trips · mouths · questions · seconds → **questions**
-- b7-p3-q7 · xep_cau · Gửi kèm bảng báo giá. / our · request · Please · hear · attached · quotation. · find → **Please find attached our quotation.**
-- b7-p3-q8 · ghep_cap · Ghép 5 cặp từ → **sir → ngài, ông; question → câu hỏi; hear → nhận tin; soon → sớm; Best regards → Trân trọng (cuối thư)**
-- b7-p3-q9 · chon_nghia · question / cảm ơn · ngài, ông · yêu cầu · câu hỏi → **câu hỏi**
-- b7-p3-q10 · nghe_chon · Could you please send me the catalogue? / Could you please send me the catalogue? · Thank you for your email. · Dear Sir or Madam, → **Could you please send me the catalogue?**
-- b7-p3-q11 · chon_tu · quý bà / madam · look · please · hear → **madam**
-- b7-p3-q12 · noi_theo · Could you please send me the catalogue? → **Could you please send me the catalogue?**
-- b7-p3-q13 · nghe_go · Could you please send me the catalogue? → **Could you please send me the catalogue?**
-- b7-p3-q14 · dien_trong · I hope to hear from you ___. (gợi ý: sớm) / email · look · soon · find → **soon**
+- b7-p3-q5 · chon_nghia · madam / quý bà · mong chờ · về phía trước · yêu cầu → **quý bà**
+- b7-p3-q6 · noi_theo · Please find attached our quotation. → **Please find attached our quotation.**
+- b7-p3-q7 · chon_nghia · dear / bà · viết · sớm · kính gửi → **kính gửi**
+- b7-p3-q8 · dien_trong · Please let me know if you have any ___. (gợi ý: câu hỏi) / trips · mouths · questions · seconds → **questions**
+- b7-p3-q9 · chon_nghia · Best regards / yêu cầu · cảm ơn · quý bà · Trân trọng (cuối thư) → **Trân trọng (cuối thư)**
+- b7-p3-q10 · nghe_go · Could you please send me the catalogue? → **Could you please send me the catalogue?**
+- b7-p3-q11 · ghep_cap · Ghép 5 cặp từ → **madam → quý bà; Best regards → Trân trọng (cuối thư); soon → sớm; question → câu hỏi; hear → nhận tin**
+- b7-p3-q12 · chon_tu · quý bà / madam · look · please · hear → **madam**
+- b7-p3-q13 · noi_theo · Could you please send me the catalogue? → **Could you please send me the catalogue?**
+- b7-p3-q14 · nghe_chon · Could you please send me the catalogue? / Could you please send me the catalogue? · I am writing to ask about your prices. · I look forward to hearing from you. → **Could you please send me the catalogue?**
 - b7-p3-q15 · xep_cau · Anh/chị gửi giúp tôi danh mục sản phẩm được không? / sir · me · catalogue? · Could · send · you · the · attach · please → **Could you please send me the catalogue?**
 
 ### Phần 4
@@ -560,7 +560,7 @@
 - b8-p2-q6 · xep_cau · Cho một bàn bốn người. / four, · table · A · drink · noodle · for · please. → **A table for four, please.**
 - b8-p2-q7 · nghe_chon · A table for four, please. / Thank you, but I'm busy today. Maybe next time. · Can I see the menu? · A table for four, please. → **A table for four, please.**
 - b8-p2-q8 · noi_theo · A table for four, please. → **A table for four, please.**
-- b8-p2-q9 · dien_trong · Try this ___. It's pho. (gợi ý: món ăn) / anything · food · invite · dish → **dish**
+- b8-p2-q9 · dien_trong · Try this ___. It's pho. (gợi ý: món ăn) / eat · drink · invite · dish → **dish**
 - b8-p2-q10 · ghep_cap · Ghép 5 cặp từ → **beef → thịt bò; menu → thực đơn; anything → thứ gì; dish → món ăn; drink → đồ uống, uống**
 - b8-p2-q11 · nghe_go · A table for four, please. → **A table for four, please.**
 - b8-p2-q12 · chon_nghia · menu / thực đơn · cá · món ăn · dị ứng → **thực đơn**
@@ -608,21 +608,21 @@
 
 ### Phần 1
 
-- b9-p1-q1 · chon_nghia · ago / thăm · rồi, sau đó · lớn · cách đây → **cách đây**
-- b9-p1-q2 · chon_tu · trước (last week) / happen · last · very · then → **last**
-- b9-p1-q3 · chon_nghia · yesterday / ba · hôm qua · câu chuyện · rất → **hôm qua**
-- b9-p1-q4 · chon_tu · hôm qua / three · remember · yesterday · school → **yesterday**
-- b9-p1-q5 · chon_nghia · last / nhớ · câu chuyện · trước (last week) · cuối cùng → **trước (last week)**
-- b9-p1-q6 · dien_trong · ___ week I went to Hue. (gợi ý: trước (last week)) / Last · Three · Ago · Before → **Last**
-- b9-p1-q7 · chon_nghia · three / trước (last week) · trước đó · ba · nhớ → **ba**
-- b9-p1-q8 · chon_tu · ba / then · after · late · three → **three**
-- b9-p1-q9 · chon_nghia · big / lớn · rồi, sau đó · câu chuyện · thăm → **lớn**
-- b9-p1-q10 · xep_cau · Hôm qua tôi gọi ba khách hàng. / late · finally · three · I · customers. · Yesterday · called → **Yesterday I called three customers.**
-- b9-p1-q11 · nghe_chon · Yesterday I called three customers. / Last week we sold 500 notebooks. · Yesterday I called three customers. · I didn't go to work yesterday. → **Yesterday I called three customers.**
-- b9-p1-q12 · dien_trong · ___ I visited a customer. (gợi ý: hôm qua) / Remember · Happen · Yesterday · Finally → **Yesterday**
+- b9-p1-q1 · chon_nghia · three / ba · trước, vừa qua · cách đây · câu chuyện → **ba**
+- b9-p1-q2 · chon_tu · hôm qua / yesterday · before · then · happen → **yesterday**
+- b9-p1-q3 · chon_nghia · yesterday / hôm qua · rồi, sau đó · sau, sau khi · hài lòng → **hôm qua**
+- b9-p1-q4 · dien_trong · ___ week I went to Hue. (gợi ý: trước, vừa qua) / Ago · Last · Before · School → **Last**
+- b9-p1-q5 · chon_nghia · last / trước, vừa qua · rồi, sau đó · câu chuyện · sau, sau khi → **trước, vừa qua**
+- b9-p1-q6 · chon_tu · ba / school · three · happen · ago → **three**
+- b9-p1-q7 · chon_nghia · ago / trong suốt · nhớ · cách đây · xảy ra → **cách đây**
+- b9-p1-q8 · xep_cau · Hôm qua tôi gọi ba khách hàng. / late · finally · three · I · customers. · Yesterday · called → **Yesterday I called three customers.**
+- b9-p1-q9 · chon_nghia · big / thăm · lớn · trước, vừa qua · trước đó → **lớn**
+- b9-p1-q10 · dien_trong · ___ I visited a customer. (gợi ý: hôm qua) / Remember · School · Ago · Yesterday → **Yesterday**
+- b9-p1-q11 · noi_theo · Yesterday I called three customers. → **Yesterday I called three customers.**
+- b9-p1-q12 · chon_tu · trước, vừa qua / after · happen · last · happy → **last**
 - b9-p1-q13 · nghe_go · Yesterday I called three customers. → **Yesterday I called three customers.**
-- b9-p1-q14 · noi_theo · Yesterday I called three customers. → **Yesterday I called three customers.**
-- b9-p1-q15 · ghep_cap · Ghép 5 cặp từ → **yesterday → hôm qua; big → lớn; ago → cách đây; late → muộn; last → trước (last week)**
+- b9-p1-q14 · nghe_chon · Yesterday I called three customers. / Last week we sold 500 notebooks. · I didn't go to work yesterday. · Yesterday I called three customers. → **Yesterday I called three customers.**
+- b9-p1-q15 · ghep_cap · Ghép 5 cặp từ → **yesterday → hôm qua; last → trước, vừa qua; ago → cách đây; very → rất; three → ba**
 
 ### Phần 2
 
@@ -630,32 +630,32 @@
 - b9-p2-q2 · dien_trong · I worked in a bank ___. (gợi ý: trước đó) / visit · before · then · school → **before**
 - b9-p2-q3 · chon_nghia · big / thăm · lớn · cuối cùng · ba → **lớn**
 - b9-p2-q4 · dien_trong · We ___ the factory. (gợi ý: thăm) / requested · worried · visited · fixed → **visited**
-- b9-p2-q5 · chon_nghia · school / trước (last week) · ba · trường học · xảy ra → **trường học**
+- b9-p2-q5 · chon_nghia · school / trước, vừa qua · ba · trường học · xảy ra → **trường học**
 - b9-p2-q6 · chon_tu · xảy ra / late · last · happen · finally → **happen**
-- b9-p2-q7 · chon_nghia · happen / hôm qua · cách đây · thăm · xảy ra → **xảy ra**
+- b9-p2-q7 · chon_nghia · happen / hôm qua · trường học · thăm · xảy ra → **xảy ra**
 - b9-p2-q8 · noi_theo · Last week we sold 500 notebooks. → **Last week we sold 500 notebooks.**
 - b9-p2-q9 · chon_nghia · three / trường học · cuối cùng · hài lòng · ba → **ba**
 - b9-p2-q10 · dien_trong · What ___? (gợi ý: xảy ra) / happened · emailed · dished · boarded → **happened**
 - b9-p2-q11 · chon_nghia · before / hôm qua · lớn · trước đó · cuối cùng → **trước đó**
-- b9-p2-q12 · nghe_chon · Last week we sold 500 notebooks. / Yesterday I called three customers. · Did you send · Last week we sold 500 notebooks. → **Last week we sold 500 notebooks.**
+- b9-p2-q12 · nghe_chon · Last week we sold 500 notebooks. / Last week we sold 500 notebooks. · Yesterday I called three customers. · I didn't go to work yesterday. → **Last week we sold 500 notebooks.**
 - b9-p2-q13 · ghep_cap · Ghép 5 cặp từ → **three → ba; happen → xảy ra; visit → thăm; before → trước đó; school → trường học**
 - b9-p2-q14 · chon_tu · lớn / yesterday · last · ago · big → **big**
 - b9-p2-q15 · nghe_go · Last week we sold 500 notebooks. → **Last week we sold 500 notebooks.**
 
 ### Phần 3
 
-- b9-p3-q1 · chon_nghia · story / câu chuyện · trường học · cách đây · xảy ra → **câu chuyện**
+- b9-p3-q1 · chon_nghia · story / thăm · rồi, sau đó · câu chuyện · trước, vừa qua → **câu chuyện**
 - b9-p3-q2 · nghe_go · Did you send the invoice? → **Did you send the invoice?**
-- b9-p3-q3 · chon_nghia · after / thăm · hôm qua · xảy ra · sau, sau khi → **sau, sau khi**
-- b9-p3-q4 · dien_trong · ___ we went home. (gợi ý: rồi, sau đó) / Then · Story · During · Three → **Then**
-- b9-p3-q5 · chon_nghia · then / cách đây · câu chuyện · rồi, sau đó · rất → **rồi, sau đó**
-- b9-p3-q6 · nghe_chon · I didn't go to work yesterday. / Did you send the invoice? · I didn't go to work yesterday. · Yes, I did. → **I didn't go to work yesterday.**
+- b9-p3-q3 · chon_nghia · after / trong suốt · muộn · trường học · sau, sau khi → **sau, sau khi**
+- b9-p3-q4 · dien_trong · ___ we went home. (gợi ý: rồi, sau đó) / Then · Very · Happy · Happen → **Then**
+- b9-p3-q5 · chon_nghia · then / rồi, sau đó · xảy ra · hôm qua · cách đây → **rồi, sau đó**
+- b9-p3-q6 · nghe_chon · I didn't go to work yesterday. / Last week we sold 500 notebooks. · I didn't go to work yesterday. · Yes, I did. → **I didn't go to work yesterday.**
 - b9-p3-q7 · noi_theo · Did you send the invoice? → **Did you send the invoice?**
-- b9-p3-q8 · chon_tu · sau, sau khi / last · remember · after · late → **after**
+- b9-p3-q8 · chon_tu · sau, sau khi / last · finally · three · after → **after**
 - b9-p3-q9 · chon_nghia · school / thăm · trong suốt · trường học · trước đó → **trường học**
 - b9-p3-q10 · nghe_go · I didn't go to work yesterday. → **I didn't go to work yesterday.**
-- b9-p3-q11 · dien_trong · ___ lunch, we had a meeting. (gợi ý: sau, sau khi) / Three · Visit · After · Finally → **After**
-- b9-p3-q12 · nghe_chon · Did you send the invoice? / Yesterday I called three customers. · I didn't go to work yesterday. · Did you send the invoice? → **Did you send the invoice?**
+- b9-p3-q11 · dien_trong · ___ lunch, we had a meeting. (gợi ý: sau, sau khi) / After · Ago · Three · Finally → **After**
+- b9-p3-q12 · nghe_chon · Did you send the invoice? / Did you send the invoice? · Yesterday I called three customers. · Yes, I did. → **Did you send the invoice?**
 - b9-p3-q13 · noi_theo · I didn't go to work yesterday. → **I didn't go to work yesterday.**
 - b9-p3-q14 · chon_tu · trường học / school · during · ago · last → **school**
 - b9-p3-q15 · ghep_cap · Ghép 5 cặp từ → **happy → hài lòng; after → sau, sau khi; then → rồi, sau đó; three → ba; story → câu chuyện**
@@ -674,7 +674,7 @@
 - b9-p4-q10 · dien_trong · I ___ that day. (gợi ý: nhớ) / during · very · last · remember → **remember**
 - b9-p4-q11 · chon_nghia · school / trong suốt · trường học · rồi, sau đó · câu chuyện → **trường học**
 - b9-p4-q12 · chon_tu · nhớ / story · remember · late · then → **remember**
-- b9-p4-q13 · chon_nghia · remember / cách đây · nhớ · thăm · trước (last week) → **nhớ**
+- b9-p4-q13 · chon_nghia · remember / cách đây · nhớ · thăm · trước, vừa qua → **nhớ**
 - b9-p4-q14 · dien_trong · ___, we signed the contract. (gợi ý: cuối cùng) / Visit · Finally · Ago · During → **Finally**
 - b9-p4-q15 · ghep_cap · Ghép 5 cặp từ → **remember → nhớ; late → muộn; finally → cuối cùng; very → rất; during → trong suốt**
 
@@ -682,50 +682,50 @@
 
 ### Phần 1
 
-- b10-p1-q1 · chon_nghia · goal / mục tiêu · cải thiện · tăng · đội, nhóm → **mục tiêu**
-- b10-p1-q2 · chon_tu · nhà máy / factory · improve · worry · long → **factory**
-- b10-p1-q3 · chon_nghia · worry / lo lắng · kế hoạch · lâu · quyết định → **lo lắng**
-- b10-p1-q4 · xep_cau · Thứ Sáu chúng tôi sẽ đi thăm nhà máy. / Friday. · to · goal · worry · on · are · We · factory · going · the · visit → **We are going to visit the factory on Friday.**
-- b10-p1-q5 · chon_nghia · factory / phát triển · hy vọng · nhà máy · lo lắng → **nhà máy**
-- b10-p1-q6 · nghe_chon · be going to / I'll call you back. · We are going to visit the factory on Friday. · be going to → **be going to**
-- b10-p1-q7 · chon_nghia · future / ngày · hy vọng · thường xuyên · tương lai → **tương lai**
-- b10-p1-q8 · chon_tu · kế hoạch / next · year · plan · grow → **plan**
-- b10-p1-q9 · chon_nghia · plan / sẽ · cải thiện · năm · kế hoạch → **kế hoạch**
-- b10-p1-q10 · ghep_cap · Ghép 5 cặp từ → **plan → kế hoạch; day → ngày; long → lâu; future → tương lai; goal → mục tiêu**
-- b10-p1-q11 · xep_cau · Năm sau tôi sẽ mở thêm cửa hàng. / a · factory · to · going · year. · new · next · I'm · open · will · shop → **I'm going to open a new shop next year.**
-- b10-p1-q12 · nghe_go · be going to → **be going to**
-- b10-p1-q13 · dien_trong · What are your ___ for next year? (gợi ý: kế hoạch) / presents · pains · businesses · plans → **plans**
-- b10-p1-q14 · nghe_chon · I'm going to open a new shop next year. / I'll call you back. · I'm meeting a customer at 3 p.m. · I'm going to open a new shop next year. → **I'm going to open a new shop next year.**
-- b10-p1-q15 · noi_theo · be going to → **be going to**
+- b10-p1-q1 · chon_nghia · factory / hy vọng · đội, nhóm · lo lắng · nhà máy → **nhà máy**
+- b10-p1-q2 · xep_cau · Năm sau tôi sẽ mở thêm cửa hàng. / I'm · new · a · to · plan · long · next · shop · year. · going · open → **I'm going to open a new shop next year.**
+- b10-p1-q3 · chon_nghia · future / phát triển · nhà máy · thường xuyên · tương lai → **tương lai**
+- b10-p1-q4 · dien_trong · My ___ is to speak English well. (gợi ý: mục tiêu) / long · improve · goal · grow → **goal**
+- b10-p1-q5 · noi_theo · We are going to visit the factory on Friday. → **We are going to visit the factory on Friday.**
+- b10-p1-q6 · chon_nghia · plan / thường xuyên · kế hoạch · sẽ · lâu → **kế hoạch**
+- b10-p1-q7 · nghe_chon · We are going to visit the factory on Friday. / I'm meeting a customer at 3 p.m. · We are going to visit the factory on Friday. · It won't take long. → **We are going to visit the factory on Friday.**
+- b10-p1-q8 · chon_tu · kế hoạch / next · plan · worry · decide → **plan**
+- b10-p1-q9 · xep_cau · Thứ Sáu chúng tôi sẽ đi thăm nhà máy. / visit · on · the · We · to · Friday. · plan · team · going · factory · are → **We are going to visit the factory on Friday.**
+- b10-p1-q10 · dien_trong · What are your ___ for next year? (gợi ý: kế hoạch) / businesses · plans · units · glasses → **plans**
+- b10-p1-q11 · noi_theo · I'm going to open a new shop next year. → **I'm going to open a new shop next year.**
+- b10-p1-q12 · chon_nghia · goal / quyết định · mục tiêu · nhà máy · hy vọng → **mục tiêu**
+- b10-p1-q13 · ghep_cap · Ghép 5 cặp từ → **worry → lo lắng; plan → kế hoạch; future → tương lai; regular → thường xuyên; goal → mục tiêu**
+- b10-p1-q14 · nghe_chon · I'm going to open a new shop next year. / What are you doing this weekend? · I'll call you back. · I'm going to open a new shop next year. → **I'm going to open a new shop next year.**
+- b10-p1-q15 · chon_tu · nhà máy / grow · factory · next · day → **factory**
 
 ### Phần 2
 
-- b10-p2-q1 · chon_nghia · next / quyết định · tương lai · ngày · tới, sau → **tới, sau**
+- b10-p2-q1 · chon_nghia · next / hy vọng · ngày · tới, sau · đội, nhóm → **tới, sau**
 - b10-p2-q2 · noi_theo · I'll send it tomorrow. → **I'll send it tomorrow.**
 - b10-p2-q3 · chon_nghia · worry / quyết định · lo lắng · tới, sau · mục tiêu → **lo lắng**
-- b10-p2-q4 · nghe_chon · I'll send it tomorrow. / I'll send it tomorrow. · I'll call you back. · What are your plans for next year? → **I'll send it tomorrow.**
-- b10-p2-q5 · chon_nghia · hope / lo lắng · mục tiêu · ngày · hy vọng → **hy vọng**
-- b10-p2-q6 · dien_trong · ___ month I am going to Singapore. (gợi ý: tới, sau) / Regular · Year · Next · Increase → **Next**
+- b10-p2-q4 · nghe_chon · I'll send it tomorrow. / It won't take long. · What are you doing this weekend? · I'll send it tomorrow. → **I'll send it tomorrow.**
+- b10-p2-q5 · chon_nghia · hope / đội, nhóm · nhà máy · hy vọng · cải thiện → **hy vọng**
+- b10-p2-q6 · dien_trong · ___ month I am going to Singapore. (gợi ý: tới, sau) / Goal · Next · Future · Hope → **Next**
 - b10-p2-q7 · xep_cau · Tôi sẽ gọi lại. / I'll · you · back. · day · worry · call → **I'll call you back.**
 - b10-p2-q8 · noi_theo · I'll call you back. → **I'll call you back.**
-- b10-p2-q9 · chon_nghia · decide / mục tiêu · tương lai · quyết định · lo lắng → **quyết định**
+- b10-p2-q9 · chon_nghia · decide / lo lắng · nhà máy · năm · quyết định → **quyết định**
 - b10-p2-q10 · chon_tu · lo lắng / goal · worry · year · grow → **worry**
-- b10-p2-q11 · nghe_chon · I'll call you back. / I'll call you back. · What are your plans for next year? · What are you doing this weekend? → **I'll call you back.**
-- b10-p2-q12 · dien_trong · I ___ to see you soon. (gợi ý: hy vọng) / long · hope · future · increase → **hope**
-- b10-p2-q13 · xep_cau · Sẽ không lâu đâu. / goal · take · worry · won't · It · long. → **It won't take long.**
+- b10-p2-q11 · nghe_chon · I'll call you back. / We are going to visit the factory on Friday. · Don't worry, I'll help you. · I'll call you back. → **I'll call you back.**
+- b10-p2-q12 · dien_trong · I ___ to see you soon. (gợi ý: hy vọng) / day · hope · factory · improve → **hope**
+- b10-p2-q13 · xep_cau · Sẽ không lâu đâu. / goal · take · won't · future · It · long. → **It won't take long.**
 - b10-p2-q14 · ghep_cap · Ghép 5 cặp từ → **hope → hy vọng; next → tới, sau; day → ngày; decide → quyết định; factory → nhà máy**
 - b10-p2-q15 · nghe_go · I'll call you back. → **I'll call you back.**
 
 ### Phần 3
 
 - b10-p3-q1 · chon_nghia · improve / quyết định · năm · mục tiêu · cải thiện → **cải thiện**
-- b10-p3-q2 · nghe_chon · What are you doing this weekend? / I'll call you back. · We are going to visit the factory on Friday. · What are you doing this weekend? → **What are you doing this weekend?**
+- b10-p3-q2 · nghe_chon · What are you doing this weekend? / I'll send it tomorrow. · I'll call you back. · What are you doing this weekend? → **What are you doing this weekend?**
 - b10-p3-q3 · chon_nghia · increase / tới, sau · sẽ · tăng · lâu → **tăng**
 - b10-p3-q4 · dien_trong · Our business will ___. (gợi ý: phát triển) / long · regular · grow · year → **grow**
 - b10-p3-q5 · chon_nghia · factory / nhà máy · mục tiêu · thường xuyên · cải thiện → **nhà máy**
 - b10-p3-q6 · noi_theo · What are you doing this weekend? → **What are you doing this weekend?**
 - b10-p3-q7 · chon_nghia · grow / lâu · phát triển · kế hoạch · sẽ → **phát triển**
-- b10-p3-q8 · nghe_chon · I'm meeting a customer at 3 p.m. / I'm meeting a customer at 3 p.m. · be going to · It won't take long. → **I'm meeting a customer at 3 p.m.**
+- b10-p3-q8 · nghe_chon · I'm meeting a customer at 3 p.m. / I'm meeting a customer at 3 p.m. · I'm going to open a new shop next year. · It won't take long. → **I'm meeting a customer at 3 p.m.**
 - b10-p3-q9 · dien_trong · I want to ___ my English. (gợi ý: cải thiện) / grow · improve · regular · worry → **improve**
 - b10-p3-q10 · chon_nghia · long / hy vọng · lo lắng · lâu · năm → **lâu**
 - b10-p3-q11 · ghep_cap · Ghép 5 cặp từ → **factory → nhà máy; increase → tăng; regular → thường xuyên; improve → cải thiện; grow → phát triển**
@@ -765,7 +765,7 @@
 - b11-p1-q7 · chon_nghia · delay / thay thế, đổi · sửa · giúp · sự chậm trễ → **sự chậm trễ**
 - b11-p1-q8 · chon_tu · sự chậm trễ / delay · okay · wait · wrong → **delay**
 - b11-p1-q9 · nghe_go · There's a problem with my order. → **There's a problem with my order.**
-- b11-p1-q10 · ghep_cap · Ghép 5 cặp từ → **sorry → xin lỗi; mistake → sai sót; problem → vấn đề; okay → ổn; delay → sự chậm trễ**
+- b11-p1-q10 · ghep_cap · Ghép 5 cặp từ → **sorry → xin lỗi; mistake → sai sót; problem → vấn đề; excuse → tha lỗi (Excuse me: xin lỗi, cho tôi hỏi); okay → ổn**
 - b11-p1-q11 · xep_cau · Hàng giao trễ. / tell · refund · The · delivery · is · late. → **The delivery is late.**
 - b11-p1-q12 · dien_trong · I'm so ___ about that. (gợi ý: xin lỗi) / sorry · excuse · wrong · wait → **sorry**
 - b11-p1-q13 · chon_nghia · tell / sai sót · cho biết · ổn · chờ → **cho biết**
@@ -787,7 +787,7 @@
 - b11-p2-q11 · noi_theo · I'm sorry. → **I'm sorry.**
 - b11-p2-q12 · nghe_go · I'm very sorry for the delay. → **I'm very sorry for the delay.**
 - b11-p2-q13 · chon_tu · sai / tell · problem · wrong · excuse → **wrong**
-- b11-p2-q14 · ghep_cap · Ghép 5 cặp từ → **replace → thay thế, đổi; fix → sửa; wrong → sai; tell → cho biết; excuse → xin lỗi**
+- b11-p2-q14 · ghep_cap · Ghép 5 cặp từ → **replace → thay thế, đổi; fix → sửa; wrong → sai; tell → cho biết; excuse → tha lỗi (Excuse me: xin lỗi, cho tôi hỏi)**
 - b11-p2-q15 · dien_trong · You sent the ___ size. (gợi ý: sai) / excuse · replace · wrong · solve → **wrong**
 
 ### Phần 3
@@ -810,14 +810,14 @@
 
 ### Phần 4
 
-- b11-p4-q1 · chon_nghia · solve / sai sót · giải quyết · xin lỗi · ổn → **giải quyết**
+- b11-p4-q1 · chon_nghia · solve / sai sót · giải quyết · tha lỗi (Excuse me: xin lỗi, cho tôi hỏi) · ổn → **giải quyết**
 - b11-p4-q2 · dien_trong · We ___ for the delay. (gợi ý: xin lỗi (trang trọng)) / mistake · wrong · apologize · okay → **apologize**
 - b11-p4-q3 · chon_nghia · delay / giải quyết · vấn đề · xin lỗi (trang trọng) · sự chậm trễ → **sự chậm trễ**
 - b11-p4-q4 · nghe_go · My order is late. → **My order is late.**
-- b11-p4-q5 · chon_nghia · excuse / vấn đề · xin lỗi · sự chậm trễ · giải quyết → **xin lỗi**
+- b11-p4-q5 · chon_nghia · excuse / vấn đề · tha lỗi (Excuse me: xin lỗi, cho tôi hỏi) · sự chậm trễ · giải quyết → **tha lỗi (Excuse me: xin lỗi, cho tôi hỏi)**
 - b11-p4-q6 · noi_theo · I'm very sorry. Let me check. → **I'm very sorry. Let me check.**
 - b11-p4-q7 · chon_nghia · apologize / xin lỗi (trang trọng) · hiểu · sai · vấn đề → **xin lỗi (trang trọng)**
-- b11-p4-q8 · chon_tu · xin lỗi / wrong · delay · excuse · problem → **excuse**
+- b11-p4-q8 · chon_tu · tha lỗi (Excuse me: xin lỗi, cho tôi hỏi) / wrong · delay · excuse · problem → **excuse**
 - b11-p4-q9 · chon_nghia · refund / ổn · hoàn tiền · giúp · hiểu → **hoàn tiền**
 - b11-p4-q10 · nghe_chon · My order is late. / My order is late. · We can give you a refund. · We will replace it today. → **My order is late.**
 - b11-p4-q11 · dien_trong · Let me ___ this for you. (gợi ý: giải quyết) / wrong · help · solve · wait → **solve**
@@ -848,21 +848,21 @@
 
 ### Phần 2
 
-- b12-p2-q1 · chon_nghia · reasonable / văn phòng · phục vụ · hợp lý · chất lượng → **hợp lý**
-- b12-p2-q2 · nghe_go · reasonable price → **reasonable price**
-- b12-p2-q3 · chon_nghia · experience / kinh nghiệm · trong vòng · thị trường · đối tác → **kinh nghiệm**
-- b12-p2-q4 · dien_trong · We have ten years of ___. (gợi ý: kinh nghiệm) / partner · serve · customer · experience → **experience**
-- b12-p2-q5 · chon_nghia · quality / dịch vụ · thị trường · cung cấp · chất lượng → **chất lượng**
-- b12-p2-q6 · chon_tu · hợp lý / within · experience · reasonable · business → **reasonable**
-- b12-p2-q7 · noi_theo · high quality → **high quality**
-- b12-p2-q8 · nghe_go · high quality → **high quality**
-- b12-p2-q9 · chon_nghia · customer / cao · nhanh · cung cấp · khách hàng → **khách hàng**
-- b12-p2-q10 · dien_trong · We have over 500 ___. (gợi ý: khách hàng) / wants · customers · meats · jobs → **customers**
-- b12-p2-q11 · chon_tu · khách hàng / include · partner · customer · than → **customer**
-- b12-p2-q12 · xep_cau · Chúng tôi có mười năm kinh nghiệm. / We · of · than · have · experience. · business · years · ten → **We have ten years of experience.**
-- b12-p2-q13 · ghep_cap · Ghép 5 cặp từ → **within → trong vòng; quality → chất lượng; experience → kinh nghiệm; customer → khách hàng; serve → phục vụ**
-- b12-p2-q14 · noi_theo · reasonable price → **reasonable price**
-- b12-p2-q15 · nghe_chon · high quality / We'd love to work with you. · high quality · We have ten years of experience. → **high quality**
+- b12-p2-q1 · chon_nghia · experience / kinh nghiệm · trong vòng · thị trường · đối tác → **kinh nghiệm**
+- b12-p2-q2 · dien_trong · ___ is our first priority. (gợi ý: chất lượng) / Include · Since · Provide · Quality → **Quality**
+- b12-p2-q3 · chon_nghia · customer / khách hàng · chất lượng · kinh nghiệm · phục vụ → **khách hàng**
+- b12-p2-q4 · chon_tu · khách hàng / customer · success · high · serve → **customer**
+- b12-p2-q5 · chon_nghia · high / chất lượng · kinh doanh, doanh nghiệp · cao · hợp lý → **cao**
+- b12-p2-q6 · dien_trong · We have ten years of ___. (gợi ý: kinh nghiệm) / partner · serve · customer · experience → **experience**
+- b12-p2-q7 · chon_nghia · reasonable / văn phòng · phục vụ · hợp lý · chất lượng → **hợp lý**
+- b12-p2-q8 · chon_tu · hợp lý / within · experience · reasonable · business → **reasonable**
+- b12-p2-q9 · chon_nghia · quality / dịch vụ · thị trường · cung cấp · chất lượng → **chất lượng**
+- b12-p2-q10 · xep_cau · Chúng tôi có mười năm kinh nghiệm. / of · ten · serve · years · We · have · experience. · office → **We have ten years of experience.**
+- b12-p2-q11 · chon_nghia · fast / cao · kể từ · nhanh · cung cấp → **nhanh**
+- b12-p2-q12 · ghep_cap · Ghép 5 cặp từ → **within → trong vòng; quality → chất lượng; experience → kinh nghiệm; customer → khách hàng; serve → phục vụ**
+- b12-p2-q13 · dien_trong · We have over 500 ___. (gợi ý: khách hàng) / tables · customers · accepts · updates → **customers**
+- b12-p2-q14 · nghe_go · We have ten years of experience. → **We have ten years of experience.**
+- b12-p2-q15 · noi_theo · We have ten years of experience. → **We have ten years of experience.**
 
 ### Phần 3
 
@@ -929,8 +929,8 @@
 - b13-p2-q5 · chon_nghia · problem / ý tưởng · vấn đề · đồng ý · mục đích → **vấn đề**
 - b13-p2-q6 · nghe_go · I agree with you. → **I agree with you.**
 - b13-p2-q7 · chon_nghia · plan / điều gì đó · kế hoạch · ý tưởng · đề xuất → **kế hoạch**
-- b13-p2-q8 · ghep_cap · Ghép 5 cặp từ → **purpose → mục đích; plan → kế hoạch; idea → ý tưởng; course → dĩ nhiên; problem → vấn đề**
-- b13-p2-q9 · chon_nghia · something / dĩ nhiên · quan điểm · đồng ý · điều gì đó → **điều gì đó**
+- b13-p2-q8 · ghep_cap · Ghép 5 cặp từ → **purpose → mục đích; plan → kế hoạch; idea → ý tưởng; course → khóa học (of course: dĩ nhiên); problem → vấn đề**
+- b13-p2-q9 · chon_nghia · something / khóa học (of course: dĩ nhiên) · quan điểm · đồng ý · điều gì đó → **điều gì đó**
 - b13-p2-q10 · xep_cau · Tôi đồng ý với bạn. / agree · meeting · talk · with · I · you. → **I agree with you.**
 - b13-p2-q11 · noi_theo · Can I say something? → **Can I say something?**
 - b13-p2-q12 · nghe_chon · I agree with you. / Let's start. We have three topics today. · Can I add one more? · I agree with you. → **I agree with you.**
@@ -978,75 +978,75 @@
 
 ### Phần 1
 
-- b14-p1-q1 · chon_nghia · price / đơn vị · muốn · giá · từ chối → **giá**
-- b14-p1-q2 · noi_theo · our offer → **our offer**
-- b14-p1-q3 · chon_nghia · offer / thỏa thuận · ký · chào giá, đề nghị · quan hệ đối tác → **chào giá, đề nghị**
-- b14-p1-q4 · nghe_chon · our offer / Let me think about it. · Okay, forty. We have a deal. · our offer → **our offer**
-- b14-p1-q5 · chon_nghia · fair / thỏa thuận · thấp · hợp lý · nhiều → **hợp lý**
-- b14-p1-q6 · chon_tu · hợp lý / forty · fair · want · accept → **fair**
-- b14-p1-q7 · chon_nghia · term / hợp lý · giá · từ chối · điều khoản → **điều khoản**
-- b14-p1-q8 · noi_theo · your budget → **your budget**
-- b14-p1-q9 · dien_trong · This is our final ___. (gợi ý: chào giá, đề nghị) / many · increase · refuse · offer → **offer**
-- b14-p1-q10 · xep_cau · giá hợp lý / price · term · fair · a · only → **a fair price**
-- b14-p1-q11 · nghe_chon · your budget / make a deal · your budget · I need to check with my manager. → **your budget**
-- b14-p1-q12 · nghe_go · our offer → **our offer**
-- b14-p1-q13 · chon_nghia · budget / nhiều · bốn mươi · từ chối · ngân sách → **ngân sách**
-- b14-p1-q14 · chon_tu · chào giá, đề nghị / offer · accept · long-term · deal → **offer**
-- b14-p1-q15 · ghep_cap · Ghép 5 cặp từ → **price → giá; offer → chào giá, đề nghị; deal → thỏa thuận; budget → ngân sách; percent → phần trăm**
+- b14-p1-q1 · chon_nghia · fair / bốn mươi · hợp lý · giá · điều kiện → **hợp lý**
+- b14-p1-q2 · chon_tu · hợp lý / fair · low · unit · reduce → **fair**
+- b14-p1-q3 · chon_nghia · budget / từ chối · phần trăm · chấp nhận · ngân sách → **ngân sách**
+- b14-p1-q4 · chon_tu · giá / price · accept · long-term · deal → **price**
+- b14-p1-q5 · chon_nghia · deal / tăng · điều khoản · thỏa thuận · giảm → **thỏa thuận**
+- b14-p1-q6 · dien_trong · The ___ is fair. (gợi ý: giá) / many · increase · refuse · price → **price**
+- b14-p1-q7 · chon_nghia · term / bốn mươi · thỏa thuận · nhiều · điều khoản → **điều khoản**
+- b14-p1-q8 · chon_tu · chào giá, đề nghị / offer · increase · sign · term → **offer**
+- b14-p1-q9 · chon_nghia · offer / hợp đồng · đơn vị · giảm · chào giá, đề nghị → **chào giá, đề nghị**
+- b14-p1-q10 · dien_trong · This is our final ___. (gợi ý: chào giá, đề nghị) / reduce · accept · refuse · offer → **offer**
+- b14-p1-q11 · chon_nghia · price / thỏa thuận · ký · giá · thấp → **giá**
+- b14-p1-q12 · chon_tu · ngân sách / budget · percent · fair · reduce → **budget**
+- b14-p1-q13 · ghep_cap · Ghép 5 cặp từ → **partnership → quan hệ đối tác; budget → ngân sách; price → giá; forty → bốn mươi; offer → chào giá, đề nghị**
+- b14-p1-q14 · xep_cau · giá hợp lý / price · a · budget · long-term · fair → **a fair price**
+- b14-p1-q15 · dien_trong · My ___ is limited. (gợi ý: ngân sách) / benefit · budget · long-term · unit → **budget**
 
 ### Phần 2
 
-- b14-p2-q1 · chon_nghia · contract / lợi ích · hợp đồng · quan hệ đối tác · giá → **hợp đồng**
+- b14-p2-q1 · chon_nghia · contract / hợp đồng · điều kiện · quan hệ đối tác · phần trăm → **hợp đồng**
 - b14-p2-q2 · noi_theo · We want a long-term partnership. → **We want a long-term partnership.**
-- b14-p2-q3 · chon_nghia · condition / chấp nhận · hợp lý · hợp đồng · điều kiện → **điều kiện**
-- b14-p2-q4 · xep_cau · Chúng tôi giảm giá nếu bạn đặt nhiều hơn. / can · price · order · lower · a · you · We · if · more. · want · long-term · offer → **We can offer a lower price if you order more.**
-- b14-p2-q5 · chon_tu · hợp đồng / agreement · unit · forty · contract → **contract**
-- b14-p2-q6 · chon_nghia · agreement / tăng · thỏa thuận · điều khoản · muốn → **thỏa thuận**
-- b14-p2-q7 · nghe_chon · We can offer a lower price if you order more. / a fair price · We can offer a lower price if you order more. · We want a long-term partnership. → **We can offer a lower price if you order more.**
+- b14-p2-q3 · chon_nghia · condition / phần trăm · giảm · nhiều · điều kiện → **điều kiện**
+- b14-p2-q4 · xep_cau · Chúng tôi giảm giá nếu bạn đặt nhiều hơn. / lower · more. · We · a · order · can · price · low · if · you · offer · fair → **We can offer a lower price if you order more.**
+- b14-p2-q5 · chon_tu · hợp đồng / want · contract · offer · benefit → **contract**
+- b14-p2-q6 · chon_nghia · agreement / chấp nhận · điều khoản · điều kiện · thỏa thuận → **thỏa thuận**
+- b14-p2-q7 · nghe_chon · We can offer a lower price if you order more. / We can offer a lower price if you order more. · About ten percent lower. · Your price is a little high. → **We can offer a lower price if you order more.**
 - b14-p2-q8 · noi_theo · We can offer a lower price if you order more. → **We can offer a lower price if you order more.**
-- b14-p2-q9 · dien_trong · We will sign the ___. (gợi ý: hợp đồng) / many · long-term · contract · price → **contract**
+- b14-p2-q9 · dien_trong · We will sign the ___. (gợi ý: hợp đồng) / condition · partnership · contract · reduce → **contract**
 - b14-p2-q10 · xep_cau · Chúng tôi muốn hợp tác lâu dài. / long-term · offer · want · many · a · We · partnership. → **We want a long-term partnership.**
 - b14-p2-q11 · ghep_cap · Ghép 5 cặp từ → **fair → hợp lý; agreement → thỏa thuận; contract → hợp đồng; condition → điều kiện; unit → đơn vị**
-- b14-p2-q12 · chon_tu · điều khoản / refuse · deal · increase · term → **term**
-- b14-p2-q13 · chon_nghia · term / muốn · dài hạn · hợp lý · điều khoản → **điều khoản**
-- b14-p2-q14 · nghe_chon · We want a long-term partnership. / We want a long-term partnership. · We have a deal. · Fifty is too many. Let's say forty. → **We want a long-term partnership.**
+- b14-p2-q12 · chon_tu · điều khoản / agreement · benefit · term · accept → **term**
+- b14-p2-q13 · chon_nghia · term / giảm · điều khoản · quan hệ đối tác · tăng → **điều khoản**
+- b14-p2-q14 · nghe_chon · We want a long-term partnership. / Fifty is too many. Let's say forty. · Okay, forty. We have a deal. · We want a long-term partnership. → **We want a long-term partnership.**
 - b14-p2-q15 · nghe_go · We want a long-term partnership. → **We want a long-term partnership.**
 
 ### Phần 3
 
-- b14-p3-q1 · chon_nghia · fair / hợp lý · thấp · tăng · giảm → **hợp lý**
+- b14-p3-q1 · chon_nghia · fair / điều khoản · hợp lý · phần trăm · chỉ → **hợp lý**
 - b14-p3-q2 · nghe_go · Let me think about it. → **Let me think about it.**
-- b14-p3-q3 · chon_nghia · reduce / muốn · điều khoản · từ chối · giảm → **giảm**
-- b14-p3-q4 · dien_trong · Can you ___ the price? (gợi ý: giảm) / reduce · many · accept · increase → **reduce**
-- b14-p3-q5 · chon_nghia · increase / giá · tăng · hợp lý · điều khoản → **tăng**
-- b14-p3-q6 · chon_tu · giảm / reduce · sign · term · budget → **reduce**
-- b14-p3-q7 · chon_nghia · accept / ký · hợp lý · ngân sách · chấp nhận → **chấp nhận**
+- b14-p3-q3 · chon_nghia · reduce / chỉ · thỏa thuận · điều kiện · giảm → **giảm**
+- b14-p3-q4 · dien_trong · Can you ___ the price? (gợi ý: giảm) / sign · only · reduce · fair → **reduce**
+- b14-p3-q5 · chon_nghia · increase / điều khoản · tăng · ký · chỉ → **tăng**
+- b14-p3-q6 · chon_tu · giảm / condition · sign · reduce · only → **reduce**
+- b14-p3-q7 · chon_nghia · accept / thỏa thuận · tăng · chấp nhận · từ chối → **chấp nhận**
 - b14-p3-q8 · nghe_go · I need to check with my manager. → **I need to check with my manager.**
-- b14-p3-q9 · chon_nghia · deal / hợp đồng · ký · phần trăm · thỏa thuận → **thỏa thuận**
-- b14-p3-q10 · nghe_chon · I need to check with my manager. / I understand. What is your budget? · We can offer a lower price if you order more. · I need to check with my manager. → **I need to check with my manager.**
+- b14-p3-q9 · chon_nghia · deal / thỏa thuận · giá · bốn mươi · điều khoản → **thỏa thuận**
+- b14-p3-q10 · nghe_chon · I need to check with my manager. / We want a long-term partnership. · We have a deal. · I need to check with my manager. → **I need to check with my manager.**
 - b14-p3-q11 · xep_cau · Tôi cần hỏi lại quản lý. / I · my · need · with · benefit · manager. · check · deal · to → **I need to check with my manager.**
-- b14-p3-q12 · dien_trong · Prices will ___ next month. (gợi ý: tăng) / condition · increase · want · only → **increase**
-- b14-p3-q13 · chon_tu · thỏa thuận / refuse · many · deal · forty → **deal**
+- b14-p3-q12 · dien_trong · Prices will ___ next month. (gợi ý: tăng) / accept · deal · unit · increase → **increase**
+- b14-p3-q13 · chon_tu · thỏa thuận / reduce · accept · deal · unit → **deal**
 - b14-p3-q14 · ghep_cap · Ghép 5 cặp từ → **want → muốn; increase → tăng; forty → bốn mươi; reduce → giảm; accept → chấp nhận**
 - b14-p3-q15 · noi_theo · I need to check with my manager. → **I need to check with my manager.**
 
 ### Phần 4
 
-- b14-p4-q1 · chon_nghia · fair / hợp lý · giảm · thỏa thuận · từ chối → **hợp lý**
-- b14-p4-q2 · nghe_go · Your price is a little high. → **Your price is a little high.**
-- b14-p4-q3 · chon_nghia · want / từ chối · thấp · muốn · điều khoản → **muốn**
-- b14-p4-q4 · dien_trong · He ___ the offer. (gợi ý: từ chối) / weathered · righted · serviced · refused → **refused**
-- b14-p4-q5 · chon_nghia · refuse / quan hệ đối tác · tăng · từ chối · lợi ích → **từ chối**
-- b14-p4-q6 · noi_theo · I understand. What is your budget? → **I understand. What is your budget?**
-- b14-p4-q7 · chon_nghia · sign / ký · muốn · chấp nhận · lợi ích → **ký**
-- b14-p4-q8 · chon_tu · từ chối / term · long-term · sign · refuse → **refuse**
-- b14-p4-q9 · ghep_cap · Ghép 5 cặp từ → **benefit → lợi ích; only → chỉ; refuse → từ chối; unit → đơn vị; sign → ký**
-- b14-p4-q10 · nghe_go · I understand. What is your budget? → **I understand. What is your budget?**
-- b14-p4-q11 · dien_trong · Both sides get a ___. (gợi ý: lợi ích) / condition · percent · benefit · long-term → **benefit**
-- b14-p4-q12 · chon_nghia · benefit / giá · bốn mươi · lợi ích · giảm → **lợi ích**
-- b14-p4-q13 · noi_theo · Your price is a little high. → **Your price is a little high.**
-- b14-p4-q14 · chon_tu · muốn / many · want · low · price → **want**
-- b14-p4-q15 · nghe_chon · Your price is a little high. / Your price is a little high. · We can offer a lower price if you order more. · If you order fifty units, I can do that. → **Your price is a little high.**
+- b14-p4-q1 · chon_nghia · sign / hợp đồng · muốn · ký · hợp lý → **ký**
+- b14-p4-q2 · noi_theo · I understand. What is your budget? → **I understand. What is your budget?**
+- b14-p4-q3 · chon_nghia · refuse / lợi ích · muốn · phần trăm · từ chối → **từ chối**
+- b14-p4-q4 · nghe_chon · I understand. What is your budget? / If you order fifty units, I can do that. · We want a long-term partnership. · I understand. What is your budget? → **I understand. What is your budget?**
+- b14-p4-q5 · chon_nghia · benefit / lợi ích · điều khoản · ký · nhiều → **lợi ích**
+- b14-p4-q6 · dien_trong · Both sides get a ___. (gợi ý: lợi ích) / reduce · budget · percent · benefit → **benefit**
+- b14-p4-q7 · chon_nghia · want / từ chối · thỏa thuận · phần trăm · muốn → **muốn**
+- b14-p4-q8 · nghe_go · Your price is a little high. → **Your price is a little high.**
+- b14-p4-q9 · chon_nghia · fair / chào giá, đề nghị · hợp lý · phần trăm · từ chối → **hợp lý**
+- b14-p4-q10 · chon_tu · muốn / want · agreement · reduce · sign → **want**
+- b14-p4-q11 · noi_theo · Your price is a little high. → **Your price is a little high.**
+- b14-p4-q12 · nghe_chon · Your price is a little high. / Your price is a little high. · I understand. What is your budget? · Fifty is too many. Let's say forty. → **Your price is a little high.**
+- b14-p4-q13 · dien_trong · He ___ the offer. (gợi ý: từ chối) / passed · experienced · refused · totaled → **refused**
+- b14-p4-q14 · nghe_go · I understand. What is your budget? → **I understand. What is your budget?**
+- b14-p4-q15 · ghep_cap · Ghép 5 cặp từ → **refuse → từ chối; sign → ký; only → chỉ; benefit → lợi ích; want → muốn**
 
 ## Bài 15: Thuyết trình ngắn
 
@@ -1126,52 +1126,52 @@
 
 ### Phần 1
 
-- b16-p1-q1 · chon_nghia · suitcase / chuyến đi · xe taxi · vali · mười hai → **vali**
-- b16-p1-q2 · xep_cau · Bạn có hành lý ký gửi không? / any · you · luggage · to · arrive · Do · check? · have · suitcase → **Do you have any luggage to check?**
-- b16-p1-q3 · chon_nghia · passport / hành lý · chuyến bay · đến nơi · hộ chiếu → **hộ chiếu**
-- b16-p1-q4 · dien_trong · I have a ___. (gợi ý: vé) / taxi · conditioner · ticket · trip → **ticket**
-- b16-p1-q5 · chon_nghia · airport / vé · vali · thứ năm · sân bay → **sân bay**
-- b16-p1-q6 · chon_tu · sân bay / airport · exit · trip · under → **airport**
-- b16-p1-q7 · chon_nghia · ticket / vé · chuyến bay · đặt chỗ · trả phòng → **vé**
-- b16-p1-q8 · xep_cau · Tôi muốn làm thủ tục. / I'd · to · check · suitcase · like · pass · please. · in, → **I'd like to check in, please.**
-- b16-p1-q9 · dien_trong · I am at the ___. (gợi ý: sân bay) / map · way · airport · flight → **airport**
-- b16-p1-q10 · nghe_go · I'd like to check in, please. → **I'd like to check in, please.**
-- b16-p1-q11 · nghe_chon · I'd like to check in, please. / Could I have a late check-out? · What time is breakfast? · I'd like to check in, please. → **I'd like to check in, please.**
-- b16-p1-q12 · chon_nghia · flight / máy điều hòa · phòng · dưới tên · chuyến bay → **chuyến bay**
-- b16-p1-q13 · chon_tu · vali / floor · luggage · suitcase · gate → **suitcase**
+- b16-p1-q1 · chon_nghia · airport / máy điều hòa · đặt chỗ · thứ năm · sân bay → **sân bay**
+- b16-p1-q2 · nghe_go · Do you have any luggage to check? → **Do you have any luggage to check?**
+- b16-p1-q3 · chon_nghia · suitcase / thẻ · cửa ra máy bay · vali · xe taxi → **vali**
+- b16-p1-q4 · xep_cau · Tôi muốn làm thủ tục. / I'd · to · check · suitcase · like · pass · please. · in, → **I'd like to check in, please.**
+- b16-p1-q5 · chon_nghia · ticket / hộ chiếu · chuyến bay · rời đi · vé → **vé**
+- b16-p1-q6 · chon_tu · sân bay / ticket · map · suitcase · airport → **airport**
+- b16-p1-q7 · chon_nghia · flight / chuyến bay · vali · hộ chiếu · phòng → **chuyến bay**
+- b16-p1-q8 · nghe_go · I'd like to check in, please. → **I'd like to check in, please.**
+- b16-p1-q9 · chon_nghia · passport / tầng · hành lý · hộ chiếu · cửa ra máy bay → **hộ chiếu**
+- b16-p1-q10 · dien_trong · I am at the ___. (gợi ý: sân bay) / twelve · reservation · board · airport → **airport**
+- b16-p1-q11 · xep_cau · Bạn có hành lý ký gửi không? / check? · any · fifth · Do · you · luggage · have · conditioner · to → **Do you have any luggage to check?**
+- b16-p1-q12 · ghep_cap · Ghép 5 cặp từ → **airport → sân bay; flight → chuyến bay; ticket → vé; pass → thẻ; passport → hộ chiếu**
+- b16-p1-q13 · chon_tu · vali / trip · taxi · suitcase · twelve → **suitcase**
 - b16-p1-q14 · noi_theo · I'd like to check in, please. → **I'd like to check in, please.**
-- b16-p1-q15 · ghep_cap · Ghép 5 cặp từ → **ticket → vé; gate → cửa ra máy bay; flight → chuyến bay; under → dưới tên; airport → sân bay**
+- b16-p1-q15 · nghe_chon · I'd like to check in, please. / I'd like to check in, please. · I have a reservation under the name Nguyen. · Do you have any luggage to check? → **I'd like to check in, please.**
 
 ### Phần 2
 
-- b16-p2-q1 · chon_nghia · room / máy điều hòa · lối ra · đặt chỗ · phòng → **phòng**
+- b16-p2-q1 · chon_nghia · room / chuyến đi · đến nơi · vé · phòng → **phòng**
 - b16-p2-q2 · nghe_go · Excuse me, where is gate twelve? → **Excuse me, where is gate twelve?**
-- b16-p2-q3 · chon_nghia · suitcase / vali · thứ năm · máy điều hòa · lên máy bay → **vali**
+- b16-p2-q3 · chon_nghia · suitcase / không khí · thẻ · lối ra · vali → **vali**
 - b16-p2-q4 · noi_theo · Is this the way to the exit? → **Is this the way to the exit?**
-- b16-p2-q5 · chon_nghia · reservation / phòng · đường · đặt chỗ · mười hai → **đặt chỗ**
-- b16-p2-q6 · dien_trong · Where is my ___? (gợi ý: hành lý) / luggage · room · taxi · exit → **luggage**
-- b16-p2-q7 · chon_nghia · luggage / mười hai · hành lý · lối ra · trả phòng → **hành lý**
+- b16-p2-q5 · chon_nghia · reservation / vé · không khí · đặt chỗ · sân bay → **đặt chỗ**
+- b16-p2-q6 · dien_trong · Where is my ___? (gợi ý: hành lý) / ticket · fifth · luggage · twelve → **luggage**
+- b16-p2-q7 · chon_nghia · luggage / hành lý · chuyến đi · máy điều hòa · đặt chỗ → **hành lý**
 - b16-p2-q8 · nghe_go · Is this the way to the exit? → **Is this the way to the exit?**
 - b16-p2-q9 · noi_theo · Excuse me, where is gate twelve? → **Excuse me, where is gate twelve?**
 - b16-p2-q10 · xep_cau · Xin lỗi, cửa số 12 ở đâu? / gate · where · taxi · is · Excuse · me, · twelve? · trip → **Excuse me, where is gate twelve?**
-- b16-p2-q11 · chon_nghia · passport / hộ chiếu · xe taxi · trả phòng · sân bay → **hộ chiếu**
-- b16-p2-q12 · dien_trong · I have a ___. (gợi ý: đặt chỗ) / leave · trip · fifth · reservation → **reservation**
+- b16-p2-q11 · chon_nghia · passport / trả phòng · sân bay · rời đi · hộ chiếu → **hộ chiếu**
+- b16-p2-q12 · dien_trong · I have a ___. (gợi ý: đặt chỗ) / ticket · passport · reservation · gate → **reservation**
 - b16-p2-q13 · ghep_cap · Ghép 5 cặp từ → **way → đường; room → phòng; reservation → đặt chỗ; air → không khí; luggage → hành lý**
-- b16-p2-q14 · nghe_chon · Excuse me, where is gate twelve? / Could I have a late check-out? · Excuse me, where is gate twelve? · I'd like to check in, please. → **Excuse me, where is gate twelve?**
-- b16-p2-q15 · chon_tu · hộ chiếu / exit · passport · trip · arrive → **passport**
+- b16-p2-q14 · nghe_chon · Excuse me, where is gate twelve? / Excuse me, where is gate twelve? · Could I have a late check-out? · I'd like to check in, please. → **Excuse me, where is gate twelve?**
+- b16-p2-q15 · chon_tu · hộ chiếu / board · passport · twelve · suitcase → **passport**
 
 ### Phần 3
 
-- b16-p3-q1 · chon_nghia · floor / bản đồ · tầng · lên máy bay · không khí → **tầng**
-- b16-p3-q2 · nghe_chon · I have a reservation under the name Nguyen. / I have a reservation under the name Nguyen. · What time will the flight leave? · The air conditioner doesn't work. → **I have a reservation under the name Nguyen.**
+- b16-p3-q1 · chon_nghia · floor / bản đồ · tầng · dưới (under the name: dưới tên) · trả phòng → **tầng**
+- b16-p3-q2 · nghe_chon · I have a reservation under the name Nguyen. / Could I have a late check-out? · Excuse me, where is gate twelve? · I have a reservation under the name Nguyen. → **I have a reservation under the name Nguyen.**
 - b16-p3-q3 · chon_nghia · map / đặt chỗ · không khí · bản đồ · tầng → **bản đồ**
 - b16-p3-q4 · chon_tu · tầng / exit · under · floor · room → **floor**
 - b16-p3-q5 · xep_cau · Tôi có đặt phòng tên Nguyễn. / under · reservation · twelve · a · Nguyen. · have · ticket · the · I · name → **I have a reservation under the name Nguyen.**
 - b16-p3-q6 · noi_theo · I have a reservation under the name Nguyen. → **I have a reservation under the name Nguyen.**
 - b16-p3-q7 · chon_nghia · board / mười hai · đến nơi · lối ra · lên máy bay → **lên máy bay**
-- b16-p3-q8 · nghe_chon · What time is breakfast? / Here you are · Thank you. Your room is on the fifth floor. · What time is breakfast? → **What time is breakfast?**
+- b16-p3-q8 · nghe_chon · What time is breakfast? / Excuse me, where is gate twelve? · What time is breakfast? · Yes, one suitcase. → **What time is breakfast?**
 - b16-p3-q9 · chon_tu · lên máy bay / pass · under · board · floor → **board**
-- b16-p3-q10 · xep_cau · Mấy giờ ăn sáng? / What · under · time · breakfast? · is · pass → **What time is breakfast?**
+- b16-p3-q10 · xep_cau · Mấy giờ ăn sáng? / What · time · luggage · is · breakfast? · arrive → **What time is breakfast?**
 - b16-p3-q11 · noi_theo · What time is breakfast? → **What time is breakfast?**
 - b16-p3-q12 · chon_nghia · taxi / thứ năm · xe taxi · cửa ra máy bay · mười hai → **xe taxi**
 - b16-p3-q13 · nghe_go · What time is breakfast? → **What time is breakfast?**
@@ -1180,21 +1180,21 @@
 
 ### Phần 4
 
-- b16-p4-q1 · chon_nghia · leave / rời đi · xe taxi · đường · vé → **rời đi**
-- b16-p4-q2 · noi_theo · Hi, I have a reservation for two nights. → **Hi, I have a reservation for two nights.**
-- b16-p4-q3 · chon_nghia · trip / phòng · vali · không khí · chuyến đi → **chuyến đi**
-- b16-p4-q4 · chon_tu · chuyến đi / twelve · check-out · taxi · trip → **trip**
-- b16-p4-q5 · chon_nghia · arrive / vé · hành lý · thẻ · đến nơi → **đến nơi**
-- b16-p4-q6 · nghe_go · Good evening. How can I help you? → **Good evening. How can I help you?**
-- b16-p4-q7 · chon_nghia · suitcase / vali · xe taxi · đường · dưới tên → **vali**
-- b16-p4-q8 · nghe_chon · Hi, I have a reservation for two nights. / Thank you. Your room is on the fifth floor. · Here you are. · Hi, I have a reservation for two nights. → **Hi, I have a reservation for two nights.**
-- b16-p4-q9 · chon_nghia · pass / thẻ · vé · hành lý · lối ra → **thẻ**
-- b16-p4-q10 · dien_trong · It was a great ___. (gợi ý: chuyến đi) / under · way · twelve · trip → **trip**
-- b16-p4-q11 · noi_theo · Good evening. How can I help you? → **Good evening. How can I help you?**
-- b16-p4-q12 · ghep_cap · Ghép 5 cặp từ → **fifth → thứ năm; trip → chuyến đi; arrive → đến nơi; exit → lối ra; leave → rời đi**
-- b16-p4-q13 · chon_tu · thẻ / pass · flight · way · luggage → **pass**
-- b16-p4-q14 · nghe_go · May I see your passport, please? → **May I see your passport, please?**
-- b16-p4-q15 · nghe_chon · Good evening. How can I help you? / Good evening. How can I help you? · Here you are · Hi, I have a reservation for two nights. → **Good evening. How can I help you?**
+- b16-p4-q1 · chon_nghia · suitcase / tầng · thứ năm · hộ chiếu · vali → **vali**
+- b16-p4-q2 · dien_trong · We ___ at six. (gợi ý: rời đi) / floor · leave · fifth · room → **leave**
+- b16-p4-q3 · chon_nghia · arrive / đến nơi · thẻ · mười hai · trả phòng → **đến nơi**
+- b16-p4-q4 · nghe_go · May I see your passport, please? → **May I see your passport, please?**
+- b16-p4-q5 · chon_nghia · leave / dưới (under the name: dưới tên) · rời đi · đường · thẻ → **rời đi**
+- b16-p4-q6 · nghe_chon · Hi, I have a reservation for two nights. / Here you are. · Good evening. How can I help you? · Hi, I have a reservation for two nights. → **Hi, I have a reservation for two nights.**
+- b16-p4-q7 · chon_nghia · pass / thẻ · bản đồ · sân bay · máy điều hòa → **thẻ**
+- b16-p4-q8 · noi_theo · Good evening. How can I help you? → **Good evening. How can I help you?**
+- b16-p4-q9 · dien_trong · It was a great ___. (gợi ý: chuyến đi) / pass · under · map · trip → **trip**
+- b16-p4-q10 · chon_nghia · trip / phòng · không khí · đường · chuyến đi → **chuyến đi**
+- b16-p4-q11 · chon_tu · thẻ / pass · ticket · luggage · exit → **pass**
+- b16-p4-q12 · nghe_go · Good evening. How can I help you? → **Good evening. How can I help you?**
+- b16-p4-q13 · nghe_chon · Good evening. How can I help you? / Good evening. How can I help you? · Thank you. Your room is on the fifth floor. · Hi, I have a reservation for two nights. → **Good evening. How can I help you?**
+- b16-p4-q14 · noi_theo · Hi, I have a reservation for two nights. → **Hi, I have a reservation for two nights.**
+- b16-p4-q15 · ghep_cap · Ghép 5 cặp từ → **leave → rời đi; twelve → mười hai; arrive → đến nơi; pass → thẻ; trip → chuyến đi**
 
 ## Bài 17: Sức khỏe và đi khám bệnh
 
@@ -1276,19 +1276,19 @@
 
 - b18-p1-q1 · chon_nghia · comment / đăng bài · bình luận · chia sẻ · tài khoản → **bình luận**
 - b18-p1-q2 · chon_tu · mạng / photo · internet · forget · share → **internet**
-- b18-p1-q3 · chon_nghia · message / tin nhắn · phần mềm · trang · đăng bài → **tin nhắn**
-- b18-p1-q4 · chon_tu · điện thoại / battery · link · message · phone → **phone**
-- b18-p1-q5 · chon_nghia · phone / quên · mật khẩu · cập nhật · điện thoại → **điện thoại**
-- b18-p1-q6 · dien_trong · My ___ is new. (gợi ý: điện thoại) / page · video · phone · post → **phone**
-- b18-p1-q7 · chon_nghia · link / mạng không dây · pin · trực tuyến · liên kết → **liên kết**
-- b18-p1-q8 · chon_tu · bình luận / video · photo · account · comment → **comment**
-- b18-p1-q9 · chon_nghia · internet / video · mạng · ứng dụng · pin → **mạng**
-- b18-p1-q10 · dien_trong · The ___ is slow. (gợi ý: mạng) / post · message · wi-fi · internet → **internet**
-- b18-p1-q11 · xep_cau · Mỗi ngày tôi đăng một bức ảnh. / day. · post · every · video · password · photo · a · I → **I post a photo every day.**
-- b18-p1-q12 · nghe_go · I post a photo every day. → **I post a photo every day.**
-- b18-p1-q13 · ghep_cap · Ghép 5 cặp từ → **message → tin nhắn; app → ứng dụng; internet → mạng; wi-fi → mạng không dây; phone → điện thoại**
+- b18-p1-q3 · chon_nghia · message / tin nhắn · trực tuyến · quên · mạng không dây → **tin nhắn**
+- b18-p1-q4 · dien_trong · The ___ is slow. (gợi ý: mạng) / software · internet · link · battery → **internet**
+- b18-p1-q5 · chon_nghia · link / mạng không dây · pin · trực tuyến · liên kết → **liên kết**
+- b18-p1-q6 · chon_tu · điện thoại / battery · link · message · phone → **phone**
+- b18-p1-q7 · chon_nghia · internet / video · mạng · ứng dụng · pin → **mạng**
+- b18-p1-q8 · ghep_cap · Ghép 5 cặp từ → **message → tin nhắn; forget → quên; internet → mạng; phone → điện thoại; app → ứng dụng**
+- b18-p1-q9 · chon_nghia · phone / quên · mật khẩu · cập nhật · điện thoại → **điện thoại**
+- b18-p1-q10 · dien_trong · My ___ is new. (gợi ý: điện thoại) / page · video · phone · post → **phone**
+- b18-p1-q11 · noi_theo · I post a photo every day. → **I post a photo every day.**
+- b18-p1-q12 · chon_tu · bình luận / video · photo · account · comment → **comment**
+- b18-p1-q13 · nghe_go · I post a photo every day. → **I post a photo every day.**
 - b18-p1-q14 · nghe_chon · I post a photo every day. / I post a photo every day. · Never share your password. · My phone is out of battery. → **I post a photo every day.**
-- b18-p1-q15 · noi_theo · I post a photo every day. → **I post a photo every day.**
+- b18-p1-q15 · xep_cau · Mỗi ngày tôi đăng một bức ảnh. / day. · post · every · video · password · photo · a · I → **I post a photo every day.**
 
 ### Phần 2
 
@@ -1303,32 +1303,32 @@
 - b18-p2-q9 · dien_trong · We made a short ___. (gợi ý: video) / battery · video · comment · page → **video**
 - b18-p2-q10 · chon_tu · liên kết / share · update · post · link → **link**
 - b18-p2-q11 · chon_nghia · photo / kết nối · mạng · theo dõi · ảnh → **ảnh**
-- b18-p2-q12 · ghep_cap · Ghép 5 cặp từ → **photo → ảnh; video → video; log → đăng nhập; share → chia sẻ; page → trang**
+- b18-p2-q12 · ghep_cap · Ghép 5 cặp từ → **photo → ảnh; video → video; log → ghi lại (log in: đăng nhập); share → chia sẻ; page → trang**
 - b18-p2-q13 · nghe_go · The app doesn't open. → **The app doesn't open.**
 - b18-p2-q14 · xep_cau · Bạn giúp tôi nối Wi-Fi được không? / Could · me · comment · you · to · connect · help · Wi-Fi? · page · the → **Could you help me connect to the Wi-Fi?**
 - b18-p2-q15 · noi_theo · Could you help me connect to the Wi-Fi? → **Could you help me connect to the Wi-Fi?**
 
 ### Phần 3
 
-- b18-p3-q1 · chon_nghia · online / mạng · nhấp · mật khẩu · trực tuyến → **trực tuyến**
-- b18-p3-q2 · chon_tu · kết nối / follow · app · connect · internet → **connect**
-- b18-p3-q3 · chon_nghia · connect / kết nối · quên · chia sẻ · theo dõi → **kết nối**
-- b18-p3-q4 · noi_theo · Send me a message. → **Send me a message.**
-- b18-p3-q5 · dien_trong · ___ our page. (gợi ý: theo dõi) / Share · Software · Photo · Follow → **Follow**
-- b18-p3-q6 · chon_nghia · post / tài khoản · tin nhắn · đăng bài · liên kết → **đăng bài**
-- b18-p3-q7 · nghe_chon · Send me a message. / Send me a message. · Click 'Forgot password' and check your email. · Did you forget your password? → **Send me a message.**
-- b18-p3-q8 · chon_tu · đăng bài / post · share · photo · app → **post**
-- b18-p3-q9 · xep_cau · Xem trang mới của chúng tôi nhé! / out · our · Check · new · account · page! · battery → **Check out our new page!**
-- b18-p3-q10 · noi_theo · Check out our new page! → **Check out our new page!**
-- b18-p3-q11 · dien_trong · I ___ every morning. (gợi ý: đăng bài) / update · wi-fi · post · link → **post**
-- b18-p3-q12 · chon_nghia · follow / chia sẻ · tài khoản · theo dõi · ảnh → **theo dõi**
-- b18-p3-q13 · nghe_chon · Check out our new page! / Check out our new page! · Maybe. I don't remember it. · I can't log in to my account. → **Check out our new page!**
-- b18-p3-q14 · nghe_go · Check out our new page! → **Check out our new page!**
-- b18-p3-q15 · ghep_cap · Ghép 5 cặp từ → **click → nhấp; forget → quên; post → đăng bài; follow → theo dõi; online → trực tuyến**
+- b18-p3-q1 · chon_nghia · connect / kết nối · quên · chia sẻ · theo dõi → **kết nối**
+- b18-p3-q2 · xep_cau · Nhắn tin cho tôi. / photo · Send · me · message. · a · connect → **Send me a message.**
+- b18-p3-q3 · chon_nghia · follow / chia sẻ · tài khoản · theo dõi · ảnh → **theo dõi**
+- b18-p3-q4 · dien_trong · ___ our page. (gợi ý: theo dõi) / Share · Software · Photo · Follow → **Follow**
+- b18-p3-q5 · chon_nghia · online / mạng · nhấp · mật khẩu · trực tuyến → **trực tuyến**
+- b18-p3-q6 · nghe_chon · Check out our new page! / Check out our new page! · Maybe. I don't remember it. · I can't log in to my account. → **Check out our new page!**
+- b18-p3-q7 · nghe_go · Send me a message. → **Send me a message.**
+- b18-p3-q8 · xep_cau · Xem trang mới của chúng tôi nhé! / out · our · Check · new · account · page! · battery → **Check out our new page!**
+- b18-p3-q9 · ghep_cap · Ghép 5 cặp từ → **post → đăng bài; follow → theo dõi; connect → kết nối; app → ứng dụng; online → trực tuyến**
+- b18-p3-q10 · dien_trong · I ___ every morning. (gợi ý: đăng bài) / comment · battery · post · forget → **post**
+- b18-p3-q11 · noi_theo · Check out our new page! → **Check out our new page!**
+- b18-p3-q12 · chon_nghia · post / tài khoản · tin nhắn · theo dõi · đăng bài → **đăng bài**
+- b18-p3-q13 · nghe_chon · Send me a message. / Send me a message. · Click 'Forgot password' and check your email. · Did you forget your password? → **Send me a message.**
+- b18-p3-q14 · chon_tu · kết nối / follow · app · connect · internet → **connect**
+- b18-p3-q15 · nghe_go · Check out our new page! → **Check out our new page!**
 
 ### Phần 4
 
-- b18-p4-q1 · chon_nghia · wi-fi / mật khẩu · trang · mạng không dây · đăng nhập → **mạng không dây**
+- b18-p4-q1 · chon_nghia · wi-fi / mật khẩu · trang · mạng không dây · ghi lại (log in: đăng nhập) → **mạng không dây**
 - b18-p4-q2 · chon_tu · mạng không dây / page · message · wi-fi · log → **wi-fi**
 - b18-p4-q3 · chon_nghia · comment / cập nhật · video · quên · bình luận → **bình luận**
 - b18-p4-q4 · noi_theo · Did you forget your password? → **Did you forget your password?**
@@ -1340,7 +1340,7 @@
 - b18-p4-q10 · chon_tu · tài khoản / share · photo · connect · account → **account**
 - b18-p4-q11 · noi_theo · I can't log in to my account. → **I can't log in to my account.**
 - b18-p4-q12 · dien_trong · Open a new ___. (gợi ý: tài khoản) / wi-fi · page · software · account → **account**
-- b18-p4-q13 · ghep_cap · Ghép 5 cặp từ → **update → cập nhật; password → mật khẩu; log → đăng nhập; wi-fi → mạng không dây; account → tài khoản**
+- b18-p4-q13 · ghep_cap · Ghép 5 cặp từ → **update → cập nhật; password → mật khẩu; log → ghi lại (log in: đăng nhập); wi-fi → mạng không dây; account → tài khoản**
 - b18-p4-q14 · nghe_go · I can't log in to my account. → **I can't log in to my account.**
 - b18-p4-q15 · nghe_chon · I can't log in to my account. / I can't log in to my account. · Did you forget your password? · Send me a message. → **I can't log in to my account.**
 
@@ -1496,21 +1496,21 @@
 
 ### Phần 1
 
-- b21-p1-q1 · chon_nghia · pay / vẫn · lời nhắc · trả tiền · khoản thanh toán → **trả tiền**
-- b21-p1-q2 · chon_tu · tín dụng / credit · receipt · reminder · save → **credit**
-- b21-p1-q3 · chon_nghia · cash / vẫn · vừa mới · khoản thanh toán · tiền mặt → **tiền mặt**
-- b21-p1-q4 · noi_theo · credit card → **credit card**
-- b21-p1-q5 · chon_nghia · money / tiền · thẻ · vẫn · tín dụng → **tiền**
-- b21-p1-q6 · nghe_chon · bank account / Do you give a receipt? · Please send the payment by Friday. · bank account → **bank account**
-- b21-p1-q7 · chon_nghia · credit / tiết kiệm · tín dụng · chưa thanh toán · chi phí → **tín dụng**
-- b21-p1-q8 · chon_tu · trả tiền / unpaid · pay · payment · tax → **pay**
-- b21-p1-q9 · nghe_go · bank account → **bank account**
-- b21-p1-q10 · noi_theo · bank account → **bank account**
-- b21-p1-q11 · dien_trong · I will ___ today. (gợi ý: trả tiền) / cash · payment · pay · bank → **pay**
-- b21-p1-q12 · chon_nghia · payment / ngân hàng · lời nhắc · vừa mới · khoản thanh toán → **khoản thanh toán**
-- b21-p1-q13 · nghe_chon · credit card / credit card · This is a friendly reminder that the invoice is still unpaid. · Can I pay by card? → **credit card**
-- b21-p1-q14 · xep_cau · Tôi trả bằng thẻ được không? / Can · bill · by · still · I · card? · pay → **Can I pay by card?**
-- b21-p1-q15 · ghep_cap · Ghép 5 cặp từ → **payment → khoản thanh toán; friendly → thân thiện; money → tiền; cash → tiền mặt; pay → trả tiền**
+- b21-p1-q1 · chon_nghia · payment / khoản thanh toán · chi phí · tiền · biên lai → **khoản thanh toán**
+- b21-p1-q2 · dien_trong · I need more ___. (gợi ý: tiền) / payment · spend · money · friendly → **money**
+- b21-p1-q3 · chon_nghia · credit / thẻ · chưa thanh toán · tiêu · tín dụng → **tín dụng**
+- b21-p1-q4 · chon_tu · trả tiền / pay · save · reminder · card → **pay**
+- b21-p1-q5 · chon_nghia · pay / tiết kiệm · ngân hàng · trả tiền · thẻ → **trả tiền**
+- b21-p1-q6 · dien_trong · I will ___ today. (gợi ý: trả tiền) / card · bill · spend · pay → **pay**
+- b21-p1-q7 · chon_nghia · cash / lời nhắc · tiền mặt · tín dụng · vẫn → **tiền mặt**
+- b21-p1-q8 · noi_theo · Can I pay by card? → **Can I pay by card?**
+- b21-p1-q9 · chon_nghia · money / chưa thanh toán · tiền · khoản thanh toán · thân thiện → **tiền**
+- b21-p1-q10 · xep_cau · Tôi trả bằng thẻ được không? / by · tax · payment · I · card? · pay · Can → **Can I pay by card?**
+- b21-p1-q11 · chon_tu · tín dụng / tax · spend · credit · friendly → **credit**
+- b21-p1-q12 · nghe_go · Can I pay by card? → **Can I pay by card?**
+- b21-p1-q13 · nghe_chon · Can I pay by card? / Can I pay by card? · This is a friendly reminder that the invoice is still unpaid. · I've just sent the money. → **Can I pay by card?**
+- b21-p1-q14 · ghep_cap · Ghép 5 cặp từ → **cash → tiền mặt; just → vừa mới; pay → trả tiền; still → vẫn; money → tiền**
+- b21-p1-q15 · dien_trong · We accept ___. (gợi ý: tiền mặt) / receipt · cash · payment · pay → **cash**
 
 ### Phần 2
 
@@ -1528,19 +1528,19 @@
 - b21-p2-q12 · dien_trong · The ___ is closed. (gợi ý: ngân hàng) / still · bank · pay · money → **bank**
 - b21-p2-q13 · ghep_cap · Ghép 5 cặp từ → **reminder → lời nhắc; transfer → chuyển khoản; friendly → thân thiện; card → thẻ; bank → ngân hàng**
 - b21-p2-q14 · chon_tu · khoản thanh toán / just · bill · reminder · payment → **payment**
-- b21-p2-q15 · nghe_chon · We accept cash and bank transfer. / I've just sent · How can I pay? · We accept cash and bank transfer. → **We accept cash and bank transfer.**
+- b21-p2-q15 · nghe_chon · We accept cash and bank transfer. / Thank you. I'll check it now. · How can I pay? · We accept cash and bank transfer. → **We accept cash and bank transfer.**
 
 ### Phần 3
 
 - b21-p3-q1 · chon_nghia · receipt / chưa thanh toán · biên lai · tiết kiệm · vẫn → **biên lai**
-- b21-p3-q2 · nghe_chon · This is a friendly reminder that the invoice is still unpaid. / We accept cash and bank transfer. · How can I pay? · This is a friendly reminder that the invoice is still unpaid. → **This is a friendly reminder that the invoice is still unpaid.**
+- b21-p3-q2 · nghe_chon · This is a friendly reminder that the invoice is still unpaid. / Do you give a receipt? · I think there is a mistake in the total. · This is a friendly reminder that the invoice is still unpaid. → **This is a friendly reminder that the invoice is still unpaid.**
 - b21-p3-q3 · chon_nghia · friendly / hóa đơn, tiền · thân thiện · tiêu · tiền mặt → **thân thiện**
 - b21-p3-q4 · dien_trong · The price includes ___. (gợi ý: thuế) / reminder · tax · payment · receipt → **tax**
 - b21-p3-q5 · chon_nghia · cost / chi phí · thẻ · vẫn · chưa thanh toán → **chi phí**
 - b21-p3-q6 · noi_theo · This is a friendly reminder that the invoice is still unpaid. → **This is a friendly reminder that the invoice is still unpaid.**
 - b21-p3-q7 · chon_tu · biên lai / cash · receipt · credit · bill → **receipt**
 - b21-p3-q8 · xep_cau · Xin nhắc nhẹ là hóa đơn vẫn chưa được thanh toán. / credit · is · a · money · invoice · friendly · still · reminder · unpaid. · the · This · that · is → **This is a friendly reminder that the invoice is still unpaid.**
-- b21-p3-q9 · nghe_chon · I think there is a mistake in the total. / I've just sent · I've just sent the money. · I think there is a mistake in the total. → **I think there is a mistake in the total.**
+- b21-p3-q9 · nghe_chon · I think there is a mistake in the total. / Thank you. I'll check it now. · Yes, I'll send it by email. · I think there is a mistake in the total. → **I think there is a mistake in the total.**
 - b21-p3-q10 · dien_trong · Keep the ___. (gợi ý: biên lai) / cash · transfer · receipt · bill → **receipt**
 - b21-p3-q11 · chon_nghia · tax / tín dụng · vẫn · thuế · tiền mặt → **thuế**
 - b21-p3-q12 · noi_theo · I think there is a mistake in the total. → **I think there is a mistake in the total.**
@@ -1550,59 +1550,59 @@
 
 ### Phần 4
 
-- b21-p4-q1 · chon_nghia · save / lời nhắc · chưa thanh toán · tiết kiệm · trả tiền → **tiết kiệm**
-- b21-p4-q2 · chon_tu · lời nhắc / still · cash · unpaid · reminder → **reminder**
-- b21-p4-q3 · chon_nghia · spend / thẻ · vừa mới · tiêu · thuế → **tiêu**
-- b21-p4-q4 · nghe_go · How can I pay? → **How can I pay?**
-- b21-p4-q5 · chon_nghia · bill / biên lai · hóa đơn, tiền · tiết kiệm · vẫn → **hóa đơn, tiền**
-- b21-p4-q6 · dien_trong · I want to ___ money. (gợi ý: tiết kiệm) / still · payment · cash · save → **save**
-- b21-p4-q7 · noi_theo · How can I pay? → **How can I pay?**
-- b21-p4-q8 · nghe_chon · How can I pay? / Yes, I'll send it by email. · How can I pay? · I've just sent → **How can I pay?**
-- b21-p4-q9 · chon_nghia · reminder / lời nhắc · tiền · vẫn · thân thiện → **lời nhắc**
-- b21-p4-q10 · chon_tu · tiết kiệm / still · save · money · tax → **save**
-- b21-p4-q11 · ghep_cap · Ghép 5 cặp từ → **payment → khoản thanh toán; just → vừa mới; save → tiết kiệm; spend → tiêu; bill → hóa đơn, tiền**
-- b21-p4-q12 · nghe_go · You can pay by bank transfer. → **You can pay by bank transfer.**
-- b21-p4-q13 · dien_trong · Don't ___ too much. (gợi ý: tiêu) / money · spend · receipt · still → **spend**
+- b21-p4-q1 · chon_nghia · reminder / thân thiện · lời nhắc · tiết kiệm · thẻ → **lời nhắc**
+- b21-p4-q2 · dien_trong · I want to ___ money. (gợi ý: tiết kiệm) / cash · card · credit · save → **save**
+- b21-p4-q3 · chon_nghia · save / tiết kiệm · khoản thanh toán · tiêu · hóa đơn, tiền → **tiết kiệm**
+- b21-p4-q4 · chon_tu · tiết kiệm / pay · spend · cash · save → **save**
+- b21-p4-q5 · chon_nghia · spend / lời nhắc · ngân hàng · tín dụng · tiêu → **tiêu**
+- b21-p4-q6 · noi_theo · How can I pay? → **How can I pay?**
+- b21-p4-q7 · chon_nghia · bill / vẫn · hóa đơn, tiền · tín dụng · ngân hàng → **hóa đơn, tiền**
+- b21-p4-q8 · nghe_go · How can I pay? → **How can I pay?**
+- b21-p4-q9 · dien_trong · Don't ___ too much. (gợi ý: tiêu) / friendly · money · spend · save → **spend**
+- b21-p4-q10 · ghep_cap · Ghép 5 cặp từ → **save → tiết kiệm; payment → khoản thanh toán; unpaid → chưa thanh toán; spend → tiêu; bill → hóa đơn, tiền**
+- b21-p4-q11 · chon_tu · lời nhắc / reminder · money · still · friendly → **reminder**
+- b21-p4-q12 · nghe_chon · How can I pay? / How can I pay? · Can I pay by card? · Would you like a receipt? → **How can I pay?**
+- b21-p4-q13 · chon_nghia · credit / ngân hàng · chưa thanh toán · tín dụng · vừa mới → **tín dụng**
 - b21-p4-q14 · noi_theo · You can pay by bank transfer. → **You can pay by bank transfer.**
-- b21-p4-q15 · nghe_chon · You can pay by bank transfer. / Thank you. I'll check it now. · You can pay by bank transfer. · I've just sent → **You can pay by bank transfer.**
+- b21-p4-q15 · nghe_go · You can pay by bank transfer. → **You can pay by bank transfer.**
 
 ## Bài 22: Nhà hàng, món ăn Việt, khẩu vị
 
 ### Phần 1
 
-- b22-p1-q1 · chon_nghia · menu / cơm, gạo · thực đơn · ly · sẵn sàng → **thực đơn**
-- b22-p1-q2 · nghe_chon · I'd like the chicken soup. / I'd like the chicken soup. · It's a little spicy, but delicious. · Just the bill → **I'd like the chicken soup.**
-- b22-p1-q3 · chon_nghia · order / gọi món · ngọt · đồ uống · no → **gọi món**
-- b22-p1-q4 · nghe_go · Can I see the menu, please? → **Can I see the menu, please?**
-- b22-p1-q5 · chon_nghia · spicy / cay · gọi món · ngon · bánh mì kẹp → **cay**
-- b22-p1-q6 · chon_tu · thực đơn / menu · sandwich · fried · vegetable → **menu**
-- b22-p1-q7 · xep_cau · Tôi muốn súp gà. / chicken · the · full · soup. · I'd · like · breakfast → **I'd like the chicken soup.**
-- b22-p1-q8 · nghe_chon · Can I see the menu, please? / Just the bill · I'm allergic to peanuts. · Can I see the menu, please? → **Can I see the menu, please?**
-- b22-p1-q9 · chon_nghia · chicken / cơm, gạo · đá · bánh mì kẹp · thịt gà → **thịt gà**
-- b22-p1-q10 · nghe_go · I'd like the chicken soup. → **I'd like the chicken soup.**
-- b22-p1-q11 · chon_tu · thịt gà / chicken · fresh · sandwich · sweet → **chicken**
-- b22-p1-q12 · xep_cau · Cho tôi xem thực đơn. / please? · recommend · less · menu, · Can · the · I · see → **Can I see the menu, please?**
-- b22-p1-q13 · ghep_cap · Ghép 5 cặp từ → **spicy → cay; menu → thực đơn; dessert → món tráng miệng; ice → đá; order → gọi món**
-- b22-p1-q14 · noi_theo · Can I see the menu, please? → **Can I see the menu, please?**
-- b22-p1-q15 · dien_trong · May I see the ___? (gợi ý: thực đơn) / meat · menu · less · order → **menu**
+- b22-p1-q1 · chon_nghia · menu / ngọt · tươi · no · thực đơn → **thực đơn**
+- b22-p1-q2 · nghe_go · Can I see the menu, please? → **Can I see the menu, please?**
+- b22-p1-q3 · chon_nghia · spicy / cay · đá · chiên · ly → **cay**
+- b22-p1-q4 · xep_cau · Cho tôi xem thực đơn. / please? · recommend · less · menu, · Can · the · I · see → **Can I see the menu, please?**
+- b22-p1-q5 · chon_nghia · peanut / ít hơn · thịt gà · đậu phộng · bánh mì kẹp → **đậu phộng**
+- b22-p1-q6 · chon_tu · thịt gà / full · menu · chicken · glass → **chicken**
+- b22-p1-q7 · chon_nghia · chicken / gợi ý · thịt gà · đậu phộng · cơm, gạo → **thịt gà**
+- b22-p1-q8 · nghe_go · I'd like the chicken soup. → **I'd like the chicken soup.**
+- b22-p1-q9 · chon_nghia · order / đậu phộng · gọi món · tươi · cay → **gọi món**
+- b22-p1-q10 · ghep_cap · Ghép 5 cặp từ → **spicy → cay; peanut → đậu phộng; less → ít hơn; order → gọi món; menu → thực đơn**
+- b22-p1-q11 · xep_cau · Tôi muốn súp gà. / chicken · the · full · soup. · I'd · like · breakfast → **I'd like the chicken soup.**
+- b22-p1-q12 · chon_tu · thực đơn / sauce · menu · sandwich · ice → **menu**
+- b22-p1-q13 · noi_theo · Can I see the menu, please? → **Can I see the menu, please?**
+- b22-p1-q14 · nghe_chon · Can I see the menu, please? / It's a little spicy, but delicious. · I'm allergic to peanuts. · Can I see the menu, please? → **Can I see the menu, please?**
+- b22-p1-q15 · dien_trong · May I see the ___? (gợi ý: thực đơn) / meat · menu · breakfast · sweet → **menu**
 
 ### Phần 2
 
-- b22-p2-q1 · chon_nghia · fresh / chiên · thịt gà · tươi · ngọt → **tươi**
-- b22-p2-q2 · chon_tu · ngọt / ready · order · drink · sweet → **sweet**
-- b22-p2-q3 · chon_nghia · sweet / cay · ngọt · thịt · gọi món → **ngọt**
-- b22-p2-q4 · dien_trong · The fish is ___. (gợi ý: tươi) / vegetable · sweet · less · fresh → **fresh**
-- b22-p2-q5 · chon_nghia · peanut / ngọt · đồ uống · đậu phộng · tươi → **đậu phộng**
-- b22-p2-q6 · noi_theo · I don't eat spicy food. → **I don't eat spicy food.**
-- b22-p2-q7 · nghe_chon · I'm allergic to peanuts. / I'm allergic to peanuts. · I'd like the chicken soup. · Sure. Would you like dessert? → **I'm allergic to peanuts.**
-- b22-p2-q8 · xep_cau · Tôi không ăn cay. / spicy · eat · I · menu · don't · food. · sweet → **I don't eat spicy food.**
-- b22-p2-q9 · chon_tu · đậu phộng / sandwich · peanut · less · recommend → **peanut**
-- b22-p2-q10 · nghe_go · I don't eat spicy food. → **I don't eat spicy food.**
-- b22-p2-q11 · ghep_cap · Ghép 5 cặp từ → **fresh → tươi; delicious → ngon; sweet → ngọt; meat → thịt; full → no**
-- b22-p2-q12 · dien_trong · It's too ___. (gợi ý: ngọt) / peanut · less · sweet · rice → **sweet**
-- b22-p2-q13 · chon_nghia · delicious / bánh mì kẹp · bữa tối · tươi · ngon → **ngon**
-- b22-p2-q14 · noi_theo · I'm allergic to peanuts. → **I'm allergic to peanuts.**
-- b22-p2-q15 · nghe_chon · I don't eat spicy food. / I'm full, thank you. · I don't eat spicy food. · Banh mi is a sandwich with meat, vegetables, and sauce. → **I don't eat spicy food.**
+- b22-p2-q1 · chon_nghia · fresh / nước sốt · đá · tươi · thịt → **tươi**
+- b22-p2-q2 · nghe_chon · I'm allergic to peanuts. / Pho is a Vietnamese noodle soup with beef or chicken. · Can I see the menu, please? · I'm allergic to peanuts. → **I'm allergic to peanuts.**
+- b22-p2-q3 · chon_nghia · chicken / ngọt · ngon · đá · thịt gà → **thịt gà**
+- b22-p2-q4 · dien_trong · The fish is ___. (gợi ý: tươi) / less · order · delicious · fresh → **fresh**
+- b22-p2-q5 · chon_nghia · delicious / chiên · tươi · ngon · ly → **ngon**
+- b22-p2-q6 · chon_tu · đậu phộng / sweet · drink · peanut · fresh → **peanut**
+- b22-p2-q7 · chon_nghia · sweet / ngon · ly · ngọt · gọi món → **ngọt**
+- b22-p2-q8 · nghe_chon · I don't eat spicy food. / I'm full, thank you. · I don't eat spicy food. · Banh mi is a sandwich with meat, vegetables, and sauce. → **I don't eat spicy food.**
+- b22-p2-q9 · noi_theo · I don't eat spicy food. → **I don't eat spicy food.**
+- b22-p2-q10 · chon_nghia · peanut / ngọt · thịt · ly · đậu phộng → **đậu phộng**
+- b22-p2-q11 · ghep_cap · Ghép 5 cặp từ → **fresh → tươi; sandwich → bánh mì kẹp; sweet → ngọt; delicious → ngon; ready → sẵn sàng**
+- b22-p2-q12 · xep_cau · Tôi không ăn cay. / spicy · eat · I · menu · don't · food. · sweet → **I don't eat spicy food.**
+- b22-p2-q13 · dien_trong · It's too ___. (gợi ý: ngọt) / fried · spicy · sweet · vegetable → **sweet**
+- b22-p2-q14 · nghe_go · I don't eat spicy food. → **I don't eat spicy food.**
+- b22-p2-q15 · chon_tu · ngọt / spicy · fried · drink · sweet → **sweet**
 
 ### Phần 3
 
@@ -1615,7 +1615,7 @@
 - b22-p3-q7 · xep_cau · Bánh mì là bánh kẹp thịt, rau và nước sốt. / Banh · sandwich · sauce. · peanut · mi · vegetables, · ice · meat, · with · is · a · and → **Banh mi is a sandwich with meat, vegetables, and sauce.**
 - b22-p3-q8 · chon_nghia · recommend / sẵn sàng · gợi ý · thực đơn · đá → **gợi ý**
 - b22-p3-q9 · dien_trong · I'd like a cold ___. (gợi ý: đồ uống) / full · drink · dinner · meat → **drink**
-- b22-p3-q10 · nghe_chon · Pho is a Vietnamese noodle soup with beef or chicken. / I'd like the chicken soup. · What do you recommend? · Pho is a Vietnamese noodle soup with beef or chicken. → **Pho is a Vietnamese noodle soup with beef or chicken.**
+- b22-p3-q10 · nghe_chon · Pho is a Vietnamese noodle soup with beef or chicken. / No, thanks. Just the bill, please. · What do you recommend? · Pho is a Vietnamese noodle soup with beef or chicken. → **Pho is a Vietnamese noodle soup with beef or chicken.**
 - b22-p3-q11 · chon_tu · gợi ý / ice · recommend · rice · dessert → **recommend**
 - b22-p3-q12 · noi_theo · Pho is a Vietnamese noodle soup with beef or chicken. → **Pho is a Vietnamese noodle soup with beef or chicken.**
 - b22-p3-q13 · xep_cau · Phở là món nước có bánh phở và thịt bò hoặc gà. / sauce · soup · beef · is · meat · Vietnamese · or · a · chicken. · Pho · with · noodle → **Pho is a Vietnamese noodle soup with beef or chicken.**
@@ -1624,21 +1624,21 @@
 
 ### Phần 4
 
-- b22-p4-q1 · chon_nghia · vegetable / đậu phộng · rau · bánh mì kẹp · cơm, gạo → **rau**
-- b22-p4-q2 · noi_theo · Yes, I'll have the fried rice. → **Yes, I'll have the fried rice.**
-- b22-p4-q3 · chon_nghia · full / tươi · đậu phộng · no · bánh mì kẹp → **no**
-- b22-p4-q4 · nghe_go · Are you ready to order? → **Are you ready to order?**
-- b22-p4-q5 · chon_nghia · dinner / bánh mì kẹp · rau · đá · bữa tối → **bữa tối**
-- b22-p4-q6 · chon_tu · no / breakfast · meat · full · sandwich → **full**
-- b22-p4-q7 · chon_nghia · rice / món tráng miệng · đá · ngon · cơm, gạo → **cơm, gạo**
-- b22-p4-q8 · dien_trong · ___ is at eight. (gợi ý: bữa tối) / Delicious · Dinner · Fried · Order → **Dinner**
-- b22-p4-q9 · chon_nghia · chicken / món tráng miệng · rau · ly · thịt gà → **thịt gà**
-- b22-p4-q10 · noi_theo · Are you ready to order? → **Are you ready to order?**
-- b22-p4-q11 · nghe_go · Yes, I'll have the fried rice. → **Yes, I'll have the fried rice.**
-- b22-p4-q12 · nghe_chon · Are you ready to order? / Are you ready to order? · Pho is a Vietnamese noodle soup with beef or chicken. · Yes, I'll have the fried rice. → **Are you ready to order?**
-- b22-p4-q13 · chon_tu · bữa tối / chicken · glass · dessert · dinner → **dinner**
-- b22-p4-q14 · dien_trong · I eat ___ every day. (gợi ý: cơm, gạo) / recommend · glass · less · rice → **rice**
-- b22-p4-q15 · ghep_cap · Ghép 5 cặp từ → **rice → cơm, gạo; ready → sẵn sàng; meat → thịt; dinner → bữa tối; vegetable → rau**
+- b22-p4-q1 · chon_nghia · rice / món tráng miệng · đá · cơm, gạo · ngon → **cơm, gạo**
+- b22-p4-q2 · noi_theo · Are you ready to order? → **Are you ready to order?**
+- b22-p4-q3 · chon_nghia · vegetable / ngọt · gợi ý · rau · nước sốt → **rau**
+- b22-p4-q4 · chon_tu · no / full · meat · drink · less → **full**
+- b22-p4-q5 · chon_nghia · full / đồ uống · no · đá · cơm, gạo → **no**
+- b22-p4-q6 · nghe_go · Are you ready to order? → **Are you ready to order?**
+- b22-p4-q7 · chon_nghia · chicken / bữa tối · nước sốt · thịt gà · sẵn sàng → **thịt gà**
+- b22-p4-q8 · nghe_chon · Yes, I'll have the fried rice. / Yes, I'll have the fried rice. · Anything to drink? · Sure. Would you like dessert? → **Yes, I'll have the fried rice.**
+- b22-p4-q9 · noi_theo · Yes, I'll have the fried rice. → **Yes, I'll have the fried rice.**
+- b22-p4-q10 · chon_tu · bữa tối / vegetable · fresh · order · dinner → **dinner**
+- b22-p4-q11 · chon_nghia · dinner / nước sốt · đậu phộng · bữa tối · ngọt → **bữa tối**
+- b22-p4-q12 · nghe_go · Yes, I'll have the fried rice. → **Yes, I'll have the fried rice.**
+- b22-p4-q13 · nghe_chon · Are you ready to order? / Banh mi is a sandwich with meat, vegetables, and sauce. · Are you ready to order? · It's a little spicy, but delicious. → **Are you ready to order?**
+- b22-p4-q14 · dien_trong · ___ is at eight. (gợi ý: bữa tối) / Peanut · Recommend · Fried · Dinner → **Dinner**
+- b22-p4-q15 · ghep_cap · Ghép 5 cặp từ → **dinner → bữa tối; fried → chiên; rice → cơm, gạo; sandwich → bánh mì kẹp; vegetable → rau**
 
 ## Bài 23: Góp ý, phản hồi và nhờ giúp đỡ
 
@@ -1733,20 +1733,18 @@
 
 ### Phần 2
 
-- b24-p2-q1 · chon_nghia · country / đối tác · tự tin · đất nước · thành công → **đất nước**
-- b24-p2-q2 · chon_tu · dịch vụ / confident · success · service · customer → **service**
-- b24-p2-q3 · dien_trong · My ___ is simple. (gợi ý: mục tiêu) / future · confident · improve · goal → **goal**
-- b24-p2-q4 · chon_nghia · proud / tự hào · mục tiêu · thành công · đất nước → **tự hào**
-- b24-p2-q5 · chon_tu · đất nước / future · improve · country · customer → **country**
-- b24-p2-q6 · dien_trong · We offer good ___. (gợi ý: dịch vụ) / service · proud · improve · experience → **service**
-- b24-p2-q7 · chon_nghia · goal / mục tiêu · kinh nghiệm · giới thiệu · cải thiện → **mục tiêu**
-- b24-p2-q8 · chon_tu · mục tiêu / goal · success · country · experience → **goal**
-- b24-p2-q9 · dien_trong · I'm ___ of my team. (gợi ý: tự hào) / confident · proud · introduce · goal → **proud**
-- b24-p2-q10 · chon_nghia · service / đối tác · giới thiệu · dịch vụ · đất nước → **dịch vụ**
-- b24-p2-q11 · chon_tu · tự hào / review · success · proud · improve → **proud**
+- b24-p2-q1 · chon_nghia · proud / tự hào · mục tiêu · thành công · đất nước → **tự hào**
+- b24-p2-q2 · chon_tu · tự hào / review · success · proud · improve → **proud**
+- b24-p2-q3 · dien_trong · We offer good ___. (gợi ý: dịch vụ) / service · proud · improve · experience → **service**
+- b24-p2-q4 · chon_nghia · country / đối tác · tự tin · đất nước · thành công → **đất nước**
+- b24-p2-q5 · chon_tu · mục tiêu / goal · success · country · experience → **goal**
+- b24-p2-q6 · dien_trong · I'm ___ of my team. (gợi ý: tự hào) / confident · proud · introduce · goal → **proud**
+- b24-p2-q7 · chon_nghia · service / đối tác · giới thiệu · dịch vụ · đất nước → **dịch vụ**
+- b24-p2-q8 · chon_tu · đất nước / future · improve · country · customer → **country**
+- b24-p2-q9 · dien_trong · My ___ is simple. (gợi ý: mục tiêu) / future · confident · improve · goal → **goal**
+- b24-p2-q10 · chon_nghia · goal / mục tiêu · kinh nghiệm · giới thiệu · cải thiện → **mục tiêu**
+- b24-p2-q11 · chon_tu · dịch vụ / confident · success · service · customer → **service**
 - b24-p2-q12 · ghep_cap · Ghép 5 cặp từ → **country → đất nước; customer → khách hàng; service → dịch vụ; proud → tự hào; goal → mục tiêu**
-- b24-p2-q13 · noi_theo · I have been doing → **I have been doing**
-- b24-p2-q14 · nghe_go · I have been doing → **I have been doing**
 
 ### Phần 3
 
